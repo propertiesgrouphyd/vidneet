@@ -1,0 +1,2675 @@
+{
+  "day": 81,
+  "courseDate": "2026-12-04",
+  "publishAt": "2026-12-04T06:00:00+05:30",
+  "title": "Day 81: Chemical Coordination in Human Endocrine System",
+  "introduction": "This lesson explains chemical coordination, focusing on the endocrine system, its glands, hormone production, and target‑tissue interactions as required for NEET‑UG.",
+  "sections": [
+    {
+      "topic": "Chemical coordination",
+      "heading": "Chemical Coordination Overview",
+      "content": "Chemical coordination refers to the use of hormones secreted by endocrine glands to regulate distant target tissues. Unlike exocrine glands that release products onto epithelial surfaces via ducts, endocrine glands are ductless and discharge hormones directly into the bloodstream. Major human endocrine glands include the hypothalamus, pituitary, thyroid, parathyroid, adrenal cortex and medulla, pancreas (islets of Langerhans), pineal, thymus and gonads (testes and ovaries). The pituitary gland, the \"master gland,\" consists of an anterior lobe (adenohypophysis) that releases tropic hormones (TSH, ACTH, GH, PRL, FSH, LH) and a posterior lobe (neurohypophysis) that stores oxytocin and vasopressin synthesized in the hypothalamus. The hypothalamus‑pituitary axis operates via releasing and inhibiting hormones that travel through the hypophyseal portal system to modulate anterior pituitary secretion. The adrenal cortex synthesises steroid hormones (cortisol, aldosterone, androgens) under ACTH control, whereas the adrenal medulla, a modified sympathetic ganglion, releases catecholamines (epinephrine, norepinephrine) in response to pre‑ganglionic sympathetic stimulation. Pancreatic endocrine cells are organized into islets: α‑cells secrete glucagon, β‑cells insulin, δ‑cells somatostatin, and PP cells pancreatic polypeptide. The thyroid gland produces thyroxine (T4) and triiodothyronine (T3) regulated by TSH; the parathyroid glands secrete parathyroid hormone (PTH) for calcium homeostasis. The pineal gland releases melatonin, the thymus produces thymosin for T‑cell maturation, and the gonads secrete sex steroids (estrogen, progesterone, testosterone) that regulate reproductive functions. Hormone‑target tissue relationships are defined by specific receptors: peptide hormones bind to cell‑surface receptors activating second‑messenger cascades, while steroid hormones diffuse across membranes to bind intracellular receptors that modulate gene transcription. The NCERT diagram of endocrine glands illustrates the anatomical locations and connections among these organs, reinforcing the integrated nature of chemical coordination.",
+      "keyPoints": [
+        "Endocrine glands are ductless and release hormones into blood; exocrine glands use ducts.",
+        "Pituitary anterior lobe releases tropic hormones; posterior lobe stores oxytocin and vasopressin from hypothalamus.",
+        "Hypothalamus‑pituitary axis uses releasing/inhibiting hormones via portal circulation.",
+        "Adrenal cortex produces steroid hormones; adrenal medulla secretes catecholamines.",
+        "Pancreatic islets contain α, β, δ, and PP cells with distinct hormone profiles.",
+        "Thyroid synthesises T3/T4; parathyroid secretes PTH for calcium balance.",
+        "Pineal melatonin, thymus thymosin, gonads sex steroids are key endocrine products.",
+        "Peptide hormones act via membrane receptors; steroid hormones act via intracellular receptors.",
+        "NCERT endocrine‑gland diagram maps locations and functional links."
+      ],
+      "neetTips": [
+        "Memorise the pituitary zones and their specific hormones – a common NEET table.",
+        "Link hypothalamic releasing hormones to their corresponding pituitary hormones for quick recall.",
+        "Remember adrenal cortex vs medulla functions: steroids vs catecholamines.",
+        "Associate each pancreatic cell type with its hormone and primary metabolic effect.",
+        "Use the NCERT diagram to visualise gland locations; draw a quick sketch during revision."
+      ]
+    },
+    {
+      "topic": "Endocrine system",
+      "heading": "Structure, Glands and Hormone‑Target Relationships",
+      "content": "The endocrine system consists of ductless glands that secrete hormones directly into the bloodstream. Unlike exocrine glands, which release products onto epithelial surfaces via ducts, endocrine glands act over distant targets. Major human endocrine glands and their anatomical locations are: hypothalamus (base of brain), pituitary gland (sella turcica), thyroid (anterior neck), parathyroid (posterior thyroid), adrenal glands (superior to kidneys), pancreas (retroperitoneal, head/body), gonads (ovaries/testes in pelvis), pineal gland (midbrain), and thymus (upper mediastinum). The pituitary is divided into anterior (adenohypophysis) and posterior (neurohypophysis) lobes; the anterior synthesizes peptide hormones (GH, PRL, ACTH, TSH, FSH, LH) under hypothalamic releasing/inhibiting factors, while the posterior stores oxytocin and vasopressin produced in the hypothalamic supraoptic and paraventricular nuclei. The hypothalamus‑pituitary axis forms a feedback loop that regulates growth, reproduction, stress and thyroid function. The adrenal gland has a cortex (zona glomerulosa, fasciculata, reticularis) producing mineralocorticoids, glucocorticoids and androgens, and a medulla derived from neural crest that secretes catecholamines (epinephrine, norepinephrine). Pancreatic endocrine cells are organized in the Islets of Langerhans: α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin) and PP cells (pancreatic polypeptide). The thyroid synthesizes thyroxine (T4) and triiodothyronine (T3) using iodine; the parathyroid secretes parathyroid hormone (PTH) for calcium homeostasis. The pineal gland releases melatonin, regulating circadian rhythms. The thymus produces thymosin, crucial for T‑cell maturation. Gonadal hormones (estrogen, progesterone, testosterone) regulate secondary sexual characteristics and gametogenesis. Hormone‑target tissue relationships follow specific receptor mechanisms: peptide hormones bind cell‑surface receptors activating second messengers (cAMP, Ca²⁺), while steroid hormones diffuse across membranes to bind intracellular receptors, modulating gene transcription. The NCERT endocrine‑gland diagram illustrates the spatial arrangement of these glands, highlighting the hypothalamic‑pituitary axis and the adrenal, thyroid‑parathyroid, pancreatic and gonadal locations, useful for visual memory.",
+      "keyPoints": [
+        "Endocrine glands are ductless and secrete hormones into blood; exocrine glands use ducts.",
+        "Major endocrine glands: hypothalamus, pituitary, thyroid, parathyroid, adrenal, pancreas, gonads, pineal, thymus.",
+        "Pituitary: anterior lobe synthesizes peptide hormones; posterior lobe stores oxytocin and vasopressin.",
+        "Hypothalamus‑pituitary axis regulates hormone release via releasing/inhibiting factors and feedback loops.",
+        "Adrenal cortex produces mineralocorticoids, glucocorticoids, androgens; medulla secretes catecholamines.",
+        "Pancreatic islets contain α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin).",
+        "Thyroid hormones (T3,T4) require iodine; parathyroid hormone controls Ca²⁺ homeostasis.",
+        "Pineal melatonin controls circadian rhythm; thymus secretes thymosin for T‑cell development.",
+        "Steroid hormones act via intracellular receptors; peptide hormones act via membrane receptors and second messengers.",
+        "NCERT diagram links gland locations with their hormonal outputs, aiding recall."
+      ],
+      "neetTips": [
+        "Memorize gland locations relative to major anatomical landmarks (e.g., adrenal atop kidney, thyroid anterior to trachea).",
+        "Link each gland to its primary hormone(s) and target tissue for quick association.",
+        "Remember hypothalamic releasing hormones (e.g., TRH → TSH) to trace feedback loops.",
+        "Use the NCERT diagram to visualize the hypothalamic‑pituitary‑adrenal axis for integrated questions.",
+        "Distinguish cortex vs medulla functions in adrenal gland; a common NEET trap.",
+        "Recall pancreatic cell types and their hormones; insulin‑glucagon balance is high‑yield.",
+        "Associate steroid hormone mechanism (intracellular receptor) versus peptide mechanism (second messenger).",
+        "Highlight melatonin’s role in sleep‑cycle questions and thymosin in immunity topics."
+      ]
+    },
+    {
+      "topic": "Hormones",
+      "heading": "Hormones: Types, Sources and Mechanisms",
+      "content": "Hormones are chemical messengers secreted by endocrine glands directly into the bloodstream. Unlike exocrine glands, which release products onto epithelial surfaces via ducts, endocrine glands are ductless and act systemically. The major human endocrine glands include the hypothalamus, pituitary, thyroid, parathyroid, adrenal cortex and medulla, pancreas (islets of Langerhans), pineal, thymus and gonads. The pituitary gland, situated in the sella turcica, consists of an anterior (adenohypophysis) and posterior (neurohypophysis) lobe; it receives releasing and inhibiting hormones from the hypothalamus via the hypophyseal portal system, establishing the hypothalamus‑pituitary axis. The adrenal cortex synthesises glucocorticoids, mineralocorticoids and androgens, whereas the adrenal medulla secretes catecholamines (epinephrine, norepinephrine) derived from chromaffin cells. Pancreatic endocrine cells are organized into α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin) and PP‑cells (pancreatic polypeptide). The thyroid gland produces thyroxine (T4) and triiodothyronine (T3) regulating basal metabolism; the adjacent parathyroid glands secrete parathyroid hormone (PTH) for calcium homeostasis. The pineal gland releases melatonin, the thymus produces thymic hormones influencing T‑cell maturation, and the gonads (testes, ovaries) secrete sex steroids. Hormone‑target tissue relationships depend on specific receptors (cell‑surface for peptide hormones, intracellular for steroid hormones) and downstream signalling cascades. The NCERT diagram of endocrine glands illustrates the spatial arrangement and vascular connections essential for rapid hormone distribution.",
+      "keyPoints": [
+        "Endocrine glands are ductless and release hormones directly into blood, unlike exocrine glands.",
+        "Pituitary gland has anterior and posterior lobes; anterior receives hypothalamic releasing/inhibiting hormones via portal circulation.",
+        "Adrenal cortex produces steroid hormones; adrenal medulla secretes catecholamines.",
+        "Pancreatic islets contain distinct cell types: α (glucagon), β (insulin), δ (somatostatin), PP (pancreatic polypeptide).",
+        "Thyroid synthesises T3/T4; parathyroid secretes PTH for calcium regulation.",
+        "Pineal melatonin regulates circadian rhythm; thymus hormones aid T‑cell development; gonadal steroids control reproduction.",
+        "Hormone action depends on receptor type: membrane receptors for peptides, intracellular receptors for steroids.",
+        "NCERT endocrine‑gland diagram shows anatomical locations and vascular links essential for hormone transport."
+      ],
+      "neetTips": [
+        "Memorise the list of major endocrine glands and their primary hormones; link each gland to its anatomical location for quick recall.",
+        "Remember the hypothalamus‑pituitary portal system as the key conduit for anterior pituitary regulation.",
+        "Distinguish adrenal cortex (steroid hormones) from medulla (catecholamines) – a common NEET trap.",
+        "Associate pancreatic cell types with their hormones; use the mnemonic ‘ABCD’ (α‑glucagon, β‑insulin, δ‑somatostatin, PP‑pancreatic polypeptide).",
+        "Link thyroid hormones to basal metabolic rate and PTH to calcium homeostasis; these pairings often appear in matching questions."
+      ]
+    },
+    {
+      "topic": "Endocrine glands",
+      "heading": "Classification and Major Human Endocrine Glands",
+      "content": "Endocrine glands secrete hormones directly into the bloodstream, unlike exocrine glands that release products onto epithelial surfaces via ducts. The human body possesses several major endocrine glands: the pituitary (master gland) located in the sella turcica, the hypothalamus (neuroendocrine interface) atop the pituitary, the thyroid and parathyroid in the anterior neck, the adrenal glands atop the kidneys (cortex and medulla distinct in hormone type), the pancreas (islets of Langerhans containing α, β, δ cells), the pineal gland in the dorsal midbrain, the thymus in the superior mediastinum, and the gonads (ovaries and testes) in the pelvis. The pituitary consists of an anterior lobe (adenohypophysis) producing trophic hormones and a posterior lobe (neurohypophysis) storing vasopressin and oxytocin released under hypothalamic control. The hypothalamus‑pituitary axis operates via releasing and inhibiting hormones that travel through the hypophyseal portal system to regulate anterior pituitary secretion. The adrenal cortex synthesises glucocorticoids, mineralocorticoids and androgens, whereas the medulla secretes catecholamines (epinephrine, norepinephrine) in response to sympathetic stimulation. Pancreatic endocrine cells include β‑cells (insulin), α‑cells (glucagon), δ‑cells (somatostatin) and PP‑cells (pancreatic polypeptide). Thyroid follicles produce thyroxine (T4) and triiodothyronine (T3) regulated by TSH, while para‑follicular cells release calcitonin. The pineal gland secretes melatonin, the thymus produces thymosin influencing T‑cell maturation, and gonads synthesize sex steroids (estrogen, progesterone, testosterone). Hormone‑target tissue relationships follow the principle of specific receptors: a hormone exerts its effect only on cells expressing the appropriate receptor, determining physiological response. The NCERT diagram of endocrine glands illustrates the spatial arrangement and relative sizes of these organs, aiding visual memorisation.",
+      "keyPoints": [
+        "Endocrine glands release hormones directly into blood; exocrine glands use ducts",
+        "Pituitary (anterior & posterior) is the master gland; hypothalamus regulates it via releasing/inhibiting hormones",
+        "Adrenal cortex produces steroids; adrenal medulla releases catecholamines",
+        "Pancreatic islets contain α, β, δ, PP cells with distinct hormones",
+        "Thyroid synthesises T3/T4; parathyroid secretes PTH; calcitonin from para‑follicular cells",
+        "Pineal melatonin, thymus thymosin, gonads sex steroids",
+        "Hormone action requires specific receptors on target tissues",
+        "NCERT endocrine‑gland diagram shows anatomical locations"
+      ],
+      "neetTips": [
+        "Memorise gland‑location pairs using the NCERT diagram as a visual cue",
+        "Link each hormone to its primary target tissue (e.g., insulin‑muscle/fat, cortisol‑liver) for quick recall",
+        "Remember hypothalamus‑pituitary portal circulation for anterior pituitary regulation"
+      ]
+    },
+    {
+      "topic": "Exocrine versus endocrine glands",
+      "heading": "Comparison of Exocrine and Endocrine Glands",
+      "content": "Exocrine glands release their products onto epithelial surfaces via ducts (e.g., salivary, sweat, pancreatic exocrine cells). Their secretions act locally and are often enzymes or lubricants. Endocrine glands are ductless; they secrete hormones directly into the interstitial fluid and bloodstream, allowing systemic distribution. Hormones act on specific target cells possessing appropriate receptors, eliciting defined physiological responses. Major human endocrine glands include the hypothalamus, pituitary, thyroid, parathyroid, adrenal cortex and medulla, pancreas (islets of Langerhans), pineal, thymus and gonads. The pituitary is a pea‑sized gland attached to the base of the brain; its anterior lobe (adenohypophysis) synthesises peptide hormones under hypothalamic releasing/inhibiting factors, while the posterior lobe (neurohypophysis) stores oxytocin and vasopressin produced in the hypothalamic supraoptic and paraventricular nuclei. The hypothalamus‑pituitary axis forms a feedback loop that regulates growth, metabolism, reproduction and stress responses. The adrenal gland has a cortex (producing glucocorticoids, mineralocorticoids, and androgens) and a medulla (secreting catecholamines). Pancreatic endocrine cells comprise α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin) and PP‑cells (pancreatic polypeptide). The thyroid synthesises thyroxine (T4) and triiodothyronine (T3) using iodine; the parathyroid secretes parathyroid hormone (PTH) for calcium homeostasis. The pineal gland releases melatonin, the thymus produces thymosin for T‑cell maturation, and the gonads (testes, ovaries) secrete sex steroids. Hormone‑target tissue relationships depend on receptor type (cell‑surface vs intracellular), signal transduction pathways, and the presence of specific binding proteins. The NCERT diagram of endocrine glands visually integrates these organs, their locations and primary hormones, serving as a quick revision tool.",
+      "keyPoints": [
+        "Exocrine glands use ducts; endocrine glands are ductless and secrete hormones into blood",
+        "Hormones act on target cells with specific receptors (cell‑surface or intracellular)",
+        "Pituitary anterior lobe is regulated by hypothalamic releasing/inhibiting hormones; posterior lobe stores hypothalamic hormones",
+        "Adrenal cortex produces steroid hormones; adrenal medulla releases catecholamines",
+        "Pancreatic islets contain α, β, δ, and PP cells with distinct hormonal roles",
+        "Thyroid synthesises iodine‑containing hormones; parathyroid controls calcium via PTH",
+        "Pineal melatonin regulates circadian rhythm; thymus secretes thymosin for immune development",
+        "Gonadal steroids regulate secondary sexual characteristics and reproduction",
+        "NCERT endocrine‑gland diagram links each gland to its major hormone(s)"
+      ],
+      "neetTips": [
+        "Memorise the structural difference: ducts vs ductless – a quick way to classify any gland",
+        "Link each endocrine gland to its primary hormone(s) and physiological role for fast recall",
+        "Remember the hypothalamus‑pituitary feedback loops (e.g., TRH→TSH→T3/T4 negative feedback)",
+        "Use the NCERT diagram to visualise gland locations; spatial memory aids NEET questions"
+      ]
+    },
+    {
+      "topic": "Hypothalamus",
+      "heading": "Structure, Function and Hormonal Interplay of the Hypothalamus",
+      "content": "The hypothalamus lies in the diencephalon, forming the floor of the third ventricle. It contains distinct nuclei that synthesize releasing and inhibiting hormones (e.g., TRH, CRH, GnRH, GHRH, somatostatin, dopamine). These neurohormones are secreted into the hypophyseal portal circulation to regulate anterior pituitary hormone release. The posterior pituitary stores oxytocin and vasopressin synthesized in the supraoptic and paraventricular nuclei and releases them directly into the systemic circulation. The hypothalamus also receives afferent inputs (temperature, osmolarity, circadian cues) and integrates them to maintain homeostasis. It distinguishes endocrine from exocrine glands: endocrine glands release hormones directly into blood, whereas exocrine glands secrete via ducts. Major human endocrine glands include the pituitary (anterior & posterior), thyroid, parathyroid, adrenal cortex & medulla, pancreas (α and β cells), gonads, pineal, and thymus. The hypothalamus‑pituitary relationship is a classic feedback loop: hypothalamic releasing hormones stimulate pituitary secretion, which in turn releases target‑organ hormones that feedback to both hypothalamus and pituitary. Understanding the structural diagram of endocrine glands (as in NCERT) helps visualise these connections. The adrenal cortex produces glucocorticoids, mineralocorticoids and androgens, while the medulla secretes catecholamines. Pancreatic β‑cells release insulin, α‑cells glucagon. Thyroid secretes T3/T4; parathyroid secretes PTH. Pineal melatonin regulates circadian rhythm; thymus produces thymosin for T‑cell maturation; gonads produce sex steroids. Hormone‑target tissue relationships follow specific receptor mechanisms (cell‑surface vs intracellular) and exhibit feedback regulation.",
+      "keyPoints": [
+        "Hypothalamic nuclei synthesize releasing/inhibiting hormones that act on the anterior pituitary via the portal system.",
+        "Posterior pituitary stores oxytocin and vasopressin produced in hypothalamic nuclei.",
+        "Endocrine glands release hormones directly into blood; exocrine glands use ducts.",
+        "Major endocrine glands: pituitary, thyroid, parathyroid, adrenal cortex & medulla, pancreas, gonads, pineal, thymus.",
+        "Hypothalamus‑pituitary axis operates through negative feedback loops.",
+        "Adrenal cortex (cortisol, aldosterone, DHEA) vs medulla (epinephrine, norepinephrine).",
+        "Pancreatic β‑cells → insulin; α‑cells → glucagon.",
+        "Thyroid hormones (T3/T4) regulate metabolism; PTH controls calcium homeostasis."
+      ],
+      "neetTips": [
+        "Memorise the list of hypothalamic releasing hormones and their target pituitary hormones.",
+        "Link each endocrine gland to its primary hormone(s) for quick recall.",
+        "Use the NCERT diagram to visualise the portal vessels connecting hypothalamus and anterior pituitary.",
+        "Remember feedback direction: high peripheral hormone → inhibition of hypothalamic releasing factor.",
+        "Distinguish adrenal cortex vs medulla functions to avoid confusion in MCQs."
+      ]
+    },
+    {
+      "topic": "Pituitary gland",
+      "heading": "Anatomy, Hormones and Hypothalamic Control",
+      "content": "The pituitary is a pea‑sized gland situated in the sella turcica, comprising an anterior lobe (adenohypophysis) and a posterior lobe (neurohypophysis). The anterior lobe originates from oral ectoderm and releases six principal hormones: growth hormone (GH), prolactin (PRL), thyroid‑stimulating hormone (TSH), adrenocorticotropic hormone (ACTH), follicle‑stimulating hormone (FSH) and luteinising hormone (LH). Their synthesis is regulated by hypothalamic releasing or inhibiting hormones delivered via the hypophyseal portal system. The posterior lobe is neural tissue derived from the diencephalon; it stores and secretes oxytocin and vasopressin (antidiuretic hormone) synthesized in the supraoptic and paraventricular nuclei. Negative feedback from peripheral target hormones (e.g., cortisol, thyroid hormones, sex steroids) modulates hypothalamic releasing factors, thereby fine‑tuning pituitary output. Target tissues express specific receptors, ensuring hormone‑specific actions such as growth promotion (GH), lactation (PRL), thyroid activation (TSH), adrenal cortex stimulation (ACTH), and gonadal regulation (FSH/LH).",
+      "keyPoints": [
+        "Anterior pituitary (adenohypophysis) secretes GH, PRL, TSH, ACTH, FSH, LH",
+        "Posterior pituitary (neurohypophysis) releases oxytocin and vasopressin stored from hypothalamic neurons",
+        "Hormone release is controlled by hypothalamic releasing/inhibiting factors via the portal circulation",
+        "Negative feedback from peripheral hormones regulates hypothalamic‑pituitary axis",
+        "Each hormone acts on specific target tissues possessing dedicated receptors"
+      ],
+      "neetTips": [
+        "Remember the mnemonic ‘FLAT PEG’ for anterior pituitary hormones (FSH, LH, ACTH, TSH, PRL, GH, Endorphins)",
+        "Link each pituitary hormone to its primary target organ – a quick way to answer diagram‑label questions",
+        "Focus on the hypothalamic‑pituitary portal system; NEET often asks the route of releasing hormones",
+        "Recall that oxytocin and vasopressin are synthesized in the hypothalamus, not the pituitary itself",
+        "Negative feedback loops are high‑yield; associate cortisol‑ACTH, thyroid‑TSH, sex steroids‑FSH/LH"
+      ]
+    },
+    {
+      "topic": "Anterior pituitary",
+      "heading": "Structure, Hormones and Hypothalamic Regulation",
+      "content": "The anterior pituitary is a glandular lobe of the pituitary located anterior to the posterior lobe and separated by the pars intermedia. It receives hypothalamic releasing and inhibiting hormones via the hypophyseal portal system, a low‑pressure venous network that ensures rapid hormone delivery. The anterior lobe consists of five cell types, each producing specific hormones: 1) Somatotrophs – growth hormone (GH); 2) Lactotrophs – prolactin (PRL); 3) Corticotrophs – adrenocorticotropic hormone (ACTH); 4) Thyrotrophs – thyroid‑stimulating hormone (TSH); 5) Gonadotrophs – follicle‑stimulating hormone (FSH) and luteinising hormone (LH). Hormone release follows a classic negative‑feedback loop: peripheral target‑organ hormones (e.g., cortisol, thyroid hormones, sex steroids) inhibit hypothalamic releasing factors and pituitary secretion. For example, CRH from the hypothalamus stimulates ACTH release; cortisol then suppresses CRH and ACTH. Prolactin is uniquely regulated by tonic inhibition from hypothalamic dopamine; removal of dopamine increases PRL secretion. Understanding the portal circulation, cell‑type specificity, and feedback loops is crucial for interpreting NEET questions on endocrine disorders and hormone‑target relationships.",
+      "keyPoints": [
+        "Anterior pituitary (adenohypophysis) lies anterior to the posterior lobe and is supplied by the hypophyseal portal vessels",
+        "Five distinct hormone‑producing cell types: somatotrophs (GH), lactotrophs (PRL), corticotrophs (ACTH), thyrotrophs (TSH), gonadotrophs (FSH, LH)",
+        "Hormone release is controlled by hypothalamic releasing/inhibiting hormones delivered via the portal system",
+        "Negative feedback from peripheral target‑organ hormones (cortisol, T3/T4, sex steroids) regulates ACTH, TSH, FSH/LH secretion",
+        "Prolactin secretion is under predominant inhibitory control by hypothalamic dopamine"
+      ],
+      "neetTips": [
+        "Memorise the five anterior‑pituitary cell types and their hormones – a common NEET matching question",
+        "Link each hormone to its primary target organ and feedback loop (e.g., ACTH ↔ adrenal cortex ↔ cortisol)",
+        "Remember that the portal system is unique to the anterior pituitary; no direct arterial supply for hormone release",
+        "Prolactin’s dopamine inhibition is an exception to the usual releasing‑hormone pattern – useful for clinical scenario questions"
+      ]
+    },
+    {
+      "topic": "Posterior pituitary",
+      "heading": "Posterior Pituitary (Neurohypophysis)",
+      "content": "The posterior pituitary is not a true endocrine gland; it consists of axonal terminals of hypothalamic neurons originating in the supraoptic (SON) and paraventricular (PVN) nuclei. These neurons synthesize vasopressin (antidiuretic hormone, ADH) and oxytocin, which are packaged with carrier proteins neurophysin I and II, respectively. The hormone‑neurophysin complexes are transported down the hypothalamo‑hypophyseal tract via the infundibular stalk and stored in Herring bodies within the posterior lobe. Release is triggered by neural stimuli: increased plasma osmolality or decreased blood volume stimulates ADH secretion, while uterine stretch or nipple suckling induces oxytocin release. ADH acts on renal collecting ducts to insert aquaporin‑2 channels, promoting water reabsorption; oxytocin contracts uterine smooth muscle and stimulates milk ejection from myoepithelial cells. Because the hormones are synthesized in the hypothalamus, the posterior pituitary exemplifies the hypothalamus‑pituitary relationship and illustrates the neuroendocrine integration of the endocrine system.",
+      "keyPoints": [
+        "Posterior pituitary is a neural tissue (neurohypophysis) storing hormones produced in hypothalamic SON and PVN nuclei",
+        "Hormones: ADH (vasopressin) and oxytocin, each complexed with neurophysin I or II",
+        "Transported down the infundibular stalk and stored in Herring bodies",
+        "ADH regulates water balance via aquaporin‑2 insertion in renal collecting ducts",
+        "Oxytocin induces uterine contraction and milk ejection",
+        "Release is neuro‑triggered: osmotic/volume cues for ADH, stretch/suckling cues for oxytocin"
+      ],
+      "neetTips": [
+        "Remember that ADH and oxytocin are synthesized in the hypothalamus, not the pituitary; this is a frequent NEET factoid",
+        "Link ADH function to its clinical relevance: diabetes insipidus (deficiency) and SIADH (excess)",
+        "Associate oxytocin with two distinct actions – parturition and lactation – to answer mechanism‑based questions",
+        "Visualise the hypothalamo‑hypophyseal tract; a diagram helps in anatomy‑based MCQs"
+      ]
+    },
+    {
+      "topic": "Adrenal glands",
+      "heading": "Anatomy, Hormones and Regulation of the Adrenal Glands",
+      "content": "The adrenal gland consists of an outer cortex and an inner medulla. The cortex is further divided into three concentric zones: (1) Zona glomerulosa – synthesises mineralocorticoids, chiefly aldosterone, under renin‑angiotensin‑aldosterone system (RAAS) control; (2) Zona fasciculata – produces glucocorticoids, mainly cortisol, regulated by ACTH from the anterior pituitary; (3) Zona reticularis – secretes adrenal androgens (DHEA, androstenedione) also ACTH‑dependent. The medulla originates from neural crest chromaffin cells and releases catecholamines—epinephrine (≈80%) and norepinephrine—in response to sympathetic pre‑ganglionic stimulation and circulating acetylcholine. Enzymatic conversion of tyrosine to catecholamines involves tyrosine hydroxylase, DOPA decarboxylase, dopamine β‑hydroxylase and phenylethanolamine N‑methyltransferase (PNMT), the latter induced by cortisol. Hormone‑target relationships: aldosterone acts on distal nephron principal cells to increase Na⁺ reabsorption and K⁺ excretion; cortisol influences gluconeogenesis, protein catabolism and anti‑inflammatory pathways; adrenal androgens provide peripheral sex‑steroid precursors; epinephrine/norepinephrine prepare the body for ‘fight‑or‑flight’ by increasing heart rate, glycogenolysis and vasoconstriction. Clinical correlations: Addison’s disease (cortical insufficiency) leads to hypotension, hyper‑K⁺, hyponatremia; Cushing’s syndrome (excess cortisol) causes central obesity, moon face, hyperglycaemia; congenital adrenal hyperplasia (21‑hydroxylase deficiency) results in cortisol deficit and androgen excess; pheochromocytoma (medullary tumor) produces episodic hypertension, palpitations, headache. The adrenal gland exemplifies endocrine‑exocrine contrast: it secretes hormones directly into the bloodstream, unlike exocrine glands that release products via ducts.",
+      "keyPoints": [
+        "Adrenal cortex has three zones: glomerulosa (aldosterone), fasciculata (cortisol), reticularis (androgens).",
+        "Medulla derives from neural crest and secretes epinephrine and norepinephrine under sympathetic control.",
+        "Aldosterone regulation: RAAS; cortisol regulation: ACTH; catecholamine synthesis requires cortisol‑induced PNMT.",
+        "Clinical disorders – Addison’s (cortical insufficiency), Cushing’s (cortisol excess), congenital adrenal hyperplasia (enzyme defect), pheochromocytoma (medullary tumor).",
+        "Hormone‑target actions: aldosterone → renal Na⁺ reabsorption; cortisol → gluconeogenesis, anti‑inflammatory; catecholamines → cardiovascular & metabolic ‘fight‑or‑flight’ responses."
+      ],
+      "neetTips": [
+        "Memorise the three cortical zones in order (glomerulosa → fasciculata → reticularis) and their primary hormones.",
+        "Link cortisol regulation to ACTH and aldosterone to RAAS – this helps eliminate answer‑choice confusion.",
+        "Remember PNMT is cortisol‑dependent; therefore epinephrine synthesis is high in the adrenal medulla.",
+        "Associate each clinical syndrome with the hormone that is deficient or excess for quick recall.",
+        "Use the NCERT diagram to visualise zone‑specific hormone output and vascular supply."
+      ]
+    },
+    {
+      "topic": "Adrenal cortex",
+      "heading": "Adrenal Cortex: Zones, Hormones and Regulation",
+      "content": "The adrenal cortex is divided into three concentric zones. The outermost zona glomerulosa secretes mineralocorticoids, chiefly aldosterone, under the control of the renin‑angiotensin‑aldosterone system (RAAS) and serum K⁺. The middle zona fasciculata produces glucocorticoids, mainly cortisol, regulated primarily by adrenocorticotropic hormone (ACTH) from the anterior pituitary; cortisol influences carbohydrate metabolism, protein catabolism and anti‑inflammatory responses. The innermost zona reticularis synthesises weak adrenal androgens (DHEA, androstenedione) also ACTH‑dependent. Unlike the adrenal medulla, which is a modified sympathetic ganglion releasing catecholamines (epinephrine, norepinephrine) from chromaffin cells, the cortex is an endocrine tissue releasing steroid hormones that act via intracellular receptors. Clinical extremes illustrate the cortex’s role: excess cortisol leads to Cushing’s syndrome, while deficient aldosterone or cortisol causes Addison’s disease. The cortex’s steroidogenesis follows the cholesterol → pregnenolone → progesterone → corticosterone → aldosterone/cortisol pathway, requiring enzymes such as 21‑hydroxylase and 11β‑hydroxylase; deficiencies produce congenital adrenal hyperplasia. The adrenal cortex works in concert with other endocrine glands—pituitary (ACTH), hypothalamus (CRH), kidney (RAAS)—exemplifying the hypothalamic‑pituitary‑adrenal axis.",
+      "keyPoints": [
+        "Three zones: zona glomerulosa (aldosterone), zona fasciculata (cortisol), zona reticularis (androgens).",
+        "Mineralocorticoid secretion is RAAS‑ and K⁺‑driven; glucocorticoid secretion is ACTH‑driven.",
+        "Cortical hormones are steroids acting via intracellular receptors, unlike catecholamines from the medulla.",
+        "Adrenal cortex disorders: Cushing’s (excess cortisol), Addison’s (deficiency of cortisol/aldosterone).",
+        "Steroidogenesis requires cholesterol and specific enzymes; enzyme defects cause congenital adrenal hyperplasia.",
+        "Cortex‑medulla distinction: endocrine steroid‑producing cortex vs neuro‑endocrine catecholamine‑producing medulla."
+      ],
+      "neetTips": [
+        "Remember the zonal order (glomerulosa → fasciculata → reticularis) and the primary hormone of each zone; this is a frequent matching question.",
+        "Link aldosterone regulation to RAAS and serum K⁺ – a high‑yield fact for physiology diagrams.",
+        "Contrast steroid hormones (cortex) with catecholamines (medulla) to answer endocrine vs exocrine type questions.",
+        "Associate ACTH with cortisol and androgens, and RAAS with aldosterone; recall feedback loops for NEET‑style MCQs.",
+        "Clinical correlations (Cushing’s, Addison’s) often appear in case‑based questions; focus on hormone excess/deficiency signs."
+      ]
+    },
+    {
+      "topic": "Adrenal medulla",
+      "heading": "Structure, Hormones, and Physiological Role of the Adrenal Medulla",
+      "content": "The adrenal medulla occupies the central core of the adrenal gland and is composed of chromaffin cells derived from neural crest. These cells are densely innervated by pre‑ganglionic sympathetic fibers (preganglionic splanchnic nerves) that release acetylcholine, triggering rapid exocytosis of catecholamine granules. The principal hormones secreted are epinephrine (≈80 % of output) and norepinephrine (≈20 %). Their synthesis follows the pathway: tyrosine → DOPA → dopamine → norepinephrine → epinephrine (the last step catalyzed by phenylethanolamine N‑methyltransferase, present only in the medulla). Catecholamines act on α and β adrenergic receptors of target tissues, producing the classic ‘fight‑or‑flight’ responses: increased heart rate, bronchodilation, glycogenolysis, and lipolysis. Regulation is neural, not hormonal; plasma catecholamine levels rise sharply during stress, hypoglycaemia, or exercise. In contrast, the adrenal cortex (derived from mesoderm) synthesises steroid hormones (glucocorticoids, mineralocorticoids, and androgens) under ACTH control. The medulla’s endocrine nature distinguishes it from exocrine glands that secrete products into ducts. Clinically, pheochromocytoma (tumour of chromaffin cells) leads to persistent hypertension due to excess catecholamine release.",
+      "keyPoints": [
+        "Chromaffin cells of the adrenal medulla are neural‑crest derived and densely innervated by pre‑ganglionic sympathetic fibers.",
+        "Epinephrine and norepinephrine are the sole hormones; epinephrine predominates (~80%).",
+        "Catecholamine synthesis: tyrosine → DOPA → dopamine → norepinephrine → epinephrine (PNMT).",
+        "Action via α/β adrenergic receptors produces rapid ‘fight‑or‑flight’ effects.",
+        "Regulation is neural (acetylcholine) unlike cortical steroid synthesis which is ACTH‑dependent.",
+        "Adrenal medulla is endocrine, not exocrine; contrasts with adrenal cortex (steroid hormones).",
+        "Pheochromocytoma causes episodic hypertension, palpitations, and sweating."
+      ],
+      "neetTips": [
+        "Remember the neural regulation: acetylcholine → catecholamine release – a key difference from hormone‑driven cortical secretion.",
+        "Link epinephrine’s predominance to its role in acute stress; norepinephrine is more important for basal vascular tone.",
+        "Use the mnemonic ‘CATECHOL’ (Chromaffin cells, Acetylcholine, Tyrosine pathway, Epinephrine, Catecholamines, Hormone‑target tissue, Opposite to cortex, Locus – medulla) to recall key facts.",
+        "Contrast adrenal medulla vs cortex in tables for quick revision – especially hormone type, regulation, and embryologic origin."
+      ]
+    },
+    {
+      "topic": "Pancreas",
+      "heading": "Pancreatic Endocrine Cells and Hormones",
+      "content": "The pancreas is a mixed gland. Its exocrine part releases digestive enzymes into the duodenum, while the endocrine part consists of the islets of Langerhans scattered throughout the organ. The islets contain five principal cell types: • α‑cells – secrete glucagon, raising blood glucose by stimulating hepatic glycogenolysis and gluconeogenesis. • β‑cells – secrete insulin, lowering blood glucose by promoting cellular glucose uptake, glycogen synthesis, and lipogenesis; also inhibit lipolysis and proteolysis. • δ‑cells – secrete somatostatin, which paracrinally inhibits both insulin and glucagon release and suppresses gastrointestinal hormone secretion. • PP‑cells (γ‑cells) – secrete pancreatic polypeptide, modulating pancreatic exocrine secretion and gastrointestinal motility. • ε‑cells – secrete ghrelin (minor in humans). Insulin and glucagon act on liver, muscle, and adipose tissue via specific receptors, employing second‑messenger pathways (tyrosine‑kinase for insulin, G‑protein coupled for glucagon). Blood glucose homeostasis is maintained by reciprocal secretion: high glucose → β‑cell depolarisation → Ca²⁺ influx → insulin release; low glucose → α‑cell activation → glucagon release. Dysregulation leads to diabetes mellitus (type 1 – autoimmune β‑cell destruction; type 2 – insulin resistance and β‑cell dysfunction).",
+      "keyPoints": [
+        "Islets of Langerhans are the endocrine portion of the pancreas.",
+        "α‑cells produce glucagon; β‑cells produce insulin; δ‑cells produce somatostatin; PP‑cells produce pancreatic polypeptide.",
+        "Insulin acts via tyrosine‑kinase receptors to promote glucose uptake and storage.",
+        "Glucagon acts via G‑protein coupled receptors to increase hepatic glucose output.",
+        "Somatostatin provides intra‑islet paracrine inhibition of both insulin and glucagon."
+      ],
+      "neetTips": [
+        "Remember the mnemonic \"ABCD\" for islet cells: A‑alpha (glucagon), B‑beta (insulin), C‑delta (somatostatin), D‑PP (pancreatic polypeptide).",
+        "Link each hormone to its primary target tissue: insulin‑muscle/adipose, glucagon‑liver, somatostatin‑pancreas/gut.",
+        "Focus on the feedback loop: high blood glucose → insulin ↑ → glucose ↓; low glucose → glucagon ↑ → glucose ↑.",
+        "Clinical hook: Type 1 diabetes = autoimmune β‑cell loss; Type 2 = insulin resistance + relative insulin deficiency."
+      ]
+    },
+    {
+      "topic": "Islets of Langerhans",
+      "heading": "Structure, Cell Types and Hormonal Role",
+      "content": "The pancreas has both exocrine (digestive enzyme) and endocrine portions; the endocrine component is organized into ~1–2 % of the organ as spherical clusters called Islets of Langerhans. Each islet contains five principal cell types: α‑cells (≈20 %) secrete glucagon, β‑cells (≈70 %) secrete insulin, δ‑cells produce somatostatin, PP‑cells release pancreatic polypeptide and ε‑cells (rare) secrete ghrelin. Insulin lowers blood glucose by promoting cellular uptake and glycogen synthesis, while glucagon raises glucose by stimulating glycogenolysis and gluconeogenesis. Somatostatin acts locally to inhibit both insulin and glucagon release, providing intra‑islet paracrine regulation. Pancreatic polypeptide modulates gastrointestinal motility and appetite, and ghrelin influences growth hormone release. The islet vasculature is fenestrated, allowing rapid hormone entry into the bloodstream. Dysregulation of β‑cell mass or insulin secretion underlies type 1 and type 2 diabetes mellitus, a high‑yield NEET topic. The NCERT diagram depicts the spatial arrangement of the cell types and their vascular connections, useful for visual memory.",
+      "keyPoints": [
+        "Islets of Langerhans constitute the endocrine part of the pancreas, distinct from the exocrine acini",
+        "Five cell types: α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin), PP‑cells (pancreatic polypeptide), ε‑cells (ghrelin)",
+        "Insulin ↓ blood glucose; glucagon ↑ blood glucose; somatostatin provides intra‑islet inhibition",
+        "Fenestrated capillaries enable rapid hormone release into circulation",
+        "β‑cell loss → type 1 diabetes; insulin resistance → type 2 diabetes"
+      ],
+      "neetTips": [
+        "Memorize the percentage distribution of islet cell types to quickly eliminate wrong options",
+        "Link each hormone to its primary metabolic effect (insulin‑↓ glucose, glucagon‑↑ glucose) for concept‑based questions",
+        "Recall that the pancreas is both an exocrine and endocrine gland – a common NEET comparison point",
+        "Use the NCERT islet diagram to visualise cell‑type locations for diagram‑label questions"
+      ]
+    },
+    {
+      "topic": "Thyroid gland",
+      "heading": "Thyroid Gland: Anatomy, Hormones and Regulation",
+      "content": "The thyroid is a bilobed, highly vascularised gland located anterior to the trachea, inferior to the larynx. Each lobe consists of numerous spherical follicles lined by simple cuboidal follicular cells that synthesize thyroxine (T4) and triiodothyronine (T3). The colloid within follicles stores thyroglobulin, the precursor protein for T3/T4. Interspersed parafollicular (C) cells secrete calcitonin, a hormone that lowers serum calcium by inhibiting osteoclast activity. Iodide uptake is mediated by the Na+/I‑symporter; oxidation, organification and coupling occur on thyroglobulin within the follicular lumen, catalysed by thyroid peroxidase (TPO). T3/T4 are released upon proteolysis of thyroglobulin. Regulation follows a classic negative‑feedback loop: hypothalamic TRH stimulates pituitary thyrotrophs to release TSH, which in turn promotes thyroid hormone synthesis and secretion. Elevated T3/T4 suppress TRH and TSH. Thyroid hormones increase basal metabolic rate, potentiate catecholamine action, and are essential for normal growth and neurodevelopment. Calcitonin’s role in calcium balance is minor compared to parathyroid hormone, but its presence underscores the thyroid‑parathyroid functional unit. Clinical correlations include hypothyroidism (elevated TSH, low T3/T4), hyperthyroidism (suppressed TSH, high T3/T4), goitre (iodine deficiency or excess), and thyroid malignancies. The NCERT diagram of endocrine glands highlights the thyroid’s position relative to other glands, aiding visual memory for NEET.",
+      "keyPoints": [
+        "Thyroid is a paired, highly vascular endocrine gland located anterior to the trachea",
+        "Follicular cells synthesize T3 and T4; parafollicular cells secrete calcitonin",
+        "Iodide uptake via Na+/I‑symporter and organification by thyroid peroxidase are rate‑limiting steps",
+        "TRH → TSH → thyroid hormones constitutes the hypothalamic‑pituitary‑thyroid axis with negative feedback",
+        "T3/T4 increase basal metabolic rate, enhance catecholamine action, and are crucial for growth and CNS development",
+        "Calcitonin lowers serum calcium; its effect is modest compared to parathyroid hormone",
+        "Common NEET‑level clinical points: hypothyroidism (↑TSH, ↓T3/T4), hyperthyroidism (↓TSH, ↑T3/T4), goitre, thyroid carcinoma"
+      ],
+      "neetTips": [
+        "Memorise the sequence: TRH (hypothalamus) → TSH (anterior pituitary) → T3/T4 (thyroid) → negative feedback"
+      ]
+    },
+    {
+      "topic": "Parathyroid glands",
+      "heading": "Parathyroid Glands: Anatomy, Hormone (PTH) and Regulation",
+      "content": "Located on the posterior surface of each thyroid lobe (usually two pairs), the parathyroids are encapsulated endocrine glands. Histologically they consist mainly of chief cells (secrete PTH) and oxyphil cells (function unclear). The sole hormone, parathyroid hormone (PTH), is an 84‑amino‑acid peptide released in response to falling serum Ca2+ levels. PTH raises Ca2+ by (i) stimulating osteoclast‑mediated bone resorption, (ii) increasing renal tubular reabsorption of Ca2+ and phosphate excretion, and (iii) activating 1‑α‑hydroxylase in the kidney to convert 25‑OH vitamin D to 1,25‑(OH)2 vitamin D, which enhances intestinal Ca2+ absorption. Negative feedback occurs when serum Ca2+ rises, suppressing PTH secretion. Clinically, hypoparathyroidism leads to tetany, while hyperparathyroidism causes hypercalcemia, renal stones and bone demineralisation. The parathyroids exemplify an endocrine gland (hormone released directly into blood) contrasting with exocrine glands that secrete into ducts.",
+      "keyPoints": [
+        "Parathyroids are four small endocrine glands on the posterior thyroid surface",
+        "Chief cells produce parathyroid hormone (PTH)",
+        "PTH raises serum Ca2+ via bone, kidney and intestinal mechanisms",
+        "Vitamin D activation is a crucial downstream effect of PTH",
+        "Negative feedback by serum Ca2+ controls PTH release",
+        "Hyper‑ and hypo‑parathyroidism produce characteristic clinical syndromes"
+      ],
+      "neetTips": [
+        "Remember the three target organs of PTH – bone, kidney and intestine (via active vitamin D)",
+        "Link low serum Ca2+ → increased PTH → actions that restore Ca2+ – a classic feedback loop question",
+        "Distinguish endocrine (parathyroid) from exocrine glands in diagram‑based NEET items",
+        "Locate the parathyroids relative to the thyroid in the NCERT endocrine‑gland diagram"
+      ]
+    },
+    {
+      "topic": "Pineal gland",
+      "heading": "Pineal Gland: Anatomy, Hormone Synthesis and Function",
+      "content": "Location: Paired epiphysis located in the posterior wall of the third ventricle, between the two hemispheres. Structure: Pinealocytes (principal cells) surrounded by glial support cells and a rich capillary network. Hormone: Melatonin (N‑acetyl‑5‑methoxytryptamine) synthesized from tryptophan via serotonin. Synthesis pathway: Tryptophan → 5‑hydroxytryptophan → Serotonin → N‑acetylserotonin → Melatonin (enzyme: hydroxyindole O‑methyltransferase). Regulation: Light information received by retinal ganglion cells → suprachiasmatic nucleus (SCN) → hypothalamic paraventricular nucleus → sympathetic fibers to the superior cervical ganglion → release of norepinephrine onto pinealocytes, stimulating melatonin synthesis at night; light inhibits this pathway. Function: Controls circadian rhythm, seasonal reproductive cycles, antioxidant protection, modulation of immune response. Endocrine vs exocrine: Pineal releases melatonin directly into the bloodstream, classifying it as a true endocrine gland. Clinical relevance: Pineal calcification (brain sand) is common; excess melatonin can affect sleep patterns, while deficiency is linked to sleep disorders. Relationship with other glands: Works in concert with hypothalamus‑pituitary axis; melatonin influences gonadal hormone secretion, illustrating hormone‑target tissue relationships.",
+      "keyPoints": [
+        "Pineal gland is a midline brain endocrine organ that secretes melatonin",
+        "Melatonin synthesis follows the tryptophan → serotonin → N‑acetylserotonin → melatonin pathway",
+        "Light inhibits melatonin release via the SCN‑hypothalamic‑sympathetic pathway",
+        "Melatonin regulates circadian rhythm, seasonal reproduction and has antioxidant effects",
+        "Pineal gland is a pure endocrine gland, not exocrine, and its hormone acts on distant target tissues"
+      ],
+      "neetTips": [
+        "Remember the sequential enzymatic steps of melatonin synthesis; they are frequently asked in pathway questions",
+        "Link the light‑dark cycle to SCN → hypothalamus → sympathetic → pineal; this chain is a classic NEET diagram",
+        "Associate melatonin with sleep regulation and seasonal breeding – high‑yield clinical correlations",
+        "Distinguish pineal (endocrine) from exocrine glands by noting direct secretion into blood"
+      ]
+    },
+    {
+      "topic": "Thymus",
+      "heading": "Thymus: Anatomy, Hormonal Secretions and Immuno‑endocrine Functions",
+      "content": "The thymus lies in the superior anterior mediastinum, extending from the lower neck to the level of the fourth costal cartilage, posterior to the sternum and anterior to the great vessels. It is encapsulated and divided into right and left lobes, each composed of numerous lobules. Each lobule has an outer cortex densely packed with immature thymocytes and an inner medulla containing more mature thymocytes and characteristic Hassall’s corpuscles (concentric epithelial cells). The thymic epithelium produces thymic hormones, chiefly thymosin (a peptide mixture) and thymopoietin, which are released into the bloodstream. These hormones act on developing T‑lymphocytes, promoting their differentiation, proliferation and functional maturation in the bone marrow and peripheral lymphoid tissues. The thymus reaches maximal size during puberty and then involutes, being replaced by adipose tissue, yet retains endocrine activity throughout life. Clinically, thymic dysfunction can lead to immunodeficiency or auto‑immunity, underscoring its dual lymphoid‑endocrine nature.",
+      "keyPoints": [
+        "Located in the superior anterior mediastinum, posterior to the sternum",
+        "Encapsulated organ with lobules containing cortex and medulla",
+        "Hassall’s corpuscles are unique to the thymic medulla",
+        "Secretes peptide hormones thymosin and thymopoietin",
+        "Thymic hormones regulate T‑cell differentiation and maturation",
+        "Involutes after puberty but remains hormonally active"
+      ],
+      "neetTips": [
+        "Remember the thymus is both a primary lymphoid organ and an endocrine gland – a frequent NEET hook",
+        "Link thymic hormones to their target tissue: developing T‑cells in bone marrow and peripheral lymphoid organs",
+        "Associate Hassall’s corpuscles with the medulla – a key histological identifier",
+        "Recall the anatomical position (anterior mediastinum) for diagram‑based questions"
+      ]
+    },
+    {
+      "topic": "Gonads",
+      "heading": "Structure, Hormones and Regulation of the Gonads",
+      "content": "The gonads (testes in males, ovaries in females) are paired endocrine glands that also serve reproductive functions. Testes contain Leydig cells that synthesize testosterone and Sertoli cells that support spermatogenesis; ovaries contain granulosa cells (estrogen, inhibin) and theca cells (androgens converted to estrogen). Hormone synthesis is stimulated by gonadotropins: luteinising hormone (LH) and follicle‑stimulating hormone (FSH) released from the anterior pituitary under the control of gonadotropin‑releasing hormone (GnRH) from the hypothalamus. Negative feedback loops: rising testosterone or estradiol inhibit GnRH and LH/FSH release; low levels remove inhibition, increasing secretion. The gonadal hormones act on specific target tissues via intracellular receptors (steroid receptors) that modulate gene transcription, producing effects such as secondary sexual characteristics, gametogenesis, menstrual cycle regulation and bone metabolism. Clinical correlations include hypogonadism, polycystic ovary syndrome and hormone‑dependent cancers. The gonads are part of the broader endocrine network that includes the pituitary, hypothalamus, adrenal cortex, thyroid, pancreas, pineal and thymus, all illustrated in the NCERT endocrine‑gland diagram.",
+      "keyPoints": [
+        "Testes produce testosterone (Leydig cells) and support spermatogenesis (Sertoli cells); ovaries produce estrogen, progesterone, and inhibin (granulosa and theca cells).",
+        "Gonadal hormone secretion is regulated by the hypothalamic‑pituitary‑gonadal axis via GnRH → LH/FSH.",
+        "Steroid hormones act through intracellular receptors to modulate gene expression in target tissues.",
+        "Negative feedback by testosterone or estradiol controls GnRH and gonadotropin release.",
+        "Gonadal hormones are essential for secondary sexual characteristics, gamete production, menstrual cycle and bone health."
+      ],
+      "neetTips": [
+        "Remember the two cell types in each gonad and their specific hormones – a common NEET diagram question.",
+        "Link LH surge to ovulation and testosterone surge to spermatogenesis – helps in pathway‑based MCQs.",
+        "Focus on feedback loops: high estrogen in luteal phase exerts negative feedback, whereas mid‑cycle estrogen surge causes positive feedback on LH.",
+        "Steroid hormone mechanism (intracellular receptor → gene transcription) is a high‑yield concept across endocrine topics."
+      ]
+    },
+    {
+      "topic": "Testes",
+      "heading": "Structure, Hormones and Endocrine Functions of the Testes",
+      "content": "The testes are paired male gonads located in the scrotum. Each testis is encapsulated by tunica albuginea and divided into seminiferous tubules (exocrine function – sperm production) and interstitial Leydig cells (endocrine function). Leydig cells synthesize and secrete testosterone, the principal male androgen, under stimulation by luteinizing hormone (LH) from the anterior pituitary. Sertoli cells, residing within seminiferous tubules, produce inhibin B, which provides negative feedback to follicle‑stimulating hormone (FSH). Testosterone acts on target tissues (muscle, bone, prostate, secondary sexual characteristics) by binding intracellular androgen receptors, modulating gene transcription. Regulation follows the hypothalamic‑pituitary‑gonadal (HPG) axis: hypothalamic GnRH pulses trigger LH and FSH release; testosterone exerts negative feedback on both hypothalamus and pituitary, while inhibin selectively suppresses FSH. The testes exemplify an endocrine gland that also has an exocrine role, illustrating the endocrine‑exocrine distinction. Clinical correlations include hypogonadism (low testosterone), androgen‑insensitivity syndrome, and Leydig cell tumors, all of which alter hormone‑target tissue relationships.",
+      "keyPoints": [
+        "Testes consist of seminiferous tubules (exocrine) and Leydig interstitial cells (endocrine).",
+        "Leydig cells produce testosterone; Sertoli cells produce inhibin B.",
+        "Testosterone regulation is via the hypothalamic‑pituitary‑gonadal axis (GnRH → LH/FSH → testosterone).",
+        "Testosterone acts on intracellular receptors to modulate gene expression in muscle, bone, prostate, etc.",
+        "Negative feedback: testosterone suppresses GnRH and LH; inhibin suppresses FSH.",
+        "Testes illustrate the endocrine vs exocrine gland concept."
+      ],
+      "neetTips": [
+        "Remember the HPG feedback loop: high testosterone → ↓GnRH/LH; high inhibin → ↓FSH.",
+        "Link testosterone’s target tissues to NEET‑style questions on secondary sexual characteristics and bone growth.",
+        "Distinguish Leydig (endocrine) from seminiferous tubules (exocrine) when answering gland classification questions."
+      ]
+    },
+    {
+      "topic": "Ovaries",
+      "heading": "Structure, Hormones and Regulation of the Ovaries",
+      "content": "Each ovary is located in the pelvic cavity and consists of an outer cortex containing follicles at various developmental stages and an inner medulla rich in blood vessels and nerves. Folliculogenesis proceeds from primordial to pre‑ovulatory (Graafian) follicles, each producing estrogen (mainly estradiol) under the influence of follicle‑stimulating hormone (FSH). The mid‑luteal phase is dominated by progesterone secretion from the corpus luteum, which is formed after ovulation and is maintained by luteinizing hormone (LH). Inhibin B, secreted by developing follicles, provides negative feedback on FSH. The hypothalamic‑pituitary‑ovarian axis controls this cycle: GnRH pulses from the hypothalamus stimulate anterior pituitary release of FSH and LH; estrogen exerts both negative and positive feedback, the latter triggering the LH surge that induces ovulation. Ovarian steroids act on target tissues such as the uterus (endometrial proliferation and secretory transformation), breast (ductal growth), bone (maintaining density), and brain (modulating libido and mood). Dysregulation leads to disorders like polycystic ovary syndrome, premature ovarian failure, and estrogen‑dependent cancers.",
+      "keyPoints": [
+        "Ovaries are endocrine gonads producing estrogen, progesterone and inhibin",
+        "Follicular phase: FSH‑driven estrogen synthesis; luteal phase: LH‑driven progesterone secretion",
+        "GnRH → FSH/LH axis regulates the menstrual cycle via feedback loops",
+        "Estrogen exerts negative feedback except during mid‑cycle positive feedback causing LH surge",
+        "Target tissues of ovarian hormones include uterus, breast, bone and brain"
+      ],
+      "neetTips": [
+        "Remember the sequence: GnRH → FSH/LH → estrogen → LH surge → ovulation → corpus luteum → progesterone",
+        "Link each hormone to its primary target tissue for quick recall in diagram‑based questions",
+        "Focus on feedback polarity: estrogen negative (early follicular) vs positive (mid‑cycle)"
+      ]
+    },
+    {
+      "topic": "Hormone receptors",
+      "heading": "Types and Mechanisms of Hormone Receptors",
+      "content": "Hormone receptors are classified on the basis of their cellular location and mode of action. 1. **Cell‑membrane receptors** bind water‑soluble hormones (peptides, catecholamines). Major families are: - **G‑protein coupled receptors (GPCRs)** – activate adenylate cyclase or phospholipase C, generating cAMP or IP3/DAG cascades (e.g., glucagon, adrenaline). - **Ligand‑gated ion channels** – open ion pores upon hormone binding (e.g., GABA, acetylcholine). - **Enzyme‑linked receptors** – possess intrinsic tyrosine kinase activity or associate with kinases (e.g., insulin receptor). 2. **Intracellular receptors** bind lipophilic hormones (steroids, thyroid hormones). They reside in the cytoplasm or nucleus and function as transcription factors. Upon hormone binding, the receptor‑hormone complex translocates to DNA response elements, modulating gene expression (e.g., cortisol, thyroxine). 3. **Signal specificity** is achieved through receptor isoforms, tissue‑specific co‑activators, and differential second‑messenger pathways. 4. **Regulation** includes up‑regulation (increased receptor synthesis) during low hormone levels and down‑regulation (receptor internalisation or degradation) during chronic high hormone exposure. 5. **Hormone‑target tissue relationship**: only cells expressing the appropriate receptor respond, explaining why the same hormone can have diverse effects in different organs. Understanding these mechanisms links directly to NEET‑focused concepts such as endocrine vs. exocrine glands, pituitary‑hypothalamic axis, and the functional anatomy of major endocrine glands.",
+      "keyPoints": [
+        "Cell‑membrane receptors bind hydrophilic hormones; intracellular receptors bind lipophilic hormones",
+        "GPCRs activate cAMP or IP3/DAG pathways; enzyme‑linked receptors possess tyrosine kinase activity",
+        "Intracellular receptors act as transcription factors after hormone binding",
+        "Receptor density determines tissue sensitivity; up‑regulation occurs with low hormone, down‑regulation with high hormone",
+        "Only cells with the specific receptor exhibit a hormonal response"
+      ],
+      "neetTips": [
+        "Memorise the three major membrane‑receptor families and their second‑messenger systems – a frequent NEET matching question",
+        "Link each hormone class (peptide, steroid, thyroid) to its receptor location; this aids diagram‑labeling tasks",
+        "Recall that receptor up‑regulation explains increased sensitivity in hypothyroidism, while down‑regulation explains resistance in chronic cortisol excess",
+        "When faced with hormone‑target tissue questions, first identify the receptor type present in the tissue"
+      ]
+    },
+    {
+      "topic": "Target tissues",
+      "heading": "Hormone‑Target Tissue Relationships",
+      "content": "Hormones exert effects only on cells that possess specific receptors – the target tissues. Receptor type (cell‑surface vs intracellular) determines the hormone class that can act. Endocrine glands release hormones into the bloodstream; exocrine glands secrete into ducts, a key distinction for NEET. Major human endocrine glands and their locations are: pituitary (sella turcica), hypothalamus (floor of third ventricle), thyroid and parathyroid (anterior neck), adrenal cortex (outer adrenal) and medulla (inner adrenal), pancreas (islets of Langerhans), gonads (ovaries/testes), pineal (epithalamus), thymus (mediastinum). The pituitary has anterior (adenohypophysis) and posterior (neurohypophysis) parts; the hypothalamus controls anterior pituitary via releasing/inhibiting hormones through the portal system and posterior pituitary via direct neuronal axons. Adrenal cortex secretes glucocorticoids, mineralocorticoids, and androgens, whereas the medulla releases catecholamines (epinephrine, norepinephrine). Pancreatic endocrine cells include α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin). Thyroid hormones (T3, T4) act on virtually all tissues, while parathyroid hormone targets bone and kidney. Pineal melatonin regulates circadian rhythm; thymic hormones influence T‑cell maturation; gonadal steroids act on reproductive organs and secondary sexual characteristics. Hormone‑target tissue specificity follows the principle of ‘lock‑and‑key’: only cells with appropriate receptors respond, explaining why a single hormone can have multiple systemic effects. The NCERT diagram of endocrine glands illustrates spatial relationships and vascular connections essential for hormone delivery to target tissues.",
+      "keyPoints": [
+        "Hormones act only on cells bearing specific receptors (cell‑surface or intracellular).",
+        "Endocrine glands release hormones into blood; exocrine glands use ducts – a frequent NEET contrast.",
+        "Pituitary: anterior (hormone‑secreting) vs posterior (neuro‑hormone release).",
+        "Hypothalamus‑pituitary portal system links hypothalamic releasing factors to anterior pituitary.",
+        "Adrenal cortex produces steroids; medulla secretes catecholamines.",
+        "Pancreatic islets contain α, β, δ cells with distinct hormones.",
+        "Thyroid hormones act on almost all cells; PTH targets bone and kidney.",
+        "Pineal melatonin regulates sleep‑wake cycle; thymic hormones modulate immunity; gonadal steroids act on reproductive tissues.",
+        "Hormone‑target tissue specificity follows the lock‑and‑key model.",
+        "NCERT endocrine‑gland diagram shows anatomical positions and vascular links."
+      ],
+      "neetTips": [
+        "Memorize gland locations with a single mental map – it aids diagram‑based questions.",
+        "Link each hormone to its receptor type; this quickly eliminates wrong options in matching questions.",
+        "Remember the hypothalamus‑pituitary portal vessels – they are unique to endocrine regulation.",
+        "Distinguish cortex vs medulla functions of adrenal gland – a common MCQ trap.",
+        "Associate pancreatic cell type (α, β, δ) with its hormone for quick recall."
+      ]
+    },
+    {
+      "topic": "Hormonal regulation",
+      "heading": "Hormonal Regulation in the Human Endocrine System",
+      "content": "Endocrine glands release hormones directly into the bloodstream, unlike exocrine glands that secrete onto epithelial surfaces via ducts. The major human endocrine glands include the hypothalamus, pituitary, thyroid, parathyroid, adrenal cortex and medulla, pancreas (islets of Langerhans), pineal, thymus and gonads (testes and ovaries). The pituitary is a pea‑sized gland attached to the base of the brain; its anterior lobe (adenohypophysis) synthesises peptide hormones (GH, PRL, ACTH, TSH, FSH, LH) under hypothalamic releasing/inhibiting factors delivered through the hypophyseal portal system, while the posterior lobe (neurohypophysis) stores oxytocin and vasopressin produced in the hypothalamic supraoptic and paraventricular nuclei. The hypothalamus‑pituitary axis forms a feedback loop: hypothalamic hormones regulate pituitary secretion, and peripheral hormones provide negative feedback. The adrenal cortex secretes steroid hormones (cortisol, aldosterone, androgens) under ACTH control, whereas the adrenal medulla releases catecholamines (epinephrine, norepinephrine) as a sympathetic ganglion. Pancreatic endocrine cells comprise α‑cells (glucagon), β‑cells (insulin), δ‑cells (somatostatin) and PP‑cells (pancreatic polypeptide), regulating blood glucose. The thyroid synthesises thyroxine (T4) and triiodothyronine (T3) using iodine; the parathyroid secretes parathyroid hormone (PTH) for calcium homeostasis. The pineal gland produces melatonin, the thymus secretes thymosin for T‑cell maturation, and gonads produce sex steroids (estrogen, progesterone, testosterone) governing reproductive functions. Hormone‑target tissue relationships follow specific receptor mechanisms: peptide hormones bind surface receptors activating second messenger cascades (cAMP, IP3/DAG), while steroid hormones diffuse across membranes to bind intracellular receptors that modulate gene transcription. The NCERT diagram of endocrine glands illustrates the anatomical positions and connections, reinforcing spatial memory for NEET.",
+      "keyPoints": [
+        "Endocrine glands secrete hormones directly into blood; exocrine glands use ducts",
+        "Major endocrine glands: hypothalamus, pituitary, thyroid, parathyroid, adrenal cortex & medulla, pancreas, pineal, thymus, gonads",
+        "Pituitary anterior lobe: peptide hormones; posterior lobe stores oxytocin and vasopressin",
+        "Hypothalamus‑pituitary axis operates via releasing/inhibiting factors and feedback loops",
+        "Adrenal cortex produces steroids (cortisol, aldosterone, androgens); medulla releases catecholamines",
+        "Pancreatic islets contain α, β, δ, PP cells regulating glucose",
+        "Thyroid synthesises T3/T4; parathyroid secretes PTH for Ca²⁺ balance",
+        "Pineal melatonin regulates circadian rhythm; thymus thymosin aids T‑cell development; gonads produce sex steroids",
+        "Peptide hormones act via surface receptors and second messengers; steroid hormones act via intracellular receptors affecting gene expression",
+        "NCERT endocrine‑gland diagram shows anatomical locations and vascular connections"
+      ],
+      "neetTips": [
+        "Memorise gland locations using the NCERT diagram; associate each gland with its primary hormone(s)",
+        "Link hypothalamic releasing hormones to the corresponding pituitary hormones for quick recall",
+        "Remember adrenal cortex vs medulla functions by the mnemonic ‘Cortisol‑Cortex, Catecholamines‑Medulla’",
+        "Use the ‘A‑B‑C‑D’ rule for pancreatic cells: α‑glucagon, β‑insulin, δ‑somatostatin, PP‑pancreatic polypeptide"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Define chemical coordination and differentiate endocrine from exocrine glands.",
+    "Identify all major human endocrine glands and their anatomical locations.",
+    "Explain the structure of the pituitary gland and its hormonal output.",
+    "Describe the hypothalamus‑pituitary relationship and portal circulation.",
+    "Compare adrenal cortex steroidogenesis with adrenal medulla catecholamine secretion.",
+    "List pancreatic endocrine cell types and their hormones.",
+    "Summarise thyroid and parathyroid hormone functions and regulation.",
+    "Recall functions of pineal, thymus and gonadal hormones.",
+    "Explain hormone‑target tissue interactions via membrane and intracellular receptors.",
+    "Define endocrine glands and differentiate them from exocrine glands.",
+    "Identify the location and primary hormones of all major human endocrine glands.",
+    "Explain the structural divisions of the pituitary and their hormonal outputs.",
+    "Describe the hypothalamus‑pituitary feedback mechanism.",
+    "Compare adrenal cortex and medulla functions and hormones.",
+    "List pancreatic endocrine cell types and their secretions.",
+    "Summarize thyroid and parathyroid hormone synthesis and actions.",
+    "Differentiate hormone‑target tissue interaction mechanisms (peptide vs steroid).",
+    "Utilize the NCERT endocrine‑gland diagram for rapid visual recall in NEET questions.",
+    "Identify and differentiate endocrine and exocrine glands.",
+    "Locate all major human endocrine glands and recall their principal hormones.",
+    "Explain the hypothalamus‑pituitary relationship and the portal circulation mechanism.",
+    "Distinguish adrenal cortex hormones from medullary catecholamines.",
+    "Describe the cellular composition of pancreatic islets and their hormonal outputs.",
+    "Summarise the functions of thyroid, parathyroid, pineal, thymus and gonadal hormones.",
+    "Understand hormone‑target tissue interactions based on receptor type.",
+    "Distinguish endocrine glands from exocrine glands and list all major human endocrine glands with their anatomical locations",
+    "Describe the structural organization of the pituitary and its hypothalamic regulation",
+    "Explain the functional differences between adrenal cortex and medulla",
+    "Identify pancreatic endocrine cell types and their hormones",
+    "Summarate thyroid, parathyroid, pineal, thymus and gonadal hormone functions",
+    "Apply the hormone‑target tissue concept to predict physiological effects",
+    "Distinguish exocrine glands from endocrine glands based on structure and mode of secretion",
+    "Identify all major human endocrine glands, their anatomical locations and principal hormones",
+    "Explain the hypothalamus‑pituitary regulatory axis and its feedback mechanisms",
+    "Differentiate adrenal cortex functions from adrenal medulla functions",
+    "Describe the cellular composition of pancreatic islets and the hormones they release",
+    "Summarise hormone‑target tissue interaction principles relevant to NEET",
+    "Describe the anatomical location and major nuclei of the hypothalamus.",
+    "Explain how hypothalamic hormones regulate anterior and posterior pituitary function.",
+    "Differentiate endocrine from exocrine glands and list major human endocrine glands.",
+    "Interpret the hypothalamic‑pituitary feedback mechanisms relevant to NEET.",
+    "Identify the structural divisions of the pituitary gland and their embryological origins",
+    "List all anterior and posterior pituitary hormones with their primary target tissues",
+    "Explain how hypothalamic releasing and inhibiting factors regulate pituitary secretion via the portal system",
+    "Describe the negative feedback mechanisms governing the hypothalamic‑pituitary‑target organ axes",
+    "Identify the anatomical position and vascular supply of the anterior pituitary",
+    "Describe the five hormone‑producing cell types and the hormones they secrete",
+    "Explain hypothalamic regulation via releasing/inhibiting factors and negative‑feedback mechanisms",
+    "Describe the origin, transport and storage of posterior pituitary hormones",
+    "Explain the physiological actions of ADH and oxytocin and their target tissues",
+    "Correlate clinical conditions with dysfunction of posterior pituitary hormone release",
+    "Identify the structural zones of the adrenal cortex and the cell type of the medulla.",
+    "Describe the biosynthesis, regulation and target actions of aldosterone, cortisol, adrenal androgens, epinephrine and norepinephrine.",
+    "Differentiate endocrine versus exocrine secretion using the adrenal gland as an example.",
+    "Correlate major adrenal disorders with their hormonal imbalances and clinical manifestations.",
+    "Identify the three histological zones of the adrenal cortex and the principal hormone each secretes.",
+    "Explain the regulatory mechanisms controlling aldosterone and cortisol release.",
+    "Differentiate the adrenal cortex from the medulla in terms of structure, hormone type and physiological role.",
+    "Describe the embryologic origin, cellular composition, and innervation of the adrenal medulla.",
+    "Explain the catecholamine synthesis pathway and identify the major hormones released.",
+    "Interpret the physiological actions of epinephrine and norepinephrine on target tissues.",
+    "Differentiate the adrenal medulla from the adrenal cortex and from exocrine glands in terms of hormone type and regulation.",
+    "Identify the different endocrine cell types within the pancreas and the hormones they secrete.",
+    "Explain the mechanisms by which insulin and glucagon regulate blood glucose levels.",
+    "Describe the target tissues and signaling pathways of pancreatic hormones.",
+    "Correlate pancreatic endocrine dysfunction with diabetes mellitus pathophysiology.",
+    "Identify the cellular composition of the Islets of Langerhans and the hormones each cell type secretes",
+    "Explain the antagonistic actions of insulin and glucagon in blood‑glucose regulation",
+    "Distinguish pancreatic endocrine function from its exocrine role",
+    "Apply knowledge of islet hormones to clinical scenarios such as diabetes mellitus",
+    "Identify the anatomical location and microscopic structure of the thyroid gland",
+    "Explain the biosynthesis, storage and release mechanisms of thyroid hormones and calcitonin",
+    "Describe the hypothalamic‑pituitary‑thyroid feedback loop and its regulation",
+    "Relate thyroid hormone actions to basal metabolic rate and growth",
+    "Differentiate clinical states of hypo‑ and hyper‑thyroidism and their hormonal profiles",
+    "Identify the anatomical position and histology of the parathyroid glands",
+    "Explain the synthesis, secretion triggers and mode of action of parathyroid hormone",
+    "Describe how PTH regulates calcium homeostasis through bone, kidney and intestinal pathways",
+    "Interpret clinical manifestations of hyper‑ and hypo‑parathyroidism",
+    "Differentiate endocrine parathyroid glands from exocrine glands in NEET diagrams",
+    "Identify the anatomical position and cellular composition of the pineal gland",
+    "Explain the biochemical pathway of melatonin synthesis and its enzymatic regulation",
+    "Describe how environmental light influences melatonin secretion via the hypothalamic‑sympathetic axis",
+    "Correlate melatonin’s physiological roles with NEET‑relevant concepts such as circadian rhythm and seasonal reproduction",
+    "Differentiate the pineal gland from exocrine glands and relate its hormone‑target tissue interactions",
+    "Describe the anatomical location and histological organization of the thymus",
+    "Explain the endocrine function of the thymus and the action of thymic hormones on T‑cell development",
+    "Relate thymic structure to its role in immune‑endocrine integration",
+    "Identify the structural components of testes and ovaries that function as endocrine cells.",
+    "Explain the hypothalamic‑pituitary‑gonadal axis and its feedback regulation.",
+    "Describe the mechanisms of action of gonadal steroid hormones on target tissues.",
+    "Correlate gonadal hormone functions with clinical conditions relevant to NEET.",
+    "Describe the anatomical organization of the testes and identify endocrine versus exocrine components.",
+    "Explain testosterone synthesis, its regulation by the hypothalamic‑pituitary axis, and feedback mechanisms.",
+    "Identify the primary target tissues of testosterone and the physiological effects relevant to NEET.",
+    "Describe the anatomical organization of the ovary and its follicular development",
+    "Explain the synthesis, regulation and physiological actions of ovarian hormones",
+    "Interpret the hypothalamic‑pituitary‑ovarian feedback mechanisms governing the menstrual cycle",
+    "Identify clinical conditions associated with ovarian hormone imbalance",
+    "Identify and differentiate cell‑membrane and intracellular hormone receptors",
+    "Explain the signal‑transduction pathways associated with GPCRs, enzyme‑linked and nuclear receptors",
+    "Analyse how receptor density and regulation affect hormonal responsiveness",
+    "Apply receptor concepts to NEET‑style questions on endocrine gland function and hormone‑target relationships",
+    "Identify the target tissues for hormones of each major human endocrine gland.",
+    "Explain the receptor‑mediated mechanism that confers hormone specificity.",
+    "Differentiate endocrine from exocrine secretion and describe the hypothalamus‑pituitary relationship.",
+    "Recall the anatomical locations and primary hormones of all listed endocrine glands.",
+    "Describe the distinction between endocrine and exocrine secretion",
+    "Identify all major human endocrine glands, their locations and principal hormones",
+    "Explain the structural organization of the pituitary and its hypothalamic regulation",
+    "Differentiate the hormonal products and functions of adrenal cortex and medulla",
+    "Outline the cell types of pancreatic islets and their hormonal roles",
+    "Interpret hormone‑target tissue interactions based on receptor type",
+    "Utilise the NCERT endocrine‑gland diagram for visual memory"
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following best defines chemical coordination in the human body?",
+      "options": [
+        "Transmission of nerve impulses through synapses",
+        "Release of hormones into bloodstream to regulate distant cells",
+        "Direct cell-to-cell contact via gap junctions",
+        "Mechanical movement of muscles"
+      ],
+      "answer": 1,
+      "explanation": "Chemical coordination refers to the release of chemical messengers (hormones) into the blood that act on distant target cells to regulate physiological processes.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "Hormones that act by binding to intracellular receptors and modulating gene transcription are typically",
+      "options": [
+        "Peptide hormones",
+        "Steroid hormones",
+        "Amino acid derivatives",
+        "Eicosanoids"
+      ],
+      "answer": 1,
+      "explanation": "Steroid hormones are lipid‑soluble, cross the plasma membrane, bind to intracellular receptors, and alter gene expression.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "Which statement correctly describes the difference between endocrine and exocrine glands?",
+      "options": [
+        "Endocrine glands secrete hormones into ducts; exocrine glands release hormones directly into blood",
+        "Endocrine glands lack ducts and release their products into the bloodstream; exocrine glands have ducts that open onto epithelial surfaces",
+        "Both have ducts but differ in hormone type",
+        "Exocrine glands are only found in the digestive system"
+      ],
+      "answer": 1,
+      "explanation": "Endocrine glands are ductless and secrete hormones directly into the circulation, whereas exocrine glands have ducts that discharge their secretions onto epithelial surfaces.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "The primary mechanism by which peptide hormones exert their effects on target cells is",
+      "options": [
+        "Diffusion across plasma membrane and binding to nuclear receptors",
+        "Activation of second messenger cascades via cell‑surface receptors",
+        "Direct alteration of DNA sequence",
+        "Integration into the cell membrane as ion channels"
+      ],
+      "answer": 1,
+      "explanation": "Peptide hormones bind to specific receptors on the cell surface, triggering intracellular second messenger pathways (e.g., cAMP) that mediate the response.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "Which of the following hormones is stored in secretory granules and released in response to a rapid rise in blood calcium concentration?",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone",
+        "Thyroxine",
+        "Cortisol"
+      ],
+      "answer": 0,
+      "explanation": "Calcitonin, secreted by thyroid C‑cells, is stored in granules and released when blood calcium levels increase, lowering calcium concentration.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "Negative feedback regulation of the hypothalamic‑pituitary‑adrenal axis involves which of the following?",
+      "options": [
+        "Cortisol stimulating CRH release from hypothalamus",
+        "ACTH stimulating cortisol release from adrenal cortex",
+        "Cortisol inhibiting both CRH and ACTH secretion",
+        "CRH directly inhibiting cortisol synthesis"
+      ],
+      "answer": 2,
+      "explanation": "Elevated cortisol levels inhibit the secretion of both CRH from the hypothalamus and ACTH from the anterior pituitary, constituting negative feedback.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "Which characteristic distinguishes a hormone that is water‑soluble from a lipid‑soluble hormone regarding its transport in blood?",
+      "options": [
+        "Water‑soluble hormones are bound to carrier proteins; lipid‑soluble hormones travel freely",
+        "Water‑soluble hormones circulate freely; lipid‑soluble hormones are bound to specific carrier proteins",
+        "Both travel freely in plasma",
+        "Both require carrier proteins for transport"
+      ],
+      "answer": 1,
+      "explanation": "Water‑soluble (peptide) hormones remain unbound and dissolve in plasma, whereas lipid‑soluble (steroid) hormones bind to specific carrier proteins for solubility and transport.",
+      "topic": "Chemical coordination"
+    },
+    {
+      "question": "Which of the following is a characteristic that distinguishes endocrine glands from exocrine glands?",
+      "options": [
+        "They secrete their products into ducts that open onto epithelial surfaces.",
+        "Their secretions act locally at the site of release.",
+        "They release hormones directly into the bloodstream.",
+        "They store large amounts of secretory granules in the cytoplasm."
+      ],
+      "answer": 2,
+      "explanation": "Endocrine glands are ductless and their hormones are secreted directly into the blood to reach distant target organs.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "The anterior pituitary (adenohypophysis) releases all the following hormones EXCEPT:",
+      "options": [
+        "Growth hormone (GH)",
+        "Thyroid-stimulating hormone (TSH)",
+        "Antidiuretic hormone (ADH)",
+        "Prolactin"
+      ],
+      "answer": 2,
+      "explanation": "ADH (vasopressin) is synthesized in the hypothalamus and stored/released from the posterior pituitary, not the anterior pituitary.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "Which pair correctly matches the adrenal cortical zone with its predominant hormone?",
+      "options": [
+        "Zona glomerulosa – cortisol",
+        "Zona fasciculata – aldosterone",
+        "Zona reticularis – androgens",
+        "Zona fasciculata – epinephrine"
+      ],
+      "answer": 2,
+      "explanation": "The zona reticularis primarily synthesizes adrenal androgens such as DHEA and androstenedione.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "In the pancreas, which type of islet cell secretes glucagon?",
+      "options": [
+        "Alpha cells",
+        "Beta cells",
+        "Delta cells",
+        "PP cells"
+      ],
+      "answer": 0,
+      "explanation": "Alpha cells of the islets of Langerhans produce glucagon, which raises blood glucose levels.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "Which of the following is NOT a direct target of parathyroid hormone (PTH)?",
+      "options": [
+        "Bone",
+        "Kidney",
+        "Small intestine",
+        "Thyroid C cells"
+      ],
+      "answer": 2,
+      "explanation": "PTH acts directly on bone and kidney; its effect on the intestine is indirect via activation of vitamin D.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "Which hormone is synthesized by the pineal gland and is involved in regulation of circadian rhythms?",
+      "options": [
+        "Melatonin",
+        "Serotonin",
+        "Cortisol",
+        "Calcitonin"
+      ],
+      "answer": 0,
+      "explanation": "The pineal gland secretes melatonin, especially during darkness, to help regulate sleep‑wake cycles.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "The feedback regulation of thyroid hormones (T3 and T4) on the hypothalamic‑pituitary axis is best described as:",
+      "options": [
+        "Positive feedback on TRH and TSH secretion",
+        "Negative feedback on TRH and TSH secretion",
+        "No feedback; they act independently",
+        "Positive feedback on TSH only"
+      ],
+      "answer": 1,
+      "explanation": "Elevated T3/T4 inhibit the release of TRH from the hypothalamus and TSH from the anterior pituitary, constituting negative feedback.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "Which of the following best describes the mechanism of action of steroid hormones such as cortisol?",
+      "options": [
+        "Bind to cell surface receptors and activate second messenger cascades",
+        "Diffuse into the cell and bind intracellular receptors that act as transcription factors",
+        "Open ion channels directly upon binding",
+        "Inhibit adenylate cyclase activity at the plasma membrane"
+      ],
+      "answer": 1,
+      "explanation": "Steroid hormones are lipophilic; they cross the plasma membrane, bind intracellular (cytoplasmic or nuclear) receptors, and modulate gene transcription.",
+      "topic": "Endocrine system"
+    },
+    {
+      "question": "ACTH is released from which part of the pituitary gland?",
+      "options": [
+        "Anterior pituitary",
+        "Posterior pituitary",
+        "Intermediate lobe",
+        "Neurohypophysis"
+      ],
+      "answer": 0,
+      "explanation": "ACTH (adrenocorticotropic hormone) is synthesized and secreted by the corticotroph cells of the anterior pituitary.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Glucagon raises blood glucose primarily by activating which second messenger pathway in hepatocytes?",
+      "options": [
+        "IP3/DAG",
+        "cGMP",
+        "cAMP",
+        "Calcium influx"
+      ],
+      "answer": 2,
+      "explanation": "Glucagon binds to G‑protein coupled receptors, stimulating adenylate cyclase and increasing intracellular cAMP, which promotes glycogenolysis and gluconeogenesis.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Melatonin secretion is inhibited by exposure to which type of light?",
+      "options": [
+        "Blue light",
+        "Red light",
+        "Infrared light",
+        "Ultraviolet light"
+      ],
+      "answer": 0,
+      "explanation": "Blue‑wavelength light (around 460‑480 nm) suppresses melatonin production by acting on retinal photoreceptors that signal the suprachiasmatic nucleus.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Parathyroid hormone increases serum calcium by acting on which organ?",
+      "options": [
+        "Kidney",
+        "Bone",
+        "Intestine",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "PTH stimulates calcium reabsorption in the kidney, bone resorption, and activates vitamin D to enhance intestinal calcium absorption; thus it acts on all three.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Insulin binds to its receptor on target cells, which possesses which intrinsic enzymatic activity?",
+      "options": [
+        "Tyrosine kinase",
+        "Serine protease",
+        "Phospholipase C",
+        "Adenylate cyclase"
+      ],
+      "answer": 0,
+      "explanation": "The insulin receptor is a receptor tyrosine kinase; ligand binding triggers autophosphorylation and downstream signaling.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Cortisol exerts its genomic effects by binding to receptors located in which cellular compartment?",
+      "options": [
+        "Plasma membrane",
+        "Cytoplasm",
+        "Mitochondria",
+        "Nucleus"
+      ],
+      "answer": 1,
+      "explanation": "Glucocorticoid receptors reside in the cytoplasm; upon cortisol binding they translocate to the nucleus to regulate gene transcription.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Which hormone is secreted by the posterior pituitary and promotes water reabsorption in the kidney?",
+      "options": [
+        "Oxytocin",
+        "ADH",
+        "Aldosterone",
+        "ANP"
+      ],
+      "answer": 1,
+      "explanation": "Antidiuretic hormone (ADH, vasopressin) is released from the posterior pituitary and increases water permeability of renal collecting ducts.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Thyroxine (T4) is converted to the more active form T3 in peripheral tissues by the action of which enzyme?",
+      "options": [
+        "Deiodinase",
+        "Kinase",
+        "Phosphatase",
+        "Protease"
+      ],
+      "answer": 0,
+      "explanation": "Type I and II deiodinases remove an iodine atom from T4, producing the more potent T3, which then exerts thyroid hormone actions.",
+      "topic": "Hormones"
+    },
+    {
+      "question": "Which of the following is NOT an endocrine gland?",
+      "options": [
+        "Thyroid gland",
+        "Pancreas (endocrine part)",
+        "Salivary gland",
+        "Adrenal gland"
+      ],
+      "answer": 2,
+      "explanation": "Salivary glands secrete saliva onto a surface (exocrine) and do not release hormones directly into the bloodstream, unlike the thyroid, pancreas (islets), and adrenal glands which are endocrine.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "The hormone secreted by the adrenal medulla in response to sympathetic stimulation is",
+      "options": [
+        "Cortisol",
+        "Aldosterone",
+        "Epinephrine",
+        "Thyroxine"
+      ],
+      "answer": 2,
+      "explanation": "The adrenal medulla releases catecholamines, primarily epinephrine (adrenaline) and norepinephrine, during sympathetic activation; cortisol and aldosterone are produced by the adrenal cortex.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "Which cells of the pancreas are responsible for glucagon secretion?",
+      "options": [
+        "Alpha cells",
+        "Beta cells",
+        "Delta cells",
+        "PP cells"
+      ],
+      "answer": 0,
+      "explanation": "Alpha cells located in the islets of Langerhans synthesize and release glucagon, which raises blood glucose; beta cells secrete insulin, delta cells secrete somatostatin, and PP cells secrete pancreatic polypeptide.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "The hormone that raises blood calcium levels is",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone",
+        "Insulin",
+        "Thyroxine"
+      ],
+      "answer": 1,
+      "explanation": "Parathyroid hormone (PTH) increases serum calcium by stimulating bone resorption, renal calcium reabsorption, and activation of vitamin D; calcitonin has the opposite effect.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "The hormone that regulates circadian rhythm is",
+      "options": [
+        "Melatonin",
+        "Growth hormone",
+        "ACTH",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin, produced by the pineal gland, conveys information about light-dark cycles to the body and synchronizes circadian rhythms.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "Which gland is derived from ectodermal neural tissue?",
+      "options": [
+        "Thyroid",
+        "Parathyroid",
+        "Pineal",
+        "Adrenal cortex"
+      ],
+      "answer": 2,
+      "explanation": "The pineal gland originates from the diencephalic region of the neural ectoderm, whereas the thyroid, parathyroid, and adrenal cortex arise from endodermal or mesodermal origins.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "The anterior pituitary hormone that stimulates cortisol secretion from the adrenal cortex is",
+      "options": [
+        "ACTH",
+        "TSH",
+        "GH",
+        "LH"
+      ],
+      "answer": 0,
+      "explanation": "Adrenocorticotropic hormone (ACTH) released from the anterior pituitary acts on the zona fasciculata of the adrenal cortex to promote cortisol synthesis.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "Which of the following correctly matches gland with its primary hormone?",
+      "options": [
+        "Thyroid – Calcitonin",
+        "Parathyroid – Thyroxine",
+        "Adrenal medulla – Aldosterone",
+        "Pancreas – Insulin"
+      ],
+      "answer": 0,
+      "explanation": "The thyroid gland secretes calcitonin, which lowers blood calcium; the parathyroid secretes PTH, the adrenal medulla releases catecholamines (not aldosterone), and the pancreas releases insulin.",
+      "topic": "Endocrine glands"
+    },
+    {
+      "question": "Which of the following is a characteristic that distinguishes endocrine glands from exocrine glands?",
+      "options": [
+        "They secrete hormones directly into the bloodstream",
+        "They release their products into ducts that open onto an epithelial surface",
+        "They store secretions in vesicles for later release",
+        "They have an acinar structural pattern"
+      ],
+      "answer": 0,
+      "explanation": "Endocrine glands are ductless and release their hormonal products directly into the blood, whereas exocrine glands discharge their secretions through ducts.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "The pancreas performs both exocrine and endocrine functions. Which part of the pancreas is responsible for its endocrine activity?",
+      "options": [
+        "Islets of Langerhans",
+        "Acinar cells",
+        "Pancreatic ductal system",
+        "Hepatic portal vein"
+      ],
+      "answer": 0,
+      "explanation": "The Islets of Langerhans contain endocrine cells (α, β, δ, etc.) that secrete hormones such as insulin and glucagon directly into the bloodstream.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "Which of the following glands is purely exocrine in nature?",
+      "options": [
+        "Thyroid gland",
+        "Salivary gland",
+        "Adrenal medulla",
+        "Pancreas (endocrine portion)"
+      ],
+      "answer": 1,
+      "explanation": "Salivary glands secrete saliva into ducts that open onto the oral cavity; they have no endocrine function.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "Which statement about endocrine glands is FALSE?",
+      "options": [
+        "They lack ducts",
+        "They secrete their products onto body surfaces",
+        "Their secretions act locally near the gland",
+        "They release hormones into the blood"
+      ],
+      "answer": 1,
+      "explanation": "Endocrine glands do not have ducts and do not secrete onto body surfaces; they release hormones into the circulation.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "Which pair correctly matches a gland with its mode of secretion?",
+      "options": [
+        "Sweat gland – endocrine",
+        "Liver – exocrine",
+        "Salivary gland – exocrine",
+        "Pituitary gland – exocrine"
+      ],
+      "answer": 2,
+      "explanation": "Salivary glands are classic exocrine glands that discharge saliva through ducts into the oral cavity.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "Hormones secreted by endocrine glands act on target cells possessing specific receptors. Which tissue is a primary target for insulin?",
+      "options": [
+        "Liver",
+        "Stomach lining",
+        "Skin epidermis",
+        "Hair follicle"
+      ],
+      "answer": 0,
+      "explanation": "Insulin primarily acts on the liver (as well as muscle and adipose tissue) to promote glucose uptake and glycogen synthesis.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "Regarding the structural organization of exocrine glands, which statement is true?",
+      "options": [
+        "They are always simple tubular",
+        "They may be compound alveolar",
+        "They always lack myoepithelial cells",
+        "They secrete directly into the bloodstream"
+      ],
+      "answer": 1,
+      "explanation": "Exocrine glands exhibit diverse architectures; many, such as the mammary gland, are compound alveolar, possessing multiple secretory units that open into ducts.",
+      "topic": "Exocrine versus endocrine glands"
+    },
+    {
+      "question": "Which hypothalamic nucleus secretes antidiuretic hormone (ADH) and oxytocin?",
+      "options": [
+        "Supraoptic nucleus",
+        "Paraventricular nucleus",
+        "Lateral hypothalamic area",
+        "Ventromedial nucleus"
+      ],
+      "answer": 0,
+      "explanation": "Neurons in the supraoptic nucleus synthesize ADH and oxytocin, which are then transported down axons to the posterior pituitary for storage and release.",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "The hormone that stimulates ACTH release from the anterior pituitary is:",
+      "options": [
+        "Corticotropin‑releasing hormone (CRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Growth hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 0,
+      "explanation": "CRH, released from the paraventricular nucleus of the hypothalamus, acts on corticotrophs of the anterior pituitary to trigger ACTH secretion.",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "Which statement about the ventromedial hypothalamic nucleus is correct?",
+      "options": [
+        "Lesion leads to hyperphagia",
+        "Lesion leads to anorexia",
+        "It secretes TRH",
+        "It synthesizes ADH"
+      ],
+      "answer": 0,
+      "explanation": "The ventromedial nucleus functions as a satiety center; its destruction removes the inhibition of feeding, causing excessive eating (hyperphagia).",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "The suprachiasmatic nucleus of the hypothalamus is primarily involved in:",
+      "options": [
+        "Regulation of circadian rhythms",
+        "Control of thirst",
+        "Secretion of GnRH",
+        "Production of CRH"
+      ],
+      "answer": 0,
+      "explanation": "The suprachiasmatic nucleus receives light‑information from the retina and orchestrates daily (circadian) rhythms of physiology and behavior.",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "Which hormone is NOT produced by the hypothalamus?",
+      "options": [
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Calcitonin",
+        "Somatostatin"
+      ],
+      "answer": 2,
+      "explanation": "Calcitonin is secreted by the parafollicular (C) cells of the thyroid gland, not by hypothalamic neurons.",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "The lateral hypothalamic area is primarily associated with:",
+      "options": [
+        "Stimulation of hunger",
+        "Induction of satiety",
+        "Thermoregulation",
+        "Sleep regulation"
+      ],
+      "answer": 0,
+      "explanation": "Neurons in the lateral hypothalamic area promote feeding behavior; lesions here cause loss of appetite (aphagia).",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "In the negative‑feedback regulation of the hypothalamic‑pituitary‑thyroid axis, which hormone directly inhibits TRH release from the hypothalamus?",
+      "options": [
+        "Triiodothyronine (T3)",
+        "Thyroxine (T4)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Thyroid‑stimulating hormone (TSH)"
+      ],
+      "answer": 0,
+      "explanation": "Elevated circulating T3 acts on the hypothalamus to suppress TRH secretion, completing the negative‑feedback loop.",
+      "topic": "Hypothalamus"
+    },
+    {
+      "question": "Which hormone is NOT secreted by the anterior pituitary?",
+      "options": [
+        "Growth hormone",
+        "Prolactin",
+        "Oxytocin",
+        "Adrenocorticotropic hormone"
+      ],
+      "answer": 2,
+      "explanation": "Oxytocin is synthesized in the hypothalamus and stored in the posterior pituitary; the anterior pituitary does not produce it.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "The blood vessels that convey hypothalamic releasing factors directly to the anterior pituitary are called:",
+      "options": [
+        "Hypophyseal portal system",
+        "Median eminence veins",
+        "Superior hypophyseal arteries",
+        "Inferior hypophyseal veins"
+      ],
+      "answer": 0,
+      "explanation": "The hypothalamo‑hypophyseal portal system carries releasing and inhibiting hormones from the hypothalamic median eminence to the anterior pituitary.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which statement about the posterior pituitary is correct?",
+      "options": [
+        "It synthesizes antidiuretic hormone",
+        "It stores and releases oxytocin",
+        "It receives releasing hormones via portal blood",
+        "It is derived from Rathke's pouch"
+      ],
+      "answer": 1,
+      "explanation": "The posterior pituitary (neurohypophysis) stores oxytocin and ADH produced in hypothalamic neurons and releases them into the circulation.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "A patient develops excess growth hormone secretion after epiphyseal closure. Which clinical manifestation is most likely?",
+      "options": [
+        "Gigantism",
+        "Acromegaly",
+        "Dwarfism",
+        "Cretinism"
+      ],
+      "answer": 1,
+      "explanation": "After epiphyseal plates fuse, excess GH causes soft‑tissue overgrowth and bone thickening, known as acromegaly.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which anterior pituitary hormone is primarily regulated by negative feedback from cortisol?",
+      "options": [
+        "Thyroid‑stimulating hormone",
+        "Adrenocorticotropic hormone",
+        "Luteinizing hormone",
+        "Growth hormone"
+      ],
+      "answer": 1,
+      "explanation": "Cortisol exerts negative feedback on the hypothalamus and pituitary, suppressing ACTH secretion.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "The hormone that induces milk ejection from the mammary gland is released from:",
+      "options": [
+        "Anterior pituitary",
+        "Posterior pituitary",
+        "Thyroid gland",
+        "Adrenal cortex"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin, released from the posterior pituitary, causes contraction of myoepithelial cells leading to milk ejection.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "In the hypothalamic‑pituitary axis, which hormone inhibits prolactin secretion?",
+      "options": [
+        "Dopamine",
+        "Thyrotropin‑releasing hormone",
+        "Gonadotropin‑releasing hormone",
+        "Growth‑hormone‑releasing hormone"
+      ],
+      "answer": 0,
+      "explanation": "Dopamine (prolactin‑inhibiting factor) from the hypothalamus suppresses prolactin release from the anterior pituitary.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "A pituitary adenoma that secretes excess ACTH most commonly produces which disease?",
+      "options": [
+        "Cushing's disease",
+        "Addison's disease",
+        "Graves' disease",
+        "Diabetes insipidus"
+      ],
+      "answer": 0,
+      "explanation": "ACTH‑producing pituitary adenomas cause hypercortisolism, clinically known as Cushing's disease.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which hormone is NOT secreted by the anterior pituitary?",
+      "options": [
+        "Growth hormone",
+        "Prolactin",
+        "Oxytocin",
+        "Adrenocorticotropic hormone"
+      ],
+      "answer": 2,
+      "explanation": "Oxytocin is synthesized in the hypothalamus and released from the posterior pituitary, not the anterior pituitary.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "The primary hypothalamic hormone that stimulates ACTH release from the anterior pituitary is:",
+      "options": [
+        "Corticotropin‑releasing hormone (CRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Growth hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 0,
+      "explanation": "CRH is released from the hypothalamic paraventricular nucleus and acts on corticotrophs to trigger ACTH secretion.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "Somatotrophs in the anterior pituitary are organized in cords separated by which structure?",
+      "options": [
+        "Sinusoids",
+        "Fibrous connective tissue",
+        "Reticulin fibers",
+        "Basement membrane"
+      ],
+      "answer": 0,
+      "explanation": "Somatotrophs form cords that are interspersed with blood‑filled sinusoids, facilitating hormone release into the portal circulation.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "Regulation of thyroid‑stimulating hormone (TSH) secretion primarily involves which feedback loop?",
+      "options": [
+        "Negative feedback by circulating thyroid hormones (T3/T4)",
+        "Positive feedback by cortisol",
+        "Negative feedback by growth hormone",
+        "Positive feedback by prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Elevated levels of T3 and T4 inhibit TRH and TSH secretion, constituting a classic negative feedback mechanism.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "A pituitary adenoma that hypersecretes prolactin most commonly presents with:",
+      "options": [
+        "Galactorrhea",
+        "Cushingoid features",
+        "Hyperthyroidism",
+        "Polyuria"
+      ],
+      "answer": 0,
+      "explanation": "Excess prolactin leads to inappropriate milk production (galactorrhea) and can cause menstrual disturbances in females.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "Which cell type in the anterior pituitary synthesizes both luteinizing hormone (LH) and follicle‑stimulating hormone (FSH)?",
+      "options": [
+        "Gonadotrophs",
+        "Somatotrophs",
+        "Corticotrophs",
+        "Thyrotrophs"
+      ],
+      "answer": 0,
+      "explanation": "Gonadotrophs are specialized endocrine cells that produce the gonadotropins LH and FSH.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "The vascular network that transports hypothalamic releasing hormones to the anterior pituitary is called:",
+      "options": [
+        "Hypophyseal portal system",
+        "Median eminence veins",
+        "Superior hypophyseal arteries",
+        "Inferior hypophyseal veins"
+      ],
+      "answer": 0,
+      "explanation": "The hypophyseal portal system consists of capillary beds that carry releasing and inhibiting hormones from the hypothalamus directly to the anterior pituitary.",
+      "topic": "Anterior pituitary"
+    },
+    {
+      "question": "Which hormone stored in the posterior pituitary primarily promotes water reabsorption in the kidneys?",
+      "options": [
+        "Oxytocin",
+        "ADH",
+        "Prolactin",
+        "ACTH"
+      ],
+      "answer": 1,
+      "explanation": "ADH (vasopressin) is synthesized in the hypothalamus, stored in the posterior pituitary and released to increase water permeability of renal collecting ducts.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "The cell bodies of neurons that synthesize ADH are located in which hypothalamic nucleus?",
+      "options": [
+        "Paraventricular nucleus",
+        "Supraoptic nucleus",
+        "Arcuate nucleus",
+        "Mammillary bodies"
+      ],
+      "answer": 1,
+      "explanation": "ADH‑producing neurons have their somata in the supraoptic nucleus; their axons descend to the posterior pituitary for hormone storage and release.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "During labor, the release of oxytocin is primarily triggered by:",
+      "options": [
+        "Low plasma osmolarity",
+        "High plasma calcium",
+        "Stretch receptors in the cervix and uterus",
+        "Increased thyroid hormone levels"
+      ],
+      "answer": 2,
+      "explanation": "Mechanical stretch of cervical and uterine receptors activates a neuroendocrine reflex that enhances oxytocin secretion from the posterior pituitary.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "A deficiency of ADH leading to excessive urine output is termed:",
+      "options": [
+        "Nephrogenic diabetes insipidus",
+        "Central diabetes insipidus",
+        "Syndrome of inappropriate ADH secretion (SIADH)",
+        "Diabetes mellitus"
+      ],
+      "answer": 1,
+      "explanation": "Central diabetes insipidus results from impaired synthesis or release of ADH from the hypothalamus/posterior pituitary.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "Which statement correctly distinguishes the posterior pituitary from the anterior pituitary?",
+      "options": [
+        "The posterior pituitary releases hormones that are synthesized in the hypothalamus",
+        "The anterior pituitary stores hormones synthesized in the hypothalamus",
+        "The posterior pituitary is derived from ectoderm",
+        "The anterior pituitary secretes oxytocin"
+      ],
+      "answer": 0,
+      "explanation": "Hormones of the posterior pituitary (ADH and oxytocin) are produced in hypothalamic neurons and transported down axons for release; the anterior pituitary synthesizes its own hormones.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "In the syndrome of inappropriate ADH secretion (SIADH), the most common electrolyte abnormality is:",
+      "options": [
+        "Hypernatremia",
+        "Hyponatremia",
+        "Hypokalemia",
+        "Hypercalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Excess ADH causes water retention, diluting serum sodium and leading to hyponatremia.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "A tumor affecting the posterior pituitary is most likely to present with which clinical condition?",
+      "options": [
+        "Cushing's disease",
+        "Diabetes insipidus",
+        "Acromegaly",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "Lesions of the posterior pituitary or its hypothalamic connections can impair ADH release, producing central diabetes insipidus characterized by polyuria and polydipsia.",
+      "topic": "Posterior pituitary"
+    },
+    {
+      "question": "Which hormone is secreted by the adrenal medulla?",
+      "options": [
+        "Epinephrine",
+        "Aldosterone",
+        "Cortisol",
+        "Dehydroepiandrosterone (DHEA)"
+      ],
+      "answer": 0,
+      "explanation": "The adrenal medulla synthesizes catecholamines, primarily epinephrine (adrenaline) and norepinephrine; aldosterone and cortisol are cortical hormones.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "The adrenal cortex zona glomerulosa primarily secretes which mineralocorticoid?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Androstenedione",
+        "Epinephrine"
+      ],
+      "answer": 0,
+      "explanation": "Zona glomerulosa cells produce the mineralocorticoid aldosterone, which regulates sodium and potassium balance.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "Which of the following correctly matches an adrenal cortical zone with its main hormone?",
+      "options": [
+        "Zona fasciculata – Aldosterone",
+        "Zona reticularis – Cortisol",
+        "Zona glomerulosa – Aldosterone",
+        "Zona fasciculata – Androgens"
+      ],
+      "answer": 2,
+      "explanation": "The zona glomerulosa synthesizes aldosterone; the zona fasciculata produces glucocorticoids (cortisol) and the zona reticularis secretes adrenal androgens.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "The secretion of cortisol from the adrenal cortex is primarily regulated by which hypothalamic hormone?",
+      "options": [
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Corticotropin‑releasing hormone (CRH)",
+        "Antidiuretic hormone (ADH)"
+      ],
+      "answer": 2,
+      "explanation": "CRH released from the hypothalamus stimulates the anterior pituitary to secrete ACTH, which in turn promotes cortisol synthesis in the adrenal cortex.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "A patient with excess production of adrenal medullary catecholamines would most likely present with which clinical feature?",
+      "options": [
+        "Hyperglycemia",
+        "Hypokalemia",
+        "Hypertension with tachycardia",
+        "Edema due to sodium retention"
+      ],
+      "answer": 2,
+      "explanation": "Elevated catecholamines (epinephrine/norepinephrine) cause vasoconstriction and increased cardiac output, leading to hypertension and tachycardia; they also raise blood glucose.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "Deficiency of which enzyme would most likely cause decreased cortisol production while preserving aldosterone synthesis?",
+      "options": [
+        "21‑hydroxylase",
+        "11β‑hydroxylase",
+        "17α‑hydroxylase",
+        "Aromatase"
+      ],
+      "answer": 2,
+      "explanation": "17α‑hydroxylase is required for cortisol and androgen synthesis; its deficiency reduces cortisol but leaves the mineralocorticoid pathway (aldosterone) largely intact.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "Embryologically, the adrenal medulla originates from which cell lineage?",
+      "options": [
+        "Mesoderm",
+        "Endoderm",
+        "Neural crest cells",
+        "Surface ectoderm"
+      ],
+      "answer": 2,
+      "explanation": "The adrenal medulla is derived from neural crest cells, which migrate and differentiate into chromaffin cells that produce catecholamines.",
+      "topic": "Adrenal glands"
+    },
+    {
+      "question": "Which zone of the adrenal cortex is primarily responsible for the synthesis of aldosterone?",
+      "options": [
+        "Zona glomerulosa",
+        "Zona fasciculata",
+        "Zona reticularis",
+        "Adrenal medulla"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone, a mineralocorticoid, is produced mainly in the zona glomerulosa, the outermost layer of the adrenal cortex.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "The principal physiological regulator of aldosterone secretion from the adrenal cortex is:",
+      "options": [
+        "Adrenocorticotropic hormone (ACTH)",
+        "Renin‑angiotensin system",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Parathyroid hormone (PTH)"
+      ],
+      "answer": 1,
+      "explanation": "Aldosterone release is chiefly stimulated by angiotensin II (part of the renin‑angiotensin system) and by plasma potassium levels.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "A deficiency of which enzyme causes the most common form of congenital adrenal hyperplasia, characterized by accumulation of 17‑hydroxyprogesterone?",
+      "options": [
+        "21‑hydroxylase",
+        "11β‑hydroxylase",
+        "17α‑hydroxylase",
+        "20α‑hydroxysteroid dehydrogenase"
+      ],
+      "answer": 0,
+      "explanation": "21‑hydroxylase deficiency blocks conversion of 17‑hydroxyprogesterone to 11‑deoxycortisol, leading to its buildup and excess androgen production.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "Cortisol exerts negative feedback on the hypothalamic secretion of which releasing hormone?",
+      "options": [
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Corticotropin‑releasing hormone (CRH)",
+        "Growth‑hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 2,
+      "explanation": "Elevated cortisol inhibits the hypothalamic release of CRH, thereby reducing ACTH secretion from the anterior pituitary.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "In a patient with Cushing's syndrome due to an adrenal cortical adenoma, which hormone level is most markedly increased?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Epinephrine",
+        "Insulin"
+      ],
+      "answer": 1,
+      "explanation": "An adrenal cortical adenoma that secretes glucocorticoids leads to excess cortisol, the hallmark of Cushing's syndrome.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "Which of the following is NOT a physiological function of adrenal cortical hormones?",
+      "options": [
+        "Sodium retention",
+        "Increase blood glucose levels",
+        "Production of catecholamines",
+        "Suppression of immune response"
+      ],
+      "answer": 2,
+      "explanation": "Catecholamines (epinephrine and norepinephrine) are synthesized in the adrenal medulla, not the cortex.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "Which adrenal cortical hormone exhibits weak androgenic activity?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Dehydroepiandrosterone (DHEA)",
+        "Epinephrine"
+      ],
+      "answer": 2,
+      "explanation": "DHEA, produced in the zona reticularis, has weak androgenic effects and serves as a precursor for more potent androgens.",
+      "topic": "Adrenal cortex"
+    },
+    {
+      "question": "Which hormone is NOT secreted by the adrenal medulla?",
+      "options": [
+        "Epinephrine",
+        "Norepinephrine",
+        "Aldosterone",
+        "Dopamine"
+      ],
+      "answer": 2,
+      "explanation": "Aldosterone is produced by the adrenal cortex, whereas the medulla secretes catecholamines such as epinephrine, norepinephrine and dopamine.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "The chromaffin cells of the adrenal medulla are derived from which embryonic tissue?",
+      "options": [
+        "Neural crest",
+        "Endoderm",
+        "Mesoderm",
+        "Ectoderm (non‑neural)"
+      ],
+      "answer": 0,
+      "explanation": "Chromaffin cells originate from neural‑crest cells, the same lineage that gives rise to sympathetic ganglion neurons.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Activation of the adrenal medulla is primarily under control of which part of the nervous system?",
+      "options": [
+        "Parasympathetic preganglionic fibers",
+        "Sympathetic preganglionic fibers",
+        "Somatic motor neurons",
+        "Enteric nervous system"
+      ],
+      "answer": 1,
+      "explanation": "Preganglionic sympathetic fibers (cholinergic) directly innervate chromaffin cells, stimulating catecholamine release.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "During a fight‑or‑flight response, epinephrine released from the adrenal medulla increases heart rate mainly by acting on which receptor subtype?",
+      "options": [
+        "β1‑adrenergic receptors",
+        "α1‑adrenergic receptors",
+        "β2‑adrenergic receptors",
+        "Muscarinic M2 receptors"
+      ],
+      "answer": 0,
+      "explanation": "β1‑adrenergic receptors on cardiac pacemaker cells mediate the positive chronotropic effect of epinephrine.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "A patient with pheochromocytoma is likely to present with all except:",
+      "options": [
+        "Episodic hypertension",
+        "Hyperglycemia",
+        "Bradycardia",
+        "Palpitations"
+      ],
+      "answer": 2,
+      "explanation": "Excess catecholamines cause tachycardia, not bradycardia; the other features are typical of pheochromocytoma.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Which enzyme catalyzes the rate‑limiting step in catecholamine synthesis in the adrenal medulla?",
+      "options": [
+        "Tyrosine hydroxylase",
+        "Phenylethanolamine N‑methyltransferase",
+        "Dopamine β‑hydroxylase",
+        "Monoamine oxidase"
+      ],
+      "answer": 0,
+      "explanation": "Tyrosine hydroxylase converts tyrosine to L‑DOPA, the slowest and regulatory step in catecholamine biosynthesis.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "The predominant vascular effect of norepinephrine released from the adrenal medulla is:",
+      "options": [
+        "Vasodilation via β2 receptors",
+        "Vasoconstriction via α1 receptors",
+        "Increased capillary permeability",
+        "Decreased myocardial contractility"
+      ],
+      "answer": 1,
+      "explanation": "Norepinephrine binds α1‑adrenergic receptors on vascular smooth muscle, causing vasoconstriction and raising blood pressure.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Which cell type in the Islets of Langerhans is primarily responsible for insulin secretion?",
+      "options": [
+        "Alpha cells",
+        "Beta cells",
+        "Delta cells",
+        "PP cells"
+      ],
+      "answer": 1,
+      "explanation": "Beta cells located in the pancreatic islets synthesize and release insulin in response to elevated blood glucose.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Insulin release from pancreatic beta cells is most directly stimulated by which of the following physiological changes?",
+      "options": [
+        "High blood glucose concentration",
+        "Low blood glucose concentration",
+        "High blood calcium concentration",
+        "Low blood potassium concentration"
+      ],
+      "answer": 0,
+      "explanation": "An increase in plasma glucose concentration leads to its uptake by beta cells, triggering insulin exocytosis.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Which pancreatic hormone acts to lower blood glucose by inhibiting the secretion of both insulin and glucagon?",
+      "options": [
+        "Somatostatin",
+        "Pancreatic polypeptide",
+        "Gastrin",
+        "Secretin"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin, secreted by delta cells, suppresses the release of both insulin and glucagon, thereby modulating glucose homeostasis.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "The principal pathological defect in type 1 diabetes mellitus involves:",
+      "options": [
+        "Autoimmune destruction of beta cells",
+        "Insulin resistance in peripheral tissues",
+        "Hyperplasia of alpha cells",
+        "Excess secretion of pancreatic polypeptide"
+      ],
+      "answer": 0,
+      "explanation": "Type 1 diabetes is characterized by an autoimmune attack on pancreatic beta cells, leading to absolute insulin deficiency.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Match the pancreatic endocrine cell type with its secreted hormone:",
+      "options": [
+        "Alpha – glucagon",
+        "Beta – somatostatin",
+        "Delta – insulin",
+        "PP – gastrin"
+      ],
+      "answer": 0,
+      "explanation": "Alpha cells secrete glucagon; beta cells secrete insulin; delta cells secrete somatostatin; PP cells secrete pancreatic polypeptide.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Which hormone raises blood glucose by stimulating hepatic glycogenolysis and gluconeogenesis?",
+      "options": [
+        "Glucagon",
+        "Insulin",
+        "Somatostatin",
+        "Pancreatic polypeptide"
+      ],
+      "answer": 0,
+      "explanation": "Glucagon, released from alpha cells, activates glycogen breakdown and glucose production in the liver, increasing plasma glucose levels.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Regarding the exocrine and endocrine components of the pancreas, which statement is correct?",
+      "options": [
+        "Exocrine pancreas secretes digestive enzymes into the duodenum",
+        "Endocrine pancreas secretes enzymes into the blood",
+        "Both parts share the same ductal system",
+        "Endocrine pancreas is located only in the head region"
+      ],
+      "answer": 0,
+      "explanation": "The exocrine pancreas releases digestive enzymes via pancreatic ducts into the duodenum, whereas the endocrine portion releases hormones directly into the bloodstream.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Which cell type in the Islets of Langerhans is primarily responsible for insulin secretion?",
+      "options": [
+        "Alpha cells",
+        "Beta cells",
+        "Delta cells",
+        "PP cells"
+      ],
+      "answer": 1,
+      "explanation": "Beta cells constitute the majority of islet cells and synthesize and release insulin in response to elevated blood glucose.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "Glucagon release from the Islets of Langerhans is most strongly stimulated by which physiological condition?",
+      "options": [
+        "High plasma glucose",
+        "Low plasma glucose",
+        "Elevated plasma insulin",
+        "Increased plasma calcium"
+      ],
+      "answer": 1,
+      "explanation": "Low blood glucose is the principal stimulus for alpha‑cell secretion of glucagon, which raises glucose by hepatic glycogenolysis and gluconeogenesis.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "Somatostatin secreted by delta cells of the Islets of Langerhans primarily functions to:",
+      "options": [
+        "Increase insulin release",
+        "Inhibit both insulin and glucagon secretion",
+        "Stimulate pancreatic polypeptide release",
+        "Enhance glucagon action on liver"
+      ],
+      "answer": 1,
+      "explanation": "Somatostatin acts as a paracrine inhibitor within the islet, suppressing the release of both insulin and glucagon.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "Pancreatic polypeptide, produced by PP cells, mainly influences which of the following processes?",
+      "options": [
+        "Glucose uptake in muscle",
+        "Regulation of gastric motility and pancreatic secretion",
+        "Stimulation of hepatic glycogen synthesis",
+        "Enhancement of insulin receptor sensitivity"
+      ],
+      "answer": 1,
+      "explanation": "Pancreatic polypeptide modulates gastrointestinal motility and the exocrine function of the pancreas, acting via neural pathways.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "In type 1 diabetes mellitus, the predominant pathological change in the Islets of Langerhans is:",
+      "options": [
+        "Hyperplasia of alpha cells",
+        "Autoimmune destruction of beta cells",
+        "Hypertrophy of delta cells",
+        "Increased PP cell activity"
+      ],
+      "answer": 1,
+      "explanation": "Type 1 diabetes is characterized by autoimmune-mediated loss of insulin‑producing beta cells, leading to absolute insulin deficiency.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "Which statement correctly describes the relative proportion of cell types in a typical human Islet of Langerhans?",
+      "options": [
+        "Beta cells ~60‑80%, alpha cells ~15‑20%, delta cells ~5‑10%, PP cells ~1‑2%",
+        "Alpha cells are the most abundant, followed by beta cells",
+        "Delta cells constitute about half of the islet cell population",
+        "PP cells are more numerous than beta cells"
+      ],
+      "answer": 0,
+      "explanation": "Human islets contain the highest proportion of beta cells (≈60‑80%), with alpha, delta, and PP cells present in decreasing percentages as listed.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "Which hormone from the Islets of Langerhans exerts its action through a G‑protein coupled receptor that raises intracellular cAMP in hepatic cells?",
+      "options": [
+        "Insulin",
+        "Glucagon",
+        "Somatostatin",
+        "Pancreatic polypeptide"
+      ],
+      "answer": 1,
+      "explanation": "Glucagon binds to a G‑protein coupled receptor on hepatocytes, activating adenylate cyclase and increasing cAMP, which promotes glycogenolysis and gluconeogenesis.",
+      "topic": "Islets of Langerhans"
+    },
+    {
+      "question": "Which cells of the thyroid gland are primarily responsible for the synthesis and secretion of thyroid hormones T3 and T4?",
+      "options": [
+        "Follicular cells",
+        "Parafollicular (C) cells",
+        "Chief cells",
+        "Acinar cells"
+      ],
+      "answer": 0,
+      "explanation": "Follicular cells line the thyroid follicles and produce thyroglobulin, which is iodinated and processed to release T3 and T4.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "The iodination of tyrosine residues in thyroglobulin is catalyzed by which enzyme?",
+      "options": [
+        "Thyroperoxidase",
+        "Deiodinase",
+        "Adenylate cyclase",
+        "Na+/K+ ATPase"
+      ],
+      "answer": 0,
+      "explanation": "Thyroperoxidase (TPO) oxidizes iodide and iodinates tyrosine residues on thyroglobulin within the follicular lumen.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Which statement correctly describes the feedback regulation of thyroid hormone secretion?",
+      "options": [
+        "Elevated T3/T4 inhibit TRH release from hypothalamus and TSH release from anterior pituitary",
+        "Elevated T3/T4 stimulate TRH release from hypothalamus",
+        "Elevated TSH increases calcitonin secretion",
+        "Elevated T4 stimulates pituitary TSH secretion"
+      ],
+      "answer": 0,
+      "explanation": "High circulating T3/T4 exert negative feedback on both hypothalamic TRH and pituitary TSH secretion, reducing further hormone production.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "A patient with a thyroid nodule shows markedly increased serum calcitonin. Which cell type is the most likely source?",
+      "options": [
+        "Follicular cells",
+        "Parafollicular (C) cells",
+        "Chief cells",
+        "Beta cells"
+      ],
+      "answer": 1,
+      "explanation": "Calcitonin is produced and secreted exclusively by parafollicular (C) cells of the thyroid.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Why does iodine deficiency commonly lead to goitre formation?",
+      "options": [
+        "Reduced thyroid hormone synthesis lowers negative feedback, causing TSH rise that stimulates thyroid growth",
+        "Increased TSH directly enhances iodine uptake",
+        "Iodine deficiency causes hyperthyroidism",
+        "Iodine deficiency raises calcitonin levels"
+      ],
+      "answer": 0,
+      "explanation": "Insufficient iodine limits T3/T4 synthesis, diminishing feedback inhibition on the pituitary, so TSH rises and promotes hypertrophy and hyperplasia of thyroid tissue, producing a goitre.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Conversion of T4 to the more active T3 in peripheral tissues is catalyzed by which enzyme type?",
+      "options": [
+        "Type I iodothyronine deiodinase",
+        "Type II iodothyronine deiodinase",
+        "Type III iodothyronine deiodinase",
+        "Tyrosine hydroxylase"
+      ],
+      "answer": 0,
+      "explanation": "Type I deiodinase, present mainly in liver and kidney, removes an outer-ring iodine from T4 to generate the biologically active T3.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Which thyroid hormone primarily acts to lower blood calcium concentration?",
+      "options": [
+        "Calcitonin",
+        "Thyroxine (T4)",
+        "Triiodothyronine (T3)",
+        "Parathyroid hormone"
+      ],
+      "answer": 0,
+      "explanation": "Calcitonin, secreted by C cells, inhibits osteoclast activity and promotes calcium deposition in bone, thereby reducing serum calcium levels.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "The parathyroid glands are most commonly found...",
+      "options": [
+        "Embedded in the posterior surface of the thyroid gland",
+        "Within the isthmus of the thyroid",
+        "Anterior to the thyroid cartilage",
+        "In the anterior mediastinum"
+      ],
+      "answer": 0,
+      "explanation": "Parathyroid glands are usually located on the posterior aspect of the thyroid lobes, attached to its capsule.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "The principal hormone secreted by the parathyroid glands is...",
+      "options": [
+        "Calcitonin",
+        "Thyroxine",
+        "Parathyroid hormone",
+        "Aldosterone"
+      ],
+      "answer": 2,
+      "explanation": "Parathyroid hormone (PTH) is the main hormone produced by chief cells of the parathyroid glands, regulating calcium homeostasis.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "PTH stimulates the conversion of 25‑hydroxyvitamin D to its active form in which organ?",
+      "options": [
+        "Kidney",
+        "Liver",
+        "Skin",
+        "Small intestine"
+      ],
+      "answer": 0,
+      "explanation": "In the proximal tubule of the kidney, PTH activates 1α‑hydroxylase, converting 25‑OH vitamin D to the active 1,25‑(OH)2 vitamin D.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "PTH decreases renal reabsorption of phosphate primarily in which segment of the nephron?",
+      "options": [
+        "Proximal convoluted tubule",
+        "Loop of Henle",
+        "Distal convoluted tubule",
+        "Collecting duct"
+      ],
+      "answer": 0,
+      "explanation": "PTH reduces phosphate reabsorption in the proximal convoluted tubule by down‑regulating Na‑Pi cotransporters, leading to phosphaturia.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "A patient with primary hyperparathyroidism is most likely to present with which combination of serum findings?",
+      "options": [
+        "Hypercalcemia, hypophosphatemia, increased urinary phosphate",
+        "Hypocalcemia, hyperphosphatemia, decreased urinary phosphate",
+        "Normal calcium, high phosphate, low urinary calcium",
+        "Low calcium, low phosphate, high urinary calcium"
+      ],
+      "answer": 0,
+      "explanation": "Excess PTH raises serum calcium, lowers serum phosphate due to renal phosphate wasting, and increases urinary phosphate excretion.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "Tetany in hypoparathyroidism is primarily due to decreased extracellular concentration of which ion?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Calcium",
+        "Magnesium"
+      ],
+      "answer": 2,
+      "explanation": "Reduced PTH leads to low serum calcium, increasing neuronal excitability and causing tetany.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "The most abundant cell type in the adult human parathyroid gland that secretes PTH is:",
+      "options": [
+        "Oxyphil cells",
+        "Chief cells",
+        "Follicular cells",
+        "C cells"
+      ],
+      "answer": 1,
+      "explanation": "Chief cells constitute the bulk of parathyroid tissue and are responsible for PTH synthesis and secretion.",
+      "topic": "Parathyroid glands"
+    },
+    {
+      "question": "The pineal gland is situated in which of the following anatomical locations?",
+      "options": [
+        "In the posterior part of the hypothalamus, above the optic chiasma",
+        "In the epithalamus, attached to the posterior commissure, near the quadrigeminal plate",
+        "Between the two hemispheres of the diencephalon, in the third ventricle",
+        "Within the lateral ventricle, near the choroid plexus"
+      ],
+      "answer": 2,
+      "explanation": "The pineal gland is a component of the epithalamus, lying dorsal to the third ventricle and attached to the posterior commissure near the quadrigeminal plate.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Which hormone is exclusively secreted by the pineal gland and plays a pivotal role in regulating circadian rhythms?",
+      "options": [
+        "Cortisol",
+        "Melatonin",
+        "Serotonin",
+        "Vasopressin"
+      ],
+      "answer": 1,
+      "explanation": "Melatonin is the hormone produced only by the pineal gland; its secretion follows a daily rhythm and synchronises the circadian clock.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Melatonin synthesis in the pineal gland involves the conversion of serotonin to N‑acetylserotonin by which enzyme?",
+      "options": [
+        "Hydroxyindole O‑methyltransferase (HIOMT)",
+        "Tryptophan hydroxylase",
+        "Arylalkylamine N‑acetyltransferase (AANAT)",
+        "Monoamine oxidase"
+      ],
+      "answer": 2,
+      "explanation": "AANAT catalyses the acetylation of serotonin to N‑acetylserotonin, the rate‑limiting step in melatonin biosynthesis.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "The nocturnal increase in melatonin secretion from the pineal gland is primarily mediated by signals from which brain structure?",
+      "options": [
+        "Suprachiasmatic nucleus of the hypothalamus",
+        "Lateral geniculate nucleus",
+        "Medial amygdala",
+        "Raphe nuclei"
+      ],
+      "answer": 0,
+      "explanation": "The suprachiasmatic nucleus (SCN) receives light information and drives the pineal gland to secrete melatonin during darkness.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "A pinealoma in a child is most likely to present with which of the following clinical features?",
+      "options": [
+        "Precocious puberty",
+        "Hyperthyroidism",
+        "Diabetes insipidus",
+        "Hyperaldosteronism"
+      ],
+      "answer": 0,
+      "explanation": "Pinealomas can secrete β‑hCG, leading to gonadotropin‑mediated precocious puberty in affected children.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "The predominant cell type in the pineal gland responsible for melatonin production is called:",
+      "options": [
+        "Pinealocytes",
+        "Chromaffin cells",
+        "Parafollicular cells",
+        "Sertoli cells"
+      ],
+      "answer": 0,
+      "explanation": "Pinealocytes are the specialized neuroendocrine cells that synthesize and release melatonin.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Melatonin exerts its effects on target tissues mainly through which class of receptors?",
+      "options": [
+        "G protein‑coupled melatonin receptors MT1 and MT2",
+        "Tyrosine kinase receptors",
+        "Nuclear steroid receptors",
+        "Ligand‑gated ion channels"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin binds to the G‑protein‑coupled receptors MT1 and MT2, mediating its physiological actions on sleep and circadian regulation.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "The thymus is situated in which anatomical region?",
+      "options": [
+        "Mediastinum, anterior to the heart and posterior to the sternum",
+        "Retroperitoneal space, behind the kidneys",
+        "Pelvic cavity, between the bladder and rectum",
+        "Neck, deep to the sternocleidomastoid"
+      ],
+      "answer": 0,
+      "explanation": "The thymus lies in the superior anterior mediastinum, extending from the lower neck to the level of the fourth costal cartilage, anterior to the heart and posterior to the sternum.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "The principal role of the thymus in the immune system is to:",
+      "options": [
+        "Produce antibodies against extracellular pathogens",
+        "Mature B lymphocytes",
+        "Facilitate the development and selection of T lymphocytes",
+        "Store iron for erythropoiesis"
+      ],
+      "answer": 2,
+      "explanation": "The thymus provides the microenvironment for thymocyte maturation, positive and negative selection, resulting in functional T cells.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "Which peptide hormone secreted by thymic epithelial cells enhances the differentiation of immature T cells?",
+      "options": [
+        "Thyroxine",
+        "Thymosin",
+        "Erythropoietin",
+        "Calcitonin"
+      ],
+      "answer": 1,
+      "explanation": "Thymosin, produced by thymic epithelial cells, promotes T‑cell differentiation and functional activity.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "In the histology of the thymus, the region where most thymocyte proliferation occurs is the:",
+      "options": [
+        "Medulla",
+        "Cortex",
+        "Capsule",
+        "Trabeculae"
+      ],
+      "answer": 1,
+      "explanation": "The cortex is densely packed with immature thymocytes undergoing proliferation and positive selection.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "A newborn presenting with absent thymic shadow on chest X‑ray, facial anomalies and cardiac defects most likely has:",
+      "options": [
+        "Klinefelter syndrome",
+        "DiGeorge syndrome",
+        "Turner syndrome",
+        "Marfan syndrome"
+      ],
+      "answer": 1,
+      "explanation": "DiGeorge syndrome (22q11.2 deletion) includes thymic aplasia, leading to immunodeficiency, together with characteristic cardiac and facial anomalies.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "Which statement best describes the age‑related change in the thymus?",
+      "options": [
+        "It hypertrophies during adulthood to increase T‑cell output",
+        "It undergoes fatty involution after puberty, reducing functional tissue",
+        "It remains unchanged throughout life",
+        "It transforms into lymph nodes after the age of 50"
+      ],
+      "answer": 1,
+      "explanation": "After puberty, thymic parenchyma is progressively replaced by adipose tissue, decreasing its capacity for T‑cell production.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "All of the following are true about thymic hormones EXCEPT:",
+      "options": [
+        "They are peptide hormones",
+        "They act primarily in an autocrine/paracrine manner",
+        "They are stored in large quantities in the bloodstream",
+        "They influence T‑cell differentiation"
+      ],
+      "answer": 2,
+      "explanation": "Thymic hormones are produced in small amounts and act locally; they are not stored in large circulating pools like classic endocrine hormones.",
+      "topic": "Thymus"
+    },
+    {
+      "question": "Which hormone is secreted by Leydig cells in the testes?",
+      "options": [
+        "Testosterone",
+        "Estrogen",
+        "Progesterone",
+        "Inhibin"
+      ],
+      "answer": 0,
+      "explanation": "Leydig cells in the interstitial tissue of the testes synthesize and release testosterone, the principal male sex hormone.",
+      "topic": "Gonads"
+    },
+    {
+      "question": "Granulosa cells of ovarian follicles convert androgens to estrogen using which enzyme?",
+      "options": [
+        "Aromatase",
+        "5α‑Reductase",
+        "21‑Hydroxylase",
+        "Tyrosine hydroxylase"
+      ],
+      "answer": 0,
+      "explanation": "Aromatase present in granulosa cells catalyzes the aromatization of androgens (androstenedione, testosterone) to estrogens (estrone, estradiol).",
+      "topic": "Gonads"
+    },
+    {
+      "question": "Which statement correctly describes the feedback regulation of gonadal hormones?",
+      "options": [
+        "Estrogen exerts positive feedback on the hypothalamus and pituitary to trigger the LH surge before ovulation",
+        "Testosterone provides positive feedback on GnRH secretion in males",
+        "Inhibin stimulates FSH release from the anterior pituitary",
+        "Progesterone exerts positive feedback on LH secretion during the luteal phase"
+      ],
+      "answer": 0,
+      "explanation": "A sustained high level of estrogen during the late follicular phase produces a positive feedback effect on the hypothalamus and anterior pituitary, leading to the pre‑ovulatory LH surge.",
+      "topic": "Gonads"
+    },
+    {
+      "question": "The structure in the ovary that undergoes maturation and releases the oocyte during ovulation is the:",
+      "options": [
+        "Corpus luteum",
+        "Graafian follicle",
+        "Primordial follicle",
+        "Theca interna"
+      ],
+      "answer": 1,
+      "explanation": "The mature, pre‑ovulatory Graafian (antral) follicle ruptures to release the secondary oocyte during ovulation.",
+      "topic": "Gonads"
+    },
+    {
+      "question": "Sertoli cells in the testes are primarily responsible for:",
+      "options": [
+        "Secretion of testosterone",
+        "Formation of the blood‑testis barrier",
+        "Production of estrogen",
+        "Release of mature sperm"
+      ],
+      "answer": 1,
+      "explanation": "Sertoli cells form tight junctions that create the blood‑testis barrier, essential for protecting developing germ cells.",
+      "topic": "Gonads"
+    },
+    {
+      "question": "Which hormone is chiefly responsible for the development of secondary sexual characteristics in females?",
+      "options": [
+        "Progesterone",
+        "Estrogen",
+        "Testosterone",
+        "Luteinizing hormone"
+      ],
+      "answer": 1,
+      "explanation": "Estrogen promotes the development of female secondary sexual traits such as breast development, widening of hips, and pubic hair distribution.",
+      "topic": "Gonads"
+    },
+    {
+      "question": "In males, the hormone inhibin primarily functions to:",
+      "options": [
+        "Stimulate Leydig cell testosterone production",
+        "Inhibit FSH secretion from the anterior pituitary",
+        "Promote spermatogenesis directly",
+        "Increase LH release"
+      ],
+      "answer": 1,
+      "explanation": "Inhibin, secreted by Sertoli cells, provides negative feedback specifically on the anterior pituitary to suppress follicle‑stimulating hormone (FSH) secretion.",
+      "topic": "Gonads"
+    },
+    {
+      "question": "Which cells in the testes are primarily responsible for the synthesis of testosterone?",
+      "options": [
+        "Leydig cells",
+        "Sertoli cells",
+        "Germ cells",
+        "Peritubular myoid cells"
+      ],
+      "answer": 0,
+      "explanation": "Leydig cells located in the interstitial tissue of the testes produce testosterone under the stimulation of luteinizing hormone.",
+      "topic": "Testes"
+    },
+    {
+      "question": "The blood‑testis barrier is formed by tight junctions between which type of cells?",
+      "options": [
+        "Sertoli cells",
+        "Leydig cells",
+        "Germ cells",
+        "Peritubular myoid cells"
+      ],
+      "answer": 0,
+      "explanation": "Sertoli cells line the seminiferous tubules and their tight junctions create the blood‑testis barrier, protecting developing germ cells.",
+      "topic": "Testes"
+    },
+    {
+      "question": "Which anterior pituitary hormone directly stimulates testosterone production by Leydig cells?",
+      "options": [
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Thyroid‑stimulating hormone (TSH)"
+      ],
+      "answer": 0,
+      "explanation": "LH released from the anterior pituitary binds to receptors on Leydig cells, activating testosterone synthesis.",
+      "topic": "Testes"
+    },
+    {
+      "question": "Inhibin secreted by Sertoli cells exerts negative feedback primarily on the secretion of which hormone?",
+      "options": [
+        "Follicle‑stimulating hormone (FSH)",
+        "Luteinizing hormone (LH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Testosterone"
+      ],
+      "answer": 0,
+      "explanation": "Inhibin specifically inhibits the release of FSH from the anterior pituitary, providing feedback regulation of spermatogenesis.",
+      "topic": "Testes"
+    },
+    {
+      "question": "Which of the following is NOT a function of Sertoli cells?",
+      "options": [
+        "Secretion of inhibin",
+        "Provision of structural support to developing germ cells",
+        "Production of testosterone",
+        "Formation of the blood‑testis barrier"
+      ],
+      "answer": 2,
+      "explanation": "Sertoli cells support germ cells, secrete inhibin, and form the blood‑testis barrier, but testosterone is produced by Leydig cells, not Sertoli cells.",
+      "topic": "Testes"
+    },
+    {
+      "question": "A primary spermatocyte contains how many chromosomes?",
+      "options": [
+        "46",
+        "23",
+        "92",
+        "44"
+      ],
+      "answer": 0,
+      "explanation": "Primary spermatocytes are diploid cells (2n) and therefore contain 46 chromosomes, the same number as other somatic cells.",
+      "topic": "Testes"
+    },
+    {
+      "question": "Which statement correctly describes the hypothalamic‑pituitary‑testicular axis?",
+      "options": [
+        "GnRH stimulates the release of LH and FSH from the anterior pituitary",
+        "LH directly stimulates spermatogenesis in the seminiferous tubules",
+        "FSH inhibits testosterone synthesis by Leydig cells",
+        "Inhibin stimulates GnRH secretion from the hypothalamus"
+      ],
+      "answer": 0,
+      "explanation": "GnRH from the hypothalamus triggers the anterior pituitary to secrete LH and FSH; the other statements misrepresent the feedback relationships.",
+      "topic": "Testes"
+    },
+    {
+      "question": "Which cell type in the ovarian follicle primarily synthesizes estrogen during the follicular phase?",
+      "options": [
+        "Theca interna cells",
+        "Granulosa cells",
+        "Corpus luteum cells",
+        "Oocyte"
+      ],
+      "answer": 1,
+      "explanation": "Granulosa cells possess aromatase activity and convert androgens from theca cells into estradiol, making them the main source of estrogen in the follicular phase.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "The surge in which hormone triggers ovulation in the menstrual cycle?",
+      "options": [
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Progesterone",
+        "Estrogen"
+      ],
+      "answer": 0,
+      "explanation": "A rapid rise in LH (mid‑cycle LH surge) induced by high estradiol levels causes rupture of the mature follicle and release of the oocyte.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "Which hormone is secreted by the corpus luteum and is essential for maintaining the endometrium in the luteal phase?",
+      "options": [
+        "Estrogen",
+        "Progesterone",
+        "Inhibin",
+        "Relaxin"
+      ],
+      "answer": 1,
+      "explanation": "The corpus luteum produces large amounts of progesterone, which stabilises and prepares the endometrium for possible implantation.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "In the feedback regulation of the menstrual cycle, high levels of estradiol during the late follicular phase exert what type of feedback on the hypothalamus‑pituitary axis?",
+      "options": [
+        "Negative feedback on GnRH only",
+        "Positive feedback leading to an LH surge",
+        "Negative feedback on FSH only",
+        "No feedback"
+      ],
+      "answer": 1,
+      "explanation": "When estradiol reaches a threshold in the late follicular phase, it switches from negative to positive feedback, stimulating the anterior pituitary to release the LH surge.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "Which ovarian hormone directly inhibits FSH secretion from the anterior pituitary?",
+      "options": [
+        "Inhibin",
+        "Progesterone",
+        "Estradiol",
+        "Luteinizing hormone (LH)"
+      ],
+      "answer": 0,
+      "explanation": "Inhibin, produced by granulosa cells, selectively suppresses FSH synthesis and release, helping regulate follicular development.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "The ovarian surface epithelium is derived from which embryonic layer?",
+      "options": [
+        "Endoderm",
+        "Mesoderm",
+        "Ectoderm",
+        "Neural crest"
+      ],
+      "answer": 1,
+      "explanation": "The ovarian surface epithelium originates from the coelomic epithelium, which is mesodermal in origin.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "A woman with polycystic ovary syndrome (PCOS) typically shows which hormonal profile?",
+      "options": [
+        "Elevated LH:FSH ratio",
+        "Decreased LH:FSH ratio",
+        "Elevated progesterone",
+        "Decreased estrogen"
+      ],
+      "answer": 0,
+      "explanation": "PCOS is characterized by increased LH secretion relative to FSH, leading to an elevated LH:FSH ratio, hyperandrogenism, and anovulation.",
+      "topic": "Ovaries"
+    },
+    {
+      "question": "Which hormone‑receptor pair correctly matches a peptide hormone with its type of receptor?",
+      "options": [
+        "Insulin – intracellular nuclear receptor",
+        "Glucagon – G‑protein coupled receptor",
+        "Thyroid hormone – G‑protein coupled receptor",
+        "Oxytocin – receptor tyrosine kinase"
+      ],
+      "answer": 1,
+      "explanation": "Glucagon binds to a G‑protein coupled receptor on the cell surface, activating adenylate cyclase and raising cAMP levels.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "Steroid hormones exert their cellular effects mainly by binding to receptors that are located:",
+      "options": [
+        "On the plasma membrane",
+        "In the cytoplasm",
+        "In the extracellular matrix",
+        "In the Golgi apparatus"
+      ],
+      "answer": 1,
+      "explanation": "Steroid hormone receptors are typically cytoplasmic; upon ligand binding they translocate to the nucleus to modulate gene transcription.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "The mechanism by which thyroid hormone (T3) regulates gene expression involves:",
+      "options": [
+        "Activation of adenylate cyclase",
+        "Direct binding to DNA response elements",
+        "Opening of ligand‑gated ion channels",
+        "Phosphorylation of MAP kinase"
+      ],
+      "answer": 1,
+      "explanation": "T3 binds to nuclear thyroid hormone receptors, which then bind to specific DNA sequences (TREs) to regulate transcription.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "Prolonged exposure of target cells to high hormone concentrations most commonly leads to receptor down‑regulation through:",
+      "options": [
+        "Increased receptor synthesis",
+        "Receptor internalization and degradation",
+        "Enhanced receptor affinity",
+        "Activation of second‑messenger synthesis"
+      ],
+      "answer": 1,
+      "explanation": "Chronic high hormone levels cause receptors to be internalized via endocytosis and directed to lysosomes for degradation, reducing cell sensitivity.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "Which statement about G‑protein coupled hormone receptors (GPCRs) is FALSE?",
+      "options": [
+        "They have seven transmembrane α‑helices",
+        "Ligand binding activates heterotrimeric G proteins",
+        "They directly phosphorylate intracellular proteins",
+        "They can activate adenylate cyclase"
+      ],
+      "answer": 2,
+      "explanation": "GPCRs do not possess intrinsic kinase activity; they signal through G proteins, which then activate downstream enzymes such as adenylate cyclase.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "The insulin receptor belongs to which class of cell‑surface receptors?",
+      "options": [
+        "G‑protein coupled receptors",
+        "Receptor tyrosine kinases",
+        "Ligand‑gated ion channels",
+        "Cytokine receptors"
+      ],
+      "answer": 1,
+      "explanation": "The insulin receptor is a receptor tyrosine kinase; ligand binding triggers autophosphorylation of intracellular tyrosine residues, initiating signaling cascades.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "The presence of specific intracellular receptors determines target‑tissue responsiveness to which class of hormones?",
+      "options": [
+        "Peptide hormones",
+        "Catecholamines",
+        "Steroid hormones",
+        "Amino‑acid derived hormones"
+      ],
+      "answer": 2,
+      "explanation": "Only steroid (and some thyroid) hormones diffuse into cells and bind to intracellular receptors, making tissue response dependent on receptor presence.",
+      "topic": "Hormone receptors"
+    },
+    {
+      "question": "Which of the following is the primary target tissue of insulin where it promotes glycogen synthesis?",
+      "options": [
+        "Liver",
+        "Stomach",
+        "Skeletal muscle",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "Insulin binds to receptors on hepatocytes and stimulates glycogen synthase, leading to glycogen formation in the liver, which is a major target tissue for insulin's metabolic actions.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "Glucagon exerts its metabolic effects mainly on which target tissue?",
+      "options": [
+        "Adipose tissue",
+        "Liver",
+        "Skeletal muscle",
+        "Pancreas"
+      ],
+      "answer": 1,
+      "explanation": "Glucagon binds to receptors on hepatocytes, activating glycogenolysis and gluconeogenesis; the liver is the principal target tissue for glucagon.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "Thyroid hormones (T3 and T4) act on target cells that possess which type of receptor?",
+      "options": [
+        "Nuclear receptors",
+        "G‑protein coupled receptors on cell membrane",
+        "Tyrosine kinase receptors",
+        "Ion channel receptors"
+      ],
+      "answer": 0,
+      "explanation": "T3/T4 diffuse into cells and bind to intracellular nuclear receptors, forming a hormone‑receptor complex that regulates gene transcription.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "Cortisol, a glucocorticoid, exerts its effects by binding to which kind of receptor in target tissues?",
+      "options": [
+        "Cytoplasmic receptor that translocates to nucleus",
+        "Membrane‑bound receptor activating cAMP",
+        "Intracellular enzyme",
+        "Cell surface ion channel"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol diffuses into the cell, binds to a cytoplasmic glucocorticoid receptor, and the complex moves into the nucleus to modulate gene expression.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "Which hormone’s target tissue includes the distal convoluted tubule and collecting duct of the kidney?",
+      "options": [
+        "Aldosterone",
+        "Parathyroid hormone",
+        "Antidiuretic hormone",
+        "Growth hormone"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone acts on the distal convoluted tubule and collecting duct, increasing Na⁺ reabsorption and K⁺ secretion, thereby regulating water balance.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "Growth hormone primarily stimulates growth of which target tissue?",
+      "options": [
+        "Liver",
+        "Bone and cartilage",
+        "Pancreas",
+        "Thyroid gland"
+      ],
+      "answer": 1,
+      "explanation": "Growth hormone stimulates the liver to produce IGF‑1, which then acts on bone and cartilage to promote longitudinal growth; thus bone and cartilage are the main target tissues.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "The specificity of a hormone’s action on a particular cell is determined mainly by:",
+      "options": [
+        "Presence of specific receptors on target cells",
+        "Hormone concentration in blood",
+        "Size of hormone molecule",
+        "Rate of hormone synthesis"
+      ],
+      "answer": 0,
+      "explanation": "Only cells that express the appropriate receptor can respond to a given hormone; receptor presence confers target‑tissue specificity.",
+      "topic": "Target tissues"
+    },
+    {
+      "question": "Which of the following correctly describes the negative feedback regulation of thyroid hormones?",
+      "options": [
+        "High T3/T4 suppresses both TRH and TSH secretion",
+        "High T3/T4 stimulates TRH release",
+        "Low T3/T4 suppresses TSH secretion",
+        "TSH secretion is independent of T3/T4 levels"
+      ],
+      "answer": 0,
+      "explanation": "Elevated plasma T3/T4 act on the hypothalamus and anterior pituitary to inhibit TRH and TSH release, constituting a classic negative feedback loop.",
+      "topic": "Hormonal regulation"
+    },
+    {
+      "question": "Which hormone primarily uses cyclic AMP (cAMP) as its second messenger in target cells?",
+      "options": [
+        "Glucagon",
+        "Antidiuretic hormone (ADH)",
+        "Oxytocin",
+        "Thyroxine (T4)"
+      ],
+      "answer": 0,
+      "explanation": "Glucagon binds to G‑protein‑coupled receptors on liver cells, activating adenylate cyclase and raising intracellular cAMP.",
+      "topic": "Hormonal regulation"
+    },
+    {
+      "question": "Which hypothalamic nucleus releases corticotropin‑releasing hormone (CRH) to regulate cortisol secretion?",
+      "options": [
+        "Paraventricular nucleus",
+        "Suprachiasmatic nucleus",
+        "Arcuate nucleus",
+        "Lateral hypothalamic area"
+      ],
+      "answer": 0,
+      "explanation": "CRH is synthesized in the paraventricular nucleus (PVN) of the hypothalamus and reaches the anterior pituitary via the portal circulation.",
+      "topic": "Hormonal regulation"
+    },
+    {
+      "question": "Which hormone is primarily responsible for raising blood calcium concentration?",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone (PTH)",
+        "Insulin",
+        "Glucagon"
+      ],
+      "answer": 1,
+      "explanation": "PTH increases serum calcium by stimulating bone resorption, renal calcium reabsorption, and activation of vitamin D to enhance intestinal absorption.",
+      "topic": "Hormonal regulation"
+    },
+    {
+      "question": "A sudden rise in which of the following most directly stimulates insulin secretion from pancreatic β‑cells?",
+      "options": [
+        "High blood glucose",
+        "Low blood glucose",
+        "High blood potassium",
+        "Low blood sodium"
+      ],
+      "answer": 0,
+      "explanation": "β‑cells sense elevated plasma glucose, leading to depolarization, calcium influx, and exocytosis of insulin granules.",
+      "topic": "Hormonal regulation"
+    },
+    {
+      "question": "Which of the following hormones exerts its action through intracellular (nuclear) receptors?",
+      "options": [
+        "Cortisol",
+        "Epinephrine",
+        "Antidiuretic hormone (ADH)",
+        "Thyroxine (T4)"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol, a glucocorticoid, diffuses across the cell membrane and binds to cytoplasmic receptors that translocate to the nucleus to modulate gene transcription.",
+      "topic": "Hormonal regulation"
+    },
+    {
+      "question": "Estrogen exerts a positive feedback effect on luteinizing hormone (LH) secretion leading to the LH surge during which phase of the menstrual cycle?",
+      "options": [
+        "Mid‑follicular phase",
+        "Late follicular (pre‑ovulatory) phase",
+        "Luteal phase",
+        "Menstrual phase"
+      ],
+      "answer": 1,
+      "explanation": "A sustained rise in estrogen during the late follicular phase switches from negative to positive feedback on the hypothalamic‑pituitary axis, triggering the LH surge that induces ovulation.",
+      "topic": "Hormonal regulation"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 24,
+    "mcqCount": 172
+  }
+}
