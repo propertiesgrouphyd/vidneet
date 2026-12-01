@@ -1,0 +1,2700 @@
+{
+  "day": 82,
+  "courseDate": "2026-12-05",
+  "publishAt": "2026-12-05T06:00:00+05:30",
+  "title": "Day 82: Hypothalamic Hormones and Their Role in Pituitary Regulation",
+  "introduction": "This lesson focuses on hypothalamic hormones, their mechanisms of action, and how they orchestrate the secretion of anterior and posterior pituitary hormones. Emphasis is placed on NEET‑relevant concepts such as feedback loops, hormone‑function matching, and clinical correlations like growth‑hormone disorders.",
+  "sections": [
+    {
+      "topic": "Hypothalamic hormones",
+      "heading": "Hypothalamic Hormones: Regulation of Anterior and Posterior Pituitary",
+      "content": "The hypothalamus synthesises specific releasing and inhibiting hormones that travel via the hypophyseal portal vessels to the anterior pituitary (adenohypophysis). Key releasing hormones include TRH (stimulates TSH and prolactin), CRH (stimulates ACTH), GnRH (stimulates LH and FSH), GHRH (stimulates GH) and dopamine (prolactin‑inhibiting hormone). Somatostatin (SS) acts as a GH‑inhibiting hormone. These hypothalamic factors determine the pattern of anterior pituitary hormones—TSH, ACTH, LH, FSH, GH, PRL, and MSH—and their physiological actions. In the posterior pituitary (neurohypophysis), the hypothalamic magnocellular neurons of the supraoptic and paraventricular nuclei produce ADH (vasopressin) and oxytocin, which are transported down axons and stored for release into the systemic circulation. ADH regulates water reabsorption in the collecting ducts by increasing aquaporin‑2 insertion, maintaining plasma osmolality and blood pressure. Oxytocin triggers uterine contraction during labour and milk ejection during lactation. Growth‑hormone disorders arise from dysregulated hypothalamic control: excess GHRH or reduced somatostatin leads to gigantism (pre‑pubertal) or acromegaly (post‑pubertal), while deficient GHRH causes GH deficiency and short stature. All these axes operate under tight negative feedback: cortisol suppresses CRH and ACTH; thyroid hormones inhibit TRH and TSH; sex steroids inhibit GnRH and LH/FSH; IGF‑1 mediates feedback on GHRH and somatostatin. NCERT tables succinctly list hypothalamic hormones, their target pituitary cells, and feedback regulators, while schematic diagrams of the hypothalamo‑hypophyseal portal system illustrate the anatomical basis of this coordination.",
+      "keyPoints": [
+        "Hypothalamic releasing hormones (TRH, CRH, GnRH, GHRH) and inhibiting hormones (dopamine, somatostatin) control anterior pituitary secretion via the portal system.",
+        "ADH and oxytocin are synthesized in hypothalamic nuclei and stored in the posterior pituitary for systemic release.",
+        "ADH maintains water balance by increasing renal aquaporin‑2 channels; oxytocin mediates uterine contraction and milk ejection.",
+        "Growth‑hormone excess → gigantism/acromegaly; deficiency → short stature; both reflect altered hypothalamic GHRH/SS balance.",
+        "Negative feedback loops: cortisol→CRH/ACTH, thyroid hormones→TRH/TSH, sex steroids→GnRH/LH‑FSH, IGF‑1→GHRH/SS.",
+        "NCERT provides tables matching each hypothalamic hormone with its pituitary target and feedback regulators, and diagrams of the portal circulation."
+      ],
+      "neetTips": [
+        "Memorise the hypothalamic‑pituitary hormone pairs; a table format aids rapid recall for NEET.",
+        "Link ADH function directly to water balance questions – focus on osmolarity and urine concentration.",
+        "For growth‑hormone disorders, remember the age‑dependent presentation (gigantism vs acromegaly).",
+        "Practice feedback‑loop questions; identify the hormone that provides negative feedback in each axis.",
+        "Use NCERT diagrams to visualise the portal vessels – a common NEET diagram‑based query."
+      ]
+    },
+    {
+      "topic": "Releasing hormones",
+      "heading": "Hypothalamic Releasing and Inhibiting Hormones",
+      "content": "The hypothalamus synthesises specific neurohormones called releasing hormones (e.g., TRH, CRH, GnRH, GHRH) and inhibiting hormones (e.g., somatostatin, dopamine). These are secreted into the hypophyseal portal veins that directly link the median eminence to the anterior pituitary. Upon reaching target pituitary cells, they bind to G‑protein coupled receptors, activating second messenger cascades (cAMP, IP3/DAG) that modulate synthesis and exocytosis of anterior pituitary hormones such as TSH, ACTH, LH/FSH, GH, and prolactin. Negative feedback by peripheral hormones (cortisol, thyroid hormones, sex steroids, IGF‑1) regulates releasing hormone secretion, maintaining homeostasis. ADH and oxytocin, although stored in the posterior pituitary, are also synthesised in hypothalamic magnocellular neurons and released into the systemic circulation in response to osmotic and neuro‑genic stimuli, illustrating the broader hypothalamus‑pituitary axis. Understanding these pathways enables accurate hormone‑function matching and interpretation of NCERT tables and diagrams.",
+      "keyPoints": [
+        "Releasing hormones are secreted into the hypophyseal portal system and act on anterior pituitary cells",
+        "Major releasing hormones: TRH, CRH, GnRH, GHRH; major inhibiting hormones: somatostatin, dopamine",
+        "Binding to pituitary receptors triggers cAMP or IP3/DAG pathways to regulate hormone release",
+        "Negative feedback by target gland hormones (cortisol, T3/T4, sex steroids, IGF‑1) controls releasing hormone output",
+        "ADH and oxytocin are synthesized in hypothalamic neurons and released from the posterior pituitary"
+      ],
+      "neetTips": [
+        "Memorise the portal‑system route – hypothalamus → median eminence → portal veins → anterior pituitary",
+        "Link each releasing hormone with its pituitary hormone (e.g., TRH → TSH, GnRH → LH/FSH) for quick matching",
+        "Remember feedback loops: high peripheral hormone → ↓ releasing hormone → ↓ pituitary hormone",
+        "Use NCERT tables to visualise hormone‑function pairs and feedback arrows",
+        "Practice diagrammatic representation of the hypothalamus‑pituitary axis to avoid confusion between anterior and posterior hormones"
+      ]
+    },
+    {
+      "topic": "Inhibiting hormones",
+      "heading": "Inhibiting Hormones of the Anterior Pituitary",
+      "content": "The hypothalamus releases two principal inhibiting hormones: somatostatin (also called growth hormone‑inhibiting hormone, GHIH) and dopamine (prolactin‑inhibiting factor, PIF). Somatostatin is secreted by periventricular neurons and acts on somatotrophs to suppress growth hormone (GH) synthesis and release; it also inhibits thyroid‑stimulating hormone (TSH) and insulin secretion. Dopamine is produced by arcuate nucleus neurons and binds D2 receptors on lactotrophs, reducing prolactin (PRL) output. Both hormones reach the anterior pituitary via the hypophyseal portal system and exert short‑loop negative feedback. Their actions complement the stimulating hormones (TRH, CRH, GnRH, GHRH, etc.) to fine‑tune endocrine balance. In the posterior pituitary, ADH (vasopressin) and oxytocin are stored and released under hypothalamic control, but they are not inhibiting hormones; however, their secretion is modulated by feedback from plasma osmolality and uterine stretch, respectively. Dysregulation of inhibiting hormones leads to clinical states: excess somatostatin analogues treat acromegaly, while dopamine agonists manage prolactinomas. Understanding the hypothalamus‑pituitary axis, the negative feedback loops (e.g., high GH → ↑ somatostatin, low GH → ↓ somatostatin), and hormone‑function matching is essential for interpreting NCERT tables and diagrams.",
+      "keyPoints": [
+        "Somatostatin (GHIH) inhibits GH and TSH secretion; produced in periventricular hypothalamic neurons.",
+        "Dopamine (PIF) inhibits prolactin release via D2 receptors on lactotrophs; originates from arcuate nucleus.",
+        "Both hormones travel through the hypophyseal portal circulation to the anterior pituitary.",
+        "Negative feedback: elevated target hormone levels increase inhibiting hormone release, reducing pituitary output.",
+        "Clinical relevance: somatostatin analogues for acromegaly; dopamine agonists for prolactinomas.",
+        "Posterior pituitary hormones (ADH, oxytocin) are stored, not synthesized, and are regulated by distinct feedback mechanisms."
+      ],
+      "neetTips": [
+        "Memorize the source nuclei (periventricular for somatostatin, arcuate for dopamine) to quickly match hormone‑function tables.",
+        "Link inhibiting hormones to their target pituitary cell types (somatotrophs, lactotrophs) for diagram‑based questions.",
+        "Recall that ADH and oxytocin are not inhibiting hormones but are released from the posterior pituitary under hypothalamic control.",
+        "Use the feedback loop concept: high peripheral hormone → ↑ inhibiting hormone → ↓ pituitary secretion.",
+        "Practice NCERT table matching: pair somatostatin with GH inhibition, dopamine with prolactin inhibition."
+      ]
+    },
+    {
+      "topic": "Pituitary gland",
+      "heading": "Structure, Hormones and Regulation of the Pituitary Gland",
+      "content": "The pituitary sits in the sella turcica and consists of an anterior lobe (adenohypophysis) and a posterior lobe (neurohypophysis). Anterior hormones are synthesized in pituitary cells under hypothalamic releasing or inhibiting factors delivered via the hypophyseal portal system: GH (growth), PRL (lactation), ACTH (cortisol), TSH (thyroid hormones), LH and FSH (gonadal function). Posterior hormones, ADH and oxytocin, are synthesized in the hypothalamic supraoptic and paraventricular nuclei, transported down axons, and stored in the posterior pituitary for release into systemic circulation. ADH regulates water reabsorption in the collecting ducts; its deficiency causes diabetes insipidus, excess causes SIADH. Oxytocin induces uterine contraction and milk ejection. Growth hormone excess in childhood leads to gigantism; in adulthood, acromegaly. GH deficiency causes dwarfism. Hypothalamic‑pituitary control operates via a negative feedback loop: peripheral hormones (cortisol, thyroid hormones, sex steroids) inhibit releasing hormone secretion, thus modulating pituitary output. Precise hormone‑function matching (e.g., ACTH → cortisol, TSH → thyroid hormones) is essential for NEET questions. NCERT tables summarise anterior and posterior hormone profiles; schematic diagrams illustrate portal circulation and feedback loops.",
+      "keyPoints": [
+        "Anterior pituitary releases six tropic hormones under hypothalamic control",
+        "Posterior pituitary stores ADH and oxytocin synthesized in hypothalamic nuclei",
+        "ADH governs water balance; oxytocin mediates parturition and lactation",
+        "GH excess → gigantism/acromegaly; GH deficiency → dwarfism",
+        "Negative feedback by peripheral hormones regulates hypothalamic‑pituitary axis",
+        "Hormone‑function pairs are fixed: ACTH‑cortisol, TSH‑thyroid hormones, LH/FSH‑sex steroids",
+        "NCERT tables list hormone source, target organ and action"
+      ],
+      "neetTips": [
+        "Memorise the anterior pituitary hormone list with their primary target organs",
+        "Link ADH directly to water reabsorption and urine concentration for quick recall",
+        "Remember the two distinct growth‑hormone disorders and the age at which they appear",
+        "Use the feedback loop diagram to answer regulation‑type questions",
+        "Match each hormone to its function; avoid confusing LH with FSH or ACTH with GH"
+      ]
+    },
+    {
+      "topic": "Anterior pituitary hormones",
+      "heading": "Overview of Anterior Pituitary Hormones",
+      "content": "The anterior pituitary (adenohypophysis) releases ACTH, TSH, GH, Prolactin, FSH and LH in response to hypothalamic releasing or inhibiting hormones delivered via the hypophyseal portal system. ACTH (corticotropin) stimulates cortisol synthesis in the adrenal cortex; its release is driven by CRH and is subject to negative feedback by cortisol. TSH (thyrotropin) acts on thyroid follicular cells to promote thyroxine (T4) and triiodothyronine (T3) synthesis; TRH stimulates TSH and high circulating T3/T4 inhibit it. GH (growth hormone) promotes longitudinal bone growth, protein synthesis and lipolysis; GHRH stimulates GH while somatostatin (SS) inhibits it, and IGF‑1 mediates negative feedback. Prolactin (PRL) initiates and maintains lactation; dopamine from the hypothalamus is the principal inhibitor, while TRH can stimulate PRL. FSH and LH (gonadotropins) regulate gametogenesis and steroidogenesis; GnRH pulses control their secretion, with estrogen, progesterone and testosterone providing feedback. Minor hormone MSH (melanocyte‑stimulating hormone) is derived from POMC alongside ACTH and influences melanogenesis. All anterior pituitary hormones are stored in acidophilic (GH, PRL) or basophilic (ACTH, TSH, FSH, LH) cells, and their secretion follows a precise pulsatile pattern crucial for target‑organ responsiveness.",
+      "keyPoints": [
+        "ACTH → cortisol (adrenal cortex); regulated by CRH and cortisol feedback",
+        "TSH → thyroid hormones; regulated by TRH and T3/T4 feedback",
+        "GH → growth, metabolism; regulated by GHRH, somatostatin, IGF‑1 feedback",
+        "Prolactin → lactation; inhibited by dopamine, stimulated by TRH",
+        "FSH/LH → gonadal function; controlled by GnRH pulses and sex‑steroid feedback",
+        "Anterior pituitary cells are acidophilic (GH, PRL) or basophilic (ACTH, TSH, FSH, LH)",
+        "Hormone release is pulsatile; loss of rhythm leads to clinical disorders"
+      ],
+      "neetTips": [
+        "Link each hormone to its hypothalamic regulator and primary target organ for quick recall",
+        "Remember the feedback loop direction: cortisol, T3/T4, IGF‑1 and sex steroids exert negative feedback",
+        "Use the acidophilic‑basophilic cell mnemonic (GH & PRL = acidophils; ACTH, TSH, FSH, LH = basophils)",
+        "Clinical correlations (e.g., excess GH → acromegaly, deficient GH → dwarfism) are high‑yield for NEET"
+      ]
+    },
+    {
+      "topic": "Growth hormone",
+      "heading": "Growth Hormone – Structure, Secretion, Action and Disorders",
+      "content": "GH is a 191‑amino‑acid polypeptide secreted by somatotrophs of the anterior pituitary. Its release is stimulated by growth‑releasing hormone (GHRH) from the hypothalamus and inhibited by somatostatin. Ghrelin also provides a minor stimulatory input. GH acts via the growth‑ hormone receptor (GHR), a trans‑membrane cytokine‑type receptor, activating the JAK2‑STAT5 pathway. Primary actions include: (i) stimulation of hepatic production of insulin‑like growth factor‑1 (IGF‑1), which mediates most growth‑promoting effects on bone and muscle; (ii) lipolysis in adipose tissue; (iii) antagonism of insulin’s peripheral actions, leading to increased blood glucose. Negative feedback is exerted by circulating IGF‑1 and GH itself on both hypothalamus (reducing GHRH, increasing somatostatin) and pituitary (reducing GH synthesis). Clinical disorders: • Gigantism – excess GH before epiphyseal closure, causing proportional over‑growth. • Acromegaly – excess GH after closure, leading to bone thickening, soft‑tissue enlargement and metabolic disturbances. • Dwarfism (GH deficiency) – short stature, increased fat, delayed bone age. Diagnosis relies on serum GH/IGF‑1 levels and glucose suppression test. Treatment includes somatostatin analogues, GH antagonists or recombinant GH therapy, depending on the disorder. The hypothalamus‑pituitary axis exemplifies classic endocrine feedback loops, a recurring theme in NCERT tables and diagrams.",
+      "keyPoints": [
+        "GH is a 191‑aa peptide secreted by anterior pituitary somatotrophs",
+        "GHRH stimulates, somatostatin inhibits GH release; ghrelin provides minor stimulation",
+        "GH binds GHR → JAK2‑STAT5 → IGF‑1 production (major growth mediator)",
+        "Primary actions: bone‑muscle growth, lipolysis, anti‑insulin effects",
+        "Negative feedback by IGF‑1 and GH on hypothalamus and pituitary",
+        "Excess GH before epiphyseal closure → gigantism; after closure → acromegaly",
+        "GH deficiency → dwarfism; treat with recombinant GH"
+      ],
+      "neetTips": [
+        "Remember the dual control: GHRH ↑ GH, somatostatin ↓ GH – a frequent NEET diagram question",
+        "Link GH’s growth effects to IGF‑1; NEET often asks which hormone mediates bone growth (IGF‑1)",
+        "Acromegaly features: enlarged hands/feet, prognathism, insulin resistance – high‑yield clinical clue",
+        "Gigantism occurs only in children; epiphyseal plate status is key for answer selection",
+        "Glucose tolerance test: GH fails to suppress in acromegaly – useful for MCQs"
+      ]
+    },
+    {
+      "topic": "Prolactin",
+      "heading": "Prolactin: Synthesis, Regulation and Physiological Role",
+      "content": "Prolactin is synthesized as a pre‑pro‑hormone in lactotrophs and stored in secretory granules. Its release is primarily under inhibitory control by hypothalamic dopamine (prolactin‑inhibiting factor). Thyrotropin‑releasing hormone (TRH) and estrogen act as stimulators, especially during pregnancy. The hormone binds to prolactin receptors (type‑I cytokine receptor family) activating JAK2‑STAT5 signaling, which induces milk protein gene transcription in mammary alveolar cells. Apart from lactogenesis, PRL influences osmoregulation, immune tolerance, and pancreatic β‑cell proliferation. Negative feedback is mediated by circulating PRL itself, which enhances dopaminergic tone, maintaining homeostasis. Hyperprolactinemia, often due to pituitary adenoma or reduced dopamine, leads to galactorrhoea and menstrual disturbances, while hypoprolactinemia is rare but may impair lactation.",
+      "keyPoints": [
+        "Prolactin is produced by lactotrophs of the anterior pituitary.",
+        "Dopamine acts as the primary prolactin‑inhibiting factor; TRH and estrogen stimulate release.",
+        "PRL signals via JAK2‑STAT5 pathway to induce milk protein synthesis.",
+        "Negative feedback: high PRL increases hypothalamic dopamine, reducing further secretion.",
+        "Clinical relevance: hyperprolactinemia causes galactorrhoea, amenorrhoea; often due to prolactin‑secreting adenoma."
+      ],
+      "neetTips": [
+        "Remember dopamine = prolactin‑inhibiting factor – a common exam hook.",
+        "Link estrogen surge in pregnancy to increased PRL for lactation readiness.",
+        "Associate hyperprolactinemia with pituitary adenoma in MCQs on menstrual disorders.",
+        "JAK2‑STAT5 is the key downstream cascade – useful for matching hormone to pathway."
+      ]
+    },
+    {
+      "topic": "Thyroid stimulating hormone",
+      "heading": "TSH: Synthesis, Release and Action",
+      "content": "TSH is a heterodimeric glycoprotein composed of a common α‑subunit (shared with LH, FSH, hCG) and a hormone‑specific β‑subunit encoded by the TSHB gene. Synthesis occurs in anterior pituitary thyrotroph cells under the stimulatory influence of thyrotropin‑releasing hormone (TRH) from the hypothalamic paraventricular nucleus. TRH binds G‑protein coupled receptors, raises intracellular Ca2+ and cAMP, promoting TSH exocytosis. Circulating TSH binds the TSH receptor (a Gs‑protein coupled receptor) on thyroid follicular cells, activating adenylate cyclase → ↑cAMP → stimulation of thyroid peroxidase activity, iodide uptake, and synthesis of T3/T4. Negative feedback is exerted by circulating T3/T4 on both pituitary thyrotrophs and hypothalamic TRH neurons, forming a classic endocrine feedback loop. Clinically, elevated TSH indicates primary hypothyroidism, while suppressed TSH suggests hyperthyroidism or pituitary dysfunction. TSH assays are pivotal in screening thyroid disorders. The hormone‑function matching principle (pituitary hormone ↔ target gland response) and the hypothalamus‑pituitary‑target axis are illustrated in NCERT tables and diagrams.",
+      "keyPoints": [
+        "TSH is a glycoprotein hormone with a common α‑subunit and a unique β‑subunit.",
+        "Synthesized by anterior pituitary thyrotrophs under TRH stimulation.",
+        "Acts via Gs‑protein coupled TSH receptor → ↑cAMP → thyroid hormone synthesis.",
+        "Negative feedback by T3/T4 regulates TRH and TSH secretion.",
+        "Elevated TSH → primary hypothyroidism; suppressed TSH → hyperthyroidism or pituitary disease."
+      ],
+      "neetTips": [
+        "Remember the α‑subunit is common to LH, FSH, hCG – a frequent NCERT table question.",
+        "Link TRH → TSH → T3/T4 in the hypothalamus‑pituitary‑thyroid axis diagram.",
+        "Focus on the negative feedback loop; NEET often asks which hormone exerts feedback.",
+        "Clinical correlation: high TSH = hypothyroidism, low TSH = hyperthyroidism – useful for MCQs."
+      ]
+    },
+    {
+      "topic": "Adrenocorticotropic hormone",
+      "heading": "ACTH – Anterior Pituitary Hormone",
+      "content": "ACTH is derived from the precursor polypeptide POMC (pro‑opiomelanocortin) in corticotroph cells of the anterior pituitary. Its release is stimulated by corticotropin‑releasing hormone (CRH) from the hypothalamic paraventricular nucleus and by circulating stress signals. ACTH acts on melanocortin‑2 receptors (MC2R) of the zona fasciculata in the adrenal cortex, activating the cAMP‑PKA pathway that promotes cholesterol mobilization and steroidogenic enzyme expression, culminating in cortisol synthesis. Cortisol exerts a negative feedback on both the hypothalamus (CRH) and pituitary (ACTH), creating a classic short‑loop feedback. ACTH secretion follows a circadian rhythm (peak early morning) and spikes during acute stress. Clinically, excess ACTH (e.g., Cushing’s disease, ectopic ACTH‑producing tumours) leads to hypercortisolism, while deficient ACTH (primary adrenal insufficiency) results in low cortisol and Addisonian features. Measurement of plasma ACTH aids in differential diagnosis of adrenal disorders.",
+      "keyPoints": [
+        "ACTH is a peptide hormone derived from POMC in anterior pituitary corticotrophs",
+        "CRH from hypothalamus is the primary secretagogue for ACTH release",
+        "ACTH stimulates cortisol synthesis via MC2R‑cAMP‑PKA signaling in adrenal zona fasciculata",
+        "Cortisol provides negative feedback on CRH and ACTH secretion (short‑loop feedback)",
+        "Circadian peak of ACTH occurs early morning; stress causes acute spikes",
+        "Excess ACTH → Cushing’s disease or ectopic ACTH syndrome; deficiency → Addison’s disease"
+      ],
+      "neetTips": [
+        "Link ACTH to its precursor POMC when matching hormone‑function tables",
+        "Remember the hypothalamus‑pituitary‑adrenal axis: CRH → ACTH → cortisol",
+        "Use the feedback loop concept: high cortisol suppresses both CRH and ACTH",
+        "For NEET, differentiate Cushing’s disease (pituitary ACTH excess) from ectopic ACTH sources",
+        "Recall that ACTH acts on MC2R and raises intracellular cAMP – a high‑yield signaling point"
+      ]
+    },
+    {
+      "topic": "Follicle stimulating hormone",
+      "heading": "Structure, Secretion and Physiological Role of FSH",
+      "content": "FSH is a glycoprotein hormone composed of a common α‑subunit (shared with LH, TSH and hCG) and a hormone‑specific β‑subunit that confers biological activity. It is synthesized by gonadotroph cells of the anterior pituitary under the pulsatile control of hypothalamic GnRH. Secretion is modulated by negative feedback: inhibin (from gonads) selectively suppresses FSH, while estrogen (in females) exerts both negative and positive feedback depending on the cycle phase, and testosterone provides negative feedback in males. In females, FSH stimulates granulosa cell proliferation, aromatase activity and follicular maturation, leading to estrogen production. In males, FSH acts on Sertoli cells to support spermatogenesis and maintain the blood‑testis barrier. Clinically, hypo‑FSH results in delayed puberty, infertility and low gonadal steroid levels; hyper‑FSH is seen in primary gonadal failure and can cause ovarian hyperstimulation syndrome. The hormone‑function relationship, feedback loops and its placement in NCERT tables of anterior pituitary hormones are high‑yield for NEET.",
+      "keyPoints": [
+        "FSH = α‑subunit (common) + β‑subunit (specific)",
+        "Secreted by anterior pituitary gonadotrophs under GnRH control",
+        "Primary negative feedback: inhibin (selective), estrogen/testosterone (general)",
+        "Female action: granulosa cell growth, aromatase activation, follicle maturation",
+        "Male action: Sertoli cell support, spermatogenesis",
+        "Clinical: low FSH → infertility; high FSH → primary gonadal failure"
+      ],
+      "neetTips": [
+        "Remember the α‑β subunit concept – it links FSH with LH, TSH, hCG in NCERT tables",
+        "Link inhibin specifically to FSH negative feedback (LH is not inhibited by inhibin)",
+        "Recall the dual feedback of estrogen: negative in follicular phase, positive pre‑ovulation – useful for cycle‑based questions",
+        "Diagram the hypothalamic‑pituitary‑gonadal axis; label GnRH → FSH/LH → gonads for quick recall",
+        "High‑yield clinical correlation: elevated FSH = primary gonadal failure, low FSH = pituitary/hypothalamic defect"
+      ]
+    },
+    {
+      "topic": "Luteinising hormone",
+      "heading": "Luteinising Hormone (LH): Synthesis, Regulation and Role in Reproduction",
+      "content": "LH is a heterodimeric glycoprotein composed of a common α‑subunit (shared with FSH, TSH, hCG) and a hormone‑specific β‑subunit encoded by the LHB gene. Synthesis occurs in gonadotrophs of the anterior pituitary under the pulsatile influence of GnRH released from the hypothalamic arcuate nucleus. The frequency and amplitude of GnRH pulses determine the relative secretion of LH versus FSH. In females, the mid‑cycle LH surge, triggered by a rapid increase in GnRH pulse frequency and positive estrogen feedback, induces ovulation and luteinisation of the ruptured follicle. In males, LH stimulates Leydig cells to produce testosterone via activation of the LH‑cAMP pathway. Negative feedback is provided by circulating sex steroids (estrogen, progesterone, testosterone) and inhibin, which suppress GnRH and LH release. Clinically, LH deficiency leads to hypogonadotropic hypogonadism, while excess LH is implicated in polycystic ovarian syndrome (PCOS) and Leydig cell tumours.",
+      "keyPoints": [
+        "LH is an anterior pituitary glycoprotein hormone with a common α‑subunit and a unique β‑subunit.",
+        "GnRH pulse pattern dictates LH secretion; a surge triggers ovulation in females.",
+        "LH stimulates Leydig cells to synthesize testosterone via cAMP signaling.",
+        "Estrogen, progesterone and testosterone exert negative feedback on GnRH/LH axis.",
+        "Clinical relevance: LH deficiency → hypogonadism; excess LH → PCOS, Leydig cell tumours."
+      ],
+      "neetTips": [
+        "Remember the LH surge is driven by a rapid increase in GnRH pulse frequency and positive estrogen feedback – a classic NEET fact pattern.",
+        "Link LH function directly to its target cells: ovarian theca cells (and luteinisation) and testicular Leydig cells (testosterone).",
+        "Use the feedback loop diagram (hypothalamus → GnRH → LH → sex steroids → negative feedback) to answer regulation questions.",
+        "Recall that LH and FSH share the α‑subunit – useful for hormone‑function matching tables."
+      ]
+    },
+    {
+      "topic": "Posterior pituitary hormones",
+      "heading": "Structure, Synthesis, Release and Function of ADH and Oxytocin",
+      "content": "ADH (vasopressin) and oxytocin are non‑proteinogenic peptide hormones (9‑amino‑acid chains) produced by magnocellular neurons in the supraoptic (ADH) and paraventricular (oxytocin) nuclei of the hypothalamus. They are transported down the hypothalamo‑hypophyseal tract in neurosecretory axons and stored in Herring bodies of the posterior pituitary. Release is triggered by neural stimuli: ADH secretion rises with increased plasma osmolality (osmotic receptors in the hypothalamus) and with hypotension (baroreceptor input); oxytocin release is stimulated by cervical stretch during labour and by nipple suckling during lactation. ADH acts on V2 receptors in renal collecting ducts to insert aquaporin‑2 channels, enhancing water reabsorption and concentrating urine; it also causes vasoconstriction via V1 receptors. Oxytocin binds to uterine oxytocin receptors, inducing rhythmic contractions, and to myoepithelial cells of the mammary gland, promoting milk ejection. Both hormones are cleared rapidly by the liver and kidneys. Feedback regulation is primarily negative: restored plasma osmolality suppresses ADH release, while uterine contraction and milk ejection provide afferent feedback to modulate oxytocin secretion. Clinically, ADH deficiency leads to central diabetes insipidus (polyuria, polydipsia), treated with desmopressin; excess ADH causes SIADH with hyponatremia. Oxytocin analogues are used to induce labour or control postpartum hemorrhage.",
+      "keyPoints": [
+        "ADH and oxytocin are synthesized in hypothalamic magnocellular neurons and stored in posterior pituitary Herring bodies",
+        "ADH release is stimulated by high plasma osmolality and low blood pressure; oxytocin release by cervical stretch and nipple suckling",
+        "ADH acts via V2 receptors to insert aquaporin‑2 in renal collecting ducts, concentrating urine",
+        "Oxytocin induces uterine contraction and milk ejection through G‑protein coupled receptors",
+        "Negative feedback: restored osmolality suppresses ADH; uterine/mammary feedback modulates oxytocin",
+        "Deficiency of ADH → central diabetes insipidus; excess ADH → SIADH; oxytocin analogues used in obstetrics"
+      ],
+      "neetTips": [
+        "Remember the two primary stimuli for ADH: osmotic (↑Na⁺/↑osmolality) and hemodynamic (↓BP)",
+        "Link oxytocin’s role to both labour (uterine contraction) and lactation (milk ejection) for quick recall",
+        "Associate V2 receptors with renal water reabsorption and V1 receptors with vasoconstriction",
+        "Clinical correlation: central diabetes insipidus ↔ low ADH, treat with desmopressin; SIADH ↔ high ADH, watch serum Na⁺"
+      ]
+    },
+    {
+      "topic": "Oxytocin",
+      "heading": "Oxytocin: Synthesis, Release and Physiological Role",
+      "content": "Oxytocin is a non‑peptide hormone (9‑amino‑acid peptide) synthesized in the supraoptic and paraventricular nuclei of the hypothalamus. It is packaged into neurosecretory vesicles, transported down the hypothalamo‑hypophyseal tract and stored in Herring bodies of the posterior pituitary. Release is triggered by sensory stimuli such as cervical stretch during labour and nipple suckling during breastfeeding. Oxytocin binds to Gq‑protein coupled receptors on uterine smooth muscle and myoepithelial cells of the mammary gland, activating phospholipase C, generating IP3 and DAG, raising intracellular Ca2+ and causing powerful rhythmic contractions. A positive feedback loop amplifies oxytocin release during parturition: uterine contractions increase stretch, which further stimulates oxytocin secretion. Clinically, synthetic oxytocin (Pitocin) is used to induce/augment labour and to control postpartum hemorrhage. Oxytocin does not originate from the anterior pituitary and is not listed among anterior pituitary hormones.",
+      "keyPoints": [
+        "Synthesized in hypothalamic supraoptic and paraventricular nuclei",
+        "Stored and released from posterior pituitary (Herring bodies)",
+        "Triggers uterine smooth‑muscle contraction and milk ejection via Gq‑IP3‑Ca2+ pathway",
+        "Positive feedback during labour amplifies its secretion",
+        "Synthetic oxytocin used for labour induction and postpartum haemorrhage control"
+      ],
+      "neetTips": [
+        "Remember source: hypothalamus → posterior pituitary (not anterior)",
+        "Link oxytocin action to uterine contraction and milk ejection – classic NCERT table entry",
+        "Positive feedback is unique among pituitary hormones – focus for NEET questions",
+        "Clinical relevance: Pitocin for induction/augmentation of labour and haemorrhage management"
+      ]
+    },
+    {
+      "topic": "Antidiuretic hormone",
+      "heading": "Structure, Secretion and Action of ADH",
+      "content": "ADH (vasopressin) is a non‑peptide hormone synthesized in the supraoptic and paraventricular nuclei of the hypothalamus as pre‑pro‑vasopressin. It is transported down the hypothalamo‑hypophyseal tract and stored in the posterior pituitary. Osmoreceptors in the hypothalamus detect plasma osmolality; an increase >295 mOsm/kg triggers depolarisation of magnocellular neurons, causing exocytosis of ADH into the systemic circulation. ADH binds to V2 receptors (Gs‑protein coupled) on the basolateral membrane of principal cells in the renal collecting duct, activating adenylate cyclase → cAMP → PKA. PKA phosphorylates aquaporin‑2 (AQP2) containing vesicles, promoting their insertion into the apical membrane, thereby increasing water permeability and reabsorption. Approximately 10–20 % of filtered water is reclaimed, concentrating urine and expanding extracellular fluid volume. Negative feedback occurs as plasma osmolality falls, reducing ADH release. Clinically, ADH deficiency leads to central diabetes insipidus (polyuria, polydipsia, dilute urine), while excess secretion causes SIADH (hyponatraemia, concentrated urine).",
+      "keyPoints": [
+        "ADH is synthesized in hypothalamic supraoptic and paraventricular nuclei and stored in posterior pituitary",
+        "Release is primarily regulated by plasma osmolality via hypothalamic osmoreceptors",
+        "ADH acts on V2 receptors in renal collecting ducts to insert aquaporin‑2 channels",
+        "Increases water reabsorption, concentrates urine and maintains plasma osmolality",
+        "Feedback inhibition occurs when plasma osmolality decreases",
+        "Deficiency → central diabetes insipidus; excess → SIADH"
+      ],
+      "neetTips": [
+        "Remember the stimulus for ADH release: ↑ plasma osmolality or ↓ blood volume",
+        "Link V2 receptor activation to cAMP‑PKA pathway and AQP2 insertion – a high‑yield diagram in NCERT",
+        "Clinical correlation: central diabetes insipidus vs. nephrogenic diabetes insipidus (renal V2 receptor defect)",
+        "Relate ADH to posterior pituitary hormones in the NCERT table for quick recall"
+      ]
+    },
+    {
+      "topic": "ADH",
+      "heading": "Antidiuretic Hormone (ADH) – Synthesis, Release and Action on Water Balance",
+      "content": "ADH, also called vasopressin, is a peptide hormone synthesized in the supraoptic and paraventricular nuclei of the hypothalamus. The hormone is packaged into neurosecretory vesicles, travels down the hypothalamo‑hypophyseal tract, and is stored in Herring bodies of the posterior pituitary. Release is triggered primarily by increased plasma osmolality (detected by osmoreceptors in the hypothalamus) and secondarily by a fall in arterial blood volume/pressure (baroreceptor input). ADH acts on V2 receptors located on the basolateral membrane of principal cells in the renal collecting ducts. Binding activates adenylate cyclase → ↑cAMP → insertion of aquaporin‑2 water channels into the apical membrane, markedly increasing water reabsorption, concentrating urine and expanding extracellular fluid volume. A smaller proportion binds V1 receptors on vascular smooth muscle causing vasoconstriction. Negative feedback is provided by the resultant fall in plasma osmolality and restoration of blood volume. Clinically, deficiency leads to central diabetes insipidus (polyuria, polydipsia), while resistance at the renal level causes nephrogenic diabetes insipidus; excess secretion results in SIADH with hyponatremia.",
+      "keyPoints": [
+        "Synthesized in supraoptic and paraventricular nuclei of hypothalamus",
+        "Stored in posterior pituitary Herring bodies",
+        "Stimulated by ↑ plasma osmolality and ↓ blood volume/pressure",
+        "Acts via V2 receptors → cAMP → aquaporin‑2 insertion in collecting ducts",
+        "Increases water reabsorption, concentrates urine, raises blood volume",
+        "V1 receptors mediate vasoconstriction",
+        "Negative feedback through plasma osmolality"
+      ],
+      "neetTips": [
+        "Link ADH release triggers to osmoreceptor and baroreceptor pathways for quick recall",
+        "Remember V2‑cAMP‑aquaporin‑2 cascade – a classic NEET diagram",
+        "Differentiate central vs nephrogenic diabetes insipidus by site of defect (hypothalamus/posterior pituitary vs kidney)",
+        "Associate excess ADH with SIADH and hyponatremia for clinical questions"
+      ]
+    },
+    {
+      "topic": "Vasopressin",
+      "heading": "Synthesis, Release, Mechanism of Action and Clinical Significance",
+      "content": "Vasopressin is produced by magnocellular neurons in the supraoptic and paraventricular nuclei of the hypothalamus. The pre‑pro‑vasopressin peptide undergoes cleavage to vasopressin, neurophysin II and a glycopeptide, and the mature hormone is transported down the hypothalamo‑hypophyseal tract to be stored in the posterior pituitary. Osmoreceptors in the hypothalamus detect an increase in plasma osmolality (>295 mOsm/kg) or a fall in blood volume/pressure, triggering depolarisation of vasopressin‑producing neurons and secretion into the systemic circulation. In the kidney, vasopressin binds to V2 receptors (Gs‑protein coupled) on the basolateral membrane of principal cells in the cortical collecting duct, activating adenylate cyclase → cAMP → PKA. PKA phosphorylates aquaporin‑2 (AQP2) containing vesicles, causing their insertion into the apical membrane, thereby increasing water permeability and promoting water reabsorption. This concentrates urine and expands extracellular fluid volume, restoring osmotic balance. Negative feedback occurs when plasma osmolality normalises, reducing neuronal firing. Clinically, deficiency leads to central diabetes insipidus (polyuria, polydipsia), while excess secretion causes the syndrome of inappropriate ADH secretion (SIADH) with hyponatraemia. Synthetic analogues (e.g., desmopressin) are used therapeutically.",
+      "keyPoints": [
+        "Vasopressin is synthesized in supraoptic and paraventricular nuclei and stored in posterior pituitary",
+        "Stimuli for release: ↑ plasma osmolality, ↓ blood volume/pressure",
+        "Acts via V2 receptors → cAMP → PKA → insertion of AQP2 in collecting duct",
+        "Increases water reabsorption, concentrates urine, restores extracellular fluid volume",
+        "Negative feedback by normalised osmolality",
+        "Deficiency → central diabetes insipidus; excess → SIADH"
+      ],
+      "neetTips": [
+        "Remember the sequence: osmoreceptor → hypothalamic neuron → posterior pituitary → V2 receptor → AQP2 insertion",
+        "Link vasopressin function directly to water balance questions (urine volume, plasma osmolality)",
+        "Distinguish ADH (posterior pituitary) from anterior pituitary hormones in table‑based NEET questions",
+        "Clinical correlations (DI, SIADH) are frequently asked; focus on cause‑effect relationships",
+        "Use the NCERT diagram of hypothalamic‑pituitary axis to locate vasopressin synthesis and release"
+      ]
+    },
+    {
+      "topic": "Neurohypophysis",
+      "heading": "Neurohypophysis – Structure, Hormones and Regulation",
+      "content": "The neurohypophysis consists of axonal terminals of hypothalamic neurons that descend through the infundibular stalk. The cell bodies of these neurons reside in the supraoptic (SO) and paraventricular (PVN) nuclei where two peptide hormones—antidiuretic hormone (ADH, vasopressin) and oxytocin—are synthesized, packaged into neurosecretory vesicles, and transported down the axons. Upon appropriate physiological stimuli, the vesicles fuse with the neurohypophyseal membrane and release ADH and oxytocin directly into the systemic circulation. ADH acts on renal collecting ducts via V2 receptors to insert aquaporin‑2 channels, promoting water reabsorption and maintaining plasma osmolality. Oxytocin binds to uterine myometrial receptors, inducing contraction during parturition and stimulating milk ejection from mammary glands. Release of both hormones is regulated by osmotic and hemodynamic cues (for ADH) and by sensory inputs from the cervix and nipple (for oxytocin). Negative feedback is primarily mediated by plasma osmolality and blood volume for ADH, while oxytocin release is self‑limited by uterine stretch. Clinical correlates include central diabetes insipidus (deficient ADH) and syndrome of inappropriate ADH secretion (excess ADH).",
+      "keyPoints": [
+        "Neurohypophysis stores ADH and oxytocin synthesized in hypothalamic SO and PVN nuclei",
+        "ADH regulates water balance by increasing aquaporin‑2 insertion in renal collecting ducts",
+        "Oxytocin triggers uterine contraction and milk ejection",
+        "Hormone release is stimulus‑specific and modulated by negative feedback loops",
+        "Disorders: central diabetes insipidus (ADH deficiency) and SIADH (excess ADH)"
+      ],
+      "neetTips": [
+        "Remember the mnemonic \"ADH – Aqueous Diuresis Halted\" for water reabsorption",
+        "Link oxytocin’s role to both parturition and lactation for quick recall",
+        "Contrast posterior pituitary hormone storage with anterior pituitary synthesis from the portal system",
+        "Focus on feedback: plasma osmolality ↓ → ADH ↓; uterine stretch ↑ → oxytocin ↓",
+        "Clinical scenarios of polyuria → think ADH deficiency"
+      ]
+    },
+    {
+      "topic": "Hormonal feedback",
+      "heading": "Mechanisms of Hormonal Feedback and Clinical Correlates",
+      "content": "The hypothalamus secretes releasing and inhibiting hormones that act on the anterior pituitary (adenohypophysis) to modulate secretion of ACTH, TSH, GH, PRL, LH and FSH. Each anterior hormone follows a classic negative‑feedback loop: peripheral target hormones (cortisol, thyroid hormones, sex steroids, IGF‑1) inhibit hypothalamic releasing factors and pituitary secretion. The posterior pituitary (neurohypophysis) stores ADH and oxytocin synthesized in the supraoptic and paraventricular nuclei. ADH release is regulated by plasma osmolality and blood volume via osmoreceptors and baroreceptors, forming a rapid feedback to maintain water balance. Oxytocin secretion is triggered by uterine stretch and nipple stimulation, providing a positive feedback during parturition and lactation. Growth hormone (GH) exhibits dual feedback: IGF‑1 mediates negative feedback, while hypothalamic GHRH provides positive drive. Disorders illustrate feedback disruption: acromegaly (excess GH, loss of negative feedback), pituitary dwarfism (GH deficiency), diabetes insipidus (ADH deficiency or renal resistance), and SIADH (excess ADH). The hypothalamus‑pituitary axis is summarized in NCERT tables and diagrams that match each hormone with its target organ, action, and feedback type, aiding quick recall for NEET.",
+      "keyPoints": [
+        "Anterior pituitary hormones are controlled by hypothalamic releasing/inhibiting factors and peripheral negative feedback",
+        "Posterior pituitary stores ADH and oxytocin; ADH regulates water balance via osmoreceptor‑mediated feedback",
+        "GH secretion is modulated by GHRH (positive) and IGF‑1 (negative) feedback loops",
+        "Disruption of feedback leads to clinical syndromes: acromegaly, dwarfism, diabetes insipidus, SIADH",
+        "NCERT tables link each hormone to its target, function, and feedback nature"
+      ],
+      "neetTips": [
+        "Memorize the hypothalamic‑pituitary‑target hormone triad using the NCERT diagram; it simplifies feedback loops",
+        "Link ADH function directly to plasma osmolality changes – a high‑yield fact for water‑balance questions",
+        "Remember that GH has both positive (GHRH) and negative (IGF‑1) regulators – useful for growth‑disorder queries",
+        "Associate oxytocin with uterine contraction and milk ejection; its release is a classic positive feedback example",
+        "Use the feedback‑type column in NCERT tables to quickly eliminate options in MCQs"
+      ]
+    },
+    {
+      "topic": "Growth hormone disorders",
+      "heading": "Pathophysiology and Clinical Manifestations of GH Imbalance",
+      "content": "Growth hormone (GH) is a peptide hormone released from somatotrophs of the anterior pituitary under hypothalamic control (GHRH stimulates, somatostatin inhibits). GH acts via the GH receptor (a cytokine‑type receptor) to activate JAK2‑STAT5 signaling, promoting IGF‑1 synthesis primarily in the liver. IGF‑1 mediates most anabolic effects, including longitudinal bone growth, protein synthesis, and lipolysis. Disorders arise from excess or deficiency of GH.\\n\\n1. **Growth Hormone Deficiency (GHD)** – Congenital (e.g., pituitary stalk interruption syndrome) or acquired (tumors, radiation). Clinical features: proportionate short stature, delayed bone age, increased adiposity, hypoglycemia in infants, reduced IGF‑1. Diagnosis relies on low serum GH (stimulated) and IGF‑1, with MRI to assess pituitary morphology. Treatment: recombinant GH administered daily.\\n\\n2. **Acromegaly** – Hypersecretion of GH after epiphyseal closure, usually due to a somatotroph adenoma. Presents with enlarged hands/feet, coarse facial features, prognathism, arthralgia, insulin resistance, cardiomegaly, and increased risk of colon polyps. Elevated IGF‑1 with lack of GH suppression on oral glucose tolerance test confirms diagnosis. Management includes transsphenoidal surgery, somatostatin analogues, GH receptor antagonists, and radiotherapy.\\n\\n3. **Gigantism** – Excess GH before epiphyseal fusion leads to excessive linear growth, resulting in extreme height. Similar etiology to acromegaly (pituitary adenoma). Early diagnosis and surgical removal of the adenoma are critical to prevent irreversible stature increase.\\n\\nRegulatory feedback: IGF‑1 exerts negative feedback on GHRH neurons and stimulates somatostatin release, curbing GH secretion. Disruption of this loop contributes to disease persistence. Understanding the GH‑IGF‑1 axis, its diagnostic markers, and therapeutic options is essential for NEET‑UG questions on endocrine pathology.",
+      "keyPoints": [
+        "GH secretion is stimulated by GHRH and inhibited by somatostatin; IGF‑1 mediates most peripheral actions.",
+        "GHD manifests as proportionate short stature, low IGF‑1, and may require recombinant GH therapy.",
+        "Acromegaly results from GH‑secreting adenoma post‑epiphyseal closure; key diagnostic test is failure of GH suppression after oral glucose load.",
+        "Gigantism occurs when excess GH precedes epiphyseal closure, leading to extreme height.",
+        "IGF‑1 provides negative feedback on hypothalamic GHRH and somatostatin neurons.",
+        "Management of GH excess includes surgery, somatostatin analogues, GH receptor antagonists, and radiotherapy."
+      ],
+      "neetTips": [
+        "Remember the oral glucose tolerance test: GH should fall >50% in normal individuals; lack of suppression indicates acromegaly.",
+        "Link clinical features to the stage of epiphyseal closure: gigantism (pre‑closure) vs. acromegaly (post‑closure).",
+        "High‑yield fact: IGF‑1 levels remain elevated in both acromegaly and gigantism and are the most reliable screening marker.",
+        "Recombinant GH therapy is indicated only after confirming GH deficiency with two stimulation tests.",
+        "Pituitary adenoma size correlates with symptom severity; transsphenoidal surgery is first‑line for most GH‑secreting tumors."
+      ]
+    },
+    {
+      "topic": "Gigantism",
+      "heading": "Excess Growth Hormone Before Epiphyseal Fusion",
+      "content": "Growth hormone is secreted by somatotrophs of the anterior pituitary under stimulatory control of hypothalamic GHRH and inhibitory control of somatostatin. In pre‑pubertal children, persistent hypersecretion—usually due to a GH‑secreting pituitary adenoma—stimulates longitudinal bone growth, producing abnormal height (gigantism). The hypothalamus‑pituitary axis operates via a negative feedback loop: elevated IGF‑1 (produced in the liver) suppresses GHRH and enhances somatostatin release. Unlike acromegaly, where GH excess occurs after epiphyseal closure, gigantism shows proportional increase in stature along with typical GH‑related features (enlarged hands/feet, facial coarsening). Diagnosis relies on elevated serum GH and IGF‑1, lack of GH suppression on oral glucose tolerance test, and MRI identification of pituitary adenoma. Management includes trans‑sphenoidal surgery, somatostatin analogues, GH receptor antagonists, and radiotherapy. The condition illustrates anterior pituitary hormone function, hypothalamic regulation, feedback mechanisms, and the clinical relevance of NCERT tables on pituitary hormones and their disorders.",
+      "keyPoints": [
+        "GH is secreted by anterior pituitary somatotrophs under GHRH stimulation and somatostatin inhibition",
+        "Excess GH before epiphyseal closure leads to proportional increase in height—gigantism",
+        "Negative feedback: high IGF‑1 suppresses GHRH and enhances somatostatin",
+        "Most common cause: GH‑secreting pituitary adenoma detectable on MRI",
+        "Diagnostic criteria: elevated GH & IGF‑1, failure of GH suppression on oral glucose tolerance test",
+        "Treatment hierarchy: surgery > somatostatin analogues > GH receptor antagonists > radiotherapy",
+        "Gigantism differs from acromegaly by timing of epiphyseal plate closure"
+      ],
+      "neetTips": [
+        "Remember the age‑dependent distinction: pre‑closure GH excess = gigantism, post‑closure = acromegaly",
+        "Link GH excess to its upstream regulators (GHRH, somatostatin) for feedback‑regulation questions",
+        "Use NCERT tables: match anterior pituitary hormones with their target organs and actions",
+        "Clinical vignette tip: extreme height in a child + enlarged hands/feet points to GH‑secreting adenoma",
+        "For hormone‑function matching, associate GH with IGF‑1 production in liver and bone growth"
+      ]
+    },
+    {
+      "topic": "Acromegaly",
+      "heading": "Acromegaly: Clinical Features, Pathophysiology and Hormonal Regulation",
+      "content": "GH is secreted by somatotrophs of the anterior pituitary under hypothalamic control (GHRH stimulates, somatostatin inhibits). In acromegaly, a GH‑secreting pituitary adenoma escapes normal negative feedback by circulating IGF‑1, leading to sustained high GH levels. Elevated GH stimulates hepatic production of insulin‑like growth factor‑1 (IGF‑1), which mediates most peripheral effects. The excess GH/IGF‑1 axis causes progressive somatic overgrowth: enlargement of hands, feet, facial bones, soft‑tissue swelling, and organomegaly. Metabolic disturbances include insulin resistance and hyperglycaemia. Cardiovascular complications (hypertension, cardiomyopathy) and respiratory problems (sleep apnoea) are common. Diagnosis relies on clinical suspicion, elevated serum IGF‑1, and lack of GH suppression during an oral glucose tolerance test. MRI identifies the pituitary adenoma. Treatment aims at normalising GH/IGF‑1 levels via trans‑sphenoidal surgery, somatostatin analogues, GH receptor antagonists, or radiotherapy. Feedback regulation is altered: high IGF‑1 normally suppresses GH, but adenomatous cells lack functional somatostatin receptors, blunting this inhibition.",
+      "keyPoints": [
+        "GH excess in acromegaly originates from a somatotroph adenoma of the anterior pituitary",
+        "Elevated GH → increased hepatic IGF‑1 → characteristic somatic overgrowth and metabolic effects",
+        "Key clinical signs: enlarged hands/feet, prognathism, coarse facial features, organomegaly, insulin resistance",
+        "Diagnostic criteria: raised IGF‑1 + failure of GH suppression (<1 ng/mL) after oral glucose load",
+        "MRI confirms pituitary adenoma; treatment includes surgery, somatostatin analogues, GH‑receptor antagonists",
+        "Negative feedback by IGF‑1 is ineffective due to adenoma’s altered somatostatin signalling"
+      ],
+      "neetTips": [
+        "Remember the GH‑IGF‑1 axis: GH (anterior pituitary) → liver → IGF‑1 → peripheral growth; acromegaly reflects excess at both levels",
+        "Link clinical features (enlarged extremities, facial changes) directly to GH excess for quick recall",
+        "For NEET, focus on the oral glucose tolerance test: GH should fall <1 ng/mL; failure indicates acromegaly",
+        "Associate treatment modalities with their target: surgery removes adenoma, somatostatin analogues restore feedback inhibition"
+      ]
+    },
+    {
+      "topic": "Dwarfism",
+      "heading": "Growth Hormone Deficiency and Dwarfism",
+      "content": "Growth hormone (GH) is secreted by somatotrophs of the anterior pituitary under positive regulation by hypothalamic GHRH and negative regulation by somatostatin. GH stimulates hepatic production of insulin‑like growth factor‑1 (IGF‑1), which mediates longitudinal bone growth. Dwarfism results when this axis is disrupted. 1) Pituitary dwarfism: primary deficiency of GH due to anterior pituitary damage or genetic defects in GH synthesis; serum GH low, IGF‑1 reduced, leading to proportionate short stature. 2) Hypothalamic dwarfism: excess somatostatin or deficient GHRH reduces GH release; similar clinical picture but pituitary morphology is normal. 3) Secondary causes: chronic hypothyroidism or malnutrition impair GH action. 4) Genetic dwarfism (e.g., achondroplasia) involves FGFR3 mutations affecting cartilage, not GH deficiency, but is included in NEET tables. The hypothalamus‑pituitary‑IGF‑1 loop operates via negative feedback: high IGF‑1 suppresses GHRH and stimulates somatostatin, lowering GH. Posterior pituitary hormones (ADH, oxytocin) are unrelated to stature but are part of the overall pituitary schema presented in NCERT diagrams. Understanding hormone‑function matching and feedback is essential for interpreting clinical tables.",
+      "keyPoints": [
+        "GH is secreted by anterior pituitary somatotrophs under GHRH stimulation and somatostatin inhibition",
+        "IGF‑1 mediates GH effects on bone growth and provides negative feedback to hypothalamus and pituitary",
+        "Pituitary dwarfism = primary GH deficiency; hypothalamic dwarfism = reduced GHRH or excess somatostatin",
+        "Serum GH low, IGF‑1 low, proportionate short stature are hallmarks of GH‑related dwarfism",
+        "Achondroplasia represents a non‑GH dwarfism due to FGFR3 mutation, listed in NCERT tables"
+      ],
+      "neetTips": [
+        "Remember the GHRH‑GH‑IGF‑1 axis and its negative feedback loop for NEET questions on growth regulation",
+        "Distinguish pituitary dwarfism (low GH) from hypothalamic dwarfism (normal pituitary but altered hypothalamic signals)",
+        "Link low IGF‑1 levels to reduced longitudinal bone growth in clinical scenarios",
+        "Use NCERT tables: anterior pituitary hormones → functions; match GH with growth, ADH with water balance, oxytocin with uterine contraction",
+        "For diagram‑based questions, locate GH‑producing cells in the anterior pituitary and note feedback arrows"
+      ]
+    },
+    {
+      "topic": "Diabetes insipidus",
+      "heading": "Understanding Diabetes Insipidus",
+      "content": "Diabetes insipidus is characterised by excretion of large volumes of dilute urine (polyuria) and consequent polydipsia. It results from either inadequate secretion of ADH from the posterior pituitary (central DI) or renal insensitivity to ADH (nephrogenic DI). ADH, synthesized in the supra‑optic nucleus of the hypothalamus, is stored in the posterior pituitary and released in response to increased plasma osmolality or decreased blood volume. In central DI, hypothalamic‑posterior pituitary axis dysfunction reduces ADH release, impairing water reabsorption in the collecting ducts, leading to hypotonic urine. In nephrogenic DI, ADH receptors or aquaporin‑2 channels in renal tubular cells are defective, so even normal ADH levels cannot concentrate urine. Feedback regulation involves plasma osmolality: high osmolality stimulates ADH release, low osmolality suppresses it. Diagnosis includes water deprivation test and measurement of plasma ADH. Treatment: desmopressin (synthetic ADH) for central DI; thiazide diuretics, low‑salt diet, and NSAIDs for nephrogenic DI. Understanding DI reinforces hormone‑function matching, posterior pituitary hormones, and the hypothalamus‑pituitary control loop described in NCERT tables and diagrams.",
+      "keyPoints": [
+        "DI presents with polyuria and polydipsia due to inability to concentrate urine",
+        "Central DI: deficient ADH secretion from posterior pituitary; Nephrogenic DI: renal resistance to ADH",
+        "ADH is produced in hypothalamus, stored in posterior pituitary, and acts on collecting ducts via V2 receptors",
+        "Feedback: plasma osmolality ↑ → ADH release ↑; plasma osmolality ↓ → ADH release ↓",
+        "Water deprivation test differentiates central vs nephrogenic DI",
+        "Desmopressin treats central DI; thiazides and low‑salt diet manage nephrogenic DI"
+      ],
+      "neetTips": [
+        "Link ADH deficiency directly to water balance and urine concentration for quick recall",
+        "Remember the feedback loop: osmolality ↔ ADH release – a classic NCERT diagram",
+        "Match each posterior pituitary hormone (ADH, oxytocin) with its primary function to avoid confusion",
+        "Use the water deprivation test steps as a flow‑chart for NEET‑style questions"
+      ]
+    },
+    {
+      "topic": "Oxytocin functions",
+      "heading": "Oxytocin: Synthesis, Release and Physiological Roles",
+      "content": "Oxytocin is a non‑peptide hormone (9‑amino‑acid peptide) synthesized in the supraoptic and paraventricular nuclei of the hypothalamus. It is packaged into neurosecretory vesicles, transported down the hypothalamo‑hypophyseal tract and stored in the posterior pituitary (neurohypophysis). Upon appropriate neural stimuli (e.g., cervical stretch, suckling), oxytocin is released into the systemic circulation. It acts via Gq‑protein coupled receptors, activating phospholipase C, generating IP3 and DAG, raising intracellular Ca2+ and causing smooth‑muscle contraction. The principal physiological actions are: (1) uterine myometrial contraction during parturition (positive feedback with rising estrogen), (2) milk ejection by contracting myoepithelial cells of the mammary gland during suckling, (3) modulation of social bonding, sexual behavior and stress responses. Clinically, synthetic oxytocin (Pitocin) is used to induce/augment labor and to control postpartum hemorrhage.",
+      "keyPoints": [
+        "Synthesized in hypothalamic supraoptic and paraventricular nuclei; stored in posterior pituitary",
+        "Released in response to cervical stretch (parturition) and nipple stimulation (lactation)",
+        "Acts via Gq‑coupled receptors → IP3/DAG pathway → ↑ intracellular Ca2+",
+        "Induces uterine contractions (positive feedback) and milk ejection",
+        "Also influences social bonding, sexual behavior and stress modulation",
+        "Synthetic oxytocin used to induce labor and manage postpartum hemorrhage"
+      ],
+      "neetTips": [
+        "Remember oxytocin is the only posterior pituitary hormone directly involved in parturition and lactation",
+        "Link oxytocin’s Gq signaling to its contractile effect – a high‑yield NEET point",
+        "Positive feedback loop during labor: rising estrogen ↑ oxytocin release → stronger contractions",
+        "Clinical cue: Pitocin = synthetic oxytocin for labor induction"
+      ]
+    },
+    {
+      "topic": "Pituitary as master gland",
+      "heading": "Pituitary Gland: Structure, Hormones and Regulation",
+      "content": "The pituitary sits in the sella turcica and consists of an anterior lobe (adenohypophysis) and a posterior lobe (neurohypophysis). Anterior hormones are synthesized under hypothalamic releasing/inhibiting factors: GH (growth), PRL (lactation), ACTH (cortisol), TSH (thyroid hormones), LH & FSH (gonadal steroids). Posterior hormones, ADH and oxytocin, are produced in the hypothalamic supraoptic and paraventricular nuclei and stored in the posterior pituitary. ADH regulates water reabsorption in renal collecting ducts; oxytocin triggers uterine contraction and milk ejection. Growth hormone excess causes gigantism (pre‑pubertal) or acromegaly (post‑pubertal); deficiency leads to pituitary dwarfism. Hypothalamic‑pituitary axis operates via feedback: peripheral hormones (cortisol, thyroid hormones, sex steroids) inhibit releasing hormone secretion, maintaining homeostasis. NCERT tables summarise hormone‑target organ pairs and feedback loops; schematic diagrams illustrate hypothalamic‑pituitary portals and posterior axonal transport.",
+      "keyPoints": [
+        "Anterior pituitary secretes six tropic hormones under hypothalamic control",
+        "Posterior pituitary releases ADH and oxytocin synthesized in hypothalamic nuclei",
+        "ADH controls water balance via V2 receptors in kidney collecting ducts",
+        "Oxytocin mediates parturition and milk let‑down",
+        "GH excess → gigantism/acromegaly; deficiency → dwarfism",
+        "Negative feedback by cortisol, thyroid hormones and sex steroids regulates releasing hormone release",
+        "Hormone‑target organ relationships are tabulated in NCERT for quick revision"
+      ],
+      "neetTips": [
+        "Memorise anterior hormone functions using the mnemonic \"FLAT PEG\" (FSH, LH, ACTH, TSH, PRL, EGH)",
+        "Link ADH to water reabsorption and its clinical picture (diabetes insipidus) for high‑yield questions",
+        "Recall oxytocin’s dual role in labour and lactation; NCERT diagram aids visual memory",
+        "Use NCERT tables to match each hormone with its target organ and feedback loop during revision",
+        "Practice feedback loop questions: identify primary vs secondary disturbances"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Identify all hypothalamic releasing and inhibiting hormones and their specific anterior pituitary targets.",
+    "Explain the synthesis, storage, and systemic actions of ADH and oxytocin from the posterior pituitary.",
+    "Describe the feedback mechanisms governing each hypothalamic‑pituitary axis.",
+    "Correlate hypothalamic dysregulation with clinical manifestations of growth‑hormone disorders.",
+    "Utilise NCERT tables and diagrams to match hormones with functions for quick NEET revision.",
+    "Identify all hypothalamic releasing and inhibiting hormones and their target anterior pituitary hormones",
+    "Explain the mechanism of hormone release via the hypophyseal portal system and associated second messenger pathways",
+    "Describe negative feedback regulation of releasing hormones and its relevance to NEET‑level questions",
+    "Identify the hypothalamic sources and target cells of somatostatin and dopamine.",
+    "Explain how inhibiting hormones integrate into negative feedback loops of the hypothalamic‑pituitary axis.",
+    "Correlate clinical applications of somatostatin analogues and dopamine agonists with endocrine disorders.",
+    "Interpret NCERT diagrams and tables that illustrate hormone‑function relationships in the pituitary system.",
+    "Identify the hormones secreted by anterior and posterior pituitary and their target organs",
+    "Explain hypothalamic releasing/inhibiting factors and negative feedback mechanisms",
+    "Describe clinical manifestations of growth hormone excess and deficiency",
+    "Correlate ADH function with water balance and recognize disorders of its secretion",
+    "Interpret NCERT tables and diagrams related to pituitary hormone regulation",
+    "Identify all anterior pituitary hormones and their primary target organs",
+    "Explain the hypothalamic releasing/inhibiting factors governing each hormone",
+    "Describe the negative feedback mechanisms that maintain hormonal homeostasis",
+    "Differentiate acidophilic and basophilic pituitary cell types and associate them with specific hormones",
+    "Describe the synthesis, regulation and mode of action of growth hormone",
+    "Identify clinical manifestations and laboratory findings of GH excess and deficiency",
+    "Explain the feedback mechanisms governing the hypothalamus‑pituitary‑GH axis",
+    "Describe the source, synthesis and storage of prolactin in the anterior pituitary.",
+    "Explain the neuro‑hormonal regulation of prolactin secretion, emphasizing dopamine inhibition and estrogen stimulation.",
+    "Outline the JAK2‑STAT5 signaling mechanism and its role in lactogenesis.",
+    "Identify the clinical manifestations of hyperprolactinemia and its common causes.",
+    "Describe the structure and synthesis of TSH and its regulation by TRH and thyroid hormones.",
+    "Explain the mechanism of TSH action on the thyroid gland and its role in thyroid hormone production.",
+    "Interpret clinical scenarios involving altered TSH levels using feedback regulation concepts.",
+    "Explain the synthesis, release triggers and target action of ACTH",
+    "Describe the feedback regulation of ACTH within the hypothalamic‑pituitary‑adrenal axis",
+    "Identify clinical conditions associated with ACTH excess and deficiency",
+    "Describe the molecular structure and source of FSH",
+    "Explain the regulatory feedback mechanisms governing FSH secretion",
+    "Identify the distinct actions of FSH in male and female reproductive physiology",
+    "Correlate abnormal FSH levels with clinical conditions relevant to NEET",
+    "Describe the synthesis and molecular structure of luteinising hormone.",
+    "Explain the hypothalamic‑pituitary‑gonadal feedback regulation of LH.",
+    "Identify the physiological actions of LH in male and female reproductive systems.",
+    "Correlate LH abnormalities with relevant clinical conditions relevant to NEET.",
+    "Describe the synthesis, storage and neural control of posterior pituitary hormones",
+    "Explain the mechanisms of action of ADH and oxytocin on target organs",
+    "Interpret clinical conditions arising from excess or deficient ADH and oxytocin",
+    "Describe the hypothalamic origin and posterior pituitary storage of oxytocin",
+    "Explain the stimulus‑secretion coupling and signal transduction mechanism of oxytocin action",
+    "Illustrate the positive feedback loop of oxytocin during parturition",
+    "Identify the clinical applications of synthetic oxytocin in obstetrics",
+    "Describe the synthesis, storage and osmotic regulation of ADH release",
+    "Explain the V2‑cAMP‑PKA‑AQP2 signaling cascade governing water reabsorption",
+    "Identify the physiological outcomes of ADH excess and deficiency and relate them to NEET‑style clinical scenarios",
+    "Explain the synthesis, storage and stimulus‑triggered release of ADH",
+    "Describe the V2‑mediated renal mechanism by which ADH regulates water balance",
+    "Interpret clinical scenarios of ADH excess and deficiency in NEET‑style questions",
+    "Describe the synthesis, storage and release triggers of vasopressin",
+    "Explain the V2‑receptor mediated mechanism that increases water permeability in the kidney",
+    "Interpret how vasopressin maintains plasma osmolality and extracellular fluid volume",
+    "Identify clinical conditions associated with vasopressin excess and deficiency",
+    "Describe the origin, transport and storage of ADH and oxytocin in the neurohypophysis",
+    "Explain the mechanisms by which ADH controls water balance and oxytocin controls uterine and mammary functions",
+    "Identify the primary stimuli and feedback loops governing posterior pituitary hormone release",
+    "Recognize clinical conditions associated with excess or deficient ADH",
+    "Describe the negative and positive feedback mechanisms governing anterior and posterior pituitary hormones",
+    "Explain how ADH regulates water balance and how its feedback loop operates",
+    "Identify clinical manifestations of disrupted hormonal feedback such as acromegaly and diabetes insipidus",
+    "Interpret NCERT tables and diagrams to match hormones with their functions and feedback types",
+    "Describe the regulation of growth hormone secretion and its downstream IGF‑1 mediated actions.",
+    "Identify clinical features, diagnostic criteria, and biochemical markers of GH deficiency, gigantism, and acromegaly.",
+    "Explain the feedback mechanisms governing the GH‑IGF‑1 axis.",
+    "Outline the therapeutic approaches for GH excess and deficiency relevant to NEET‑UG.",
+    "Explain the hypothalamic‑pituitary regulation of growth hormone and its feedback loop",
+    "Describe the pathophysiology, clinical features, and diagnostic criteria of gigantism",
+    "Identify the therapeutic approaches for GH‑secreting pituitary adenomas",
+    "Describe the source and regulation of growth hormone in normal physiology",
+    "Explain how a pituitary somatotroph adenoma leads to acromegaly",
+    "Identify the characteristic clinical manifestations and biochemical criteria for acromegaly",
+    "Outline the diagnostic approach and therapeutic options for managing acromegaly",
+    "Explain the regulation of growth hormone secretion by hypothalamic GHRH and somatostatin",
+    "Describe how GH deficiency leads to dwarfism and differentiate pituitary from hypothalamic causes",
+    "Interpret feedback mechanisms involving IGF‑1 in the GH axis",
+    "Match anterior pituitary hormones with their primary physiological functions",
+    "Explain the physiological role of ADH in water balance",
+    "Differentiate central and nephrogenic diabetes insipidus based on pathophysiology and treatment",
+    "Describe the hypothalamus‑posterior pituitary feedback mechanism governing ADH secretion",
+    "Interpret NCERT tables and diagrams related to posterior pituitary hormones",
+    "Describe the origin, transport and release mechanism of oxytocin",
+    "Explain the G‑protein coupled signaling pathway mediating oxytocin action",
+    "Identify the key physiological functions of oxytocin relevant to NEET exams",
+    "Identify the hormones produced by anterior and posterior pituitary and their primary functions",
+    "Explain hypothalamic releasing and inhibiting factors governing anterior pituitary secretion",
+    "Describe the feedback mechanisms that regulate pituitary hormone levels",
+    "Correlate growth hormone abnormalities with clinical manifestations",
+    "Interpret NCERT tables and diagrams to match hormones with target organs and regulatory pathways"
+  ],
+  "mcqs": [
+    {
+      "question": "Which hypothalamic hormone directly stimulates the secretion of ACTH from the anterior pituitary?",
+      "options": [
+        "Corticotropin‑releasing hormone (CRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Growth‑hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 0,
+      "explanation": "CRH is released from the hypothalamic paraventricular nucleus and acts on corticotrophs of the anterior pituitary to trigger ACTH release.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "Somatostatin, a hypothalamic hormone, primarily inhibits the secretion of which anterior pituitary hormone?",
+      "options": [
+        "Growth hormone (GH)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Luteinising hormone (LH)"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin (also called growth‑hormone‑inhibiting hormone) suppresses the synthesis and release of growth hormone from somatotrophs.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "Dopamine released from the hypothalamus acts as a prolactin‑inhibiting factor. Which mechanism best describes its action on lactotroph cells?",
+      "options": [
+        "Binding to D2 receptors and decreasing intracellular cAMP",
+        "Stimulating Gq‑protein pathways that raise intracellular Ca²⁺",
+        "Activating adenylate cyclase via Gs proteins",
+        "Opening voltage‑gated Na⁺ channels to depolarise the cell"
+      ],
+      "answer": 0,
+      "explanation": "Dopamine binds to D2‑type receptors on lactotrophs, which are coupled to Gi proteins, leading to reduced cAMP production and inhibition of prolactin secretion.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "An increase in plasma osmolality primarily stimulates the secretion of which hypothalamic hormone?",
+      "options": [
+        "Antidiuretic hormone (ADH)",
+        "Oxytocin",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)"
+      ],
+      "answer": 0,
+      "explanation": "Elevated plasma osmolality is sensed by osmoreceptors in the hypothalamus, triggering release of ADH (vasopressin) from the supraoptic and paraventricular nuclei.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "Continuous (non‑pulsatile) exposure of the anterior pituitary to GnRH results in which of the following outcomes?",
+      "options": [
+        "Desensitisation of gonadotropes and decreased LH/FSH release",
+        "Sustained increase in LH and FSH secretion",
+        "No change in gonadotropin output",
+        "Elevated prolactin secretion"
+      ],
+      "answer": 0,
+      "explanation": "GnRH must be delivered in a pulsatile pattern; constant exposure leads to receptor down‑regulation and reduced LH/FSH secretion.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "Which hypothalamic hormone is the primary regulator of thyroid‑stimulating hormone (TSH) release?",
+      "options": [
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Corticotropin‑releasing hormone (CRH)",
+        "Growth‑hormone‑releasing hormone (GHRH)",
+        "Somatostatin"
+      ],
+      "answer": 0,
+      "explanation": "TRH, released from the hypothalamic paraventricular nucleus, stimulates thyrotrophs to secrete TSH.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "Growth‑hormone‑releasing hormone (GHRH) secretion is negatively regulated by a peripheral hormone. Which one provides this feedback?",
+      "options": [
+        "Somatostatin",
+        "Insulin‑like growth factor‑1 (IGF‑1)",
+        "Thyroxine (T4)",
+        "Cortisol"
+      ],
+      "answer": 1,
+      "explanation": "Elevated IGF‑1 levels, produced in response to GH action on the liver, feed back to the hypothalamus to suppress GHRH release, completing the GH‑IGF‑1 negative feedback loop.",
+      "topic": "Hypothalamic hormones"
+    },
+    {
+      "question": "Which hypothalamic releasing hormone specifically stimulates the secretion of adrenocorticotropic hormone (ACTH) from the anterior pituitary?",
+      "options": [
+        "Thyrotropin-releasing hormone (TRH)",
+        "Corticotropin-releasing hormone (CRH)",
+        "Gonadotropin-releasing hormone (GnRH)",
+        "Growth hormone-releasing hormone (GHRH)"
+      ],
+      "answer": 1,
+      "explanation": "CRH is released from the hypothalamic paraventricular nucleus and acts on corticotrophs of the anterior pituitary to trigger ACTH release.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "Which releasing hormone is secreted in a pulsatile manner to regulate the synthesis and release of luteinising hormone (LH) and follicle‑stimulating hormone (FSH)?",
+      "options": [
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Growth hormone‑releasing hormone (GHRH)",
+        "Prolactin‑releasing hormone (PRH)"
+      ],
+      "answer": 0,
+      "explanation": "GnRH is released from the hypothalamus in pulses; the frequency and amplitude of pulses determine the relative secretion of LH and FSH from the anterior pituitary.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "A fall in plasma thyroid hormone levels primarily increases the secretion of which hypothalamic releasing hormone?",
+      "options": [
+        "Corticotropin‑releasing hormone (CRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Growth hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 2,
+      "explanation": "Low T3/T4 removes negative feedback on the hypothalamic paraventricular nucleus, leading to increased TRH release, which stimulates TSH secretion.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "Which statement about growth hormone‑releasing hormone (GHRH) is correct?",
+      "options": [
+        "It is synthesized by the anterior pituitary",
+        "It stimulates somatostatin release from the hypothalamus",
+        "Its secretion is inhibited by high plasma glucose levels",
+        "It acts on somatotrophs to increase GH secretion"
+      ],
+      "answer": 3,
+      "explanation": "GHRH is produced by hypothalamic neurons and binds to receptors on somatotrophs, promoting synthesis and release of growth hormone.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "Releasing hormones are transported to the anterior pituitary via which vascular system?",
+      "options": [
+        "Hypophyseal portal system",
+        "Systemic arterial circulation",
+        "Lymphatic vessels of the brain",
+        "Direct neuronal synapses"
+      ],
+      "answer": 0,
+      "explanation": "Hypothalamic releasing hormones are released into the capillary plexus of the median eminence and travel through the hypophyseal portal veins to reach the anterior pituitary.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "In the hypothalamic‑pituitary‑thyroid axis, which hormone provides the primary negative feedback on the release of thyrotropin‑releasing hormone (TRH)?",
+      "options": [
+        "Thyroid‑stimulating hormone (TSH)",
+        "Thyrotropin‑releasing hormone (TRH) itself",
+        "Thyroid hormones (T3 and T4)",
+        "Adrenocorticotropic hormone (ACTH)"
+      ],
+      "answer": 2,
+      "explanation": "Elevated levels of T3 and T4 inhibit TRH secretion from the hypothalamus, constituting the main negative feedback loop.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "Select the correct pair of releasing hormone and the anterior pituitary hormone it predominantly stimulates.",
+      "options": [
+        "TRH – Prolactin",
+        "GnRH – LH and FSH",
+        "CRH – Growth hormone",
+        "GHRH – Thyroid‑stimulating hormone (TSH)"
+      ],
+      "answer": 1,
+      "explanation": "GnRH specifically stimulates the gonadotrophs of the anterior pituitary to release LH and FSH.",
+      "topic": "Releasing hormones"
+    },
+    {
+      "question": "Which hypothalamic hormone primarily inhibits the secretion of growth hormone (GH) from the anterior pituitary?",
+      "options": [
+        "Somatostatin",
+        "Dopamine",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin, also called growth‑hormone‑inhibiting hormone (GHIH), is released from hypothalamic neurons and binds to G‑protein‑coupled receptors on somatotrophs to suppress GH release.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "The main neuronal population that releases prolactin‑inhibiting hormone (PIH) is located in which hypothalamic nucleus?",
+      "options": [
+        "Arcuate nucleus",
+        "Suprachiasmatic nucleus",
+        "Paraventricular nucleus",
+        "Lateral hypothalamic area"
+      ],
+      "answer": 0,
+      "explanation": "Dopaminergic neurons in the arcuate nucleus synthesize and secrete dopamine, the prolactin‑inhibiting hormone, into the hypophyseal portal system.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "Somatostatin inhibits GH secretion by acting through which type of receptor on somatotroph cells?",
+      "options": [
+        "G‑protein‑coupled receptor",
+        "Tyrosine‑kinase receptor",
+        "Ligand‑gated ion channel",
+        "Nuclear hormone receptor"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin binds to somatostatin receptors (SSTRs), which are G‑protein‑coupled receptors, leading to reduced cAMP and calcium influx, thereby inhibiting GH release.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "Which disorder is most commonly managed with dopamine agonists because of their prolactin‑inhibiting action?",
+      "options": [
+        "Acromegaly",
+        "Prolactinoma",
+        "Diabetes insipidus",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "Prolactin‑secreting pituitary adenomas (prolactinomas) are treated with dopamine agonists such as cabergoline, which suppress prolactin release via D2 receptors.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "Besides growth hormone, somatostatin also exerts inhibitory control over the secretion of which anterior pituitary hormone?",
+      "options": [
+        "Thyroid‑stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Luteinising hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin can inhibit TSH release from thyrotrophs, in addition to its well‑known inhibition of GH.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "Which statement correctly describes the action of dopamine as a prolactin‑inhibiting hormone?",
+      "options": [
+        "It is released from the posterior pituitary",
+        "It stimulates prolactin release",
+        "It acts via D2 receptors on lactotrophs",
+        "It is stored in the same vesicles as ADH"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine binds to D2 receptors on lactotroph cells of the anterior pituitary, reducing intracellular cAMP and suppressing prolactin secretion.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "During prolonged fasting, the concentration of somatostatin in the hypophyseal portal blood is:",
+      "options": [
+        "Increased",
+        "Decreased",
+        "Unchanged",
+        "Variable depending on circadian rhythm"
+      ],
+      "answer": 0,
+      "explanation": "Fasting raises somatostatin levels, which together with low glucose reduces GH pulses; the rise in somatostatin helps modulate the metabolic response.",
+      "topic": "Inhibiting hormones"
+    },
+    {
+      "question": "Which hormone secreted by the anterior pituitary primarily stimulates longitudinal growth of bones during childhood?",
+      "options": [
+        "Growth hormone",
+        "Prolactin",
+        "Thyroid‑stimulating hormone",
+        "Adrenocorticotropic hormone"
+      ],
+      "answer": 0,
+      "explanation": "Growth hormone (somatotropin) acts on the epiphyseal plates to promote chondrocyte proliferation, leading to increase in bone length.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which hormone released from the posterior pituitary increases water permeability of the distal convoluted tubule and collecting duct?",
+      "options": [
+        "Antidiuretic hormone (ADH)",
+        "Oxytocin",
+        "Growth hormone",
+        "Luteinising hormone"
+      ],
+      "answer": 0,
+      "explanation": "ADH (vasopressin) binds to V2 receptors in renal tubules, inserting aquaporin‑2 channels and enhancing water reabsorption.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "In the hypothalamic‑pituitary‑thyroid axis, which circulating hormone provides negative feedback to inhibit TRH release from the hypothalamus?",
+      "options": [
+        "Triiodothyronine (T3)",
+        "Thyroxine (T4)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Calcitonin"
+      ],
+      "answer": 0,
+      "explanation": "Elevated plasma T3 levels act on the hypothalamus (and pituitary) to suppress further secretion of TRH (and TSH) via negative feedback.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "A prolactin‑secreting pituitary adenoma leads to galactorrhoea. Which hypothalamic factor that normally inhibits prolactin release is most likely reduced?",
+      "options": [
+        "Dopamine",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Growth‑hormone‑releasing hormone (GHRH)",
+        "Corticotropin‑releasing hormone (CRH)"
+      ],
+      "answer": 0,
+      "explanation": "Dopamine (prolactin‑inhibiting factor) from the arcuate nucleus tonically suppresses prolactin; its inhibition results in hyperprolactinaemia.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which statement about oxytocin is FALSE?",
+      "options": [
+        "It is synthesized in the supraoptic and paraventricular nuclei of the hypothalamus",
+        "It induces uterine contractions during labour",
+        "It promotes milk ejection from the mammary gland",
+        "It stimulates renal water reabsorption"
+      ],
+      "answer": 3,
+      "explanation": "Renal water reabsorption is mediated by ADH, not oxytocin; oxytocin’s primary peripheral actions are on the uterus and mammary gland.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "In acromegaly, excess growth hormone after epiphyseal closure most characteristically causes:",
+      "options": [
+        "Enlargement of jaw (prognathism)",
+        "Tall stature",
+        "Delayed puberty",
+        "Increased length of long bones"
+      ],
+      "answer": 0,
+      "explanation": "After epiphyseal plates fuse, GH causes soft‑tissue overgrowth and bone thickening, leading to prognathism, enlarged hands/feet, not increased height.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which posterior pituitary hormone is also known as vasopressin?",
+      "options": [
+        "Antidiuretic hormone (ADH)",
+        "Oxytocin",
+        "Prolactin",
+        "Follicle‑stimulating hormone"
+      ],
+      "answer": 0,
+      "explanation": "ADH and vasopressin are two names for the same peptide hormone released from the neurohypophysis that regulates water balance.",
+      "topic": "Pituitary gland"
+    },
+    {
+      "question": "Which anterior pituitary hormone primarily stimulates hepatic synthesis of insulin‑like growth factor‑1 (IGF‑1)?",
+      "options": [
+        "Growth hormone (GH)",
+        "Prolactin (PRL)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)"
+      ],
+      "answer": 0,
+      "explanation": "GH binds to receptors on liver cells, activating JAK‑STAT signaling that induces transcription of the IGF‑1 gene, leading to increased circulating IGF‑1.",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "The predominant hypothalamic factor that inhibits prolactin secretion is:",
+      "options": [
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Dopamine (prolactin‑inhibiting factor)",
+        "Growth‑hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine released from tuberoinfundibular neurons acts as prolactin‑inhibiting factor (PIF) by binding D2 receptors on lactotrophs, suppressing PRL release.",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "Which anterior pituitary hormone acts on the zona fasciculata of the adrenal cortex to stimulate glucocorticoid synthesis?",
+      "options": [
+        "Adrenocorticotropic hormone (ACTH)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Luteinising hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)"
+      ],
+      "answer": 0,
+      "explanation": "ACTH binds melanocortin‑2 receptors on adrenal cortical cells, especially the zona fasciculata, activating cAMP‑PKA pathway that enhances cortisol production.",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "During the menstrual cycle, the mid‑cycle surge of which hormone triggers ovulation?",
+      "options": [
+        "Follicle‑stimulating hormone (FSH)",
+        "Luteinising hormone (LH)",
+        "Prolactin (PRL)",
+        "Thyroid‑stimulating hormone (TSH)"
+      ],
+      "answer": 1,
+      "explanation": "The LH surge, induced by rising estradiol levels, causes rupture of the dominant follicle and release of the oocyte (ovulation).",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "Thyroid‑stimulating hormone (TSH) shares an identical alpha subunit with which other anterior pituitary hormone?",
+      "options": [
+        "Growth hormone (GH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Luteinising hormone (LH)",
+        "Prolactin (PRL)"
+      ],
+      "answer": 1,
+      "explanation": "Both TSH and ACTH are glycoprotein hormones composed of a common alpha subunit (shared with LH and FSH) and a hormone‑specific beta subunit; GH and PRL are single‑chain hormones.",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "Excess secretion of growth hormone after epiphyseal plate closure most characteristically leads to:",
+      "options": [
+        "Gigantism",
+        "Acromegaly",
+        "Dwarfism",
+        "Hypothyroidism"
+      ],
+      "answer": 1,
+      "explanation": "When GH excess occurs after skeletal maturation, bone apposition at sutures causes soft‑tissue swelling, enlarged hands/feet, and facial coarsening—features of acromegaly.",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "Which anterior pituitary hormone is directly stimulated by thyrotropin‑releasing hormone (TRH) from the hypothalamus?",
+      "options": [
+        "Thyroid‑stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Growth hormone (GH)"
+      ],
+      "answer": 0,
+      "explanation": "TRH released from the paraventricular nucleus binds to receptors on thyrotrophs, increasing synthesis and secretion of TSH.",
+      "topic": "Anterior pituitary hormones"
+    },
+    {
+      "question": "Which part of the pituitary gland is primarily responsible for the synthesis and secretion of growth hormone?",
+      "options": [
+        "Anterior pituitary somatotrophs",
+        "Posterior pituitary neurosecretory cells",
+        "Hypothalamic paraventricular nucleus",
+        "Thyroid gland follicular cells"
+      ],
+      "answer": 0,
+      "explanation": "Growth hormone is produced by somatotroph cells located in the anterior pituitary (adenohypophysis).",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "Which hypothalamic hormone directly stimulates the release of growth hormone from the anterior pituitary?",
+      "options": [
+        "Growth hormone‑releasing hormone (GHRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Corticotropin‑releasing hormone (CRH)"
+      ],
+      "answer": 0,
+      "explanation": "GHRH is secreted by the hypothalamus and acts on somatotrophs to promote GH secretion.",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "Which of the following is NOT a metabolic action of growth hormone?",
+      "options": [
+        "Stimulates lipolysis in adipose tissue",
+        "Enhances protein synthesis in muscle",
+        "Decreases blood glucose levels",
+        "Promotes gluconeogenesis in liver"
+      ],
+      "answer": 2,
+      "explanation": "Growth hormone raises blood glucose (hyperglycaemic effect); it does not decrease glucose levels.",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "Excess secretion of growth hormone before epiphyseal plate closure in a child results in:",
+      "options": [
+        "Acromegaly",
+        "Gigantism",
+        "Dwarfism",
+        "Cretinism"
+      ],
+      "answer": 1,
+      "explanation": "When GH excess occurs before the growth plates fuse, longitudinal bone growth is exaggerated, leading to gigantism.",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "The principal feedback mechanism controlling growth hormone secretion involves:",
+      "options": [
+        "Negative feedback by circulating IGF‑1 on hypothalamus and pituitary",
+        "Positive feedback of GH on its own release",
+        "Negative feedback by cortisol on hypothalamus",
+        "Positive feedback by thyroid hormone on somatotrophs"
+      ],
+      "answer": 0,
+      "explanation": "IGF‑1 produced in the liver feeds back to inhibit GHRH release and GH secretion, providing a negative feedback loop.",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "Growth hormone exerts most of its growth‑promoting effects through which mediator?",
+      "options": [
+        "Insulin‑like growth factor‑1 (IGF‑1)",
+        "Thyroxine (T4)",
+        "Cortisol",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "GH stimulates hepatic production of IGF‑1, which then acts on target tissues to promote bone and tissue growth.",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "A child with congenital growth hormone deficiency is most likely to present with:",
+      "options": [
+        "Increased bone density",
+        "Proportionate short stature",
+        "Accelerated puberty",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "GH deficiency leads to proportionate (symmetrical) short stature due to reduced linear bone growth.",
+      "topic": "Growth hormone"
+    },
+    {
+      "question": "Which hypothalamic hormone primarily inhibits prolactin secretion?",
+      "options": [
+        "Thyrotropin-releasing hormone",
+        "Gonadotropin-releasing hormone",
+        "Dopamine",
+        "Growth hormone‑releasing hormone"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine released from the hypothalamic tuberoinfundibular neurons binds to D2 receptors on lactotrophs and suppresses prolactin release; it is the main prolactin‑inhibiting factor.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Prolactin levels are markedly elevated during which physiological condition?",
+      "options": [
+        "Pregnancy",
+        "Menopause",
+        "Puberty",
+        "Intense exercise"
+      ],
+      "answer": 0,
+      "explanation": "Estrogen during pregnancy up‑regulates prolactin synthesis, and suckling after delivery further stimulates its release, leading to high circulating prolactin.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Hyperprolactinemia in women most commonly presents with which menstrual abnormality?",
+      "options": [
+        "Oligomenorrhea or amenorrhea",
+        "Hirsutism",
+        "Increased libido",
+        "Polycystic ovary syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Excess prolactin suppresses GnRH, leading to reduced LH/FSH secretion and resulting in oligomenorrhea or amenorrhea.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Which drug is the first‑line treatment for hyperprolactinemia?",
+      "options": [
+        "Metformin",
+        "Bromocriptine",
+        "Levothyroxine",
+        "Spironolactone"
+      ],
+      "answer": 1,
+      "explanation": "Bromocriptine is a dopamine agonist that restores dopaminergic inhibition of lactotrophs, lowering prolactin levels.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Prolactin exerts its effects on mammary alveolar cells mainly through which intracellular signaling pathway?",
+      "options": [
+        "cAMP‑PKA",
+        "IP3‑DAG",
+        "JAK‑STAT",
+        "MAPK‑ERK"
+      ],
+      "answer": 2,
+      "explanation": "Prolactin binds to its receptor, activating the JAK2‑STAT5 cascade, which drives transcription of milk‑protein genes.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Which statement correctly describes the feedback regulation of prolactin?",
+      "options": [
+        "Prolactin stimulates dopamine release from the hypothalamus, creating a short‑loop negative feedback",
+        "Prolactin directly inhibits its own secretion at the pituitary",
+        "Prolactin is regulated solely by estrogen",
+        "Prolactin secretion is independent of hypothalamic control"
+      ],
+      "answer": 0,
+      "explanation": "Elevated prolactin enhances dopaminergic tone to the tuberoinfundibular pathway, providing a short‑loop negative feedback to limit further secretion.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Beyond lactation, prolactin has a recognized role in which of the following physiological processes?",
+      "options": [
+        "Calcium homeostasis",
+        "Water reabsorption in the kidney",
+        "Modulation of immune responses",
+        "Thyroid hormone synthesis"
+      ],
+      "answer": 2,
+      "explanation": "Prolactin influences immune regulation by affecting lymphocyte proliferation and cytokine production.",
+      "topic": "Prolactin"
+    },
+    {
+      "question": "Which cell type in the anterior pituitary secretes thyroid stimulating hormone (TSH)?",
+      "options": [
+        "Somatotrophs",
+        "Thyrotrophs",
+        "Lactotrophs",
+        "Gonadotrophs"
+      ],
+      "answer": 1,
+      "explanation": "Thyrotrophs are the specialised pituitary cells that synthesize and release TSH.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "TSH shares its common alpha subunit with which other anterior pituitary hormone?",
+      "options": [
+        "Luteinising hormone (LH)",
+        "Follicle stimulating hormone (FSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Growth hormone (GH)"
+      ],
+      "answer": 0,
+      "explanation": "Both TSH and LH (as well as FSH) are glycoprotein hormones that contain the same alpha subunit; the beta subunit confers specificity.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "The primary effect of TSH on thyroid hormone synthesis is to increase activity of which transporter?",
+      "options": [
+        "Thyroperoxidase",
+        "Sodium‑iodide symporter (NIS)",
+        "Pendrin",
+        "Deiodinase type‑2"
+      ],
+      "answer": 1,
+      "explanation": "TSH up‑regulates the Na+/I- symporter on follicular cell basolateral membranes, enhancing iodide uptake for hormone production.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "Elevated plasma T3 and T4 suppress TSH secretion mainly by inhibiting release of which hypothalamic hormone?",
+      "options": [
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Growth‑hormone‑releasing hormone (GHRH)",
+        "Corticotropin‑releasing hormone (CRH)"
+      ],
+      "answer": 0,
+      "explanation": "High thyroid hormones provide negative feedback on the hypothalamus, reducing TRH output, which in turn lowers TSH secretion.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "In secondary (central) hypothyroidism, the expected pattern of hormone levels is:",
+      "options": [
+        "High TSH, low T3/T4",
+        "Low TSH, low T3/T4",
+        "Low TSH, high T3/T4",
+        "High TSH, high T3/T4"
+      ],
+      "answer": 1,
+      "explanation": "A pituitary or hypothalamic defect reduces TSH production, leading to low TSH together with low thyroid hormones.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "TSH exerts its action on thyroid follicular cells through a receptor coupled to which second messenger system?",
+      "options": [
+        "cAMP (Gs protein)",
+        "IP3/DAG (Gq protein)",
+        "Ca2+ release (Gq protein)",
+        "JAK‑STAT pathway (type I cytokine receptor)"
+      ],
+      "answer": 0,
+      "explanation": "The TSH receptor is a Gs‑protein‑coupled receptor; activation raises intracellular cAMP, stimulating thyroid hormone synthesis.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "An autonomous TSH‑secreting pituitary adenoma (TSHoma) typically presents with which hormonal profile?",
+      "options": [
+        "Elevated T3/T4 with suppressed TSH (primary hyperthyroidism)",
+        "Low T3/T4 with low TSH (secondary hypothyroidism)",
+        "Elevated T3/T4 with inappropriately normal or high TSH",
+        "Elevated T3/T4 with TSH receptor antibodies (Graves disease)"
+      ],
+      "answer": 2,
+      "explanation": "A TSHoma produces excess TSH despite high thyroid hormone levels, so T3/T4 are high while TSH is not suppressed.",
+      "topic": "Thyroid stimulating hormone"
+    },
+    {
+      "question": "Which layer of the adrenal cortex is the principal target of adrenocorticotropic hormone (ACTH) for glucocorticoid synthesis?",
+      "options": [
+        "Zona glomerulosa",
+        "Zona fasciculata",
+        "Zona reticularis",
+        "Adrenal medulla"
+      ],
+      "answer": 1,
+      "explanation": "ACTH stimulates the zona fasciculata, leading to increased production of cortisol, the main glucocorticoid.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "Adrenocorticotropic hormone (ACTH) is generated from which larger precursor peptide?",
+      "options": [
+        "Proopiomelanocortin (POMC)",
+        "Preproinsulin",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)"
+      ],
+      "answer": 0,
+      "explanation": "ACTH is cleaved from the prohormone POMC in the anterior pituitary.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "The receptor that mediates ACTH action on adrenal cortical cells belongs to which receptor family?",
+      "options": [
+        "G protein‑coupled receptors (GPCR)",
+        "Tyrosine‑kinase receptors",
+        "Nuclear hormone receptors",
+        "Ligand‑gated ion channels"
+      ],
+      "answer": 0,
+      "explanation": "ACTH binds to the melanocortin‑2 receptor, a GPCR that activates adenylate cyclase.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "Binding of ACTH to its adrenal cortical receptor primarily raises the intracellular level of which second messenger?",
+      "options": [
+        "cAMP",
+        "Inositol 1,4,5‑trisphosphate (IP3)",
+        "Diacylglycerol (DAG)",
+        "Free intracellular Ca²⁺"
+      ],
+      "answer": 0,
+      "explanation": "ACTH‑stimulated GPCR activates Gs protein, increasing adenylate cyclase activity and cAMP production.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "Excess ACTH production in Cushing's disease is most commonly due to which of the following?",
+      "options": [
+        "Pituitary corticotroph adenoma",
+        "Adrenal cortical carcinoma",
+        "Ectopic ACTH‑secreting small‑cell lung carcinoma",
+        "Hypothalamic overproduction of CRH"
+      ],
+      "answer": 0,
+      "explanation": "Cushing's disease specifically refers to ACTH‑dependent hypercortisolism caused by a pituitary adenoma.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "Which steroidogenic enzyme in the adrenal cortex is up‑regulated by ACTH stimulation?",
+      "options": [
+        "21‑hydroxylase",
+        "Aromatase",
+        "Tyrosine hydroxylase",
+        "Renin"
+      ],
+      "answer": 0,
+      "explanation": "ACTH enhances transcription of enzymes such as 21‑hydroxylase and 11β‑hydroxylase, essential for cortisol biosynthesis.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "In primary adrenal insufficiency (Addison's disease), the expected plasma levels of ACTH and cortisol are:",
+      "options": [
+        "Low ACTH, low cortisol",
+        "High ACTH, low cortisol",
+        "Low ACTH, high cortisol",
+        "High ACTH, high cortisol"
+      ],
+      "answer": 1,
+      "explanation": "Destruction of the adrenal cortex reduces cortisol output, removing negative feedback and causing a compensatory rise in ACTH.",
+      "topic": "Adrenocorticotropic hormone"
+    },
+    {
+      "question": "Which cell type in the anterior pituitary secretes follicle‑stimulating hormone (FSH)?",
+      "options": [
+        "Gonadotrophs",
+        "Somatotrophs",
+        "Thyrotrophs",
+        "Corticotrophs"
+      ],
+      "answer": 0,
+      "explanation": "FSH is produced by gonadotroph cells of the anterior pituitary, which also secrete LH.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "The primary physiological stimulus for the rise in FSH secretion during the early follicular phase in females is:",
+      "options": [
+        "Rising estradiol levels",
+        "Inhibin secretion from the ovary",
+        "Increased frequency of GnRH pulses",
+        "Progesterone secretion from the corpus luteum"
+      ],
+      "answer": 2,
+      "explanation": "During the early follicular phase, GnRH pulse frequency increases, preferentially stimulating FSH release from the pituitary.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "In the male reproductive system, FSH exerts its main action on:",
+      "options": [
+        "Leydig cells",
+        "Sertoli cells",
+        "Spermatogonia directly",
+        "Epididymal epithelium"
+      ],
+      "answer": 1,
+      "explanation": "FSH binds to receptors on Sertoli cells, promoting spermatogenesis and supporting germ cell development.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "Which statement correctly describes the feedback regulation of FSH?",
+      "options": [
+        "High inhibin levels increase FSH secretion",
+        "Elevated estradiol always suppresses FSH",
+        "Inhibin produced by the gonads inhibits FSH release",
+        "Progesterone stimulates FSH secretion"
+      ],
+      "answer": 2,
+      "explanation": "Inhibin, secreted by granulosa cells (female) and Sertoli cells (male), provides negative feedback specifically on FSH secretion.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "A post‑menopausal woman shows markedly elevated serum FSH. This elevation is mainly due to:",
+      "options": [
+        "Increased GnRH pulse amplitude",
+        "Decreased estrogen negative feedback",
+        "Increased inhibin production",
+        "Elevated LH levels"
+      ],
+      "answer": 1,
+      "explanation": "Loss of ovarian estrogen removes negative feedback on the hypothalamic‑pituitary axis, leading to increased GnRH and consequently high FSH.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "Recombinant FSH is administered in assisted reproductive technology to:",
+      "options": [
+        "Trigger the LH surge and ovulation",
+        "Stimulate the development of multiple ovarian follicles",
+        "Prevent premature ovulation",
+        "Support the luteal phase after ovulation"
+      ],
+      "answer": 1,
+      "explanation": "Exogenous FSH promotes the growth of several follicles, allowing retrieval of multiple oocytes for IVF.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "Which structural characteristic distinguishes FSH from LH?",
+      "options": [
+        "Both are heterodimers sharing a common α subunit but have distinct β subunits",
+        "FSH is a monomeric peptide whereas LH is a dimer",
+        "FSH possesses a larger β subunit than LH",
+        "FSH lacks carbohydrate side‑chains present in LH"
+      ],
+      "answer": 0,
+      "explanation": "FSH and LH are glycoprotein hormones composed of a common α subunit and hormone‑specific β subunits; the β subunits confer their distinct biological activities.",
+      "topic": "Follicle stimulating hormone"
+    },
+    {
+      "question": "Which cell type in the anterior pituitary secretes luteinising hormone (LH)?",
+      "options": [
+        "Somatotrophs",
+        "Corticotrophs",
+        "Gonadotrophs",
+        "Thyrotrophs"
+      ],
+      "answer": 2,
+      "explanation": "LH is produced by gonadotrophs, the cells that also secrete FSH in the anterior pituitary.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "LH primarily acts on which cells in the testes to stimulate testosterone production?",
+      "options": [
+        "Sertoli cells",
+        "Leydig cells",
+        "Germ cells",
+        "Peritubular myoid cells"
+      ],
+      "answer": 1,
+      "explanation": "Leydig cells possess LH receptors; LH binding stimulates synthesis of testosterone.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "The pre‑ovulatory LH surge is triggered by a rapid increase in which hypothalamic hormone?",
+      "options": [
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Corticotropin‑releasing hormone (CRH)",
+        "Growth hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 0,
+      "explanation": "A sudden rise in GnRH pulse frequency and amplitude induces the LH surge that leads to ovulation.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "During the mid‑luteal phase, elevated progesterone regulates LH secretion mainly by which feedback mechanism?",
+      "options": [
+        "Negative feedback on hypothalamic GnRH release",
+        "Positive feedback on pituitary LH release",
+        "Stimulation of hypothalamic GnRH pulse frequency",
+        "Inhibition of pituitary GnRH receptors"
+      ],
+      "answer": 0,
+      "explanation": "High progesterone exerts negative feedback on the hypothalamus, reducing GnRH output and consequently LH secretion.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "A typical hormonal profile in polycystic ovary syndrome (PCOS) shows:",
+      "options": [
+        "Elevated LH and reduced FSH",
+        "Reduced LH and elevated FSH",
+        "Both LH and FSH equally elevated",
+        "Both LH and FSH reduced"
+      ],
+      "answer": 0,
+      "explanation": "PCOS is characterized by an increased LH:FSH ratio, often with higher LH and relatively lower FSH levels.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "Luteinising hormone is a heterodimeric glycoprotein composed of:",
+      "options": [
+        "Identical α and β subunits",
+        "A common α subunit and a hormone‑specific β subunit",
+        "Two identical β subunits",
+        "A single polypeptide chain"
+      ],
+      "answer": 1,
+      "explanation": "All pituitary gonadotropins share an identical α subunit; the β subunit confers biological specificity to LH.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "In controlled ovarian hyperstimulation, recombinant LH is administered mainly to support:",
+      "options": [
+        "Follicular maturation and steroidogenesis",
+        "Corpus luteum regression",
+        "Endometrial proliferation",
+        "Inhibition of premature ovulation"
+      ],
+      "answer": 0,
+      "explanation": "Recombinant LH augments follicular growth and estradiol synthesis, enhancing oocyte quality during assisted reproduction.",
+      "topic": "Luteinising hormone"
+    },
+    {
+      "question": "Which hormone stored in the posterior pituitary is primarily responsible for water reabsorption in the collecting ducts?",
+      "options": [
+        "Oxytocin",
+        "Antidiuretic hormone (ADH)",
+        "Growth hormone",
+        "Thyroid stimulating hormone"
+      ],
+      "answer": 1,
+      "explanation": "ADH (vasopressin) released from the posterior pituitary acts on the kidneys to increase water reabsorption in the collecting ducts.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "The antidiuretic effect of ADH is mediated by insertion of which channel in the apical membrane of renal collecting‑duct cells?",
+      "options": [
+        "ENaC",
+        "Aquaporin-2",
+        "CFTR",
+        "Na+/K+ ATPase"
+      ],
+      "answer": 1,
+      "explanation": "ADH triggers the translocation of aquaporin‑2 water channels to the apical membrane, allowing water to move out of the tubular lumen.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "Deficiency of the posterior pituitary hormone ADH most commonly leads to which clinical condition?",
+      "options": [
+        "Syndrome of inappropriate ADH secretion (SIADH)",
+        "Nephrogenic diabetes insipidus",
+        "Central diabetes insipidus",
+        "Primary hyperaldosteronism"
+      ],
+      "answer": 2,
+      "explanation": "Lack of ADH secretion from the posterior pituitary causes central diabetes insipidus, characterized by polyuria, polydipsia and risk of hypernatremia.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "Oxytocin released from the posterior pituitary increases uterine contraction by activating which intracellular signalling pathway?",
+      "options": [
+        "cAMP",
+        "IP3 and DAG",
+        "cGMP",
+        "Nitric oxide"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin receptors are Gq‑protein coupled; activation generates IP3 and DAG, raising intracellular Ca²⁺ and promoting contraction.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "Which statement correctly describes the synthesis and storage of posterior pituitary hormones?",
+      "options": [
+        "Synthesized in hypothalamic neurosecretory neurons and stored in posterior pituitary",
+        "Synthesized in posterior pituitary",
+        "Synthesized in anterior pituitary",
+        "Synthesized in adrenal cortex"
+      ],
+      "answer": 0,
+      "explanation": "Both ADH and oxytocin are produced in hypothalamic supraoptic and paraventricular nuclei, then transported down axons to be stored in the posterior pituitary.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "During labour, a positive feedback loop involving oxytocin amplifies uterine contractions. What initiates this loop?",
+      "options": [
+        "Oxytocin inhibits its own release",
+        "Stretch receptors in the cervix stimulate hypothalamic oxytocin release",
+        "ADH levels rise during labour",
+        "Prolactin stimulates oxytocin release"
+      ],
+      "answer": 1,
+      "explanation": "Mechanical stretch of the cervix and uterus activates sensory afferents that increase hypothalamic oxytocin secretion, which further strengthens contractions.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "A patient with syndrome of inappropriate antidiuretic hormone secretion (SIADH) is most likely to present with which electrolyte abnormality?",
+      "options": [
+        "Hypernatremia",
+        "Hyponatremia",
+        "Hyperkalemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Excess ADH causes water retention, diluting serum sodium and leading to hyponatremia, the hallmark of SIADH.",
+      "topic": "Posterior pituitary hormones"
+    },
+    {
+      "question": "Where is oxytocin synthesized in the brain?",
+      "options": [
+        "Supraoptic nucleus of hypothalamus",
+        "Paraventricular nucleus of hypothalamus",
+        "Both supraoptic and paraventricular nuclei",
+        "Anterior pituitary"
+      ],
+      "answer": 2,
+      "explanation": "Oxytocin is produced by neurosecretory cells in both the supraoptic and paraventricular nuclei of the hypothalamus and then transported to the posterior pituitary for storage.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "What is the primary physiological role of oxytocin during labor?",
+      "options": [
+        "Stimulate milk ejection",
+        "Increase uterine contractions",
+        "Inhibit prolactin secretion",
+        "Promote water reabsorption"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin binds to receptors on uterine smooth muscle, causing rhythmic contractions that facilitate delivery of the fetus.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "Oxytocin exerts its action on target cells mainly through which second‑messenger pathway?",
+      "options": [
+        "cAMP (Gs) pathway",
+        "IP3/DAG pathway leading to Ca2+ release",
+        "JAK‑STAT pathway",
+        "NO‑cGMP pathway"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin receptors are Gq‑protein coupled; activation stimulates phospholipase C, generating IP3 and DAG, which raise intracellular Ca2+ and cause contraction.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "Which of the following is a clinical use of synthetic oxytocin?",
+      "options": [
+        "Treatment of diabetes insipidus",
+        "Induction of labor",
+        "Management of hypothyroidism",
+        "Control of hypertension"
+      ],
+      "answer": 1,
+      "explanation": "Synthetic oxytocin (Pitocin) is routinely administered to induce or augment labor by enhancing uterine contractility.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "During pregnancy, high levels of which hormone prevent the uterus from responding to oxytocin, thereby averting premature contractions?",
+      "options": [
+        "Progesterone",
+        "Estrogen",
+        "Prolactin",
+        "Oxytocin"
+      ],
+      "answer": 0,
+      "explanation": "Progesterone maintains uterine quiescence by down‑regulating oxytocin receptors and antagonizing oxytocin‑induced contractions.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "A deficiency of oxytocin in the postpartum period is most likely to cause which condition?",
+      "options": [
+        "Inability to lactate",
+        "Postpartum hemorrhage due to uterine atony",
+        "Diabetes insipidus",
+        "Acromegaly"
+      ],
+      "answer": 1,
+      "explanation": "Insufficient oxytocin leads to weak uterine contractions, resulting in uterine atony and an increased risk of postpartum hemorrhage.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "Which statement about oxytocin receptors is correct?",
+      "options": [
+        "They are nuclear receptors",
+        "They are G protein‑coupled receptors linked to phospholipase C",
+        "They are ion channel receptors",
+        "They are tyrosine kinase receptors"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin receptors belong to the G‑protein‑coupled receptor family and are coupled to the phospholipase C pathway, mediating Ca2+‑dependent responses.",
+      "topic": "Oxytocin"
+    },
+    {
+      "question": "Where is antidiuretic hormone (ADH) synthesized in the brain?",
+      "options": [
+        "Supraoptic nucleus of the hypothalamus",
+        "Paraventricular nucleus of the hypothalamus",
+        "Anterior pituitary gland",
+        "Posterior pituitary gland"
+      ],
+      "answer": 0,
+      "explanation": "ADH is produced by neurosecretory cells in the supraoptic nuclei of the hypothalamus and then transported down axons to the posterior pituitary for storage and release.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "The principal cellular mechanism by which ADH increases water reabsorption in the renal collecting duct is:",
+      "options": [
+        "Activation of Na+/K+ ATPase on the basolateral membrane",
+        "Stimulation of cAMP production leading to insertion of aquaporin‑2 water channels into the apical membrane",
+        "Constriction of afferent arterioles to reduce glomerular filtration rate",
+        "Promotion of renin release from juxtaglomerular cells"
+      ],
+      "answer": 1,
+      "explanation": "ADH binds V2 receptors, activates adenylate cyclase, raises cAMP, and triggers trafficking of aquaporin‑2 channels to the apical membrane, allowing water to be reabsorbed.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "Excessive secretion of ADH results in which clinical syndrome?",
+      "options": [
+        "Diabetes mellitus",
+        "Diabetes insipidus",
+        "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+        "Addison disease"
+      ],
+      "answer": 2,
+      "explanation": "In SIADH, inappropriate high levels of ADH cause water retention, hyponatremia, and concentrated urine.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "Which physiological stimulus is the most potent trigger for ADH release?",
+      "options": [
+        "Decreased plasma osmolality",
+        "Increased plasma osmolality",
+        "Decreased arterial pressure sensed by baroreceptors",
+        "Elevated atrial natriuretic peptide levels"
+      ],
+      "answer": 1,
+      "explanation": "Osmoreceptors in the hypothalamus detect increased plasma osmolality and stimulate ADH secretion to conserve water.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "The water channel inserted into the apical membrane of collecting duct cells in response to ADH is:",
+      "options": [
+        "Aquaporin‑1",
+        "Aquaporin‑2",
+        "Aquaporin‑3",
+        "Aquaporin‑4"
+      ],
+      "answer": 1,
+      "explanation": "ADH specifically promotes the translocation of aquaporin‑2 (AQP2) vesicles to the apical membrane, enhancing water permeability.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "The feedback regulation of ADH secretion operates primarily through:",
+      "options": [
+        "Positive feedback via increased water intake",
+        "Negative feedback via decreased plasma osmolality",
+        "Negative feedback via increased plasma osmolality",
+        "Absence of any feedback mechanism"
+      ],
+      "answer": 1,
+      "explanation": "When ADH raises water reabsorption, plasma osmolality falls; this reduction inhibits further ADH release, constituting negative feedback.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "A patient with central diabetes insipidus is most likely to exhibit which urinary finding?",
+      "options": [
+        "High urine osmolality (>800 mOsm/kg)",
+        "Low urine osmolality (<300 mOsm/kg)",
+        "Elevated plasma ADH levels",
+        "Reduced plasma sodium concentration"
+      ],
+      "answer": 1,
+      "explanation": "Central diabetes insipidus is due to deficient ADH, leading to the excretion of large volumes of dilute urine with low osmolality.",
+      "topic": "Antidiuretic hormone"
+    },
+    {
+      "question": "What is the primary physiological stimulus that triggers the secretion of ADH from the posterior pituitary?",
+      "options": [
+        "Increased plasma osmolarity",
+        "Decreased plasma osmolarity",
+        "Increased plasma protein concentration",
+        "Decreased plasma volume"
+      ],
+      "answer": 0,
+      "explanation": "Osmoreceptors in the hypothalamus detect a rise in plasma osmolarity and stimulate ADH release to conserve water.",
+      "topic": "ADH"
+    },
+    {
+      "question": "ADH exerts its antidiuretic effect by acting on which segment of the nephron?",
+      "options": [
+        "Thick ascending limb of Henle's loop",
+        "Distal convoluted tubule",
+        "Collecting duct principal cells",
+        "Proximal convoluted tubule"
+      ],
+      "answer": 2,
+      "explanation": "ADH binds to V2 receptors on the basolateral membrane of principal cells in the collecting duct, increasing water reabsorption.",
+      "topic": "ADH"
+    },
+    {
+      "question": "The increase in water permeability of the collecting duct induced by ADH is mediated by the insertion of which channel protein into the apical membrane?",
+      "options": [
+        "Na+/K+‑ATPase",
+        "Aquaporin‑2",
+        "Epithelial Na+ channel (ENaC)",
+        "Na⁺‑K⁺‑2Cl⁻ cotransporter (NKCC2)"
+      ],
+      "answer": 1,
+      "explanation": "ADH triggers cAMP‑dependent insertion of Aquaporin‑2 water channels into the apical membrane, allowing water to pass.",
+      "topic": "ADH"
+    },
+    {
+      "question": "A deficiency of ADH secretion leads to which clinical condition?",
+      "options": [
+        "Nephrogenic diabetes insipidus",
+        "Central diabetes insipidus",
+        "Syndrome of inappropriate ADH secretion (SIADH)",
+        "Primary hyperaldosteronism"
+      ],
+      "answer": 1,
+      "explanation": "Central diabetes insipidus results from inadequate synthesis or release of ADH from the posterior pituitary.",
+      "topic": "ADH"
+    },
+    {
+      "question": "Which second messenger is primarily increased in the principal cells of the collecting duct after ADH binds to its receptor?",
+      "options": [
+        "cAMP",
+        "IP₃",
+        "DAG",
+        "cGMP"
+      ],
+      "answer": 0,
+      "explanation": "ADH activates V2 receptors coupled to Gs proteins, raising intracellular cAMP, which promotes Aquaporin‑2 insertion.",
+      "topic": "ADH"
+    },
+    {
+      "question": "Which of the following statements regarding the regulation of ADH release is FALSE?",
+      "options": [
+        "Baroreceptor stretch receptors inhibit ADH release when blood pressure falls",
+        "Angiotensin II stimulates ADH release",
+        "High plasma osmolarity stimulates ADH release",
+        "Decreased plasma volume stimulates ADH release"
+      ],
+      "answer": 0,
+      "explanation": "A fall in blood pressure activates baroreceptors, which *stimulate* ADH release; the statement that they inhibit release is false.",
+      "topic": "ADH"
+    },
+    {
+      "question": "A patient with syndrome of inappropriate ADH secretion (SIADH) is most likely to show which laboratory abnormality?",
+      "options": [
+        "Hypernatremia with high serum osmolarity",
+        "Hyponatremia with low serum osmolarity",
+        "Hyperkalemia with high serum osmolarity",
+        "Normal serum sodium with high urine osmolarity"
+      ],
+      "answer": 1,
+      "explanation": "Excess ADH causes water retention, diluting serum sodium and lowering serum osmolarity, leading to hyponatremia.",
+      "topic": "ADH"
+    },
+    {
+      "question": "Which part of the nephron is the primary site where vasopressin increases water reabsorption?",
+      "options": [
+        "Thick ascending limb",
+        "Distal convoluted tubule",
+        "Collecting duct principal cells",
+        "Proximal tubule"
+      ],
+      "answer": 2,
+      "explanation": "Vasopressin binds to V2 receptors on principal cells of the collecting duct, causing insertion of aquaporin‑2 channels and increasing water permeability.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "Vasopressin exerts its antidiuretic effect mainly through activation of which receptor subtype?",
+      "options": [
+        "V1a",
+        "V1b",
+        "V2",
+        "V3"
+      ],
+      "answer": 2,
+      "explanation": "The V2 receptor, located on renal collecting‑duct cells, mediates the antidiuretic action of vasopressin.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "The rise in water permeability of the collecting duct after vasopressin stimulation is due to insertion of which channel protein?",
+      "options": [
+        "Na+/K+ ATPase",
+        "Aquaporin-2",
+        "ENaC",
+        "GLUT2"
+      ],
+      "answer": 1,
+      "explanation": "Vasopressin triggers trafficking of aquaporin‑2 water channels to the apical membrane of principal cells, allowing water reabsorption.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "A deficiency of vasopressin most directly leads to which clinical condition?",
+      "options": [
+        "Syndrome of inappropriate ADH secretion",
+        "Diabetes mellitus",
+        "Diabetes insipidus",
+        "Cushing's syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Lack of vasopressin prevents water reabsorption in the kidney, producing polyuria and polydipsia characteristic of central diabetes insipidus.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "An increase in plasma osmolality is sensed primarily by which hypothalamic nucleus that regulates vasopressin release?",
+      "options": [
+        "Anterior pituitary",
+        "Subfornical organ",
+        "Supraoptic nucleus",
+        "Median eminence"
+      ],
+      "answer": 2,
+      "explanation": "Osmoreceptors in the supraoptic nucleus detect changes in plasma osmolality and stimulate vasopressin secretion.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "Vasopressin can cause vasoconstriction by acting on which receptor located on vascular smooth muscle?",
+      "options": [
+        "V1a",
+        "V2",
+        "V1b",
+        "V3"
+      ],
+      "answer": 0,
+      "explanation": "The V1a receptor on vascular smooth muscle mediates the vasoconstrictive action of vasopressin, raising peripheral resistance.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "Which statement correctly describes the feedback regulation of vasopressin secretion?",
+      "options": [
+        "High blood pressure stimulates vasopressin release",
+        "Low plasma osmolality stimulates release",
+        "Increased blood volume inhibits release",
+        "Decreased plasma osmolality stimulates release"
+      ],
+      "answer": 2,
+      "explanation": "Elevated blood volume or arterial pressure activates baroreceptors that inhibit vasopressin secretion, providing negative feedback.",
+      "topic": "Vasopressin"
+    },
+    {
+      "question": "Which hormone stored in the neurohypophysis is primarily responsible for water reabsorption in the collecting ducts?",
+      "options": [
+        "Antidiuretic hormone (ADH)",
+        "Oxytocin",
+        "Prolactin",
+        "Growth hormone"
+      ],
+      "answer": 0,
+      "explanation": "ADH (vasopressin) released from the posterior pituitary acts on renal collecting ducts to increase water permeability, promoting water reabsorption.",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "Oxytocin released from the neurohypophysis is synthesized in which hypothalamic nucleus?",
+      "options": [
+        "Supraoptic nucleus of hypothalamus",
+        "Anterior pituitary",
+        "Adrenal medulla",
+        "Thyroid gland"
+      ],
+      "answer": 0,
+      "explanation": "Oxytocin is produced by magnocellular neurons in the supraoptic nucleus and then transported down axons to the posterior pituitary for storage and release.",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "A patient with central diabetes insipidus will most likely exhibit which urinary change?",
+      "options": [
+        "Decreased urine volume",
+        "Increased urine osmolality",
+        "Polyuria with low urine osmolality",
+        "No change in urine output"
+      ],
+      "answer": 2,
+      "explanation": "Lack of ADH leads to inability to concentrate urine, resulting in large volumes of dilute urine (polyuria with low osmolality).",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "How does antidiuretic hormone reach the neurohypophysis after synthesis?",
+      "options": [
+        "Via portal blood vessels",
+        "Through axonal transport in hypothalamo-neurohypophyseal tract",
+        "Direct secretion by posterior pituitary cells",
+        "Stored in anterior pituitary"
+      ],
+      "answer": 1,
+      "explanation": "ADH is synthesized in magnocellular neurons of the supraoptic and paraventricular nuclei and transported down their axons via the hypothalamo-neurohypophyseal tract to the posterior pituitary.",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "During lactation, the release of oxytocin is primarily triggered by which stimulus?",
+      "options": [
+        "Visual cues of infant",
+        "Auditory cues",
+        "Tactile stimulation of nipple",
+        "Olfactory cues"
+      ],
+      "answer": 2,
+      "explanation": "Mechanical stimulation of the nipple during suckling sends afferent signals to the hypothalamus, causing oxytocin release for milk ejection.",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "Excessive secretion of antidiuretic hormone leads to which clinical syndrome?",
+      "options": [
+        "Diabetes insipidus",
+        "Syndrome of inappropriate ADH secretion (SIADH)",
+        "Addison's disease",
+        "Cushing's syndrome"
+      ],
+      "answer": 1,
+      "explanation": "SIADH is characterized by inappropriate, excessive ADH release, causing water retention, hyponatremia, and concentrated urine.",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "The hormone‑containing axon terminals in the posterior pituitary are located in which part?",
+      "options": [
+        "Pars nervosa",
+        "Pars intermedia",
+        "Pars distalis",
+        "Median eminence"
+      ],
+      "answer": 0,
+      "explanation": "The pars nervosa (neurohypophysis) houses the axon terminals of hypothalamic neurons that store and release ADH and oxytocin.",
+      "topic": "Neurohypophysis"
+    },
+    {
+      "question": "Which of the following best describes the negative feedback regulation of cortisol secretion?",
+      "options": [
+        "Increased cortisol stimulates hypothalamic CRH release",
+        "Increased cortisol inhibits ACTH release from the anterior pituitary",
+        "Decreased cortisol directly stimulates the adrenal cortex",
+        "Increased cortisol enhances aldosterone secretion"
+      ],
+      "answer": 1,
+      "explanation": "High plasma cortisol feeds back to the hypothalamus and anterior pituitary, suppressing CRH and ACTH release, thereby reducing further cortisol production.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "In the hypothalamic‑pituitary‑thyroid axis, elevated levels of T3/T4 exert feedback at which sites?",
+      "options": [
+        "Only the hypothalamus",
+        "Only the anterior pituitary",
+        "Both the hypothalamus and anterior pituitary",
+        "The thyroid gland itself"
+      ],
+      "answer": 2,
+      "explanation": "T3/T4 act on both the hypothalamus (reducing TRH) and the anterior pituitary (reducing TSH) to maintain thyroid hormone homeostasis.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "Which hormone shows a classic example of positive feedback during the female reproductive cycle?",
+      "options": [
+        "Luteinising hormone surge due to estrogen positive feedback",
+        "Progesterone feedback on LH secretion",
+        "Follicle‑stimulating hormone feedback on estrogen production",
+        "GnRH feedback on the pituitary"
+      ],
+      "answer": 0,
+      "explanation": "A sustained rise in estrogen during the late follicular phase triggers a positive feedback loop, causing a surge in LH that leads to ovulation.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "Growth hormone (GH) secretion is regulated by two hypothalamic hormones. Which statement about their feedback is correct?",
+      "options": [
+        "Somatostatin secretion is stimulated by high GH levels",
+        "GHRH secretion is increased by high GH levels",
+        "Both GHRH and somatostatin are inhibited by high GH levels",
+        "GH has no feedback effect on its hypothalamic regulators"
+      ],
+      "answer": 0,
+      "explanation": "Elevated GH stimulates somatostatin release, which in turn inhibits further GH secretion, constituting a negative feedback loop.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "In diabetes insipidus caused by ADH deficiency, which feedback loop is primarily disrupted?",
+      "options": [
+        "Negative feedback of plasma osmolality on ADH release",
+        "Positive feedback of ADH on water reabsorption",
+        "Negative feedback of blood pressure on ADH secretion",
+        "Positive feedback of thirst on ADH release"
+      ],
+      "answer": 0,
+      "explanation": "Normally, increased plasma osmolality stimulates ADH release; lack of ADH breaks this negative feedback, leading to excessive water loss.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "Which statement about the feedback regulation of prolactin is true?",
+      "options": [
+        "Dopamine from the hypothalamus provides tonic inhibitory (negative) feedback on prolactin secretion",
+        "High prolactin levels stimulate more dopamine release",
+        "Prolactin exerts positive feedback on its own secretion",
+        "TRH is the primary inhibitor of prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Dopamine acts as a prolactin‑inhibiting factor; elevated prolactin enhances dopaminergic tone, suppressing further prolactin release.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "During stress, ACTH secretion rises. Which feedback mechanism eventually limits cortisol production?",
+      "options": [
+        "Cortisol inhibits CRH and ACTH release (negative feedback)",
+        "Cortisol stimulates CRH release (positive feedback)",
+        "ACTH stimulates its own release (autocrine feedback)",
+        "CRH directly stimulates cortisol secretion without feedback"
+      ],
+      "answer": 0,
+      "explanation": "Elevated cortisol feeds back to the hypothalamus and pituitary, reducing CRH and ACTH output, thereby curbing its own synthesis.",
+      "topic": "Hormonal feedback"
+    },
+    {
+      "question": "Which clinical feature is most characteristic of growth hormone excess in an adult?",
+      "options": [
+        "Enlargement of hands and feet (acral overgrowth)",
+        "Marked increase in height after puberty",
+        "Severe short stature",
+        "Excessive urination and thirst"
+      ],
+      "answer": 0,
+      "explanation": "In adults, epiphyseal plates are closed; excess GH causes soft‑tissue overgrowth, especially of the hands, feet, and facial bones, known as acromegaly.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "A child presenting with proportionate short stature, delayed bone age and low serum IGF‑1 most likely has which condition?",
+      "options": [
+        "Growth hormone deficiency (pituitary dwarfism)",
+        "Gigantism",
+        "Acromegaly",
+        "Diabetes insipidus"
+      ],
+      "answer": 0,
+      "explanation": "GH deficiency in childhood leads to proportionate dwarfism with delayed skeletal maturation and low IGF‑1 levels.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "Which hypothalamic hormone is the primary stimulator of growth hormone secretion?",
+      "options": [
+        "Growth hormone‑releasing hormone (GHRH)",
+        "Somatostatin (growth hormone‑inhibiting hormone)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Corticotropin‑releasing hormone (CRH)"
+      ],
+      "answer": 0,
+      "explanation": "GHRH released from the hypothalamus binds to receptors on somatotrophs and stimulates GH release; somatostatin has the opposite effect.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "If excess growth hormone occurs before epiphyseal closure, the most likely clinical outcome is:",
+      "options": [
+        "Gigantism",
+        "Acromegaly",
+        "Dwarfism",
+        "Hypothyroidism"
+      ],
+      "answer": 0,
+      "explanation": "When GH excess happens in childhood, long bones can still lengthen, leading to gigantism; after closure, excess GH causes acromegaly.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "The principal mediator of growth hormone action on the growth plate is:",
+      "options": [
+        "Insulin‑like growth factor‑1 (IGF‑1)",
+        "Insulin",
+        "Thyroxine (T4)",
+        "Cortisol"
+      ],
+      "answer": 0,
+      "explanation": "GH stimulates the liver and peripheral tissues to produce IGF‑1, which acts on chondrocytes in the growth plate to promote linear growth.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "Which investigation is most definitive for localizing the cause of growth hormone excess in a patient with suspected acromegaly?",
+      "options": [
+        "Serum IGF‑1 measurement",
+        "Oral glucose tolerance test showing lack of GH suppression",
+        "Serum GH level alone",
+        "Pituitary magnetic resonance imaging (MRI)"
+      ],
+      "answer": 3,
+      "explanation": "While elevated IGF‑1 and failure to suppress GH on OGTT support the diagnosis, pituitary MRI is the definitive test to visualize a GH‑secreting adenoma.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "Which statement regarding the management of growth hormone deficiency in children is correct?",
+      "options": [
+        "Recombinant GH therapy improves final adult height",
+        "Thyroid hormone replacement alone corrects the deficiency",
+        "A high‑protein diet is sufficient to normalize growth",
+        "No treatment is required as the condition resolves spontaneously"
+      ],
+      "answer": 0,
+      "explanation": "Recombinant human GH administered during the growth period can significantly increase final adult height in children with GH deficiency.",
+      "topic": "Growth hormone disorders"
+    },
+    {
+      "question": "Gigantism is characterized by which of the following?",
+      "options": [
+        "Excess growth hormone after epiphyseal closure leading to bone thickening",
+        "Excess growth hormone before epiphyseal closure leading to increased linear growth",
+        "Deficiency of growth hormone causing short stature",
+        "Excess prolactin causing galactorrhea"
+      ],
+      "answer": 1,
+      "explanation": "Gigantism occurs when excess GH is secreted before the epiphyses fuse, resulting in abnormal increase in height.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "The most common cause of gigantism is:",
+      "options": [
+        "Pituitary somatotroph adenoma",
+        "Hypothalamic over‑secretion of GHRH",
+        "Ectopic growth hormone secretion from a pancreatic tumor",
+        "Thyroid hormone excess"
+      ],
+      "answer": 0,
+      "explanation": "In >95% of cases, a GH‑secreting adenoma of the anterior pituitary (somatotroph adenoma) is responsible for gigantism.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Which clinical feature best distinguishes gigantism from acromegaly?",
+      "options": [
+        "Enlarged hands and feet",
+        "Increased height due to longitudinal bone growth",
+        "Coarse facial features",
+        "Hyperglycemia"
+      ],
+      "answer": 1,
+      "explanation": "Gigantism presents with excessive linear growth (height) because the epiphyses are still open, a feature absent in acromegaly.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "In gigantism, the primary hormonal feedback mechanism involves:",
+      "options": [
+        "Negative feedback by circulating IGF‑1 on hypothalamus and pituitary",
+        "A positive feedback loop that further raises GH secretion",
+        "Absence of any feedback regulation",
+        "Feedback inhibition by cortisol on GH release"
+      ],
+      "answer": 0,
+      "explanation": "Elevated IGF‑1 produced in response to GH exerts negative feedback on both hypothalamic GHRH and pituitary GH secretion.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Serum IGF‑1 measurement is preferred over random GH levels for diagnosing gigantism because:",
+      "options": [
+        "IGF‑1 levels are relatively stable and not affected by short‑term fluctuations in GH secretion",
+        "GH levels remain constantly elevated in all patients",
+        "IGF‑1 directly reflects pituitary tumor size",
+        "IGF‑1 is secreted exclusively by the liver"
+      ],
+      "answer": 0,
+      "explanation": "IGF‑1 integrates GH secretion over time and is less variable than pulsatile GH, making it a reliable diagnostic marker.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "The first‑line treatment for a GH‑secreting pituitary adenoma causing gigantism is:",
+      "options": [
+        "Transsphenoidal surgical removal of the adenoma",
+        "Radiotherapy alone",
+        "Long‑acting somatostatin analogues without surgery",
+        "Growth hormone replacement therapy"
+      ],
+      "answer": 0,
+      "explanation": "Surgical excision of the adenoma (usually transsphenoidal) is the primary therapy; adjunctive medical or radiotherapy may follow if needed.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "If left untreated, patients with gigantism are most likely to develop which metabolic complication?",
+      "options": [
+        "Recurrent hypoglycemia",
+        "Hyperglycemia leading to diabetes mellitus",
+        "Primary hypothyroidism",
+        "Hypercalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Excess GH induces insulin resistance and hepatic gluconeogenesis, predisposing to impaired glucose tolerance and overt diabetes.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Which statement best defines acromegaly?",
+      "options": [
+        "Excess growth hormone secretion after epiphyseal closure leading to bone enlargement",
+        "Excess growth hormone secretion before epiphyseal closure causing tall stature",
+        "Deficiency of growth hormone resulting in dwarfism",
+        "Excess prolactin secretion causing galactorrhea"
+      ],
+      "answer": 0,
+      "explanation": "Acromegaly occurs when excess GH is secreted after the growth plates have fused, causing soft‑tissue and bone thickening rather than increased height.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "The most common cause of acromegaly is:",
+      "options": [
+        "A somatotroph adenoma of the anterior pituitary",
+        "Hypersecretion of hypothalamic GHRH",
+        "Ectopic growth hormone production by a pancreatic tumor",
+        "Thyroid carcinoma producing TSH-like activity"
+      ],
+      "answer": 0,
+      "explanation": "Over 95% of acromegaly cases are due to a benign GH‑secreting adenoma (somatotroph adenoma) in the anterior pituitary.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Which diagnostic test is most specific for confirming acromegaly?",
+      "options": [
+        "Oral glucose tolerance test showing failure of GH suppression",
+        "Serum cortisol measurement after ACTH stimulation",
+        "Serum TSH response to TRH administration",
+        "Serum prolactin level after dopamine agonist therapy"
+      ],
+      "answer": 0,
+      "explanation": "In acromegaly, GH levels do not fall below 1 ng/mL after a 75 g oral glucose load, making the OGTT the gold‑standard diagnostic test.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Which clinical feature is NOT typical of acromegaly?",
+      "options": [
+        "Enlarged frontal sinuses",
+        "Increased height due to long‑bone growth",
+        "Macroglossia",
+        "Carpal tunnel syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Height increase occurs only before epiphyseal closure (gigantism); after closure, as in acromegaly, long bones do not lengthen.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "The primary mechanism by which excess GH induces insulin resistance in acromegaly is:",
+      "options": [
+        "Increased lipolysis leading to elevated free fatty acids",
+        "Direct stimulation of pancreatic β‑cells increasing insulin secretion",
+        "Up‑regulation of GLUT4 transporters in skeletal muscle",
+        "Suppression of cortisol production"
+      ],
+      "answer": 0,
+      "explanation": "GH promotes lipolysis, raising free fatty acids, which interfere with insulin signaling and cause peripheral insulin resistance.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "First‑line surgical management of acromegaly involves:",
+      "options": [
+        "Transsphenoidal resection of the pituitary adenoma",
+        "Craniotomy with tumor excision",
+        "Radiofrequency ablation of the hypothalamus",
+        "Bilateral adrenalectomy"
+      ],
+      "answer": 0,
+      "explanation": "Transsphenoidal hypophysectomy provides the best chance of cure with minimal morbidity for most GH‑secreting adenomas.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Which hormone provides the main negative feedback on growth hormone secretion and is markedly elevated in acromegaly?",
+      "options": [
+        "Insulin‑like growth factor‑1 (IGF‑1)",
+        "Thyroxine (T4)",
+        "Cortisol",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "IGF‑1, produced in the liver in response to GH, feeds back to the pituitary and hypothalamus; its serum level is consistently high in untreated acromegaly.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Pituitary dwarfism is most commonly caused by deficiency of which hormone?",
+      "options": [
+        "Growth hormone",
+        "Thyroid stimulating hormone",
+        "Adrenocorticotropic hormone",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Pituitary dwarfism results from insufficient secretion of growth hormone (GH) from the anterior pituitary, leading to reduced linear growth.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "In a child with growth hormone deficiency–related dwarfism, which serum factor is characteristically low?",
+      "options": [
+        "Insulin-like growth factor‑1 (IGF‑1)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Cortisol",
+        "Antidiuretic hormone (ADH)"
+      ],
+      "answer": 0,
+      "explanation": "GH stimulates hepatic production of IGF‑1; GH deficiency therefore leads to low circulating IGF‑1 levels, which mediate most growth effects.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Achondroplasia, a common form of dwarfism, is primarily due to which molecular defect?",
+      "options": [
+        "Gain‑of‑function mutation in the FGFR3 gene",
+        "Deficiency of growth hormone",
+        "Excess thyroid hormone production",
+        "Pituitary adenoma secreting prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Achondroplasia is caused by activating mutations in the fibroblast growth factor receptor 3 (FGFR3) gene, leading to impaired cartilage proliferation and short stature.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Which feedback loop primarily regulates growth hormone secretion?",
+      "options": [
+        "Negative feedback by circulating IGF‑1 on hypothalamus and pituitary",
+        "Positive feedback by GH on hypothalamus",
+        "Negative feedback by cortisol on pituitary",
+        "Positive feedback by TSH on the thyroid"
+      ],
+      "answer": 0,
+      "explanation": "Elevated IGF‑1, produced in response to GH, feeds back negatively to reduce GHRH release and GH secretion, maintaining hormonal balance.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "A child presents with proportionate short stature, normal GH levels, but low IGF‑1 activity. Which condition is most likely?",
+      "options": [
+        "Growth hormone resistance (Laron syndrome)",
+        "Growth hormone deficiency",
+        "Hypothyroidism",
+        "Cushing's syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Laron syndrome is characterized by GH resistance due to defective GH receptors, resulting in normal GH but low IGF‑1 and dwarfism.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "The most specific test to confirm growth hormone deficiency in a suspected dwarfism case is:",
+      "options": [
+        "GH stimulation test using agents like clonidine or arginine",
+        "Serum T3 measurement",
+        "Serum cortisol assay",
+        "24‑hour urinary osmolality"
+      ],
+      "answer": 0,
+      "explanation": "A GH stimulation test evaluates the capacity of the pituitary to secrete GH in response to pharmacologic provocation, confirming deficiency.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Recombinant GH therapy improves growth in pituitary dwarfism mainly by increasing production of which downstream mediator?",
+      "options": [
+        "IGF‑1 from the liver",
+        "ACTH from the adrenal cortex",
+        "ADH from the posterior pituitary",
+        "Oxytocin from the hypothalamus"
+      ],
+      "answer": 0,
+      "explanation": "Exogenous GH stimulates hepatic synthesis of IGF‑1, which promotes chondrocyte proliferation and linear bone growth, correcting the dwarfism phenotype.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Which of the following best describes the primary defect in central diabetes insipidus?",
+      "options": [
+        "Decreased secretion of antidiuretic hormone from the posterior pituitary",
+        "Renal resistance to antidiuretic hormone",
+        "Increased aldosterone secretion",
+        "Accelerated degradation of antidiuretic hormone"
+      ],
+      "answer": 0,
+      "explanation": "Central diabetes insipidus results from insufficient production or release of ADH (vasopressin) by the posterior pituitary.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Nephrogenic diabetes insipidus is primarily due to a defect in which renal receptor?",
+      "options": [
+        "V1 receptor",
+        "V2 receptor",
+        "Alpha‑1 adrenergic receptor",
+        "Glucocorticoid receptor"
+      ],
+      "answer": 1,
+      "explanation": "The V2 receptors on the principal cells of the collecting duct mediate ADH action; mutations or down‑regulation cause nephrogenic DI.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which laboratory finding distinguishes diabetes insipidus from primary polydipsia?",
+      "options": [
+        "Serum sodium is low in DI and normal in polydipsia",
+        "Urine osmolality remains low in DI despite high serum osmolality",
+        "Plasma ADH levels are markedly elevated in DI",
+        "Urine specific gravity >1.030 in DI"
+      ],
+      "answer": 1,
+      "explanation": "In DI, the kidneys cannot concentrate urine, so urine osmolality stays low (<300 mOsm/kg) even when serum osmolality is high; in primary polydipsia, urine can be concentrated after water restriction.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Desmopressin (DDAVP) is therapeutically useful in which type of diabetes insipidus?",
+      "options": [
+        "Central diabetes insipidus",
+        "Nephrogenic diabetes insipidus",
+        "Both central and nephrogenic forms",
+        "Neither form"
+      ],
+      "answer": 0,
+      "explanation": "Desmopressin is a synthetic ADH analogue that replaces the deficient hormone in central DI; it is ineffective in nephrogenic DI where the kidney is unresponsive.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which condition is most commonly associated with acquired central diabetes insipidus?",
+      "options": [
+        "Head trauma",
+        "Hypercalcemia",
+        "Chronic kidney disease",
+        "Hyperthyroidism"
+      ],
+      "answer": 0,
+      "explanation": "Traumatic injury to the hypothalamic‑posterior pituitary axis can impair ADH synthesis or release, leading to central DI.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "During a water‑deprivation test, a patient with diabetes insipidus typically shows:",
+      "options": [
+        "A marked reduction in urine volume",
+        "An increase in urine osmolality above 600 mOsm/kg",
+        "Persistently low urine osmolality that does not rise appreciably",
+        "A dramatic rise in plasma ADH concentration"
+      ],
+      "answer": 2,
+      "explanation": "In DI, even after water restriction, the kidneys cannot concentrate urine, so urine osmolality remains low and shows little change.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which statement correctly describes the action of antidiuretic hormone (ADH) on the nephron?",
+      "options": [
+        "ADH increases water reabsorption in the proximal tubule",
+        "ADH stimulates insertion of aquaporin‑2 channels in the collecting duct cells",
+        "ADH enhances Na⁺/K⁺‑ATPase activity in the loop of Henle",
+        "ADH promotes diuresis by inhibiting water reabsorption"
+      ],
+      "answer": 1,
+      "explanation": "ADH binds to V2 receptors in the collecting ducts, triggering the insertion of aquaporin‑2 water channels, thereby increasing water reabsorption.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which hormone is primarily responsible for stimulating uterine smooth muscle contractions during labor?",
+      "options": [
+        "Oxytocin",
+        "Prolactin",
+        "Antidiuretic hormone (ADH)",
+        "Growth hormone"
+      ],
+      "answer": 0,
+      "explanation": "Oxytocin released from the posterior pituitary binds to uterine oxytocin receptors, causing rhythmic contractions that facilitate childbirth.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "The milk‑ejection reflex during lactation is mediated by which hormone?",
+      "options": [
+        "Prolactin",
+        "Oxytocin",
+        "Thyroid‑stimulating hormone",
+        "Luteinising hormone"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin induces contraction of myoepithelial cells surrounding the alveoli, forcing milk into the ducts for ejection.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "Which of the following is NOT a physiological function of oxytocin?",
+      "options": [
+        "Stimulating uterine contraction",
+        "Inhibiting ADH release",
+        "Milk ejection",
+        "Facilitating social bonding"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin does not inhibit ADH; its known functions include uterine contraction, milk ejection, and modulation of social and emotional behaviors.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "Oxytocin receptors are coupled to which intracellular signalling pathway?",
+      "options": [
+        "cAMP (Gs) pathway",
+        "IP3/DAG (Gq) pathway",
+        "cGMP pathway",
+        "Tyrosine‑kinase receptor pathway"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin receptors are G‑protein‑coupled receptors linked to Gq, activating phospholipase C, generating IP3 and DAG, leading to Ca²⁺ release and muscle contraction.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "Post‑partum administration of oxytocin is most commonly used to prevent which complication?",
+      "options": [
+        "Pre‑eclampsia",
+        "Post‑partum hemorrhage",
+        "Gestational diabetes",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin contracts the uterus after delivery, reducing uterine bleeding and thereby preventing post‑partum hemorrhage.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "Oxytocin aids cervical ripening during labour by increasing the activity of which enzyme?",
+      "options": [
+        "Prostaglandin synthase",
+        "Collagenase",
+        "Lactase",
+        "Amylase"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin stimulates the release of collagenase, which degrades cervical collagen, facilitating cervical softening and dilation.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "During labour, the release of oxytocin is regulated by a positive feedback mechanism because:",
+      "options": [
+        "Uterine contractions stimulate further oxytocin release",
+        "Elevated oxytocin suppresses its own secretion",
+        "Oxytocin release is independent of uterine activity",
+        "Oxytocin inhibits uterine contractions"
+      ],
+      "answer": 0,
+      "explanation": "Stretch receptors in the cervix detect contractions, sending signals that increase oxytocin secretion, which in turn intensifies contractions—a classic positive feedback loop.",
+      "topic": "Oxytocin functions"
+    },
+    {
+      "question": "Why is the pituitary gland referred to as the \"master gland\" of the endocrine system?",
+      "options": [
+        "It synthesizes all hormones of the body.",
+        "It releases hormones that regulate the activity of other endocrine glands.",
+        "It stores hormones produced by the hypothalamus.",
+        "It directly controls the nervous system."
+      ],
+      "answer": 1,
+      "explanation": "The pituitary secretes trophic hormones (e.g., TSH, ACTH, LH, FSH) that act on other endocrine glands, thereby regulating their hormone output, which is why it is called the master gland.",
+      "topic": "Pituitary as master gland"
+    },
+    {
+      "question": "Which anterior pituitary hormone directly stimulates the adrenal cortex to produce glucocorticoids?",
+      "options": [
+        "Thyroid stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Follicle stimulating hormone (FSH)",
+        "Growth hormone (GH)"
+      ],
+      "answer": 1,
+      "explanation": "ACTH, released from the anterior pituitary, acts on the adrenal cortex to promote synthesis and secretion of glucocorticoids such as cortisol.",
+      "topic": "Pituitary as master gland"
+    },
+    {
+      "question": "Which of the following illustrates a negative feedback loop involving the pituitary gland?",
+      "options": [
+        "Increased GH raises IGF‑1 levels, which then suppresses further GH release.",
+        "High ADH levels increase water reabsorption, stimulating more ADH secretion.",
+        "Elevated thyroid hormones inhibit further TSH secretion from the anterior pituitary.",
+        "Increased prolactin enhances milk production, which further raises prolactin levels."
+      ],
+      "answer": 2,
+      "explanation": "Thyroid hormones (T3/T4) exert negative feedback on the hypothalamus and anterior pituitary, reducing TSH secretion when their plasma concentration is high.",
+      "topic": "Pituitary as master gland"
+    },
+    {
+      "question": "A child presenting with proportionate short stature due to lack of growth is most likely deficient in which pituitary hormone?",
+      "options": [
+        "Prolactin",
+        "Growth hormone (GH)",
+        "Luteinising hormone (LH)",
+        "Oxytocin"
+      ],
+      "answer": 1,
+      "explanation": "Growth hormone deficiency in childhood leads to dwarfism (proportionate short stature) because GH is essential for longitudinal bone growth.",
+      "topic": "Pituitary as master gland"
+    },
+    {
+      "question": "Antidiuretic hormone (ADH) released from the posterior pituitary acts on the kidney to:",
+      "options": [
+        "Increase glomerular filtration rate",
+        "Decrease water reabsorption in the collecting ducts",
+        "Increase water reabsorption in the collecting ducts",
+        "Increase sodium excretion"
+      ],
+      "answer": 2,
+      "explanation": "ADH binds to V2 receptors in the collecting ducts, promoting insertion of aquaporin‑2 channels and thereby increasing water reabsorption.",
+      "topic": "Pituitary as master gland"
+    },
+    {
+      "question": "Oxytocin released from the posterior pituitary primarily functions to:",
+      "options": [
+        "Stimulate uterine smooth‑muscle contraction during labor",
+        "Inhibit milk ejection from mammary glands",
+        "Promote renal water reabsorption",
+        "Stimulate cortisol release from the adrenal cortex"
+      ],
+      "answer": 0,
+      "explanation": "Oxytocin induces rhythmic contractions of the uterine myometrium during parturition and also triggers milk ejection by acting on myoepithelial cells of the breast.",
+      "topic": "Pituitary as master gland"
+    },
+    {
+      "question": "Which of the following correctly matches a pituitary hormone with the endocrine gland it regulates?",
+      "options": [
+        "TSH – adrenal cortex",
+        "ACTH – thyroid gland",
+        "LH – gonads",
+        "GH – posterior pituitary"
+      ],
+      "answer": 2,
+      "explanation": "Luteinising hormone (LH) from the anterior pituitary acts on the gonads (ovaries and testes) to stimulate steroidogenesis and gametogenesis.",
+      "topic": "Pituitary as master gland"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 25,
+    "mcqCount": 175
+  }
+}
