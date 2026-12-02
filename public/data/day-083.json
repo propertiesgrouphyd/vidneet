@@ -1,0 +1,3024 @@
+{
+  "day": 83,
+  "courseDate": "2026-12-06",
+  "publishAt": "2026-12-06T06:00:00+05:30",
+  "title": "Day 83: Thyroid Gland and Related Hormonal Interactions",
+  "introduction": "This lesson focuses on the thyroid gland, its hormones, and their interplay with calcium, adrenal and pancreatic hormones essential for NEET‑UG preparation.",
+  "sections": [
+    {
+      "topic": "Thyroid gland",
+      "heading": "Structure, Hormones and Systemic Effects",
+      "content": "The thyroid is a bilobed endocrine organ located anterior to the trachea. It synthesises iodinated thyroxine (T4) and triiodothyronine (T3) via iodide uptake mediated by the Na⁺/I⁻ symporter and organification by thyroid peroxidase. T3 is the biologically active form; most T4 is converted peripherally by 5′‑deiodinase. Iodine deficiency reduces T3/T4 synthesis, leading to hypothyroidism and goitre. The parafollicular C‑cells secrete calcitonin, a hypocalcaemic peptide that opposes parathyroid hormone (PTH). Calcitonin lowers serum Ca²⁺ by inhibiting osteoclasts, while PTH raises Ca²⁺ by stimulating bone resorption, renal Ca²⁺ reabsorption and activation of 1α‑hydroxylase for vitamin D synthesis – together they maintain calcium homeostasis. The adrenal cortex releases aldosterone (Na⁺ retention, K⁺ excretion) and cortisol (glucose metabolism, stress response). The medulla secretes adrenaline and noradrenaline, mediating acute ‘fight‑or‑flight’ actions via α/β‑adrenergic receptors. Pancreatic β‑cells produce insulin, promoting cellular glucose uptake, glycogen synthesis and lipogenesis; α‑cells release glucagon, stimulating glycogenolysis, gluconeogenesis and lipolysis. Blood glucose is tightly regulated by the insulin‑glucagon axis; dysregulation leads to diabetes mellitus (type 1 – autoimmune β‑cell loss; type 2 – insulin resistance). Understanding hormone‑function matching (e.g., thyroid‑metabolic rate, adrenal‑stress response, pancreatic‑glucose control) is crucial for NEET questions.",
+      "keyPoints": [
+        "Iodide uptake and organification are rate‑limiting steps in T3/T4 synthesis",
+        "T3 is ~4‑times more potent than T4; peripheral conversion is essential",
+        "Calcitonin lowers serum Ca²⁺; PTH raises it – they act antagonistically",
+        "Aldosterone regulates Na⁺/K⁺ balance; cortisol influences carbohydrate metabolism",
+        "Adrenaline acts via β‑receptors to increase heart rate and glycogenolysis",
+        "Insulin promotes glucose uptake via GLUT4 translocation; glucagon triggers hepatic glucose output",
+        "Diabetes mellitus results from absolute (type 1) or relative (type 2) insulin deficiency"
+      ],
+      "neetTips": [
+        "Remember the mnemonic \"T3 T4 Iodine\" for thyroid hormone synthesis steps",
+        "Link calcitonin ↔ C‑cells ↔ thyroid; PTH ↔ parathyroid – helps avoid confusion",
+        "Associate aldosterone with ‘Aldo‑salt’ retention and cortisol with ‘Cort‑stress’",
+        "For glucose regulation, visualise the insulin‑glucagon seesaw on blood sugar levels",
+        "Relate adrenal medulla hormones to the ‘fight‑or‑flight’ scenario for quick recall"
+      ]
+    },
+    {
+      "topic": "Thyroxine",
+      "heading": "Structure, Synthesis and Regulation of Thyroxine",
+      "content": "Thyroxine (T4) is a iodinated tyrosine derivative containing four iodine atoms; triiodothyronine (T3) contains three. Iodide is actively transported into follicular cells by the Na⁺/I⁻ symporter (NIS). Inside the cell, iodide is oxidized to iodine by thyroid peroxidase (TPO) and iodinates tyrosine residues of thyroglobulin (Tg) forming monoiodotyrosine (MIT) and diiodotyrosine (DIT). Coupling of two DIT molecules yields T4; coupling of MIT and DIT yields T3. The iodinated Tg is stored in the colloid; upon stimulation by thyroid‑stimulating hormone (TSH), Tg is endocytosed, proteolysed and T4/T3 are released into circulation. In peripheral tissues, deiodinase enzymes (type 1 and type 2) convert T4 to the more active T3. TSH secretion from the anterior pituitary is regulated by negative feedback: high plasma T3/T4 suppress TSH, while low levels stimulate it. Iodine deficiency reduces T4 synthesis, leading to goitre and hypothyroidism; excess iodine can cause the Wolff‑Chaikoff effect, transiently inhibiting hormone production.",
+      "keyPoints": [
+        "T4 contains four iodine atoms; T3 contains three",
+        "Iodide uptake via Na⁺/I⁻ symporter is the rate‑limiting step",
+        "Thyroid peroxidase catalyses oxidation, organification and coupling of tyrosine residues",
+        "Coupling DIT+DIT → T4; MIT+DIT → T3",
+        "TSH stimulates Tg endocytosis and hormone release",
+        "Peripheral deiodinases convert T4 → T3 (active form)",
+        "Negative feedback: high T3/T4 ↓ TSH, low T3/T4 ↑ TSH",
+        "Iodine deficiency → reduced T4, goitre; excess iodine → Wolff‑Chaikoff effect"
+      ],
+      "neetTips": [
+        "Remember the sequence: Iodide uptake → oxidation → organification → coupling → storage → release",
+        "Link T4’s four iodine atoms to its name (thyro‑X‑ine) for quick recall",
+        "Associate TSH regulation with the classic negative feedback loop diagram",
+        "Focus on the clinical link: iodine deficiency → hypothyroidism & goitre, a high‑yield NEET fact"
+      ]
+    },
+    {
+      "topic": "Triiodothyronine",
+      "heading": "Structure, Synthesis and Regulation of T3",
+      "content": "T3 (C15H11I3NO4) contains three iodine atoms attached to the phenolic ring of the tyrosine-derived backbone. Iodide is actively transported into thyroid follicular cells by the Na⁺/I⁻ symporter (NIS). Inside the follicle, iodide is oxidized by thyroid peroxidase (TPO) and iodinates tyrosine residues of thyroglobulin, forming monoiodotyrosine (MIT) and diiodotyrosine (DIT). Coupling of MIT and DIT yields T3, whereas DIT‑DIT coupling yields T4. Approximately 80 % of circulating T3 is produced by peripheral deiodination of T4 via type 1 (in liver, kidney) and type 2 (in brain, pituitary) 5′‑deiodinases. Thyrotropin‑releasing hormone (TRH) from the hypothalamus stimulates pituitary thyrotropin (TSH), which in turn up‑regulates NIS, TPO and thyroglobulin synthesis, enhancing T3/T4 output. Elevated serum T3/T4 exert negative feedback on both TRH and TSH secretion, maintaining homeostasis.",
+      "keyPoints": [
+        "T3 contains three iodine atoms; T4 contains four",
+        "Iodide uptake via Na⁺/I⁻ symporter is the rate‑limiting step",
+        "T3 is mainly generated by peripheral 5′‑deiodination of T4",
+        "TSH stimulates iodide transport, organification and thyroglobulin synthesis",
+        "Negative feedback: high T3/T4 suppress TRH and TSH"
+      ],
+      "neetTips": [
+        "Remember the coupling reactions: MIT+DIT → T3, DIT+DIT → T4",
+        "Focus on the enzymes: NIS (iodide uptake), TPO (organification), 5′‑deiodinase (T4→T3)",
+        "High‑yield fact: ~80 % of circulating T3 is derived from T4 conversion",
+        "Link T3 excess to hypermetabolic symptoms (weight loss, heat intolerance) for clinical questions"
+      ]
+    },
+    {
+      "topic": "T3 and T4",
+      "heading": "Structure, Synthesis, Regulation and Action of T3 & T4",
+      "content": "T4 (thyroxine) contains four iodine atoms, whereas T3 (triiodothyronine) contains three; T4 is the major product of the thyroid follicular cells, but T3 is the biologically active form. Iodide is actively transported into the follicular cell by the Na+/I‑symporter, oxidized by thyroid peroxidase (TPO) and organified onto tyrosine residues of thyroglobulin. Coupling of iodinated tyrosines yields MIT (mono‑iodotyrosine) and DIT (di‑iodotyrosine); coupling of DIT+MIT forms T3, DIT+DIT forms T4. The colloid‑bound hormones are endocytosed, proteolysed and released into circulation, bound mainly to thyroxine‑binding globulin (TBG). TSH from the anterior pituitary stimulates synthesis and release via cAMP. Peripheral conversion of T4 to T3 occurs in liver, kidney and brain by type‑1 and type‑2 deiodinases; type‑3 deiodinase inactivates hormones to reverse T3 (rT3). T3 binds nuclear thyroid‑hormone receptors (TRα, TRβ) forming heterodimers with RXR, regulating gene transcription that increases basal metabolic rate, O₂ consumption, heat production, protein synthesis, and potentiates catecholamine action. Negative feedback: high T3/T4 suppress TSH and TRH. Iodine deficiency reduces hormone synthesis, causing goitre; excess iodine (Wolff‑Chaikoff effect) transiently inhibits organification. Clinical states: hypothyroidism (low T3/T4, high TSH) – fatigue, weight gain; hyperthyroidism (high T3/T4, low TSH) – weight loss, tachycardia, exophthalmos.",
+      "keyPoints": [
+        "T4 contains four iodine atoms; T3 contains three and is the active hormone",
+        "Iodide uptake via Na+/I‑symporter and organification by thyroid peroxidase are iodine‑dependent steps",
+        "Peripheral conversion of T4 → T3 by type‑1 and type‑2 deiodinases provides most circulating T3",
+        "T3‑TR complex regulates genes that raise basal metabolic rate and enhance catecholamine effects",
+        "Negative feedback: high T3/T4 ↓ TRH and TSH; low T3/T4 ↑ TSH"
+      ],
+      "neetTips": [
+        "Remember: T4 is a pro‑hormone; T3 is the biologically active form",
+        "Link iodine deficiency → reduced T3/T4 synthesis → goitre – a high‑yield fact",
+        "Recall that deiodinases type‑1 (liver/kidney) and type‑2 (brain) generate active T3",
+        "T3‑TR binding increases Na⁺/K⁺‑ATPase, uncouples oxidative phosphorylation – key for metabolism questions",
+        "In feedback loops, TSH is the most sensitive clinical marker for thyroid status"
+      ]
+    },
+    {
+      "topic": "Iodine requirement",
+      "heading": "Importance of Iodine in Thyroid Hormone Production",
+      "content": "Iodine is incorporated into the amino acid tyrosine within the thyroid follicular cell to form monoiodotyrosine (MIT) and diiodotyrosine (DIT). Coupling of MIT and DIT yields T3, while coupling of two DIT molecules yields T4. The thyroid gland concentrates iodine from plasma via the sodium‑iodide symporter (NIS), achieving intracellular concentrations ~30‑40 times plasma levels. The Recommended Dietary Allowance (RDA) for iodine in India is 150 µg/day for adults and 250 µg/day for pregnant/lactating women. Deficiency leads to reduced T3/T4 synthesis, elevated TSH, goitre, and in severe cases, cretinism. Excess iodine can trigger the Wolff‑Chaikoff effect, transiently inhibiting hormone synthesis; the gland normally escapes this inhibition after 48 h. Iodine status is assessed by urinary iodine concentration, with >100 µg/L indicating sufficiency.",
+      "keyPoints": [
+        "Iodine is required for synthesis of MIT and DIT, precursors of T3 and T4.",
+        "NIS actively transports iodine into thyroid follicular cells, concentrating it 30‑40‑fold.",
+        "RDA: 150 µg/day (adults), 250 µg/day (pregnant/lactating).",
+        "Deficiency → low T3/T4, high TSH, goitre, cretinism; excess → Wolff‑Chaikoff effect.",
+        "Urinary iodine >100 µg/L denotes adequate intake."
+      ],
+      "neetTips": [
+        "Remember the coupling reactions: MIT+DIT = T3, DIT+DIT = T4 – a classic NEET fact.",
+        "Link iodine deficiency to goitre and cretinism; these are frequent MCQ stems.",
+        "Wolff‑Chaikoff effect is a high‑yield concept for excess iodine questions.",
+        "RDA values are often asked; memorize 150 µg (adult) and 250 µg (pregnant)."
+      ]
+    },
+    {
+      "topic": "Thyroid hormone functions",
+      "heading": "Thyroid Hormone Actions and Related Endocrine Interactions",
+      "content": "Thyroid hormones (T3 = triiodothyronine, T4 = thyroxine) are iodinated derivatives of tyrosine that regulate basal metabolic rate, heat production, protein synthesis and sympathetic nervous system sensitivity. T4 is a pro‑hormone; peripheral deiodinases convert it to the more active T3. Both hormones increase Na⁺/K⁺‑ATPase activity, stimulate mitochondrial oxidative phosphorylation, and up‑regulate β‑adrenergic receptors, enhancing catecholamine effects. Iodine availability is essential; deficiency reduces T3/T4 synthesis, causing hypothyroidism. Calcitonin (from C‑cells) lowers serum Ca²⁺ by inhibiting osteoclasts, whereas parathyroid hormone (PTH) raises Ca²⁺ by stimulating bone resorption, renal Ca²⁺ reabsorption and activation of vitamin D. Calcium homeostasis is a balance between calcitonin and PTH. Aldosterone (zona glomerulosa) promotes Na⁺ reabsorption and K⁺ excretion, maintaining extracellular fluid volume. Cortisol (zona fasciculata) exerts gluconeogenic, anti‑inflammatory and protein‑catabolic effects; its secretion follows a circadian rhythm and is enhanced by ACTH. Adrenaline and noradrenaline (medulla) act via α/β‑adrenergic receptors to increase heart rate, glycogenolysis and lipolysis. Pancreatic β‑cells release insulin, facilitating glucose uptake, glycogen synthesis and lipogenesis; α‑cells release glucagon, stimulating glycogenolysis and gluconeogenesis. Blood glucose is tightly regulated by the insulin‑glucagon axis; dysregulation leads to diabetes mellitus (type 1 – autoimmune β‑cell destruction; type 2 – insulin resistance). Matching hormones to glands: Thyroid – T3/T4, Calcitonin; Parathyroid – PTH; Adrenal cortex – Aldosterone, Cortisol; Adrenal medulla – Adrenaline, Noradrenaline; Pancreas – Insulin, Glucagon.",
+      "keyPoints": [
+        "T3 is the biologically active thyroid hormone; T4 is a pro‑hormone converted peripherally.",
+        "Iodine deficiency impairs T3/T4 synthesis → hypothyroidism.",
+        "Calcitonin ↓ serum Ca²⁺; PTH ↑ serum Ca²⁺ – they act antagonistically.",
+        "Aldosterone regulates Na⁺/K⁺ balance and extracellular fluid volume.",
+        "Cortisol promotes gluconeogenesis, protein catabolism, and anti‑inflammatory actions.",
+        "Adrenaline/noradrenaline increase heart rate, glycogenolysis, and lipolysis via adrenergic receptors.",
+        "Insulin lowers blood glucose by promoting cellular uptake; glucagon raises glucose by hepatic glycogenolysis and gluconeogenesis.",
+        "Diabetes mellitus results from insulin deficiency (type 1) or resistance (type 2)."
+      ],
+      "neetTips": [
+        "Memorize the conversion: T4 → T3 (active) and the role of iodine.",
+        "Link calcitonin ↔ thyroid C‑cells and PTH ↔ parathyroid chief cells for quick recall.",
+        "Remember aldosterone’s effect: Na⁺ retention, K⁺ loss, water follows Na⁺.",
+        "Associate cortisol with stress response and its circadian peak in early morning.",
+        "Use the mnemonic \"A C E I G\" for adrenal hormones: Aldosterone, Cortisol, Epinephrine, (Nor)Epinephrine, Insulin/Glucagon (pancreas).",
+        "For calcium homeostasis, think: Calcitonin = “calcify” (decrease Ca²⁺), PTH = “parathyroid hormone” (increase Ca²⁺).",
+        "In diabetes questions, focus on insulin’s anabolic actions vs glucagon’s catabolic actions."
+      ]
+    },
+    {
+      "topic": "Calcitonin",
+      "heading": "Calcitonin: Synthesis, Secretion, Mechanism and Physiological Role",
+      "content": "Calcitonin is a 32‑amino‑acid peptide derived from the larger precursor procalcitonin. It is stored in secretory granules of C‑cells and released in response to elevated serum Ca²⁺, hypercalcemia, and gastrointestinal hormones such as gastrin. The hormone binds to G‑protein coupled receptors on osteoclasts, activating adenylate cyclase → ↑cAMP → inhibition of osteoclast ruffled border formation, reducing bone resorption. In the kidney, calcitonin decreases tubular reabsorption of Ca²⁺ and phosphate, promoting urinary excretion. The net effect is a rapid, short‑term reduction of plasma calcium. Calcitonin acts antagonistically to PTH; while PTH raises Ca²⁺ by stimulating osteoclast activity, renal Ca²⁺ reabsorption, and activation of vitamin D, calcitonin provides a counter‑regulatory brake, especially after meals or in pathological hypercalcemia. Clinically, synthetic salmon calcitonin is used in osteoporosis and Paget's disease, but its physiological role in humans is modest compared to PTH.",
+      "keyPoints": [
+        "Calcitonin is secreted by thyroid C‑cells in response to high serum Ca²⁺.",
+        "It binds to G‑protein coupled receptors on osteoclasts, raising cAMP and inhibiting bone resorption.",
+        "Renal action: reduces Ca²⁺ and phosphate reabsorption, increasing urinary excretion.",
+        "Acts antagonistically to PTH, providing a rapid, short‑term hypocalcemic effect.",
+        "Therapeutic use: synthetic calcitonin for osteoporosis and hypercalcemia management."
+      ],
+      "neetTips": [
+        "Remember the source (C‑cells) and trigger (↑ serum Ca²⁺) – easy recall for MCQs.",
+        "Link calcitonin’s action (↑cAMP) to inhibition of osteoclasts; contrast with PTH’s ↑IP₃/DAG pathway.",
+        "Focus on the antagonistic relationship: calcitonin ↓ Ca²⁺, PTH ↑ Ca²⁺ – a classic NEET comparison point."
+      ]
+    },
+    {
+      "topic": "Parathyroid gland",
+      "heading": "Anatomy, PTH Secretion and Calcium Regulation",
+      "content": "The parathyroid glands are usually four tiny, oval structures located on the posterior surface of the thyroid gland. Histologically they consist of chief cells (major source of PTH) and oxyphil cells (function not fully understood). PTH secretion is primarily stimulated by low serum Ca²⁺ via the calcium‑sensing receptor (CaSR) on chief cells and inhibited when Ca²⁺ rises. Vitamin D (1,25‑(OH)₂D₃) provides negative feedback. PTH acts on: 1) Bone – stimulates osteoclast activity indirectly through RANKL expression on osteoblasts, releasing Ca²⁺ and PO₄³⁻. 2) Kidney – increases Ca²⁺ reabsorption in the distal tubule, reduces phosphate reabsorption in the proximal tubule, and stimulates 1α‑hydroxylase to convert 25‑OH vitamin D to its active form. 3) Intestine – active vitamin D enhances dietary Ca²⁺ absorption. The net effect raises serum calcium while lowering phosphate. Calcitonin, secreted by thyroid C‑cells, opposes PTH by inhibiting osteoclasts, providing a rapid but short‑lived reduction in Ca²⁺. The balance between PTH and calcitonin ensures tight calcium homeostasis essential for neuromuscular function and coagulation.",
+      "keyPoints": [
+        "Parathyroid glands are four small glands on the posterior thyroid surface.",
+        "Chief cells secrete PTH; secretion is up‑regulated by low serum Ca²⁺ via CaSR.",
+        "PTH raises serum Ca²⁺ by acting on bone, kidney and activating vitamin D.",
+        "In kidney, PTH increases Ca²⁺ reabsorption, decreases phosphate reabsorption, and stimulates 1α‑hydroxylase.",
+        "Calcitonin from thyroid C‑cells antagonises PTH by inhibiting osteoclasts."
+      ],
+      "neetTips": [
+        "Remember the triad of PTH action: bone resorption, renal Ca²⁺ reabsorption, activation of vitamin D.",
+        "Link low serum Ca²⁺ → CaSR activation → ↑PTH; high Ca²⁺ → ↓PTH – a classic feedback loop for NEET questions.",
+        "Contrast PTH (↑Ca²⁺, ↓PO₄³⁻) with calcitonin (↓Ca²⁺, ↓bone resorption) for quick recall.",
+        "Focus on the role of 1α‑hydroxylase in the kidney – a key step linking PTH to intestinal Ca²⁺ absorption."
+      ]
+    },
+    {
+      "topic": "Parathyroid hormone",
+      "heading": "Parathyroid Hormone: Synthesis, Secretion and Mechanism of Action",
+      "content": "PTH is a 84‑amino‑acid peptide synthesized as pre‑pro‑PTH, processed to active hormone in the secretory granules of chief cells. Serum ionized Ca2+ is the main negative feedback; low Ca2+ stimulates, high Ca2+ suppresses release. Vitamin D (1,25‑(OH)2D3) provides positive feedback. PTH acts on three target sites: 1) Bone – binds PTH1R on osteoblasts, increasing RANKL expression and decreasing OPG, thereby stimulating osteoclast‑mediated bone resorption and releasing Ca2+ and PO4‑. 2) Kidney – enhances distal tubular Ca2+ reabsorption (via TRPV5 channels) and reduces proximal tubular phosphate reabsorption (via NaPi‑IIa down‑regulation), leading to phosphaturia. It also stimulates 1α‑hydroxylase in proximal tubule, converting 25‑OH vitamin D to active 1,25‑(OH)2D3, which augments intestinal Ca2+ absorption. 3) Intestine – indirect effect through active vitamin D, increasing transcription of calbindin and Ca2+ transport proteins. The net effect raises serum Ca2+ and lowers PO4‑. Calcitonin from thyroid C‑cells opposes PTH by inhibiting osteoclast activity, providing a rapid but short‑lived hypocalcemic response.",
+      "keyPoints": [
+        "PTH is secreted by chief cells of parathyroid glands in response to low serum Ca2+",
+        "Acts via PTH1R on osteoblasts to increase RANKL → osteoclast activation",
+        "In kidney, increases Ca2+ reabsorption and decreases phosphate reabsorption",
+        "Stimulates 1α‑hydroxylase → more active vitamin D → enhanced intestinal Ca2+ absorption",
+        "Calcitonin antagonises PTH actions on bone"
+      ],
+      "neetTips": [
+        "Remember the feedback loop: ↓Ca2+ → ↑PTH → ↑Ca2+; opposite for calcitonin",
+        "Link PTH actions to three target organs – bone (resorption), kidney (reabsorption & phosphaturia), intestine (via vitamin D)",
+        "Focus on PTH‑induced RANKL/OPG ratio change as the key to osteoclast activation",
+        "In NEET questions, PTH elevation is associated with hypercalcemia, hypophosphatemia, and increased 1,25‑(OH)2D3"
+      ]
+    },
+    {
+      "topic": "PTH",
+      "heading": "Parathyroid Hormone (PTH): Synthesis, Regulation and Action",
+      "content": "PTH is a 84‑amino‑acid peptide secreted by chief cells of the parathyroid glands in response to low serum Ca2+. Its secretion is inhibited by high Ca2+ (via Ca‑sensing receptors) and stimulated by low phosphate. PTH binds to PTH1 receptors (G‑protein coupled) on osteoblasts, renal tubular cells and the kidney’s distal tubule. In bone, it activates adenylate cyclase → cAMP → osteoblasts release RANKL, promoting osteoclast differentiation and bone resorption, releasing Ca2+ and PO4^3‑. In the kidney, PTH increases Ca2+ reabsorption in the distal convoluted tubule and reduces phosphate reabsorption in the proximal tubule. It also stimulates 1α‑hydroxylase in proximal tubule cells, enhancing conversion of 25‑OH vitamin D to active 1,25‑(OH)2D3, which increases intestinal Ca2+ absorption. The net effect raises serum Ca2+ and lowers phosphate, maintaining calcium homeostasis. Calcitonin, secreted by thyroid C‑cells, opposes PTH by inhibiting osteoclast activity, providing a rapid but short‑term reduction in serum Ca2+. Clinically, excess PTH causes hyperparathyroidism (hypercalcemia, bone demineralisation, nephrolithiasis) while deficiency leads to hypoparathyroidism (hypocalcemia, tetany).",
+      "keyPoints": [
+        "PTH is an 84‑aa peptide released by chief cells in response to hypocalcaemia.",
+        "Ca‑sensing receptors mediate negative feedback by extracellular Ca2+.",
+        "PTH raises serum Ca2+ by bone resorption, renal Ca2+ reabsorption and activation of vitamin D.",
+        "PTH decreases renal phosphate reabsorption, lowering serum phosphate.",
+        "Calcitonin antagonises PTH by inhibiting osteoclasts.",
+        "Hyperparathyroidism → hypercalcaemia, bone loss, kidney stones; hypoparathyroidism → hypocalcaemia, tetany."
+      ],
+      "neetTips": [
+        "Remember the three target organs of PTH: bone, kidney and intestine (via vitamin D).",
+        "Link low Ca2+ → ↑PTH → ↑cAMP pathway in osteoblasts → osteoclast activation.",
+        "Contrast PTH (↑Ca2+, ↓PO4) with calcitonin (↓Ca2+, ↑PO4) for quick recall.",
+        "Clinical vignette tip: stones, bones, groans, psychiatric overtones point to primary hyperparathyroidism."
+      ]
+    },
+    {
+      "topic": "Calcium regulation",
+      "heading": "Hormonal Control of Blood Calcium Levels",
+      "content": "Calcium homeostasis is tightly regulated by the parathyroid glands, thyroid C‑cells, and the active form of vitamin D (1,25‑(OH)2D3). When serum Ca2+ falls below the normal range (8.5‑10.5 mg/dL), the parathyroid chief cells secrete PTH. PTH raises Ca2+ by (i) stimulating osteoclast‑mediated bone resorption, (ii) increasing renal tubular reabsorption of Ca2+ in the distal convoluted tubule, and (iii) enhancing 1α‑hydroxylase activity in the kidney to convert 25‑OH vitamin D to 1,25‑(OH)2D3, which in turn increases intestinal Ca2+ absorption. Conversely, hypercalcaemia triggers release of calcitonin from thyroid C‑cells. Calcitonin binds to receptors on osteoclasts, inhibiting their activity and promoting bone deposition, while also modestly increasing renal Ca2+ excretion. The net effect of PTH and calcitonin is a negative feedback loop that keeps serum calcium within a narrow physiological window. Vitamin D deficiency disrupts this loop, leading to secondary hyperparathyroidism and bone demineralisation. The interplay of these hormones also influences phosphate balance: PTH reduces phosphate reabsorption in the proximal tubule, whereas calcitonin has minimal effect on phosphate.",
+      "keyPoints": [
+        "PTH is secreted in response to low serum Ca2+ and raises Ca2+ via bone resorption, renal reabsorption, and activation of vitamin D.",
+        "Calcitonin is released when Ca2+ is high; it inhibits osteoclasts and promotes Ca2+ excretion.",
+        "1,25‑(OH)2D3 (active vitamin D) increases intestinal Ca2+ absorption and works synergistically with PTH.",
+        "PTH decreases renal phosphate reabsorption, leading to phosphaturia; calcitonin does not significantly affect phosphate.",
+        "Negative feedback: high Ca2+ suppresses PTH and stimulates calcitonin; low Ca2+ does the opposite."
+      ],
+      "neetTips": [
+        "Remember the three actions of PTH – bone, kidney, and vitamin D activation – to quickly eliminate options in MCQs.",
+        "Calcitonin’s effect is short‑lived and mainly anti‑resorptive; it is rarely the primary regulator in NEET questions.",
+        "Link hypercalcaemia with increased calcitonin and suppressed PTH; link hypocalcaemia with elevated PTH.",
+        "Vitamin D deficiency mimics low Ca2+ signs but with high PTH – a classic clue for secondary hyperparathyroidism.",
+        "Phosphate trends help differentiate PTH (low serum phosphate) from calcitonin (no change)."
+      ]
+    },
+    {
+      "topic": "Adrenal gland",
+      "heading": "Structure, Hormones and Regulation of the Adrenal Gland",
+      "content": "The adrenal gland consists of an outer cortex and inner medulla. The cortex is divided into three concentric zones: (1) Zona glomerulosa – synthesises mineralocorticoid aldosterone under the control of the renin‑angiotensin‑aldosterone system (RAAS) and plasma K⁺; (2) Zona fasciculata – produces glucocorticoid cortisol, regulated primarily by ACTH from the anterior pituitary and modulated by CRH; (3) Zona reticularis – secretes adrenal androgens (DHEA, androstenedione) with minor ACTH influence. The medulla originates from neural crest cells and stores catecholamines—adrenaline (epinephrine) and noradrenaline (norepinephrine)—synthesised from tyrosine via tyrosine hydroxylase, DOPA decarboxylase, dopamine β‑hydroxylase and phenylethanolamine N‑methyltransferase. Sympathetic pre‑ganglionic fibers trigger rapid release of catecholamines during stress. Aldosterone acts on distal nephron Na⁺ channels (ENaC) and Na⁺/K⁺‑ATPase, promoting Na⁺ reabsorption and K⁺ excretion, thereby increasing extracellular fluid volume and blood pressure. Cortisol binds intracellular glucocorticoid receptors, modulating gluconeogenesis, protein catabolism, and anti‑inflammatory pathways; it also potentiates catecholamine action by up‑regulating α₁‑adrenergic receptors. Catecholamines act on α₁, α₂, β₁, β₂ receptors, producing vasoconstriction, increased cardiac output, glycogenolysis, and lipolysis. Clinical correlates: Conn’s syndrome (aldosterone excess → hypertension, hypokalaemia), Cushing’s syndrome (cortisol excess → hyperglycaemia, central obesity), pheochromocytoma (catecholamine excess → paroxysmal hypertension, tachycardia).",
+      "keyPoints": [
+        "Adrenal cortex zones: glomerulosa (aldosterone), fasciculata (cortisol), reticularis (androgens).",
+        "Aldosterone synthesis is stimulated by angiotensin II, high K⁺, and ACTH (minor).",
+        "Cortisol secretion is ACTH‑dependent; negative feedback by cortisol on hypothalamus and pituitary.",
+        "Catecholamines are stored in chromaffin granules and released via sympathetic stimulation.",
+        "Aldosterone increases Na⁺ reabsorption and K⁺ excretion in the distal nephron.",
+        "Cortisol enhances gluconeogenesis and up‑regulates α₁‑adrenergic receptors.",
+        "Catecholamines act on α₁ (vasoconstriction), α₂ (inhibition of insulin), β₁ (heart), β₂ (bronchodilation, glycogenolysis).",
+        "Key clinical syndromes: Conn’s (aldosterone excess), Cushing’s (cortisol excess), pheochromocytoma (catecholamine excess)."
+      ],
+      "neetTips": [
+        "Remember the three cortical zones and their primary hormones—use the mnemonic \"GF‑R\" (Glomerulosa‑Aldosterone, Fasciculata‑Cortisol, Reticularis‑Androgens).",
+        "Link aldosterone’s action to Na⁺/K⁺ balance and blood pressure—high yield for hypertension questions.",
+        "Cortisol’s dual role: metabolic (gluconeogenesis) and permissive for catecholamines—crucial for stress‑response items.",
+        "Catecholamine receptor specificity: β₁ → heart, β₂ → bronchi & glycogenolysis, α₁ → vasoconstriction—use for pharmacology questions.",
+        "Clinical pearls: Conn’s → hypokalaemia, Cushing’s → moon face, pheochromocytoma → episodic headache‑palpitations‑sweating."
+      ]
+    },
+    {
+      "topic": "Adrenal cortex hormones",
+      "heading": "Structure, Synthesis, Regulation and Actions of Adrenal Cortex Hormones",
+      "content": "The adrenal cortex is divided into three concentric zones. The zona glomerulosa (outermost) secretes mineralocorticoids, chiefly aldosterone, which regulates Na⁺/K⁺ balance and extracellular fluid volume by acting on the distal nephron. Aldosterone synthesis is stimulated by angiotensin II, elevated plasma K⁺, and ACTH (minor role). The zona fasciculata (middle) produces glucocorticoids, primarily cortisol, which modulates carbohydrate, protein and lipid metabolism, suppresses inflammation and maintains vascular tone. Cortisol synthesis is driven by ACTH via the cAMP‑PKA pathway; its secretion follows a circadian rhythm (peak early morning). The zona reticularis (inner) secretes adrenal androgens, mainly dehydroepiandrosterone (DHEA) and its sulfate, which serve as peripheral precursors for testosterone and estrogen. Androgen production is also ACTH‑dependent but less tightly regulated. All three hormone classes share the cholesterol‑derived steroidogenesis pathway: cholesterol → pregnenolone → specific intermediates → final hormone, catalyzed by distinct enzymes (e.g., aldosterone synthase in zona glomerulosa, 11β‑hydroxylase in zona fasciculata). Negative feedback loops operate: cortisol inhibits ACTH release from the pituitary; aldosterone is regulated by the renin‑angiotensin‑aldosterone system (RAAS). Clinical correlations include primary aldosteronism (Conn’s syndrome) causing hypertension, Cushing’s syndrome from excess cortisol leading to hyperglycemia, central obesity and immunosuppression, and adrenal insufficiency (Addison’s disease) presenting with hypotension, hyponatremia and hyperkalemia.",
+      "keyPoints": [
+        "Three cortical zones produce distinct hormones: aldosterone (mineralocorticoid), cortisol (glucocorticoid), DHEA (androgen).",
+        "Aldosterone synthesis is primarily regulated by angiotensin II and plasma K⁺; it increases Na⁺ reabsorption and K⁺ excretion in the distal tubule.",
+        "Cortisol secretion follows a diurnal rhythm, is ACTH‑dependent, and exerts metabolic, anti‑inflammatory and vascular effects.",
+        "Negative feedback: cortisol suppresses ACTH; aldosterone is controlled by the RAAS, not directly by ACTH.",
+        "Enzymatic specificity: aldosterone synthase (CYP11B2) in zona glomerulosa; 11β‑hydroxylase (CYP11B1) in zona fasciculata.",
+        "Clinical links: primary aldosteronism → hypertension; Cushing’s syndrome → hyperglycemia, muscle wasting; Addison’s disease → hyponatremia, hyperkalemia."
+      ],
+      "neetTips": [
+        "Remember the zone‑hormone map (glomerulosa‑aldosterone, fasciculata‑cortisol, reticularis‑DHEA) for quick recall.",
+        "Link aldosterone regulation to the RAAS; ACTH plays only a minor role.",
+        "Cortisol’s circadian peak (6‑8 am) is a frequent NEET fact‑check question.",
+        "Associate clinical syndromes: Conn’s = excess aldosterone, Cushing’s = excess cortisol, Addison’s = deficient cortisol & aldosterone.",
+        "Focus on enzyme specificity (aldosterone synthase vs 11β‑hydroxylase) when answering steroidogenesis pathway questions."
+      ]
+    },
+    {
+      "topic": "Mineralocorticoids",
+      "heading": "Aldosterone – Synthesis, Action and Regulation",
+      "content": "Aldosterone is the principal mineralocorticoid secreted by the zona glomerulosa of the adrenal cortex. Its synthesis is stimulated by angiotensin II, elevated plasma K⁺, and ACTH (minor role). Aldosterone binds intracellular mineralocorticoid receptors (MR) in the cytoplasm, translocates to the nucleus and up‑regulates transcription of Na⁺/K⁺‑ATPase and epithelial Na⁺ channels (ENaC) in the distal nephron and collecting duct. The net effect is increased Na⁺ reabsorption, water retention, and K⁺ excretion, raising extracellular fluid volume and blood pressure. Negative feedback occurs via restored blood pressure and reduced renin release. In the absence of sufficient 11β‑HSD2 activity, cortisol can occupy MR, leading to apparent mineralocorticoid excess. Clinically, hyperaldosteronism causes hypertension, hypokalemia, metabolic alkalosis; hypoaldosteronism leads to salt‑wasting, hypotension, hyperkalemia.",
+      "keyPoints": [
+        "Aldosterone is produced in the zona glomerulosa of adrenal cortex.",
+        "Major secretagogues: angiotensin II, high K⁺, ACTH (weak).",
+        "Acts via intracellular MR → ↑ transcription of ENaC & Na⁺/K⁺‑ATPase.",
+        "Results: Na⁺ reabsorption, K⁺ excretion, water retention, ↑BP.",
+        "11β‑HSD2 converts cortisol to cortisone, protecting MR from cortisol.",
+        "Hyperaldosteronism → hypertension, hypokalemia, metabolic alkalosis."
+      ],
+      "neetTips": [
+        "Remember the three secretagogues; angiotensin II is the most potent.",
+        "Link aldosterone action to ENaC up‑regulation – a high‑yield NEET fact.",
+        "Distinguish mineralocorticoid excess (hyperaldosteronism) from glucocorticoid excess by checking potassium levels.",
+        "Recall 11β‑HSD2 role to avoid confusion between cortisol and aldosterone effects."
+      ]
+    },
+    {
+      "topic": "Aldosterone",
+      "heading": "Aldosterone – Synthesis, Regulation and Action",
+      "content": "Aldosterone is a steroid hormone produced in the zona glomerulosa of the adrenal cortex. Its synthesis follows the cholesterol → pregnenolone → progesterone → deoxycorticosterone → corticosterone → aldosterone pathway, catalysed by specific enzymes (e.g., aldosterone synthase, CYP11B2). Regulation is primarily by the renin‑angiotensin‑aldosterone system (RAAS): a fall in arterial pressure or Na⁺ load stimulates renin release, generating angiotensin II which binds AT₁ receptors on zona glomerulosa cells, enhancing aldosterone secretion. Elevated plasma K⁺ directly depolarises zona glomerulosa cells, increasing aldosterone release via calcium influx. ACTH has a minor acute effect. Aldosterone acts on the principal cells of the distal convoluted tubule and collecting duct by binding intracellular mineralocorticoid receptors (MR). The hormone‑receptor complex translocates to the nucleus, up‑regulating transcription of the epithelial Na⁺ channel (ENaC) and Na⁺/K⁺‑ATPase. Consequently, Na⁺ reabsorption and K⁺ excretion increase, water follows osmotically, raising extracellular fluid volume and blood pressure. Pathologically, excess aldosterone causes primary hyperaldosteronism (Conn’s syndrome) with hypertension, hypokalaemia and metabolic alkalosis; deficiency leads to Addison’s disease with hypotension, hyponatraemia and hyperkalaemia.",
+      "keyPoints": [
+        "Aldosterone is synthesized in the zona glomerulosa of the adrenal cortex via the steroidogenic pathway involving aldosterone synthase (CYP11B2).",
+        "Main regulators: renin‑angiotensin‑II axis, plasma K⁺ concentration, and to a lesser extent ACTH.",
+        "Acts through intracellular mineralocorticoid receptors to increase transcription of ENaC and Na⁺/K⁺‑ATPase in distal nephron.",
+        "Physiological effects: ↑ Na⁺ reabsorption, ↑ water retention, ↑ blood pressure; ↓ K⁺ and H⁺ excretion.",
+        "Clinical relevance: primary hyperaldosteronism → hypertension, hypokalaemia; adrenal insufficiency → hypotension, hyperkalaemia."
+      ],
+      "neetTips": [
+        "Remember the three major regulators – Angiotensin II, K⁺ and ACTH – and rank them by potency (Ang II > K⁺ > ACTH).",
+        "Link aldosterone’s action to the MR‑ENaC pathway; this connection is frequently asked in NEET diagrams.",
+        "Clinical vignette tip: hypertension with low K⁺ points to excess aldosterone (Conn’s syndrome).",
+        "In questions on fluid balance, associate aldosterone with Na⁺ retention and water reabsorption, not directly with Ca²⁺ homeostasis."
+      ]
+    },
+    {
+      "topic": "Glucocorticoids",
+      "heading": "Structure, Synthesis, Mechanism and Clinical Significance of Glucocorticoids",
+      "content": "Glucocorticoids are C21 steroid hormones derived from cholesterol. In the adrenal cortex, cholesterol is converted to pregnenolone and subsequently to cortisol via 17‑hydroxylase and 21‑hydroxylase enzymes. Their secretion is stimulated by ACTH from the anterior pituitary and follows a circadian rhythm, peaking in early morning. Being lipophilic, cortisol diffuses across the plasma membrane and binds to cytosolic glucocorticoid receptors (GR). The hormone‑receptor complex translocates to the nucleus, binds glucocorticoid response elements (GRE) on DNA and modulates transcription of target genes. Metabolic actions include stimulation of gluconeogenesis in liver, proteolysis in muscle, and lipolysis in adipose tissue, leading to increased blood glucose. Anti‑inflammatory effects arise from inhibition of phospholipase A2, suppression of NF‑κB and reduced cytokine production. Negative feedback on hypothalamus and pituitary limits ACTH release. Clinically, excess cortisol causes Cushing’s syndrome (central obesity, hypertension, hyperglycemia), while deficiency leads to Addison’s disease (hypotension, hypoglycemia). Synthetic glucocorticoids (e.g., prednisolone) exploit these actions for asthma, rheumatoid arthritis and transplant rejection prophylaxis.",
+      "keyPoints": [
+        "Cortisol is the major human glucocorticoid produced in adrenal zona fasciculata",
+        "ACTH regulates cortisol secretion; circadian peak in early morning",
+        "Cortisol‑GR complex acts as transcription factor binding GREs",
+        "Promotes gluconeogenesis, protein catabolism and lipolysis → raises blood glucose",
+        "Potent anti‑inflammatory action via inhibition of phospholipase A2 and NF‑κB",
+        "Negative feedback on hypothalamus‑pituitary axis controls ACTH levels",
+        "Cushing’s syndrome = cortisol excess; Addison’s disease = cortisol deficiency"
+      ],
+      "neetTips": [
+        "Remember cortisol’s dual metabolic (gluconeogenesis) and anti‑inflammatory roles for NEET questions",
+        "Link ACTH surge to morning cortisol peak – a common MCQ hook",
+        "Cushing’s features (moon face, buffalo hump) are high‑yield clinical clues",
+        "Synthetic glucocorticoids mimic cortisol; recall they suppress immune response"
+      ]
+    },
+    {
+      "topic": "Cortisol",
+      "heading": "Structure, Biosynthesis, Regulation and Actions of Cortisol",
+      "content": "Cortisol (hydrocortisone) is a steroid hormone derived from cholesterol. In the zona fasciculata, cholesterol is converted to pregnenolone, then to 17‑hydroxypregnenolone, 17‑hydroxyprogesterone and finally to cortisol by the enzymes 21‑hydroxylase and 11β‑hydroxylase. ACTH released from the anterior pituitary binds to MC2R on adrenal cortical cells, stimulating cAMP‑PKA pathway and up‑regulating steroidogenic acute regulatory protein (StAR) for cholesterol transport into mitochondria. Cortisol secretion follows a circadian rhythm (peak early morning, nadir midnight) and a diurnal variation with stress‑induced spikes. Cortisol diffuses into target cells, binds cytosolic glucocorticoid receptors, translocates to the nucleus and modulates gene transcription. Metabolically, it stimulates hepatic gluconeogenesis, inhibits peripheral glucose uptake, promotes protein catabolism and lipolysis, and antagonises insulin action, thereby raising blood glucose. It exerts potent anti‑inflammatory and immunosuppressive effects by inhibiting NF‑κB and cytokine production. Negative feedback on hypothalamic CRH and pituitary ACTH maintains homeostasis. Clinically, excess cortisol causes Cushing’s syndrome (central obesity, hypertension, hyperglycaemia) while deficiency leads to Addison’s disease (hypotension, hypoglycaemia, hyperpigmentation).",
+      "keyPoints": [
+        "Cortisol is synthesized in the zona fasciculata from cholesterol via 21‑hydroxylase and 11β‑hydroxylase.",
+        "ACTH via MC2R and cAMP‑PKA is the principal regulator; cortisol follows a circadian rhythm.",
+        "Glucocorticoid receptor‑mediated gene transcription drives gluconeogenesis, protein catabolism and lipolysis.",
+        "Cortisol raises blood glucose and opposes insulin – crucial for stress‑induced hyperglycaemia.",
+        "Anti‑inflammatory action is through inhibition of NF‑κB and cytokine synthesis.",
+        "Negative feedback on CRH and ACTH maintains cortisol homeostasis.",
+        "Clinical extremes: Cushing’s syndrome (excess) and Addison’s disease (deficiency)."
+      ],
+      "neetTips": [
+        "Remember the enzyme sequence: cholesterol → pregnenolone → 17‑OH‑pregnenolone → 17‑OH‑progesterone → cortisol (21‑ and 11β‑hydroxylases).",
+        "Link ACTH surge to cortisol rise during stress and its morning peak – a common NEET fact pattern.",
+        "Focus on cortisol’s metabolic effects: ↑ gluconeogenesis, ↓ peripheral glucose uptake, ↑ protein breakdown – key for blood‑glucose regulation questions.",
+        "Cortisol’s anti‑inflammatory mechanism (NF‑κB inhibition) is frequently asked in immunology‑related items.",
+        "Cushing’s vs Addison’s clinical features are high‑yield; associate Cushing’s with hyperglycaemia and hypertension."
+      ]
+    },
+    {
+      "topic": "Adrenal androgens",
+      "heading": "Biosynthesis, Regulation and Physiological Role of Adrenal Androgens",
+      "content": "Adrenal androgens, mainly dehydroepiandrosterone (DHEA) and its sulfate (DHEA‑S) and androstenedione, are synthesized from cholesterol via the Δ5‑steroid pathway in the zona reticularis of the adrenal cortex. The key enzymatic steps involve cholesterol side‑chain cleavage (CYP11A1), 17α‑hydroxylase/17,20‑lyase (CYP17A1) converting pregnenolone to 17‑hydroxypregnenolone and then to DHEA, and 3β‑hydroxysteroid dehydrogenase converting DHEA to androstenedione. ACTH stimulates the entire steroidogenic cascade, but adrenal androgen output is also modulated by intra‑adrenal factors such as intra‑adrenal ACTH receptors and age‑related decline in zona reticularis activity. Once released into circulation, DHEA and androstenedione are weakly androgenic but are peripherally converted by aromatase and 5α‑reductase in target tissues to potent sex steroids (testosterone, estradiol, dihydrotestosterone). Physiologically, adrenal androgens contribute to pubic and axillary hair development, libido, and serve as a source of sex steroids after menopause. Clinically, excess production occurs in congenital adrenal hyperplasia (21‑hydroxylase deficiency) and adrenal tumors, leading to virilization; deficiency may manifest as delayed puberty. Their measurement (DHEA‑S) is a useful marker of adrenal function.",
+      "keyPoints": [
+        "Adrenal androgens are produced in the zona reticularis of the adrenal cortex.",
+        "Primary adrenal androgens are DHEA, DHEA‑S and androstenedione.",
+        "Biosynthesis follows the Δ5‑steroid pathway; CYP17A1 provides 17α‑hydroxylase and 17,20‑lyase activities.",
+        "ACTH is the main regulator, but androgen output declines with age.",
+        "Peripheral conversion of DHEA/androstenedione yields testosterone, estradiol and DHT.",
+        "Excess adrenal androgens cause virilization in congenital adrenal hyperplasia and adrenal tumors."
+      ],
+      "neetTips": [
+        "Remember the sequence: Cholesterol → Pregnenolone → 17‑hydroxypregnenolone → DHEA → Androstenedione → Testosterone/Estradiol (peripheral).",
+        "Link ACTH stimulation directly to zona reticularis activity for NEET‑style regulation questions.",
+        "Associate DHEA‑S as the most reliable clinical marker of adrenal androgen secretion.",
+        "In clinical scenarios, differentiate adrenal from gonadal androgen excess by checking cortisol levels and ACTH response."
+      ]
+    },
+    {
+      "topic": "Adrenal medulla",
+      "heading": "Structure, Hormone Synthesis and Function of the Adrenal Medulla",
+      "content": "The adrenal medulla is the inner core of the adrenal gland, composed of chromaffin cells derived from neural crest. It receives pre‑ganglionic sympathetic fibers (preganglionic splanchnic nerves) that release acetylcholine, triggering rapid exocytosis of catecholamines. The primary hormones are adrenaline (epinephrine) and noradrenaline (norepinephrine). Synthesis begins with tyrosine → DOPA → dopamine → norepinephrine; in adrenal medullary cells, dopamine β‑hydroxylase converts norepinephrine to adrenaline. Release is regulated by sympathetic stimulation, plasma glucose, and stress hormones. Adrenaline acts mainly on β‑adrenergic receptors, increasing heart rate, cardiac output, bronchodilation, glycogenolysis, and lipolysis; noradrenaline preferentially stimulates α‑adrenergic receptors, causing vasoconstriction and raising peripheral resistance. The combined effect constitutes the ‘fight‑or‑flight’ response. Clinically, excess secretion leads to pheochromocytoma (paroxysmal hypertension, tachycardia, headache), while adrenal insufficiency can cause hypotension and hypoglycemia.",
+      "keyPoints": [
+        "Chromaffin cells of the adrenal medulla are neural‑crest derived and receive pre‑ganglionic sympathetic innervation.",
+        "Catecholamine synthesis pathway: tyrosine → DOPA → dopamine → norepinephrine → (adrenal medulla) adrenaline.",
+        "Adrenaline primarily stimulates β‑adrenergic receptors; noradrenaline mainly α‑adrenergic receptors.",
+        "Catecholamines rapidly increase heart rate, cardiac output, bronchodilation, glycogenolysis and lipolysis.",
+        "Pheochromocytoma presents with episodic hypertension, palpitations, headache, and sweating."
+      ],
+      "neetTips": [
+        "Remember the enzyme sequence for catecholamine synthesis; dopamine β‑hydroxylase is the key step unique to adrenal medulla.",
+        "Link adrenaline → β‑receptors (↑ heart, bronchi) and noradrenaline → α‑receptors (↑ vascular tone) for quick recall.",
+        "Fight‑or‑flight effects are mediated by both hormones; focus on glycogenolysis and lipolysis for glucose regulation questions.",
+        "Clinical clue: episodic triad (headache, sweating, tachycardia) points to pheochromocytoma."
+      ]
+    },
+    {
+      "topic": "Adrenaline",
+      "heading": "Adrenaline (Epinephrine): Biosynthesis, Release and Actions",
+      "content": "Adrenaline is synthesized in chromaffin cells of the adrenal medulla from the amino acid tyrosine. The pathway follows: tyrosine → L‑DOPA (via tyrosine hydroxylase) → dopamine (via DOPA decarboxylase) → norepinephrine (via dopamine β‑hydroxylase) → adrenaline (via phenylethanolamine N‑methyltransferase). Release is triggered by sympathetic pre‑ganglionic acetylcholine, stress, hypoglycaemia, and exercise, leading to exocytosis of dense‑core granules. Adrenaline acts on α1, α2, β1, β2 and β3 adrenergic receptors, all G‑protein coupled. α1 receptors (Gq) raise intracellular Ca²⁺ causing vasoconstriction; α2 receptors (Gi) inhibit adenylate cyclase, reducing cAMP and providing negative feedback on release. β receptors (Gs) stimulate adenylate cyclase, increasing cAMP and activating protein kinase A. The net physiological responses include: • Cardiac: ↑ heart rate, contractility and AV node conduction (β1). • Vascular: vasoconstriction in skin, gut and kidneys (α1) and vasodilation in skeletal muscle and coronary arteries (β2). • Respiratory: bronchodilation (β2). • Metabolic: glycogenolysis in liver and muscle, lipolysis in adipose tissue, and inhibition of insulin release (β2). Noradrenaline, produced in the same pathway, has a higher affinity for α receptors and a lesser β effect, explaining its predominant vasoconstrictive role. Clinically, exogenous adrenaline is the drug of choice for anaphylactic shock, cardiac arrest (CPR), and severe asthma exacerbations due to its rapid α and β actions.",
+      "keyPoints": [
+        "Adrenaline is derived from tyrosine via L‑DOPA, dopamine, norepinephrine and phenylethanolamine N‑methyltransferase.",
+        "Release is stimulated by sympathetic acetylcholine, stress, hypoglycaemia and exercise.",
+        "Acts on α1, α2, β1, β2 and β3 receptors; α1 → vasoconstriction, α2 → feedback inhibition, β → ↑cAMP.",
+        "β1 effects: ↑ heart rate, contractility, AV conduction; β2 effects: bronchodilation, vasodilation in skeletal muscle, glycogenolysis and lipolysis.",
+        "Noradrenaline preferentially activates α receptors, producing stronger vasoconstriction than adrenaline.",
+        "Adrenaline is the first‑line drug in anaphylaxis, cardiac arrest and severe bronchospasm."
+      ],
+      "neetTips": [
+        "Remember the enzyme phenylethanolamine N‑methyltransferase is the final step unique to adrenaline formation.",
+        "Link receptor subtype to physiological response: α1‑vasoconstriction, β1‑heart, β2‑bronchi and metabolism.",
+        "In NEET questions, differentiate adrenaline (strong β activity) from noradrenaline (dominant α activity).",
+        "Clinical scenarios often ask the drug of choice for anaphylaxis – recall adrenaline’s combined α and β actions."
+      ]
+    },
+    {
+      "topic": "Noradrenaline",
+      "heading": "Noradrenaline: Synthesis, Release and Actions",
+      "content": "Noradrenaline (norepinephrine) is a catecholamine derived from the amino acid tyrosine. Tyrosine → L‑DOPA (tyrosine hydroxylase) → dopamine (DOPA decarboxylase) → noradrenaline (dopamine β‑hydroxylase). It is stored in chromaffin granules of the adrenal medulla and in sympathetic nerve terminals. Release is triggered by acetylcholine‑mediated depolarisation of chromaffin cells or sympathetic nerve firing. Noradrenaline acts on α1, α2 and β1/β2 adrenergic receptors. α1 activation causes vasoconstriction via phospholipase C‑IP3‑Ca2+ pathway; α2 activation inhibits further noradrenaline release (negative feedback). β1 stimulation increases cardiac contractility and rate, while β2 mediates bronchodilation and glycogenolysis. Physiologically, noradrenaline raises blood pressure, redirects blood to skeletal muscles, mobilises glucose and fatty acids, and prepares the body for ‘fight‑or‑flight’. It also contributes to pupil dilation (mydriasis) and central alertness. Clinically, excess secretion (pheochromocytoma) produces sustained hypertension, while β‑blockers or α‑antagonists modulate its effects. Noradrenaline’s role in blood‑glucose regulation complements adrenaline, making it a key focus for NEET questions on stress‑induced hyperglycaemia.",
+      "keyPoints": [
+        "Biosynthesis: Tyrosine → L‑DOPA → Dopamine → Noradrenaline",
+        "Stored in adrenal medulla chromaffin granules and sympathetic nerve endings",
+        "Released by acetylcholine‑induced depolarisation",
+        "Acts on α1, α2 and β1/β2 adrenergic receptors",
+        "α1 → vasoconstriction; α2 → inhibits further release; β1 → ↑ cardiac output; β2 → glycogenolysis, bronchodilation",
+        "Major physiological effects: ↑ BP, ↑ heart rate, pupil dilation, mobilises glucose and lipids",
+        "Excess → pheochromocytoma, sustained hypertension"
+      ],
+      "neetTips": [
+        "Remember the enzyme sequence for catecholamine synthesis; dopamine β‑hydroxylase is the key step unique to noradrenaline",
+        "Link receptor subtype to specific action (α1‑vasoconstriction, α2‑feedback inhibition, β1‑heart, β2‑glycogenolysis) for quick recall",
+        "Compare adrenaline vs noradrenaline: adrenaline has stronger β‑effects, noradrenaline predominates in α‑mediated vasoconstriction",
+        "Relate noradrenaline’s role in stress‑induced hyperglycaemia to NEET questions on blood glucose regulation"
+      ]
+    },
+    {
+      "topic": "Fight or flight response",
+      "heading": "Physiology and Hormonal Regulation of the Fight or Flight Response",
+      "content": "Activation of the hypothalamus triggers the sympathetic nervous system, causing immediate release of catecholamines—adrenaline (epinephrine) and noradrenaline—from the adrenal medulla. These catecholamines bind to α and β adrenergic receptors, increasing heart rate, contractility, bronchodilation, and vasoconstriction in non‑essential vascular beds, thereby raising blood pressure and oxygen delivery. Simultaneously, the adrenal cortex secretes cortisol, which sustains the response by promoting gluconeogenesis, proteolysis, and lipolysis, ensuring a continuous glucose supply. Aldosterone may be released later to conserve Na⁺ and water, supporting blood volume during prolonged stress. The catecholamine surge also stimulates glycogenolysis in liver and muscle, while cortisol augments the effect by up‑regulating enzymes of glucose metabolism. Insulin secretion is suppressed, and glucagon release is enhanced, further elevating blood glucose. This coordinated hormonal network underlies the classic \"fight or flight\" physiology and is a frequent NEET examination theme.",
+      "keyPoints": [
+        "Sympathetic activation leads to rapid release of adrenaline and noradrenaline from the adrenal medulla",
+        "Catecholamines act via α1, β1, and β2 receptors to increase cardiac output, bronchodilation, and peripheral vasoconstriction",
+        "Cortisol from the adrenal cortex prolongs the stress response by stimulating gluconeogenesis, proteolysis, and lipolysis",
+        "Aldosterone conserves Na⁺ and water, maintaining blood volume during prolonged stress",
+        "Insulin secretion is inhibited while glucagon is stimulated, raising blood glucose levels"
+      ],
+      "neetTips": [
+        "Remember the receptor specificity: β1 → heart, β2 → bronchi, α1 → vasoconstriction",
+        "Cortisol’s role is to sustain glucose availability; it works synergistically with catecholamines",
+        "Aldosterone is not a primary fight‑or‑flight hormone but supports prolonged stress by volume regulation",
+        "High‑yield fact: adrenaline increases glycogenolysis via cAMP, while cortisol enhances gluconeogenic enzymes"
+      ]
+    },
+    {
+      "topic": "Pancreas",
+      "heading": "Endocrine Functions of the Pancreas",
+      "content": "The pancreas contains clusters of endocrine cells called the Islets of Langerhans. Beta (β) cells (≈70% of islet mass) synthesize and secrete insulin, a peptide hormone that promotes glucose uptake in muscle and adipose tissue, stimulates glycogen synthesis in liver, and inhibits hepatic gluconeogenesis. Alpha (α) cells (≈20%) produce glucagon, which raises blood glucose by stimulating hepatic glycogenolysis and gluconeogenesis. Delta (δ) cells release somatostatin, a paracrine inhibitor of both insulin and glucagon secretion. PP cells secrete pancreatic polypeptide, involved in gastrointestinal motility. Insulin release is triggered by elevated plasma glucose via GLUT2‑mediated uptake, ATP‑dependent closure of K⁺ channels, membrane depolarisation, Ca²⁺ influx, and exocytosis. Glucagon secretion is stimulated by hypoglycaemia, sympathetic activation, and amino acids, and is inhibited by insulin and somatostatin. The antagonistic actions of insulin and glucagon constitute the primary feedback loop for blood glucose regulation. Dysregulation leads to diabetes mellitus: Type 1 (autoimmune β‑cell destruction, absolute insulin deficiency) and Type 2 (insulin resistance with relative deficiency). Clinical markers include fasting plasma glucose, HbA1c, and oral glucose tolerance test. Management involves exogenous insulin, oral hypoglycaemic agents, diet, and lifestyle modifications.",
+      "keyPoints": [
+        "Islets of Langerhans contain α, β, δ and PP cells with distinct hormonal outputs",
+        "Insulin lowers blood glucose by enhancing peripheral uptake and hepatic storage",
+        "Glucagon raises blood glucose by stimulating hepatic glycogenolysis and gluconeogenesis",
+        "Insulin secretion is glucose‑dependent via GLUT2‑ATP‑K⁺ channel pathway",
+        "Glucagon release is triggered by hypoglycaemia and inhibited by insulin",
+        "Type 1 diabetes = autoimmune β‑cell loss; Type 2 diabetes = insulin resistance"
+      ],
+      "neetTips": [
+        "Memorise the percentage composition of islet cell types for quick recall",
+        "Link insulin’s actions to the acronym ‘GLUCOSE‑UP’: Glycogen synthesis, Lipogenesis, Utilisation, Cell uptake, Oxidation, Storage, Enzyme activation",
+        "Remember the trigger‑inhibit pattern: high glucose → insulin ↑, low glucose → glucagon ↑",
+        "For diabetes, focus on the pathophysiological difference between absolute vs relative insulin deficiency"
+      ]
+    },
+    {
+      "topic": "Insulin",
+      "heading": "Insulin: Synthesis, Release and Metabolic Effects",
+      "content": "Insulin is synthesized in pancreatic β‑cells as preproinsulin (signal peptide + proinsulin). Removal of the signal peptide yields proinsulin, which folds, forms three disulphide bonds and is packaged into secretory granules. Endoproteolytic cleavage of C‑peptide produces mature insulin (A‑chain + B‑chain). Secretion is triggered primarily by elevated blood glucose: glucose enters β‑cells via GLUT2, is phosphorylated by glucokinase, raises ATP/ADP ratio, closes K⁺‑ATP channels, depolarises the membrane, opens voltage‑gated Ca²⁺ channels and induces exocytosis. Incretins (GLP‑1, GIP), parasympathetic ACh and amino acids augment release, while sympathetic α₂‑adrenergic stimulation and somatostatin inhibit it. Insulin binds the α‑subunit of the insulin receptor (a tyrosine kinase), causing autophosphorylation of β‑subunits and recruitment of IRS proteins. The PI3K‑Akt pathway mediates translocation of GLUT4 to the plasma membrane (enhancing glucose uptake in muscle and adipose), activation of glycogen synthase (glycogenesis), inhibition of hormone‑sensitive lipase (lipogenesis) and suppression of hepatic gluconeogenesis. Insulin antagonises glucagon, maintaining euglycaemia. Deficiency or resistance leads to diabetes mellitus: type 1 (autoimmune β‑cell destruction) and type 2 (insulin resistance with relative secretory defect). Clinically, exogenous insulin analogues exploit rapid‑acting or long‑acting formulations to mimic physiological secretion patterns.",
+      "keyPoints": [
+        "Preproinsulin → proinsulin → insulin + C‑peptide; three disulphide bonds",
+        "Glucose‑stimulated insulin release: GLUT2 → glucokinase → ATP rise → K⁺‑ATP channel closure → Ca²⁺ influx",
+        "Incretins (GLP‑1, GIP) potentiate secretion; sympathetic α₂‑adrenergic input inhibits",
+        "Insulin receptor is a tyrosine kinase; downstream PI3K‑Akt pathway drives metabolic actions",
+        "Promotes GLUT4 translocation, glycogen synthesis, lipogenesis; suppresses gluconeogenesis and lipolysis",
+        "Insulin–glucagon axis maintains blood glucose homeostasis",
+        "Type 1 diabetes: autoimmune β‑cell loss; Type 2 diabetes: insulin resistance + secretory defect"
+      ],
+      "neetTips": [
+        "Remember GLUT2 and glucokinase are rate‑limiting for glucose sensing in β‑cells",
+        "Link insulin’s PI3K‑Akt cascade to each metabolic effect for quick recall",
+        "Contrast insulin (anabolism) with glucagon (catabolism) in NEET tables",
+        "Diabetes classification: memorize autoimmune vs resistance mechanisms",
+        "Relate C‑peptide presence to endogenous insulin secretion in clinical questions"
+      ]
+    },
+    {
+      "topic": "Glucagon",
+      "heading": "Glucagon: Synthesis, Secretion and Metabolic Actions",
+      "content": "Glucagon is a 29‑amino‑acid peptide derived from proglucagon in the α‑cells of the islets of Langerhans. Its secretion is stimulated by hypoglycaemia, sympathetic activation (β‑adrenergic), amino acids (especially arginine) and inhibited by hyperglycaemia, insulin and somatostatin. Glucagon binds to G‑protein‑coupled receptors on hepatocytes, activating adenylate cyclase → ↑cAMP → protein kinase A activation. PKA phosphorylates key enzymes: activates glycogen phosphorylase (glycogenolysis), inhibits glycogen synthase, stimulates fructose‑1,6‑bisphosphatase and phosphoenolpyruvate carboxykinase (gluconeogenesis). Net effect: rapid release of glucose‑6‑phosphate as free glucose into the bloodstream. Extra‑hepatic actions include lipolysis in adipose tissue (via hormone‑sensitive lipase) and modest ketogenesis. Clinically, glucagon deficiency or impaired response contributes to severe hypoglycaemia, while excess action exacerbates hyperglycaemia in diabetes mellitus. Therapeutically, glucagon injection is used for acute hypoglycaemic emergencies and in diagnostic tests for pancreatic α‑cell function.",
+      "keyPoints": [
+        "Glucagon is a 29‑aa peptide secreted by pancreatic α‑cells.",
+        "Stimuli: low blood glucose, β‑adrenergic activity, amino acids; inhibited by high glucose, insulin, somatostatin.",
+        "Acts via Gs‑protein receptor → ↑cAMP → PKA activation.",
+        "Promotes hepatic glycogenolysis and gluconeogenesis; inhibits glycogen synthesis.",
+        "Induces adipose lipolysis and supports ketone body formation.",
+        "Opposes insulin; together they maintain glucose homeostasis.",
+        "Deficiency → hypoglycaemia; excess action worsens hyperglycaemia in diabetes."
+      ],
+      "neetTips": [
+        "Remember the cAMP‑PKA cascade – it links glucagon receptor to metabolic enzymes.",
+        "Link glucagon’s primary target (liver) to its actions: glycogen breakdown and new glucose synthesis.",
+        "Contrast glucagon vs insulin: catabolic vs anabolic, hepatic vs peripheral effects.",
+        "In NEET questions, hypoglycaemia + α‑cell stimulus = glucagon release; hyperglycaemia + insulin = suppression.",
+        "Diabetes mellitus questions often ask about glucagon’s role in fasting hyperglycaemia."
+      ]
+    },
+    {
+      "topic": "Blood glucose regulation",
+      "heading": "Regulation of Blood Glucose Levels",
+      "content": "Blood glucose is tightly controlled by insulin and glucagon secreted by pancreatic β‑cells and α‑cells respectively. After a carbohydrate‑rich meal, rising plasma glucose stimulates β‑cells to release insulin, which promotes glucose uptake in muscle and adipose via GLUT4 translocation, stimulates glycogen synthase for hepatic and muscular glycogen synthesis, and inhibits hepatic gluconeogenesis and lipolysis. During fasting or stress, falling glucose triggers α‑cells to secrete glucagon, activating hepatic glycogen phosphorylase and phosphoenolpyruvate carboxykinase to mobilise glucose through glycogenolysis and gluconeogenesis. Catecholamines (adrenaline), cortisol and growth hormone provide secondary hyperglycaemic support by stimulating glycogenolysis and reducing peripheral glucose utilization. Dysregulation leads to diabetes mellitus: Type 1 results from autoimmune β‑cell destruction causing absolute insulin deficiency; Type 2 involves insulin resistance with relative insulin deficiency. Both conditions manifest with hyperglycaemia, polyuria, polydipsia, and long‑term micro‑vascular complications. Therapeutic control hinges on restoring insulin action (exogenous insulin, secretagogues) and reducing hepatic glucose output (metformin, SGLT2 inhibitors).",
+      "keyPoints": [
+        "Insulin lowers blood glucose by enhancing cellular uptake, glycogen synthesis and inhibiting gluconeogenesis",
+        "Glucagon raises blood glucose by stimulating hepatic glycogenolysis and gluconeogenesis",
+        "Catecholamines, cortisol and growth hormone act as secondary hyperglycaemic hormones",
+        "Type 1 diabetes = absolute insulin deficiency; Type 2 diabetes = insulin resistance with relative deficiency",
+        "Feedback loops: high glucose → insulin release; low glucose → glucagon release"
+      ],
+      "neetTips": [
+        "Memorise the opposite actions of insulin and glucagon on key metabolic pathways",
+        "Link clinical features (polyuria, polydipsia) directly to hyperglycaemia for quick recall",
+        "Remember cortisol and adrenaline act during stress – useful for questions on stress‑induced hyperglycaemia",
+        "Focus on the primary defect in each diabetes type to answer pathophysiology questions"
+      ]
+    },
+    {
+      "topic": "Diabetes mellitus",
+      "heading": "Diabetes Mellitus – Hormonal Control and Clinical Aspects",
+      "content": "Pancreatic β‑cells secrete insulin in response to elevated blood glucose; insulin promotes glucose uptake in muscle and adipose tissue, stimulates glycogen synthesis in liver, and inhibits lipolysis and gluconeogenesis. α‑cells release glucagon when glucose falls, stimulating hepatic glycogenolysis and gluconeogenesis. The balance between insulin and glucagon maintains euglycemia. Diabetes mellitus arises when this balance is disrupted. Type 1 diabetes is an autoimmune destruction of β‑cells leading to absolute insulin deficiency; patients require lifelong exogenous insulin. Type 2 diabetes involves peripheral insulin resistance combined with relative insulin deficiency; lifestyle modification and oral hypoglycemics are first‑line, with insulin added later. Chronic hyperglycaemia causes microvascular (retinopathy, nephropathy, neuropathy) and macrovascular (atherosclerosis) complications. Diagnostic criteria (fasting plasma glucose ≥126 mg/dL, 2‑h OGTT ≥200 mg/dL, HbA1c ≥6.5 %). Management emphasizes glycaemic control, monitoring, and prevention of complications.",
+      "keyPoints": [
+        "Insulin lowers blood glucose by enhancing cellular uptake and storage; glucagon raises glucose by hepatic output.",
+        "Type 1 diabetes = autoimmune β‑cell loss; Type 2 diabetes = insulin resistance + relative deficiency.",
+        "Diagnostic cut‑offs: FPG ≥ 126 mg/dL, 2‑h OGTT ≥ 200 mg/dL, HbA1c ≥ 6.5 %."
+      ],
+      "neetTips": [
+        "Remember the reciprocal actions of insulin and glucagon for blood‑glucose regulation.",
+        "Link clinical features (polyuria, polydipsia, weight loss) directly to hyperglycaemia.",
+        "Focus on diagnostic thresholds; they are frequently asked in NEET tables."
+      ]
+    },
+    {
+      "topic": "Hormonal antagonism",
+      "heading": "Hormonal Antagonism in Endocrine Regulation",
+      "content": "Hormonal antagonism ensures tight control of vital parameters. In the thyroid‑parathyroid axis, calcitonin (from C cells) lowers serum calcium by inhibiting osteoclasts, while parathyroid hormone (PTH) raises calcium by stimulating osteoclast activity, renal calcium reabsorption and activation of vitamin D. Thyroid hormones T3 and T4, synthesized from iodinated tyrosine residues, increase basal metabolic rate and potentiate catecholamine actions, complementing the rapid response of adrenaline. In the adrenal cortex, aldosterone promotes Na⁺ reabsorption and K⁺ excretion, counterbalancing the natriuretic effect of atrial natriuretic peptide (not listed but conceptually antagonistic). Cortisol exerts gluconeogenic and anti‑inflammatory effects, opposing insulin‑mediated glucose uptake. The adrenal medulla releases adrenaline and noradrenaline, which raise heart rate and glycogenolysis, while insulin from pancreatic β‑cells lowers blood glucose by facilitating cellular uptake; glucagon from α‑cells does the opposite, stimulating glycogenolysis and gluconeogenesis. Dysregulation of these antagonistic pairs leads to clinical states such as hyper‑ or hypothyroidism, hyperparathyroidism, hypertension, Cushing’s syndrome, and diabetes mellitus.",
+      "keyPoints": [
+        "Calcitonin and PTH have opposite actions on bone, kidney and intestinal calcium handling",
+        "T3/T4 synthesis requires iodine; they amplify catecholamine effects",
+        "Aldosterone increases Na⁺ reabsorption; cortisol raises blood glucose",
+        "Adrenaline/noradrenaline stimulate glycogenolysis; insulin promotes glucose uptake",
+        "Glucagon counteracts insulin by stimulating glycogenolysis and gluconeogenesis"
+      ],
+      "neetTips": [
+        "Remember the mnemonic C‑P for Calcium: Calcitonin ↓, PTH ↑",
+        "Link iodine deficiency directly to reduced T3/T4 synthesis",
+        "Aldosterone → Na⁺ retention → water retention → hypertension",
+        "Cortisol’s catabolic effect opposes insulin’s anabolic action",
+        "Insulin vs Glucagon: ‘I’ for ‘Increase uptake’, ‘G’ for ‘Generate glucose’"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Describe the synthesis, regulation and actions of thyroid hormones T3 and T4",
+    "Explain the antagonistic roles of calcitonin and PTH in calcium homeostasis",
+    "Identify the primary functions of adrenal hormones aldosterone, cortisol, adrenaline and noradrenaline",
+    "Outline the insulin‑glucagon axis and its relevance to blood glucose regulation",
+    "Differentiate the pathophysiology of type 1 and type 2 diabetes mellitus",
+    "Match each hormone to its gland and physiological role for NEET‑style questions",
+    "Explain the step‑wise synthesis of thyroxine and the role of iodine",
+    "Describe the peripheral conversion of T4 to T3 and its physiological significance",
+    "Interpret the feedback regulation of TSH by circulating thyroid hormones",
+    "Relate iodine deficiency/excess to thyroid disorders relevant for NEET",
+    "Describe the iodide uptake and organification steps leading to T3 synthesis",
+    "Explain how peripheral deiodination converts T4 to the active hormone T3",
+    "Interpret the hypothalamic‑pituitary‑thyroid feedback loop governing T3 levels",
+    "Relate T3’s metabolic actions to NEET‑UG clinical scenarios",
+    "Describe the iodine‑dependent steps in T3 and T4 synthesis",
+    "Explain the peripheral conversion of T4 to T3 and its physiological significance",
+    "Interpret the feedback regulation of thyroid hormones on TRH and TSH",
+    "Identify key clinical manifestations of hypo‑ and hyperthyroidism relevant to NEET",
+    "Explain the role of iodine in the biosynthesis of T3 and T4.",
+    "Describe the mechanism of iodine uptake by the thyroid gland.",
+    "Identify the dietary requirements of iodine and clinical consequences of its deficiency or excess.",
+    "Explain the synthesis, activation and systemic actions of T3 and T4.",
+    "Differentiate the opposing roles of calcitonin and PTH in calcium homeostasis.",
+    "Describe the physiological effects of aldosterone, cortisol, adrenaline and noradrenaline.",
+    "Compare insulin and glucagon mechanisms in blood glucose regulation.",
+    "Identify clinical conditions such as hypothyroidism, hyperparathyroidism and diabetes mellitus based on hormone dysfunction.",
+    "Describe the synthesis, storage and secretion stimuli of calcitonin.",
+    "Explain the molecular mechanism by which calcitonin inhibits osteoclast activity.",
+    "Compare and contrast the actions of calcitonin and parathyroid hormone in calcium homeostasis.",
+    "Identify the renal effects of calcitonin on calcium and phosphate handling.",
+    "Recognize the clinical relevance of calcitonin in disorders of bone metabolism.",
+    "Describe the anatomy and cellular composition of the parathyroid glands.",
+    "Explain the regulation of PTH secretion by serum calcium and vitamin D.",
+    "Illustrate the mechanisms by which PTH maintains calcium homeostasis.",
+    "Differentiate the actions of PTH and calcitonin in calcium metabolism.",
+    "Explain the synthesis, regulation and secretion of parathyroid hormone",
+    "Describe the molecular mechanisms by which PTH raises serum calcium and lowers phosphate",
+    "Correlate the actions of PTH on bone, kidney and intestine with clinical scenarios",
+    "Differentiate the effects of PTH and calcitonin in calcium homeostasis",
+    "Explain the synthesis, regulation and secretion triggers of PTH.",
+    "Describe the molecular mechanisms by which PTH controls calcium and phosphate homeostasis.",
+    "Differentiate the actions of PTH and calcitonin and relate them to clinical conditions such as hyperparathyroidism and hypoparathyroidism.",
+    "Explain the hormonal mechanisms that regulate blood calcium concentration.",
+    "Describe the actions of PTH, calcitonin, and active vitamin D on bone, kidney, and intestine.",
+    "Interpret how feedback loops maintain calcium homeostasis and predict changes in related electrolytes.",
+    "Apply knowledge of calcium regulation to solve NEET‑style clinical scenarios.",
+    "Identify the anatomical zones of the adrenal cortex and the medulla and the hormones they produce.",
+    "Explain the regulatory mechanisms governing aldosterone, cortisol and catecholamine secretion.",
+    "Describe the molecular actions and physiological effects of aldosterone, cortisol, adrenaline and noradrenaline.",
+    "Correlate hormonal excess or deficiency with their characteristic clinical presentations relevant to NEET‑UG.",
+    "Identify the three zones of the adrenal cortex and the hormones they produce.",
+    "Explain the biosynthetic pathway of aldosterone and cortisol from cholesterol.",
+    "Describe the primary regulators of aldosterone and cortisol secretion.",
+    "Interpret the physiological actions of aldosterone and cortisol in electrolyte and glucose homeostasis.",
+    "Correlate excess or deficient adrenal cortex hormones with their respective clinical presentations.",
+    "Describe the site of synthesis and regulation of mineralocorticoids.",
+    "Explain the mechanism of aldosterone action at the cellular level.",
+    "Relate aldosterone function to sodium, potassium and water balance.",
+    "Identify clinical manifestations of aldosterone excess and deficiency.",
+    "Describe the biosynthetic pathway and enzymatic steps leading to aldosterone formation.",
+    "Explain the hormonal and ionic regulation of aldosterone secretion.",
+    "Illustrate the mechanism of aldosterone action via mineralocorticoid receptors and its effect on renal ion transporters.",
+    "Identify the physiological outcomes of aldosterone on electrolyte balance and blood pressure.",
+    "Recognize clinical conditions associated with aldosterone excess or deficiency and their NEET‑relevant features.",
+    "Describe the biosynthesis, regulation and mechanism of action of glucocorticoids",
+    "Explain the metabolic and anti‑inflammatory effects of cortisol and relate them to clinical conditions",
+    "Describe the biosynthetic pathway of cortisol from cholesterol.",
+    "Explain the hormonal regulation of cortisol secretion and its circadian pattern.",
+    "Interpret the molecular mechanism of glucocorticoid receptor action.",
+    "Analyse cortisol’s metabolic, anti‑inflammatory and stress‑related functions.",
+    "Correlate clinical manifestations of cortisol excess and deficiency with its physiological roles.",
+    "Describe the site and enzymatic steps of adrenal androgen biosynthesis.",
+    "Explain the regulation of adrenal androgen secretion by ACTH and age‑related changes.",
+    "Identify the physiological and clinical significance of DHEA, DHEA‑S and androstenedione.",
+    "Describe the anatomy and neural control of the adrenal medulla.",
+    "Explain the stepwise synthesis of adrenaline and noradrenaline.",
+    "Interpret the physiological actions of catecholamines on target organs.",
+    "Identify key clinical manifestations of adrenal medullary disorders.",
+    "Describe the biosynthetic pathway of adrenaline from tyrosine.",
+    "Explain the regulation of adrenaline release and its receptor‑mediated signal transduction.",
+    "Identify the systemic actions of adrenaline on cardiovascular, respiratory and metabolic systems.",
+    "Distinguish adrenaline from noradrenaline in terms of receptor affinity and clinical implications.",
+    "Describe the complete biosynthetic pathway of noradrenaline",
+    "Explain the mechanisms of noradrenaline release from adrenal medulla and sympathetic nerves",
+    "Identify the adrenergic receptor subtypes and correlate them with physiological actions",
+    "Differentiate the actions of noradrenaline from adrenaline, especially in blood pressure and glucose regulation",
+    "Apply the concepts to solve NEET‑style questions on stress response and related disorders",
+    "Explain the sequence of neural and hormonal events in the fight or flight response",
+    "Identify the primary hormones involved and their specific physiological actions",
+    "Correlate the role of catecholamines, cortisol, and aldosterone with NEET‑level questions on stress physiology",
+    "Explain the cellular composition of pancreatic islets and the hormones they produce",
+    "Describe the mechanisms of insulin and glucagon secretion and their opposing effects on blood glucose",
+    "Differentiate between Type 1 and Type 2 diabetes mellitus in terms of etiology and clinical features",
+    "Apply hormone‑function matching to identify pancreatic hormones and their target actions",
+    "Describe the biosynthesis and regulated secretion of insulin from pancreatic β‑cells",
+    "Explain the insulin‑receptor signalling cascade and its metabolic consequences",
+    "Differentiate the actions of insulin and glucagon in blood glucose regulation",
+    "Identify the pathophysiological basis of type 1 and type 2 diabetes mellitus",
+    "Apply knowledge of insulin physiology to solve NEET‑style clinical scenarios",
+    "Explain the synthesis, secretion triggers and receptor signalling of glucagon.",
+    "Describe glucagon’s metabolic actions on liver and adipose tissue.",
+    "Differentiate glucagon’s role from insulin in blood glucose regulation and relate to diabetes mellitus.",
+    "Explain the hormonal mechanisms that maintain blood glucose homeostasis",
+    "Differentiate the actions of insulin and glucagon on liver, muscle and adipose tissue",
+    "Describe how secondary hormones influence glucose levels during stress",
+    "Identify the pathophysiological basis of Type 1 and Type 2 diabetes mellitus",
+    "Explain how insulin and glucagon regulate blood glucose levels.",
+    "Differentiate the etiopathogenesis of Type 1 and Type 2 diabetes mellitus.",
+    "Identify the diagnostic criteria and major complications of diabetes mellitus.",
+    "Explain the principle of hormonal antagonism and identify major antagonistic hormone pairs relevant to NEET",
+    "Describe how calcitonin and PTH oppositely regulate calcium homeostasis",
+    "Compare insulin and glucagon mechanisms in blood glucose control",
+    "Summarize the actions of adrenal hormones (aldosterone, cortisol, adrenaline) and their clinical significance",
+    "Recall the synthesis of thyroid hormones T3, T4 and the role of iodine"
+  ],
+  "mcqs": [
+    {
+      "question": "Which of the following is the major iodine‑containing hormone secreted by the thyroid gland?",
+      "options": [
+        "Triiodothyronine (T3)",
+        "Thyroxine (T4)",
+        "Calcitonin",
+        "Thyroglobulin"
+      ],
+      "answer": 1,
+      "explanation": "Thyroxine (T4) is the principal iodine‑rich hormone produced by thyroid follicular cells; T3 is produced in smaller amounts.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "The enzyme that catalyzes the iodination of tyrosine residues in thyroglobulin is:",
+      "options": [
+        "Thyroid peroxidase",
+        "Deiodinase",
+        "Tyrosine kinase",
+        "Adenylate cyclase"
+      ],
+      "answer": 0,
+      "explanation": "Thyroid peroxidase (TPO) mediates both iodide oxidation and its addition to tyrosine residues of thyroglobulin.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Iodine deficiency most commonly leads to which thyroid change?",
+      "options": [
+        "Decreased TSH secretion",
+        "Goitre formation",
+        "Increased calcitonin secretion",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "Lack of iodine reduces hormone synthesis, causing reduced negative feedback, increased TSH and thyroid enlargement (goitre).",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Which statement correctly describes the action of calcitonin?",
+      "options": [
+        "Increases renal calcium reabsorption",
+        "Stimulates osteoclast activity",
+        "Lowers serum calcium by inhibiting osteoclasts",
+        "Increases intestinal calcium absorption"
+      ],
+      "answer": 2,
+      "explanation": "Calcitonin, secreted by thyroid C‑cells, lowers blood calcium by inhibiting osteoclast‑mediated bone resorption.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "The conversion of T4 to the more active T3 occurs primarily in:",
+      "options": [
+        "Thyroid follicular cells",
+        "Liver and kidney",
+        "Adrenal cortex",
+        "Pancreas"
+      ],
+      "answer": 1,
+      "explanation": "Peripheral deiodinases in the liver and kidney convert T4 to T3, the biologically more active form.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Which of the following best explains the negative feedback regulation of thyroid hormone secretion?",
+      "options": [
+        "High T3/T4 suppresses TRH release from hypothalamus",
+        "High T3/T4 stimulates TSH release from pituitary",
+        "Low T3/T4 increases calcitonin secretion",
+        "High TSH increases iodine uptake"
+      ],
+      "answer": 0,
+      "explanation": "Elevated circulating T3/T4 inhibit both TRH (hypothalamus) and TSH (pituitary) release, reducing further hormone synthesis.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "A patient with Graves' disease is most likely to have which laboratory finding?",
+      "options": [
+        "Decreased serum T3/T4",
+        "Elevated TSH",
+        "Elevated T3/T4 with suppressed TSH",
+        "Normal T3/T4 with elevated TSH"
+      ],
+      "answer": 2,
+      "explanation": "Graves' disease is an autoimmune hyperthyroidism; excess T3/T4 feed back to suppress TSH, resulting in high thyroid hormones and low TSH.",
+      "topic": "Thyroid gland"
+    },
+    {
+      "question": "Which of the following statements about the synthesis of thyroxine (T4) in the thyroid follicular cell is correct?",
+      "options": [
+        "Iodide is oxidized to iodine by thyroid peroxidase and then added to tyrosine residues on thyroglobulin.",
+        "Iodide is directly incorporated into the thyroid hormone without oxidation.",
+        "Tyrosine residues are first phosphorylated before iodination.",
+        "Thyroxine is synthesized in the cytosol and then secreted via exocytosis."
+      ],
+      "answer": 0,
+      "explanation": "Thyroid peroxidase oxidizes iodide to iodine, which then iodinates tyrosine residues on thyroglobulin to form MIT and DIT, ultimately coupling to produce T4.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "The primary plasma protein that carries thyroxine in the bloodstream is:",
+      "options": [
+        "Albumin",
+        "Thyroxine-binding globulin (TBG)",
+        "Transferrin",
+        "Lipoprotein"
+      ],
+      "answer": 1,
+      "explanation": "About 70-80% of circulating T4 is bound to thyroxine‑binding globulin, which has the highest affinity for thyroid hormones.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "Conversion of T4 to the more active T3 occurs mainly in:",
+      "options": [
+        "Thyroid follicular cells",
+        "Liver and kidney",
+        "Adrenal cortex",
+        "Pancreatic beta cells"
+      ],
+      "answer": 1,
+      "explanation": "Deiodinase enzymes in peripheral tissues, especially liver and kidney, remove an iodine atom from T4 to generate T3, the biologically more active hormone.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "Which physiological effect is predominantly mediated by thyroxine?",
+      "options": [
+        "Increase in Na+/K+ ATPase activity in renal tubules",
+        "Upregulation of β-adrenergic receptors in cardiac myocytes",
+        "Inhibition of phospholipase A2 in neutrophils",
+        "Stimulation of insulin secretion from pancreatic β-cells"
+      ],
+      "answer": 1,
+      "explanation": "Thyroxine enhances the synthesis of β‑adrenergic receptors, increasing cardiac sensitivity to catecholamines and raising heart rate and contractility.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "A patient with a defect in the sodium‑iodide symporter (NIS) would most likely present with:",
+      "options": [
+        "Elevated serum T4 levels",
+        "Decreased uptake of radioactive iodine by the thyroid",
+        "Hyperthyroidism due to excess hormone synthesis",
+        "Increased peripheral conversion of T4 to T3"
+      ],
+      "answer": 1,
+      "explanation": "NIS transports iodide into follicular cells; its dysfunction reduces iodide uptake, leading to low thyroid hormone synthesis and poor radioactive iodine uptake on scans.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "The half‑life of circulating thyroxine (T4) is approximately:",
+      "options": [
+        "5 hours",
+        "24 hours",
+        "7 days",
+        "30 days"
+      ],
+      "answer": 2,
+      "explanation": "T4 is tightly bound to carrier proteins, giving it a long plasma half‑life of about 7 days, whereas T3’s half‑life is ~1 day.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "Which of the following clinical conditions is most directly associated with a deficiency of iodine in the diet?",
+      "options": [
+        "Graves' disease",
+        "Hashimoto's thyroiditis",
+        "Endemic goitre",
+        "Cushing's syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Iodine deficiency impairs thyroid hormone synthesis, leading to compensatory thyroid enlargement (goitre), especially in endemic regions.",
+      "topic": "Thyroxine"
+    },
+    {
+      "question": "Which enzyme is primarily responsible for converting thyroxine (T4) to the biologically active triiodothyronine (T3) in peripheral tissues?",
+      "options": [
+        "5'-deiodinase type I",
+        "5'-deiodinase type II",
+        "5'-deiodinase type III",
+        "Thyroid peroxidase"
+      ],
+      "answer": 0,
+      "explanation": "Type I 5'-deiodinase, present in liver, kidney and other peripheral tissues, removes an outer-ring iodine atom from T4 to generate the more active T3.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "The major plasma transport protein that carries triiodothyronine (T3) in the bloodstream is:",
+      "options": [
+        "Thyroxine‑binding globulin (TBG)",
+        "Albumin",
+        "Transthyretin (prealbumin)",
+        "Lipoprotein lipase"
+      ],
+      "answer": 0,
+      "explanation": "About 70‑80% of circulating T3 is bound to TBG, which has the highest affinity for thyroid hormones, ensuring their solubility and regulated delivery to tissues.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "Compared with thyroxine (T4), triiodothyronine (T3) differs in that it:",
+      "options": [
+        "Has a longer plasma half‑life",
+        "Has a higher affinity for nuclear thyroid hormone receptors",
+        "Has a lower metabolic clearance rate",
+        "Contains more iodine atoms per molecule"
+      ],
+      "answer": 1,
+      "explanation": "T3 binds thyroid hormone receptors with roughly 10‑fold greater affinity than T4, making it the more potent hormone despite its shorter half‑life.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "Which of the following physiological effects is NOT a primary action of triiodothyronine (T3)?",
+      "options": [
+        "Increase in basal metabolic rate",
+        "Up‑regulation of Na⁺/K⁺‑ATPase activity",
+        "Stimulation of glycogenolysis in the liver",
+        "Enhancement of erythropoiesis"
+      ],
+      "answer": 3,
+      "explanation": "T3 markedly raises basal metabolism, Na⁺/K⁺‑ATPase activity and carbohydrate metabolism, but direct stimulation of erythropoiesis is not a principal effect of T3.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "Elevated levels of triiodothyronine (T3) exert negative feedback on the hypothalamic‑pituitary axis by suppressing secretion of:",
+      "options": [
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "Calcitonin",
+        "Parathyroid hormone (PTH)"
+      ],
+      "answer": 1,
+      "explanation": "High T3 (and T4) inhibit both TRH release from the hypothalamus and TSH release from the anterior pituitary, reducing further thyroid hormone synthesis.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "A deficiency of which trace element most directly impairs the conversion of T4 to T3?",
+      "options": [
+        "Iodine",
+        "Zinc",
+        "Copper",
+        "Selenium"
+      ],
+      "answer": 3,
+      "explanation": "Deiodinase enzymes that convert T4 to T3 are selenoproteins; selenium deficiency reduces their activity, leading to low T3 levels despite normal T4.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "The principal intracellular mechanism by which triiodothyronine (T3) exerts its effects is:",
+      "options": [
+        "Activation of a G‑protein coupled receptor and increase in cAMP",
+        "Direct binding to nuclear thyroid hormone receptors and regulation of gene transcription",
+        "Opening of ligand‑gated ion channels",
+        "Stimulation of membrane‑bound tyrosine kinase receptors"
+      ],
+      "answer": 1,
+      "explanation": "T3 diffuses into cells, binds to nuclear thyroid hormone receptors, and modulates transcription of target genes, leading to the diverse metabolic effects of the hormone.",
+      "topic": "Triiodothyronine"
+    },
+    {
+      "question": "Which of the following statements about the peripheral conversion of T4 to T3 is correct?",
+      "options": [
+        "It occurs mainly in the liver and kidney",
+        "It requires iodine deficiency",
+        "It is catalyzed by thyroid peroxidase",
+        "It produces reverse T3 as the major product"
+      ],
+      "answer": 0,
+      "explanation": "Deiodinase enzymes in liver and kidney remove an outer‑ring iodine from T4, converting it to the more active T3.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "The primary mechanism by which T3 exerts its biological effects is:",
+      "options": [
+        "Binding to intracellular nuclear receptors and modulating gene transcription",
+        "Activation of membrane G‑protein coupled receptors",
+        "Direct activation of adenylate cyclase",
+        "Inhibition of phospholipase C"
+      ],
+      "answer": 0,
+      "explanation": "T3 enters target cells, binds thyroid hormone receptors in the nucleus, and regulates transcription of specific genes.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "Which of the following best describes the feedback regulation of T3 and T4 secretion?",
+      "options": [
+        "High plasma T3/T4 inhibit TRH release from hypothalamus and TSH from pituitary",
+        "High plasma T3/T4 stimulate TSH release",
+        "Low plasma T3/T4 increase thyroid peroxidase activity directly",
+        "High plasma T3/T4 increase iodine uptake by thyroid"
+      ],
+      "answer": 0,
+      "explanation": "Elevated circulating T3/T4 exert negative feedback on both hypothalamic TRH and pituitary TSH secretion, reducing further hormone synthesis.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "In a patient with a defect in the sodium‑iodide symporter (NIS), which change in thyroid hormone levels is most likely?",
+      "options": [
+        "Decreased T4 and T3 with increased TSH",
+        "Increased T4 and T3 with decreased TSH",
+        "Normal T4/T3 and normal TSH",
+        "Decreased T4, normal T3, normal TSH"
+      ],
+      "answer": 0,
+      "explanation": "Impaired iodide uptake limits thyroid hormone synthesis, leading to low T4/T3 and compensatory rise in TSH.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "Which statement about the transport of T3 and T4 in the bloodstream is correct?",
+      "options": [
+        ">99% of T4 is bound to thyroxine‑binding globulin (TBG)",
+        "Free T3 is the major circulating form",
+        "Albumin has higher affinity for T3 than T4",
+        "Only T3 is bound to transthyretin"
+      ],
+      "answer": 0,
+      "explanation": "The majority of circulating T4 (>99%) is bound to TBG; T3 is also bound but to a lesser extent, and only a small free fraction is biologically active.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "A 30‑year‑old woman shows hyperthyroid symptoms with elevated T3 and normal T4. Which condition is most consistent?",
+      "options": [
+        "T3 toxicosis",
+        "Graves disease",
+        "Hashimoto thyroiditis",
+        "Iodine deficiency"
+      ],
+      "answer": 0,
+      "explanation": "T3 toxicosis is characterized by isolated elevation of T3 with normal T4, producing hyperthyroid manifestations.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "Why is T3 more biologically active than T4?",
+      "options": [
+        "It has a higher affinity for nuclear thyroid hormone receptors",
+        "It is secreted in larger amounts than T4",
+        "It has a longer half‑life in circulation",
+        "It is not bound to plasma proteins"
+      ],
+      "answer": 0,
+      "explanation": "T3 binds thyroid hormone receptors with about ten‑fold greater affinity than T4, making it the more potent hormone despite lower circulating concentrations.",
+      "topic": "T3 and T4"
+    },
+    {
+      "question": "What is the recommended dietary allowance (RDA) of iodine for a healthy adult in micrograms per day?",
+      "options": [
+        "150 µg",
+        "250 µg",
+        "50 µg",
+        "500 µg"
+      ],
+      "answer": 0,
+      "explanation": "The Indian RDA for iodine for adults is 150 µg per day, which meets the requirement for normal synthesis of thyroid hormones.",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "Which food source provides the highest bioavailable iodine?",
+      "options": [
+        "Seaweed (kelp)",
+        "Milk",
+        "Wheat flour",
+        "Red meat"
+      ],
+      "answer": 0,
+      "explanation": "Seaweed, especially kelp, contains iodine concentrations up to 2,000 µg per gram, far exceeding other common dietary sources.",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "Iodine deficiency primarily reduces the synthesis of which thyroid hormone(s)?",
+      "options": [
+        "Triiodothyronine (T3) only",
+        "Thyroxine (T4) only",
+        "Both T3 and T4",
+        "Neither T3 nor T4"
+      ],
+      "answer": 2,
+      "explanation": "Both T3 and T4 contain iodine atoms; insufficient iodine limits the production of both hormones, though T4 (containing four iodine atoms) is more affected.",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "The Wolff‑Chaikoff effect, a temporary inhibition of thyroid hormone synthesis, is triggered by:",
+      "options": [
+        "Excess iodine intake",
+        "Iodine deficiency",
+        "High calcium levels",
+        "Low selenium status"
+      ],
+      "answer": 0,
+      "explanation": "A sudden large influx of iodine temporarily inhibits organification of iodine in the thyroid, known as the Wolff‑Chaikoff effect.",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "In regions with endemic iodine deficiency, the most characteristic clinical manifestation in newborns is:",
+      "options": [
+        "Cretinism",
+        "Hyperthyroidism",
+        "Goitre",
+        "Diabetes mellitus"
+      ],
+      "answer": 0,
+      "explanation": "Severe iodine deficiency during gestation leads to congenital hypothyroidism, presenting as cretinism (mental retardation, growth failure, and dwarfism).",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "Iodine absorption from the gastrointestinal tract occurs mainly in which segment?",
+      "options": [
+        "Stomach",
+        "Duodenum",
+        "Ileum",
+        "Colon"
+      ],
+      "answer": 1,
+      "explanation": "Iodine is efficiently absorbed in the duodenum and proximal jejunum by passive diffusion, with the duodenum contributing the majority of uptake.",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "The primary mechanism by which thyroid follicular cells concentrate iodine from plasma is:",
+      "options": [
+        "Simple diffusion across the membrane",
+        "Active transport via Na+/I- symporter",
+        "Endocytosis of iodinated proteins",
+        "Facilitated diffusion through aquaporins"
+      ],
+      "answer": 1,
+      "explanation": "Follicular cells express the Na+/I- symporter (NIS) on the basolateral membrane, actively transporting iodine against its concentration gradient into the cell.",
+      "topic": "Iodine requirement"
+    },
+    {
+      "question": "Thyroid hormones increase basal metabolic rate primarily by enhancing which cellular activity?",
+      "options": [
+        "Increase Na+/K+ ATPase activity",
+        "Decrease mitochondrial uncoupling",
+        "Increase glycogen synthesis",
+        "Decrease oxygen consumption"
+      ],
+      "answer": 0,
+      "explanation": "Thyroid hormones up‑regulate Na⁺/K⁺‑ATPase and other ion pumps, raising ATP consumption and heat production, thereby elevating basal metabolic rate.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "Which system’s development is most critically dependent on adequate thyroid hormone levels during fetal life?",
+      "options": [
+        "Skeletal system",
+        "Reproductive system",
+        "Central nervous system",
+        "Immune system"
+      ],
+      "answer": 2,
+      "explanation": "Thyroid hormones are essential for normal brain development, neuronal migration, and myelination in the fetus.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "One major cardiovascular effect of triiodothyronine (T3) is:",
+      "options": [
+        "Decrease heart rate",
+        "Increase myocardial contractility",
+        "Reduce stroke volume",
+        "Decrease blood volume"
+      ],
+      "answer": 1,
+      "explanation": "T3 increases the number and activity of β‑adrenergic receptors, enhancing myocardial contractility and cardiac output.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "Thyroid hormones promote thermogenesis by stimulating the synthesis of which protein in brown adipose tissue?",
+      "options": [
+        "Uncoupling protein‑1 (UCP1) in brown adipose tissue",
+        "Myosin heavy chain",
+        "Hemoglobin",
+        "Insulin"
+      ],
+      "answer": 0,
+      "explanation": "T3 induces expression of UCP1, which uncouples oxidative phosphorylation, releasing energy as heat.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "Serum cholesterol levels in a patient with untreated hyperthyroidism are usually:",
+      "options": [
+        "Elevated",
+        "Decreased",
+        "Unchanged",
+        "Variable"
+      ],
+      "answer": 1,
+      "explanation": "Increased thyroid hormone activity accelerates LDL receptor expression and cholesterol catabolism, lowering serum cholesterol.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "Regarding carbohydrate metabolism, thyroid hormones most directly:",
+      "options": [
+        "Inhibit gluconeogenesis",
+        "Stimulate glycogenolysis",
+        "Decrease intestinal glucose absorption",
+        "Enhance insulin secretion"
+      ],
+      "answer": 1,
+      "explanation": "T3 enhances glycogen phosphorylase activity, promoting glycogenolysis, and also stimulates gluconeogenesis, raising blood glucose.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "The peripheral conversion of thyroxine (T4) to the more active triiodothyronine (T3) occurs mainly in which organs?",
+      "options": [
+        "Thyroid follicular cells",
+        "Liver and kidney",
+        "Adrenal cortex",
+        "Pancreas"
+      ],
+      "answer": 1,
+      "explanation": "Deiodinase enzymes in the liver and kidney convert T4 to T3, providing the biologically active hormone for target tissues.",
+      "topic": "Thyroid hormone functions"
+    },
+    {
+      "question": "Which cells of the thyroid gland are responsible for the synthesis and secretion of calcitonin?",
+      "options": [
+        "Parafollicular (C) cells",
+        "Follicular cells",
+        "Chief cells of the parathyroid gland",
+        "Pineal gland cells"
+      ],
+      "answer": 0,
+      "explanation": "Calcitonin is produced by the parafollicular or C cells located in the thyroid gland, distinct from the follicular cells that produce thyroid hormones.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "The principal action of calcitonin on bone tissue is to:",
+      "options": [
+        "Stimulate osteoblast proliferation",
+        "Inhibit osteoclast activity",
+        "Increase bone resorption",
+        "Promote osteoclast formation"
+      ],
+      "answer": 1,
+      "explanation": "Calcitonin binds to receptors on osteoclasts, reducing their activity and thereby decreasing bone resorption, which lowers serum calcium levels.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "Elevated plasma calcium concentration primarily triggers the release of:",
+      "options": [
+        "Parathyroid hormone",
+        "Calcitonin",
+        "Aldosterone",
+        "Cortisol"
+      ],
+      "answer": 1,
+      "explanation": "High extracellular calcium stimulates the C cells of the thyroid to secrete calcitonin, which acts to lower calcium levels.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "How do calcitonin and parathyroid hormone (PTH) differ in their effect on renal calcium handling?",
+      "options": [
+        "Calcitonin increases urinary calcium excretion, whereas PTH decreases it",
+        "Calcitonin decreases urinary calcium excretion, whereas PTH increases it",
+        "Both hormones increase urinary calcium excretion",
+        "Both hormones decrease urinary calcium excretion"
+      ],
+      "answer": 0,
+      "explanation": "Calcitonin promotes calcium loss in urine, while PTH enhances renal calcium reabsorption, reducing urinary calcium loss.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "Recombinant human calcitonin is clinically employed in the management of:",
+      "options": [
+        "Hypercalcemia of malignancy",
+        "Hypocalcemia",
+        "Diabetes mellitus",
+        "Hyperthyroidism"
+      ],
+      "answer": 0,
+      "explanation": "Synthetic calcitonin is used to treat conditions with abnormally high calcium levels, such as hypercalcemia associated with malignancy or Paget's disease.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "The receptor that mediates calcitonin action belongs to which receptor family?",
+      "options": [
+        "Receptor tyrosine kinase",
+        "G protein‑coupled receptor (GPCR)",
+        "Nuclear hormone receptor",
+        "Ligand‑gated ion channel"
+      ],
+      "answer": 1,
+      "explanation": "Calcitonin binds to a specific G protein‑coupled receptor on target cells, activating intracellular second messenger pathways.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "Binding of calcitonin to its receptor most prominently raises the intracellular level of which second messenger?",
+      "options": [
+        "cGMP",
+        "IP3/DAG",
+        "cAMP",
+        "Ca²⁺ ions"
+      ],
+      "answer": 2,
+      "explanation": "Calcitonin receptor activation stimulates adenylate cyclase, leading to an increase in cyclic AMP (cAMP) within the cell.",
+      "topic": "Calcitonin"
+    },
+    {
+      "question": "What is the primary physiological stimulus that triggers secretion of parathyroid hormone (PTH) from the chief cells?",
+      "options": [
+        "A decrease in serum calcium concentration",
+        "An increase in serum calcium concentration",
+        "A decrease in serum phosphate concentration",
+        "An increase in serum phosphate concentration"
+      ],
+      "answer": 0,
+      "explanation": "Low extracellular calcium is sensed by calcium‑sensing receptors on parathyroid chief cells, leading to increased PTH release to restore calcium homeostasis.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "Through which combination of target organs does PTH raise the concentration of calcium in the blood?",
+      "options": [
+        "Bone only",
+        "Kidney only",
+        "Intestine only",
+        "Bone, kidney and intestine"
+      ],
+      "answer": 3,
+      "explanation": "PTH stimulates bone resorption, enhances renal calcium reabsorption, and promotes activation of vitamin D which increases intestinal calcium absorption; together these raise serum calcium.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "In the renal distal convoluted tubule, PTH increases calcium reabsorption by activating which calcium channel?",
+      "options": [
+        "TRPV5 channel",
+        "ENaC channel",
+        "Na⁺/K⁺‑ATPase",
+        "Aquaporin‑2 water channel"
+      ],
+      "answer": 0,
+      "explanation": "PTH up‑regulates the transient receptor potential vanilloid 5 (TRPV5) channel, facilitating transcellular calcium reabsorption in the distal nephron.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "Which statement correctly contrasts the actions of calcitonin and PTH on bone metabolism?",
+      "options": [
+        "Calcitonin stimulates osteoclasts while PTH inhibits them",
+        "Calcitonin inhibits osteoclast activity whereas PTH stimulates osteoclast‑mediated bone resorption",
+        "Both hormones primarily stimulate osteoblast activity",
+        "Both hormones inhibit bone resorption"
+      ],
+      "answer": 1,
+      "explanation": "Calcitonin, secreted by thyroid C‑cells, suppresses osteoclasts, lowering calcium; PTH, on the other hand, promotes osteoclast activity indirectly, increasing calcium release from bone.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "A patient with a parathyroid adenoma is most likely to show which pattern of serum electrolytes?",
+      "options": [
+        "Hypercalcemia with hypophosphatemia",
+        "Hypocalcemia with hyperphosphatemia",
+        "Normal calcium with elevated phosphate",
+        "Low calcium with low phosphate"
+      ],
+      "answer": 0,
+      "explanation": "Excess PTH from an adenoma causes increased calcium reabsorption and phosphate excretion, leading to high serum calcium and low serum phosphate.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "Which renal enzyme is induced by PTH to convert 25‑hydroxyvitamin D to its active form, 1,25‑dihydroxyvitamin D?",
+      "options": [
+        "1α‑hydroxylase",
+        "24‑hydroxylase",
+        "25‑hydroxylase",
+        "7‑dehydrocholesterol reductase"
+      ],
+      "answer": 0,
+      "explanation": "PTH stimulates 1α‑hydroxylase in the proximal tubule, enhancing synthesis of the active vitamin D metabolite that increases intestinal calcium absorption.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "Why does a calcium‑rich meal suppress further secretion of PTH?",
+      "options": [
+        "Elevated serum calcium directly inhibits parathyroid chief cells",
+        "Increased calcitonin levels suppress PTH release",
+        "Reduced serum phosphate levels inhibit PTH secretion",
+        "Higher levels of active vitamin D down‑regulate PTH gene transcription"
+      ],
+      "answer": 0,
+      "explanation": "The calcium‑sensing receptors on parathyroid cells detect the rise in extracellular calcium and immediately reduce PTH secretion, providing rapid negative feedback.",
+      "topic": "Parathyroid gland"
+    },
+    {
+      "question": "Which part of the nephron is the primary site where parathyroid hormone increases calcium reabsorption?",
+      "options": [
+        "Distal convoluted tubule",
+        "Proximal tubule",
+        "Loop of Henle",
+        "Collecting duct"
+      ],
+      "answer": 0,
+      "explanation": "PTH acts mainly on the distal convoluted tubule to enhance active calcium reabsorption, reducing urinary calcium loss.",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "Parathyroid hormone raises the level of active vitamin D by stimulating which renal enzyme?",
+      "options": [
+        "1α‑hydroxylase",
+        "24‑hydroxylase",
+        "25‑hydroxylase",
+        "7‑dehydrocholesterol reductase"
+      ],
+      "answer": 0,
+      "explanation": "PTH up‑regulates 1α‑hydroxylase in the proximal tubule, converting 25‑hydroxyvitamin D to the active 1,25‑dihydroxy form (calcitriol).",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "In primary hyperparathyroidism, serum phosphate concentration is usually:",
+      "options": [
+        "Decreased",
+        "Increased",
+        "Unchanged",
+        "Variable depending on diet"
+      ],
+      "answer": 0,
+      "explanation": "Excess PTH promotes renal phosphate excretion, leading to hypophosphatemia despite normal or high calcium.",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "The principal second messenger that mediates the actions of parathyroid hormone in its target cells is:",
+      "options": [
+        "cAMP",
+        "IP₃/DAG",
+        "Intracellular Ca²⁺",
+        "Nitric oxide"
+      ],
+      "answer": 0,
+      "explanation": "PTH binds to G‑protein‑coupled receptors, activating adenylate cyclase and raising intracellular cAMP levels.",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "Parathyroid hormone increases bone resorption primarily by stimulating which cell type?",
+      "options": [
+        "Osteoclasts",
+        "Osteoblasts",
+        "Osteocytes",
+        "Chondrocytes"
+      ],
+      "answer": 0,
+      "explanation": "PTH indirectly activates osteoclasts through osteoblast‑derived RANKL, leading to increased bone matrix breakdown.",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "A patient with hypoparathyroidism is most likely to exhibit which electrolyte abnormality?",
+      "options": [
+        "Low serum calcium",
+        "High serum calcium",
+        "Low serum phosphate",
+        "High serum phosphate"
+      ],
+      "answer": 0,
+      "explanation": "Insufficient PTH reduces calcium reabsorption and vitamin D activation, causing hypocalcemia; phosphate tends to rise, but low calcium is the hallmark finding.",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "Which statement best describes the feedback control of parathyroid hormone secretion?",
+      "options": [
+        "Decreased serum calcium stimulates PTH release",
+        "Increased serum calcium inhibits PTH release",
+        "Both of the above",
+        "Neither of the above"
+      ],
+      "answer": 1,
+      "explanation": "Elevated extracellular calcium binds to Ca‑sensing receptors on parathyroid cells, suppressing PTH secretion; low calcium has the opposite effect.",
+      "topic": "Parathyroid hormone"
+    },
+    {
+      "question": "What is the primary physiological stimulus that triggers secretion of parathyroid hormone (PTH) from the chief cells?",
+      "options": [
+        "A decrease in serum calcium concentration",
+        "An increase in serum calcium concentration",
+        "Elevated serum phosphate levels",
+        "Low serum sodium concentration"
+      ],
+      "answer": 0,
+      "explanation": "PTH secretion is primarily stimulated by a fall in extracellular (serum) calcium, sensed by calcium‑sensing receptors on parathyroid chief cells.",
+      "topic": "PTH"
+    },
+    {
+      "question": "Which of the following is NOT a direct mechanism by which PTH raises blood calcium levels?",
+      "options": [
+        "Stimulating osteoclast‑mediated bone resorption",
+        "Increasing calcium reabsorption in the distal renal tubule",
+        "Directly enhancing calcium absorption from the intestinal lumen",
+        "Promoting activation of 1,25‑dihydroxyvitamin D in the kidney"
+      ],
+      "answer": 2,
+      "explanation": "PTH does not act directly on the intestinal epithelium; it raises intestinal calcium absorption indirectly by stimulating renal 1α‑hydroxylase to produce active vitamin D.",
+      "topic": "PTH"
+    },
+    {
+      "question": "In the renal tubules, PTH reduces the reabsorption of which ion, thereby increasing its urinary excretion?",
+      "options": [
+        "Calcium",
+        "Phosphate",
+        "Sodium",
+        "Potassium"
+      ],
+      "answer": 1,
+      "explanation": "PTH decreases phosphate reabsorption in the proximal tubule, leading to phosphaturia, while it enhances calcium reabsorption.",
+      "topic": "PTH"
+    },
+    {
+      "question": "Which renal enzyme is up‑regulated by PTH, facilitating the conversion of 25‑hydroxyvitamin D to its active form?",
+      "options": [
+        "1α‑hydroxylase",
+        "24‑hydroxylase",
+        "Renin",
+        "Aldosterone synthase"
+      ],
+      "answer": 0,
+      "explanation": "PTH stimulates 1α‑hydroxylase in the proximal tubule, increasing synthesis of 1,25‑(OH)₂ vitamin D, which in turn enhances intestinal calcium absorption.",
+      "topic": "PTH"
+    },
+    {
+      "question": "A patient with primary hyperparathyroidism is most likely to exhibit which pattern of serum electrolytes?",
+      "options": [
+        "Elevated calcium and reduced phosphate",
+        "Elevated calcium and elevated phosphate",
+        "Reduced calcium and elevated phosphate",
+        "Reduced calcium and reduced phosphate"
+      ],
+      "answer": 0,
+      "explanation": "Excess PTH causes hypercalcemia by bone resorption, renal reabsorption, and vitamin D activation, while simultaneously increasing phosphate excretion, leading to hypophosphatemia.",
+      "topic": "PTH"
+    },
+    {
+      "question": "How does the action of calcitonin on the kidney differ from that of PTH?",
+      "options": [
+        "Calcitonin stimulates osteoblast activity whereas PTH stimulates osteoclasts",
+        "Calcitonin increases renal calcium excretion whereas PTH decreases it",
+        "Calcitonin is released in response to low calcium while PTH is released in response to high calcium",
+        "Both hormones enhance intestinal calcium absorption"
+      ],
+      "answer": 1,
+      "explanation": "Calcitonin promotes calcium loss by reducing renal calcium reabsorption, opposite to PTH, which conserves calcium by increasing its reabsorption.",
+      "topic": "PTH"
+    },
+    {
+      "question": "Deficiency of PTH activity most commonly presents with which clinical picture?",
+      "options": [
+        "Osteoporosis with normal calcium",
+        "Rickets due to vitamin D deficiency",
+        "Hypocalcemia with neuromuscular irritability (tetany)",
+        "Hypercalcemia with kidney stones"
+      ],
+      "answer": 2,
+      "explanation": "Insufficient PTH leads to low serum calcium, causing neuromuscular excitability manifested as tetany; phosphate levels tend to be high.",
+      "topic": "PTH"
+    },
+    {
+      "question": "Which hormone decreases serum calcium by inhibiting osteoclast activity?",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone",
+        "Vitamin D3",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "Calcitonin, secreted by thyroid C‑cells, lowers blood calcium by directly inhibiting osteoclast‑mediated bone resorption.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "The primary action of parathyroid hormone (PTH) on the kidney is to:",
+      "options": [
+        "Increase calcium reabsorption in the distal tubule",
+        "Increase phosphate reabsorption in the proximal tubule",
+        "Increase sodium reabsorption in the collecting duct",
+        "Increase water reabsorption in the loop of Henle"
+      ],
+      "answer": 0,
+      "explanation": "PTH acts on the distal convoluted tubule to enhance Ca2+ reabsorption while reducing phosphate reabsorption, helping raise serum calcium.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "Activation of vitamin D in the kidney is stimulated by:",
+      "options": [
+        "Parathyroid hormone",
+        "Calcitonin",
+        "Aldosterone",
+        "Insulin"
+      ],
+      "answer": 0,
+      "explanation": "PTH stimulates renal 1α‑hydroxylase, converting 25‑hydroxyvitamin D to the active 1,25‑dihydroxy form, which promotes intestinal calcium absorption.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "In hypercalcemia, which of the following changes occurs?",
+      "options": [
+        "Decreased PTH secretion",
+        "Increased calcitonin secretion",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 2,
+      "explanation": "Elevated serum Ca2+ suppresses PTH release and stimulates calcitonin secretion, both acting to lower calcium levels.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "Which statement best describes the effect of PTH on bone?",
+      "options": [
+        "Stimulates osteoblast activity",
+        "Inhibits osteoclast activity",
+        "Stimulates osteoclast-mediated bone resorption",
+        "Directly mineralizes bone matrix"
+      ],
+      "answer": 2,
+      "explanation": "PTH indirectly stimulates osteoclasts via osteoblast‑derived RANKL, increasing bone resorption and releasing calcium into the bloodstream.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "Active vitamin D enhances intestinal calcium absorption by upregulating which protein?",
+      "options": [
+        "Calbindin",
+        "Na+/K+ ATPase",
+        "GLUT4",
+        "Aquaporin-1"
+      ],
+      "answer": 0,
+      "explanation": "1,25‑dihydroxyvitamin D induces synthesis of calbindin, a calcium‑binding protein that facilitates transcellular calcium transport across enterocytes.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "A patient with hypoparathyroidism would most likely show which serum changes?",
+      "options": [
+        "Decreased calcium",
+        "Increased phosphate",
+        "Both decreased calcium and increased phosphate",
+        "Increased calcium"
+      ],
+      "answer": 2,
+      "explanation": "Lack of PTH reduces renal calcium reabsorption and phosphate excretion, leading to hypocalcemia together with hyperphosphatemia.",
+      "topic": "Calcium regulation"
+    },
+    {
+      "question": "Which hormone secreted by the adrenal cortex is primarily responsible for sodium reabsorption in the distal nephron?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Epinephrine",
+        "Dehydroepiandrosterone"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone binds to mineralocorticoid receptors in the distal tubule and collecting duct, increasing Na⁺ reabsorption and K⁺ excretion.",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "Congenital adrenal hyperplasia most commonly results from a deficiency of which enzyme?",
+      "options": [
+        "21-hydroxylase",
+        "11β-hydroxylase",
+        "17α-hydroxylase",
+        "Aromatase"
+      ],
+      "answer": 0,
+      "explanation": "Over 90% of CAH cases are due to 21-hydroxylase deficiency, impairing cortisol and aldosterone synthesis and causing excess androgen production.",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "Which of the following correctly describes a metabolic action of cortisol?",
+      "options": [
+        "Increases gluconeogenesis",
+        "Decreases glycogenolysis",
+        "Inhibits lipolysis",
+        "Promotes insulin secretion"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol stimulates hepatic gluconeogenesis, raising blood glucose; it also promotes protein catabolism and lipolysis, but does not enhance insulin secretion.",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "During the fight‑or‑flight response, epinephrine acting on β2‑adrenergic receptors in skeletal muscle mainly causes:",
+      "options": [
+        "Glycogenolysis",
+        "Increased potassium uptake",
+        "Vasoconstriction",
+        "Decreased heart rate"
+      ],
+      "answer": 0,
+      "explanation": "β2‑adrenergic stimulation in muscle activates glycogen phosphorylase, leading to rapid glycogen breakdown and glucose release for immediate energy.",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "The adrenal medulla originates embryologically from which cell lineage?",
+      "options": [
+        "Neural crest cells",
+        "Mesoderm",
+        "Endoderm",
+        "Ectoderm"
+      ],
+      "answer": 0,
+      "explanation": "Chromaffin cells of the adrenal medulla are derived from neural crest cells, a population of ectodermal origin that migrates to form sympathetic ganglia and the medulla.",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "Which of the following hormones is NOT produced by the adrenal cortex?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Epinephrine",
+        "Dehydroepiandrosterone"
+      ],
+      "answer": 2,
+      "explanation": "Epinephrine (adrenaline) is synthesized by the adrenal medulla, whereas the cortex secretes mineralocorticoids, glucocorticoids, and adrenal androgens such as DHEA.",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "Excess secretion of aldosterone typically leads to which clinical picture?",
+      "options": [
+        "Hyperkalemia",
+        "Metabolic acidosis",
+        "Hypertension with hypokalemia",
+        "Hypotension with hypernatremia"
+      ],
+      "answer": 2,
+      "explanation": "Aldosterone increases Na⁺ reabsorption and K⁺ excretion; its excess causes volume expansion (hypertension) and low serum potassium (hypokalemia).",
+      "topic": "Adrenal gland"
+    },
+    {
+      "question": "Which hormone secreted by the adrenal cortex primarily increases sodium reabsorption in the distal nephron?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Dehydroepiandrosterone (DHEA)",
+        "Epinephrine"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone acts on principal cells of the cortical collecting duct to enhance Na+ reabsorption and K+ excretion, regulating extracellular fluid volume.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "In 21‑hydroxylase deficiency, which adrenal cortical hormone is markedly increased?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Dehydroepiandrosterone (DHEA)",
+        "Angiotensin II"
+      ],
+      "answer": 2,
+      "explanation": "Deficiency of 21‑hydroxylase blocks cortisol and aldosterone synthesis, shunting precursors toward androgen production, leading to elevated DHEA levels.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "Cortisol exerts negative feedback on which hypothalamic‑pituitary axis?",
+      "options": [
+        "Hypothalamic‑pituitary‑adrenal (HPA) axis",
+        "Hypothalamic‑pituitary‑gonadal (HPG) axis",
+        "Hypothalamic‑pituitary‑thyroid (HPT) axis",
+        "Growth‑hormone axis"
+      ],
+      "answer": 0,
+      "explanation": "Elevated cortisol inhibits both corticotropin‑releasing hormone (CRH) from the hypothalamus and ACTH from the pituitary, constituting negative feedback of the HPA axis.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "Which of the following is NOT an action of aldosterone?",
+      "options": [
+        "Increases Na+ reabsorption",
+        "Increases K+ secretion",
+        "Increases H+ secretion",
+        "Decreases glucose uptake in skeletal muscle"
+      ],
+      "answer": 3,
+      "explanation": "Aldosterone does not directly affect glucose transport in muscle; its main renal actions involve Na+, K+, and H+ handling.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "The zona fasciculata of the adrenal cortex predominantly secretes which hormone?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Dehydroepiandrosterone (DHEA)",
+        "Epinephrine"
+      ],
+      "answer": 1,
+      "explanation": "The fasciculata is the middle layer of the cortex and is specialized for glucocorticoid (cortisol) synthesis.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "Renal mineralocorticoid receptors can bind both aldosterone and cortisol. What mechanism prevents cortisol from activating these receptors under normal conditions?",
+      "options": [
+        "Conversion of cortisol to cortisone by 11β‑HSD2",
+        "Higher plasma concentration of aldosterone",
+        "Lower affinity of the receptor for cortisol",
+        "Binding of cortisol to plasma aldosterone‑binding protein"
+      ],
+      "answer": 0,
+      "explanation": "11β‑Hydroxysteroid dehydrogenase type 2 (11β‑HSD2) in renal tubular cells inactivates cortisol to cortisone, allowing aldosterone to selectively activate the mineralocorticoid receptor.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "A patient with Cushing's syndrome due to excess cortisol is most likely to present with which metabolic abnormality?",
+      "options": [
+        "Hyperglycemia",
+        "Hypoglycemia",
+        "Hyperkalemia",
+        "Hyponatremia"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol promotes gluconeogenesis and antagonizes insulin, leading to elevated blood glucose levels (hyperglycemia) in Cushing's syndrome.",
+      "topic": "Adrenal cortex hormones"
+    },
+    {
+      "question": "Which hormone is the principal mineralocorticoid in humans?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Adrenaline",
+        "Parathyroid hormone"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone, produced by the zona glomerulosa of the adrenal cortex, is the main mineralocorticoid regulating sodium and potassium balance.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "Aldosterone secretion is primarily stimulated by which of the following?",
+      "options": [
+        "Increased plasma osmolality",
+        "Decreased plasma potassium",
+        "Increased angiotensin II",
+        "Decreased ACTH"
+      ],
+      "answer": 2,
+      "explanation": "Angiotensin II, generated by the renin‑angiotensin system, is the major physiological stimulus for aldosterone release; high K+ also stimulates but is secondary.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "In the principal cells of the cortical collecting duct, aldosterone increases the expression of which channel?",
+      "options": [
+        "Na+/K+ ATPase",
+        "Epithelial Na+ channel (ENaC)",
+        "Aquaporin‑2",
+        "H+-ATPase"
+      ],
+      "answer": 1,
+      "explanation": "Aldosterone up‑regulates ENaC, enhancing sodium reabsorption; it also increases Na+/K+ ATPase activity, but the direct channel induced is ENaC.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "A patient with primary hyperaldosteronism would most likely present with which combination of clinical findings?",
+      "options": [
+        "Hypertension, hyperkalemia, metabolic acidosis",
+        "Hypertension, hypokalemia, metabolic alkalosis",
+        "Hypotension, hyperkalemia, metabolic alkalosis",
+        "Hypotension, hypokalemia, metabolic acidosis"
+      ],
+      "answer": 1,
+      "explanation": "Excess aldosterone causes sodium retention → hypertension, potassium loss → hypokalemia, and increased H+ secretion → metabolic alkalosis.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "The enzyme 11β‑hydroxysteroid dehydrogenase type 2 in renal tubular cells prevents activation of mineralocorticoid receptors by which hormone?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Cortisone",
+        "Dehydroepiandrosterone"
+      ],
+      "answer": 1,
+      "explanation": "11β‑HSD2 converts active cortisol to inactive cortisone, protecting mineralocorticoid receptors from cortisol’s activation.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "Which of the following best describes the effect of aldosterone on sodium transport in the distal nephron?",
+      "options": [
+        "Decreases Na+ reabsorption and increases water excretion",
+        "Increases Na+ reabsorption via upregulation of Na+/K+ ATPase",
+        "Increases Na+ secretion into tubular lumen",
+        "No effect on Na+ transport"
+      ],
+      "answer": 1,
+      "explanation": "Aldosterone stimulates Na+/K+ ATPase and ENaC, leading to increased sodium reabsorption from the tubular fluid.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "Which statement about mineralocorticoid action is FALSE?",
+      "options": [
+        "Aldosterone acts via an intracellular receptor that functions as a transcription factor",
+        "Aldosterone increases K+ secretion in the collecting duct",
+        "Aldosterone secretion is inhibited by high plasma Na+ concentration",
+        "Aldosterone directly opens voltage‑gated calcium channels in the distal tubule"
+      ],
+      "answer": 3,
+      "explanation": "Aldosterone does not directly open voltage‑gated calcium channels; its actions are mediated through gene transcription affecting Na+ and K+ transport proteins.",
+      "topic": "Mineralocorticoids"
+    },
+    {
+      "question": "Which zone of the adrenal cortex is responsible for the synthesis and secretion of aldosterone?",
+      "options": [
+        "Zona glomerulosa",
+        "Zona fasciculata",
+        "Zona reticularis",
+        "Adrenal medulla"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone is a mineralocorticoid produced exclusively in the zona glomerulosa of the adrenal cortex.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "The principal physiological stimulus for aldosterone release is:",
+      "options": [
+        "High plasma potassium concentration",
+        "Low plasma sodium concentration",
+        "Angiotensin II acting on the adrenal cortex",
+        "Adrenocorticotropic hormone (ACTH)"
+      ],
+      "answer": 2,
+      "explanation": "Renin‑angiotensin II generated by low renal perfusion pressure is the dominant trigger for aldosterone secretion, although hyperkalemia also stimulates release.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "Aldosterone increases the reabsorption of which ion in the distal nephron?",
+      "options": [
+        "Sodium (Na+)",
+        "Potassium (K+)",
+        "Calcium (Ca2+)",
+        "Magnesium (Mg2+)"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone up‑regulates Na⁺ channels and Na⁺/K⁺‑ATPase in principal cells, enhancing Na⁺ reabsorption and water retention.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "Which drug acts as a competitive antagonist of aldosterone at its intracellular receptor?",
+      "options": [
+        "Spironolactone",
+        "Furosemide",
+        "Captopril",
+        "Hydrocortisone"
+      ],
+      "answer": 0,
+      "explanation": "Spironolactone binds to the mineralocorticoid receptor, blocking aldosterone‑mediated transcriptional effects.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "A characteristic electrolyte disturbance in primary hyperaldosteronism is:",
+      "options": [
+        "Hypernatremia",
+        "Hyponatremia",
+        "Hyperkalemia",
+        "Hypokalemia"
+      ],
+      "answer": 3,
+      "explanation": "Excess aldosterone causes Na⁺ retention and K⁺ loss, leading to hypokalemia; serum Na⁺ may be normal due to water balance.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "Aldosterone exerts most of its physiological actions through which intracellular mechanism?",
+      "options": [
+        "Activation of a G‑protein coupled receptor",
+        "Opening of a ligand‑gated ion channel",
+        "Binding to a cytosolic receptor that alters gene transcription",
+        "Direct stimulation of Na⁺/K⁺‑ATPase activity"
+      ],
+      "answer": 2,
+      "explanation": "Aldosterone diffuses into the cell, binds the mineralocorticoid receptor, and the complex translocates to the nucleus to modulate transcription of target genes.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "Which condition is most likely to cause decreased aldosterone secretion?",
+      "options": [
+        "Congestive heart failure",
+        "Renal artery stenosis",
+        "Addison's disease",
+        "Primary hyperaldosteronism"
+      ],
+      "answer": 2,
+      "explanation": "Addison's disease involves adrenal cortical insufficiency, leading to reduced production of both glucocorticoids and mineralocorticoids such as aldosterone.",
+      "topic": "Aldosterone"
+    },
+    {
+      "question": "Which hormone is the principal glucocorticoid secreted by the zona fasciculata of the adrenal cortex in humans?",
+      "options": [
+        "Cortisol",
+        "Aldosterone",
+        "Dehydroepiandrosterone",
+        "Epinephrine"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol is the main glucocorticoid produced by the zona fasciculata, whereas aldosterone is a mineralocorticoid from zona glomerulosa.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "Glucocorticoids exert most of their metabolic effects by binding to a receptor that:",
+      "options": [
+        "Resides in the cytoplasm and translocates to the nucleus upon hormone binding",
+        "Is a membrane G‑protein coupled receptor",
+        "Functions as a tyrosine kinase receptor",
+        "Acts through the nuclear estrogen receptor"
+      ],
+      "answer": 0,
+      "explanation": "The glucocorticoid receptor is cytoplasmic; hormone binding causes its translocation to the nucleus where it regulates gene transcription.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "Which of the following is NOT a typical physiological effect of glucocorticoids?",
+      "options": [
+        "Increase gluconeogenesis",
+        "Decrease peripheral glucose uptake",
+        "Promote protein catabolism",
+        "Increase renal calcium reabsorption"
+      ],
+      "answer": 3,
+      "explanation": "Glucocorticoids increase calcium excretion; they do not enhance renal calcium reabsorption, which is a function of PTH and vitamin D.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "Negative feedback inhibition of cortisol secretion primarily suppresses secretion of which hypothalamic hormone?",
+      "options": [
+        "Thyrotropin‑releasing hormone",
+        "Gonadotropin‑releasing hormone",
+        "Corticotropin‑releasing hormone",
+        "Growth hormone‑releasing hormone"
+      ],
+      "answer": 2,
+      "explanation": "Elevated cortisol inhibits the hypothalamic release of corticotropin‑releasing hormone (CRH), reducing ACTH and cortisol production.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "A patient with Cushing's syndrome due to excess glucocorticoids would most likely show which laboratory abnormality?",
+      "options": [
+        "Decreased blood glucose",
+        "Increased serum potassium",
+        "Decreased urinary free cortisol",
+        "Increased urinary free cortisol"
+      ],
+      "answer": 3,
+      "explanation": "Excess cortisol leads to hyperglycemia and increased urinary excretion of free cortisol, a hallmark of Cushing's syndrome.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "Synthetic glucocorticoids such as dexamethasone are more potent than cortisol because they:",
+      "options": [
+        "Have higher affinity for the mineralocorticoid receptor",
+        "Possess a longer half‑life and minimal mineralocorticoid activity",
+        "Can bind to membrane receptors",
+        "Lack glucocorticoid receptor binding"
+      ],
+      "answer": 1,
+      "explanation": "Dexamethasone is long‑acting and has negligible mineralocorticoid effects, making it more potent for glucocorticoid actions.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "Glucocorticoids induce an enzyme that converts tryptophan to niacin, preventing pellagra. Which enzyme is this?",
+      "options": [
+        "Tryptophan hydroxylase",
+        "Indoleamine 2,3‑dioxygenase",
+        "Phenylalanine hydroxylase",
+        "Tyrosine aminotransferase"
+      ],
+      "answer": 1,
+      "explanation": "Glucocorticoids up‑regulate indoleamine 2,3‑dioxygenase, facilitating the kynurenine pathway that produces niacin from tryptophan.",
+      "topic": "Glucocorticoids"
+    },
+    {
+      "question": "Which layer of the adrenal cortex is primarily responsible for cortisol synthesis?",
+      "options": [
+        "Zona fasciculata",
+        "Zona glomerulosa",
+        "Adrenal medulla",
+        "Posterior pituitary"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol is produced mainly in the zona fasciculata of the adrenal cortex under ACTH stimulation.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "The secretion of cortisol is chiefly regulated by which pituitary hormone?",
+      "options": [
+        "ACTH",
+        "Aldosterone",
+        "Renin",
+        "Thyroid‑stimulating hormone"
+      ],
+      "answer": 0,
+      "explanation": "Adrenocorticotropic hormone (ACTH) from the anterior pituitary stimulates cortisol synthesis and release.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "Cortisol exerts most of its metabolic actions by:",
+      "options": [
+        "Binding to intracellular glucocorticoid receptors and modulating gene transcription",
+        "Activating membrane G‑protein coupled receptors",
+        "Directly phosphorylating metabolic enzymes",
+        "Inhibiting cAMP formation"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol diffuses into cells, binds cytosolic glucocorticoid receptors, and the complex translocates to the nucleus to regulate target gene expression.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "Which of the following is NOT a physiological effect of cortisol?",
+      "options": [
+        "Increase gluconeogenesis",
+        "Decrease peripheral glucose uptake",
+        "Promote protein synthesis",
+        "Suppress immune response"
+      ],
+      "answer": 2,
+      "explanation": "Cortisol promotes protein catabolism, not synthesis; it increases amino‑acid availability for gluconeogenesis.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "A patient with Cushing's syndrome is most likely to show which laboratory finding?",
+      "options": [
+        "Decreased fasting blood glucose",
+        "Increased serum potassium",
+        "Decreased urinary free cortisol",
+        "Elevated serum cortisol with loss of normal diurnal variation"
+      ],
+      "answer": 3,
+      "explanation": "Cushing's syndrome is characterized by chronically high cortisol levels that lose the normal early‑morning peak and midnight nadir.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "Cortisol antagonizes the action of which hormone in glucose metabolism?",
+      "options": [
+        "Insulin",
+        "Aldosterone",
+        "Antidiuretic hormone (ADH)",
+        "Thyroxine (T4)"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol opposes insulin by reducing peripheral glucose uptake and promoting hepatic gluconeogenesis, leading to hyperglycaemia.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "What best describes the normal circadian rhythm of cortisol secretion?",
+      "options": [
+        "Peak secretion at midnight",
+        "Lowest levels in early morning",
+        "Peak early morning with nadir at midnight",
+        "No discernible variation throughout the day"
+      ],
+      "answer": 2,
+      "explanation": "Under physiological conditions, cortisol peaks around 6‑8 am to mobilise energy for the day and reaches its lowest concentration around midnight.",
+      "topic": "Cortisol"
+    },
+    {
+      "question": "Which zone of the adrenal cortex is primarily responsible for the synthesis of dehydroepiandrosterone (DHEA) and its sulfated form?",
+      "options": [
+        "Zona glomerulosa",
+        "Zona fasciculata",
+        "Zona reticularis",
+        "Adrenal medulla"
+      ],
+      "answer": 2,
+      "explanation": "The zona reticularis contains the enzymes needed for the production of DHEA and DHEA‑S, the main adrenal androgens.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "What is the immediate precursor molecule that enters the pathway for adrenal androgen synthesis?",
+      "options": [
+        "Cholesterol",
+        "Pregnenolone",
+        "17‑Hydroxyprogesterone",
+        "Androstenedione"
+      ],
+      "answer": 1,
+      "explanation": "Pregnenolone, derived from cholesterol, is the first steroid formed in the adrenal cortex and is the substrate for the downstream steps that generate adrenal androgens.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "In 21‑hydroxylase deficiency (a form of congenital adrenal hyperplasia), which hormone level is markedly elevated?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Dehydroepiandrosterone (DHEA)",
+        "Corticosterone"
+      ],
+      "answer": 2,
+      "explanation": "Deficiency of 21‑hydroxylase blocks cortisol and aldosterone synthesis, shunting precursors toward androgen production, leading to high DHEA levels.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "Which statement about adrenal androgens is FALSE?",
+      "options": [
+        "They are the major source of androgens in prepubertal children",
+        "They are converted to testosterone in peripheral tissues",
+        "They have strong androgenic activity comparable to testosterone",
+        "Their secretion is stimulated by ACTH"
+      ],
+      "answer": 2,
+      "explanation": "Adrenal androgens such as DHEA are weak; their androgenic potency is far less than that of testosterone.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "Dehydroepiandrosterone sulfate (DHEA‑S) is produced predominantly by which organ?",
+      "options": [
+        "Adrenal cortex",
+        "Ovaries",
+        "Testes",
+        "Placenta"
+      ],
+      "answer": 0,
+      "explanation": "The adrenal cortex, especially the zona reticularis, secretes large amounts of DHEA‑S into the circulation.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "Excess production of adrenal androgens causing virilization in a female is most characteristic of which condition?",
+      "options": [
+        "Addison's disease",
+        "Cushing's syndrome",
+        "Polycystic ovary syndrome",
+        "Congenital adrenal hyperplasia"
+      ],
+      "answer": 3,
+      "explanation": "In congenital adrenal hyperplasia, especially 21‑hydroxylase deficiency, adrenal androgen excess leads to virilization of females.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "Which enzyme catalyzes the conversion of DHEA to androstenedione in the adrenal gland?",
+      "options": [
+        "3β‑Hydroxysteroid dehydrogenase (3β‑HSD)",
+        "17β‑Hydroxysteroid dehydrogenase (17β‑HSD)",
+        "21‑Hydroxylase",
+        "11β‑Hydroxylase"
+      ],
+      "answer": 0,
+      "explanation": "3β‑HSD converts DHEA into androstenedione, a key step in the biosynthesis of more potent adrenal androgens.",
+      "topic": "Adrenal androgens"
+    },
+    {
+      "question": "Which enzyme catalyzes the conversion of dopamine to norepinephrine in the adrenal medulla?",
+      "options": [
+        "Phenylethanolamine N-methyltransferase",
+        "Dopamine β-hydroxylase",
+        "Tyrosine hydroxylase",
+        "Monoamine oxidase"
+      ],
+      "answer": 1,
+      "explanation": "Dopamine β-hydroxylase adds a hydroxyl group to dopamine, forming norepinephrine, and is the key enzyme in the catecholamine biosynthetic pathway of the adrenal medulla.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "The primary stimulus for secretion of catecholamines from the adrenal medulla is:",
+      "options": [
+        "Increased plasma glucose",
+        "Decreased blood pH",
+        "Activation of sympathetic preganglionic fibers releasing acetylcholine",
+        "Elevated plasma calcium"
+      ],
+      "answer": 2,
+      "explanation": "Preganglionic sympathetic fibers release acetylcholine onto chromaffin cells, triggering calcium influx and exocytosis of epinephrine and norepinephrine.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Which physiological effect is mediated predominantly by β2‑adrenergic receptors activated by epinephrine?",
+      "options": [
+        "Vasoconstriction of skeletal muscle arterioles",
+        "Bronchodilation",
+        "Increased renal sodium reabsorption",
+        "Platelet aggregation"
+      ],
+      "answer": 1,
+      "explanation": "β2 receptors are abundant in bronchial smooth muscle; their activation by epinephrine causes relaxation and bronchodilation, a classic fight‑or‑flight response.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "In a patient with pheochromocytoma, which laboratory finding is most characteristic?",
+      "options": [
+        "Decreased urinary vanillylmandelic acid (VMA)",
+        "Elevated plasma cortisol",
+        "Increased urinary catecholamine metabolites",
+        "Reduced plasma renin activity"
+      ],
+      "answer": 2,
+      "explanation": "Pheochromocytoma secretes excess catecholamines; their metabolites such as VMA and metanephrines are markedly elevated in urine.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Which statement correctly describes the difference between epinephrine and norepinephrine regarding receptor affinity?",
+      "options": [
+        "Epinephrine has higher affinity for α1 receptors than norepinephrine",
+        "Norepinephrine has higher affinity for β2 receptors than epinephrine",
+        "Epinephrine preferentially stimulates β1 and β2 receptors",
+        "Norepinephrine preferentially stimulates α2 receptors only"
+      ],
+      "answer": 2,
+      "explanation": "Epinephrine binds strongly to both β1 (heart) and β2 (smooth muscle) receptors, whereas norepinephrine has relatively lower β2 activity and acts mainly on α and β1 receptors.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Which precursor is taken up from plasma for catecholamine synthesis in the adrenal medulla?",
+      "options": [
+        "Phenylalanine",
+        "Tyrosine",
+        "Tryptophan",
+        "Histidine"
+      ],
+      "answer": 1,
+      "explanation": "Tyrosine, derived from dietary protein, is the direct substrate for the first step (tyrosine hydroxylase) in catecholamine biosynthesis.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Which drug would most likely blunt the fight‑or‑flight response by inhibiting catecholamine synthesis in the adrenal medulla?",
+      "options": [
+        "Reserpine",
+        "Phenoxybenzamine",
+        "Carbidopa",
+        "Propranolol"
+      ],
+      "answer": 0,
+      "explanation": "Reserpine irreversibly blocks the vesicular monoamine transporter (VMAT), depleting catecholamine stores in chromaffin cells and reducing their release.",
+      "topic": "Adrenal medulla"
+    },
+    {
+      "question": "Adrenaline is synthesized in the adrenal medulla from which amino acid?",
+      "options": [
+        "Tyrosine",
+        "Phenylalanine",
+        "Tryptophan",
+        "Glutamate"
+      ],
+      "answer": 0,
+      "explanation": "Tyrosine is hydroxylated to DOPA, then decarboxylated to dopamine, converted to norepinephrine and finally methylated to epinephrine (adrenaline) by phenylethanolamine N‑methyltransferase.",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "Adrenaline exerts most of its rapid actions by binding to which class of receptors?",
+      "options": [
+        "Ion channel receptors",
+        "G-protein coupled receptors",
+        "Nuclear hormone receptors",
+        "Tyrosine kinase receptors"
+      ],
+      "answer": 1,
+      "explanation": "α and β adrenergic receptors are G‑protein coupled receptors that activate adenylate cyclase, raising intracellular cAMP levels.",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "Activation of β1‑adrenergic receptors by adrenaline in the heart leads to which intracellular change?",
+      "options": [
+        "Increase in intracellular Ca2+ via cAMP‑dependent protein kinase",
+        "Decrease in cAMP",
+        "Opening of Cl‑ channels",
+        "Inhibition of phospholipase C"
+      ],
+      "answer": 0,
+      "explanation": "β1 stimulation raises cAMP, activating PKA which phosphorylates L‑type Ca2+ channels, enhancing Ca2+ influx and increasing heart rate and contractility.",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "Adrenaline causes vasoconstriction in skin but vasodilation in skeletal muscle. This differential effect is primarily due to the predominance of which receptors in these tissues?",
+      "options": [
+        "α1 in skin, β2 in skeletal muscle",
+        "β1 in skin, α2 in skeletal muscle",
+        "α2 in skin, β1 in skeletal muscle",
+        "β2 in skin, α1 in skeletal muscle"
+      ],
+      "answer": 0,
+      "explanation": "Skin blood vessels mainly express α1 receptors causing constriction, whereas skeletal muscle vessels have abundant β2 receptors that mediate vasodilation.",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "Which metabolic pathway is stimulated by adrenaline in the liver to raise blood glucose levels?",
+      "options": [
+        "Glycogenesis",
+        "Glycogenolysis",
+        "Gluconeogenesis inhibition",
+        "Lipogenesis"
+      ],
+      "answer": 1,
+      "explanation": "β‑adrenergic activation increases cAMP, which activates phosphorylase kinase and glycogen phosphorylase, leading to rapid glycogen breakdown (glycogenolysis).",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "In the emergency management of anaphylactic shock, adrenaline is administered because it all EXCEPT:",
+      "options": [
+        "Causes bronchodilation",
+        "Increases peripheral vascular resistance",
+        "Stimulates insulin secretion",
+        "Reduces mucosal edema"
+      ],
+      "answer": 2,
+      "explanation": "Adrenaline actually inhibits insulin release via α2‑adrenergic receptors; it provides bronchodilation (β2), vasoconstriction (α1) and reduces edema, making it life‑saving in anaphylaxis.",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "Compared to noradrenaline, adrenaline has a higher affinity for which receptor subtype?",
+      "options": [
+        "α1",
+        "α2",
+        "β1",
+        "β2"
+      ],
+      "answer": 3,
+      "explanation": "Adrenaline binds strongly to β2 receptors, producing bronchodilation and vasodilation, whereas noradrenaline has minimal β2 activity.",
+      "topic": "Adrenaline"
+    },
+    {
+      "question": "Which enzyme catalyzes the conversion of dopamine to noradrenaline in the adrenal medulla?",
+      "options": [
+        "Phenylethanolamine N-methyltransferase",
+        "Tyrosine hydroxylase",
+        "Dopamine β-hydroxylase",
+        "Monoamine oxidase"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine β-hydroxylase adds a hydroxyl group to dopamine, forming noradrenaline; it is the key enzyme in catecholamine synthesis in the adrenal medulla.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "Noradrenaline primarily acts on which type of adrenergic receptor to cause vasoconstriction of arterioles?",
+      "options": [
+        "β1-adrenergic receptor",
+        "α1-adrenergic receptor",
+        "β2-adrenergic receptor",
+        "α2-adrenergic receptor"
+      ],
+      "answer": 1,
+      "explanation": "Activation of α1‑adrenergic receptors on vascular smooth muscle leads to contraction and vasoconstriction, the main vascular effect of noradrenaline.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "Which statement about the reuptake of noradrenaline at the synaptic cleft is correct?",
+      "options": [
+        "It is mediated by vesicular monoamine transporter (VMAT)",
+        "It occurs via Na⁺/K⁺ ATPase pump",
+        "It is taken up by presynaptic neuronal uptake transporter",
+        "It is degraded exclusively by catechol‑O‑methyltransferase (COMT)"
+      ],
+      "answer": 2,
+      "explanation": "Noradrenaline is removed from the synaptic cleft mainly by the presynaptic norepinephrine transporter (NET), a Na⁺‑dependent uptake mechanism.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "In a patient with pheochromocytoma, excess secretion of noradrenaline would most likely lead to which clinical manifestation?",
+      "options": [
+        "Severe hypoglycemia",
+        "Bradycardia",
+        "Persistent hypertension with episodic headaches",
+        "Hyperkalemia"
+      ],
+      "answer": 2,
+      "explanation": "Noradrenaline causes sustained vasoconstriction, producing persistent hypertension often accompanied by episodic headaches, palpitations, and sweating.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "Which drug blocks the action of noradrenaline at α1‑adrenergic receptors and is used to treat hypertension?",
+      "options": [
+        "Propranolol",
+        "Phenoxybenzamine",
+        "Prazosin",
+        "Clonidine"
+      ],
+      "answer": 2,
+      "explanation": "Prazosin is a selective α1‑adrenergic antagonist; by preventing noradrenaline‑induced vasoconstriction, it lowers blood pressure.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "The enzyme responsible for the degradation of noradrenaline in the synaptic cleft is:",
+      "options": [
+        "Monoamine oxidase (MAO)",
+        "Acetylcholinesterase",
+        "Peptidylglycine α-amidating monooxygenase",
+        "Tyrosine hydroxylase"
+      ],
+      "answer": 0,
+      "explanation": "MAO, located in the mitochondrial membrane of the presynaptic neuron, oxidatively deaminates noradrenaline, terminating its action.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "Which of the following best describes the effect of noradrenaline on the heart at physiological concentrations?",
+      "options": [
+        "Strong positive inotropic and chronotropic effect via β1 receptors",
+        "Negative inotropic effect via α2 receptors",
+        "No significant effect; primary action is on vascular smooth muscle",
+        "Vasodilation of coronary arteries via β2 receptors"
+      ],
+      "answer": 2,
+      "explanation": "At normal plasma levels, noradrenaline mainly acts on peripheral α1 receptors causing vasoconstriction; its direct cardiac effects are minimal compared with adrenaline.",
+      "topic": "Noradrenaline"
+    },
+    {
+      "question": "Which adrenergic receptor subtype primarily mediates vasoconstriction of cutaneous blood vessels during the fight-or-flight response?",
+      "options": [
+        "α1‑adrenergic receptor",
+        "β1‑adrenergic receptor",
+        "β2‑adrenergic receptor",
+        "muscarinic receptor"
+      ],
+      "answer": 0,
+      "explanation": "Activation of α1‑adrenergic receptors on vascular smooth muscle causes contraction, leading to vasoconstriction of skin vessels and shunting blood to skeletal muscles.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "During acute stress, the main source of rapidly available glucose for the brain and muscles is:",
+      "options": [
+        "hepatic glycogenolysis",
+        "renal gluconeogenesis",
+        "muscle glycogenolysis",
+        "adipose tissue lipolysis"
+      ],
+      "answer": 0,
+      "explanation": "Epinephrine stimulates glycogen phosphorylase in the liver, rapidly breaking down hepatic glycogen to glucose, which is released into the bloodstream.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "Which of the following is NOT a typical cardiovascular effect of adrenaline in the fight-or-flight response?",
+      "options": [
+        "increased heart rate",
+        "decreased myocardial contractility",
+        "increased stroke volume",
+        "vasodilation of skeletal‑muscle arterioles"
+      ],
+      "answer": 1,
+      "explanation": "Adrenaline enhances myocardial contractility; a decrease in contractility is not observed. The other options are characteristic effects.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "The second messenger generated when adrenaline binds to its G‑protein‑coupled receptors in target cells is:",
+      "options": [
+        "cyclic AMP (cAMP)",
+        "inositol‑1,4,5‑trisphosphate (IP3)",
+        "cyclic GMP (cGMP)",
+        "diacylglycerol (DAG)"
+      ],
+      "answer": 0,
+      "explanation": "Adrenergic receptors (β‑type) activate adenylate cyclase, converting ATP to cAMP, which mediates downstream metabolic responses.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "Which hormone is released in the greatest amount from the adrenal medulla during a sudden stressful stimulus?",
+      "options": [
+        "adrenaline (epinephrine)",
+        "noradrenaline (norepinephrine)",
+        "cortisol",
+        "aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "The adrenal medulla secretes about 80‑90% adrenaline and the remainder noradrenaline; adrenaline predominates in acute stress.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "Noradrenaline acting on skeletal‑muscle arterioles primarily causes:",
+      "options": [
+        "vasoconstriction via α1 receptors",
+        "vasodilation via β2 receptors",
+        "no significant effect",
+        "vasodilation via α2 receptors"
+      ],
+      "answer": 0,
+      "explanation": "Noradrenaline has a higher affinity for α1‑adrenergic receptors on vascular smooth muscle, producing vasoconstriction and reducing blood flow to non‑essential tissues.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "The immediate metabolic effect of adrenaline on adipose tissue is:",
+      "options": [
+        "activation of hormone‑sensitive lipase leading to triglyceride breakdown",
+        "inhibition of lipolysis",
+        "stimulation of fatty‑acid synthesis",
+        "activation of acetyl‑CoA carboxylase"
+      ],
+      "answer": 0,
+      "explanation": "Epinephrine binds β‑adrenergic receptors, raises cAMP, and activates hormone‑sensitive lipase, causing rapid lipolysis and release of free fatty acids.",
+      "topic": "Fight or flight response"
+    },
+    {
+      "question": "Which of the following correctly describes the effect of insulin on hepatic metabolism?",
+      "options": [
+        "Stimulates glycogenolysis",
+        "Inhibits gluconeogenesis",
+        "Promotes lipolysis",
+        "Increases glucagon secretion"
+      ],
+      "answer": 1,
+      "explanation": "Insulin suppresses hepatic gluconeogenesis, thereby reducing glucose production by the liver.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "The primary stimulus for glucagon release from pancreatic α‑cells is:",
+      "options": [
+        "High blood glucose",
+        "Low blood glucose",
+        "High amino acid levels",
+        "High insulin levels"
+      ],
+      "answer": 1,
+      "explanation": "A fall in plasma glucose concentration is the main trigger for glucagon secretion; amino acids can also stimulate it but low glucose is the primary stimulus.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "In a patient with type 1 diabetes mellitus, which of the following is expected?",
+      "options": [
+        "Elevated insulin levels",
+        "Decreased glucagon secretion",
+        "Autoimmune destruction of β‑cells",
+        "Increased insulin sensitivity"
+      ],
+      "answer": 2,
+      "explanation": "Type 1 diabetes results from autoimmune-mediated destruction of pancreatic β‑cells, leading to absolute insulin deficiency.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Which pancreatic hormone acts primarily to inhibit secretion of both insulin and glucagon?",
+      "options": [
+        "Somatostatin",
+        "Pancreatic polypeptide",
+        "Gastrin",
+        "Secretin"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin, released from δ‑cells, suppresses the release of both insulin and glucagon, providing paracrine regulation within the islets.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "The net effect of insulin on muscle cells includes all EXCEPT:",
+      "options": [
+        "Increased GLUT4 translocation to plasma membrane",
+        "Enhanced glycogen synthesis",
+        "Stimulation of fatty acid oxidation",
+        "Promotion of protein synthesis"
+      ],
+      "answer": 2,
+      "explanation": "Insulin promotes glucose uptake, glycogen and protein synthesis, and inhibits fatty acid oxidation; thus stimulation of fatty acid oxidation is not an insulin effect.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Which statement best explains the antagonistic relationship between insulin and glucagon?",
+      "options": [
+        "Both hormones are secreted simultaneously to maintain constant blood glucose",
+        "Insulin raises blood glucose while glucagon lowers it",
+        "Insulin promotes catabolic pathways whereas glucagon promotes anabolic pathways",
+        "Insulin stimulates hepatic glucose output whereas glucagon inhibits it"
+      ],
+      "answer": 1,
+      "explanation": "Insulin lowers blood glucose by facilitating uptake and storage, whereas glucagon raises blood glucose by stimulating hepatic glucose production; they act in opposition.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "A 45‑year‑old man presents with fasting hyperglycemia, polyuria, and polydipsia. Laboratory tests reveal high blood glucose and low serum insulin. Which mechanism is most likely responsible?",
+      "options": [
+        "Insulin receptor defect",
+        "Autoimmune destruction of β‑cells",
+        "Excess glucagon secretion",
+        "Impaired glucagon receptor function"
+      ],
+      "answer": 1,
+      "explanation": "Low insulin with hyperglycemia suggests absolute insulin deficiency, most commonly due to autoimmune destruction of β‑cells as seen in type 1 diabetes.",
+      "topic": "Pancreas"
+    },
+    {
+      "question": "Which of the following best describes the primary mechanism by which insulin facilitates glucose uptake in muscle and adipose tissue?",
+      "options": [
+        "Translocation of GLUT4 vesicles to the plasma membrane",
+        "Inhibition of GLUT2 activity",
+        "Opening of voltage‑gated calcium channels",
+        "Stimulation of Na⁺/K⁺‑ATPase activity"
+      ],
+      "answer": 0,
+      "explanation": "Insulin binds its receptor, activates a signaling cascade that results in the translocation of GLUT4-containing vesicles to the cell surface, allowing glucose entry.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "Insulin secretion from pancreatic β‑cells is stimulated by all of the following EXCEPT:",
+      "options": [
+        "Elevated blood glucose",
+        "Increased plasma amino acids",
+        "Sympathetic stimulation via α₂‑adrenergic receptors",
+        "Incretins such as GIP and GLP‑1"
+      ],
+      "answer": 2,
+      "explanation": "Activation of α₂‑adrenergic receptors by norepinephrine inhibits adenylate cyclase, reducing cAMP and suppressing insulin release; the other factors stimulate secretion.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "The insulin receptor is a member of which receptor family?",
+      "options": [
+        "G‑protein coupled receptors",
+        "Ligand‑gated ion channels",
+        "Receptor tyrosine kinases",
+        "Nuclear hormone receptors"
+      ],
+      "answer": 2,
+      "explanation": "The insulin receptor possesses intrinsic tyrosine kinase activity; ligand binding leads to autophosphorylation of tyrosine residues.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "In the insulin signaling pathway, which intracellular protein is the immediate substrate phosphorylated by the activated insulin receptor?",
+      "options": [
+        "Insulin receptor substrate‑1 (IRS‑1)",
+        "Protein kinase B (Akt)",
+        "GLUT4 transporter",
+        "Glycogen synthase"
+      ],
+      "answer": 0,
+      "explanation": "The activated receptor phosphorylates IRS proteins, which then recruit PI3‑K and propagate downstream signaling.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "Which hepatic metabolic process is directly inhibited by insulin?",
+      "options": [
+        "Glycogen synthesis",
+        "Gluconeogenesis",
+        "Glycolysis",
+        "Pentose phosphate pathway"
+      ],
+      "answer": 1,
+      "explanation": "Insulin suppresses key gluconeogenic enzymes (PEPCK, glucose‑6‑phosphatase), thereby reducing hepatic glucose production.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "A patient diagnosed with type 1 diabetes mellitus most likely has a deficiency of which hormone?",
+      "options": [
+        "Insulin",
+        "Glucagon",
+        "Cortisol",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "Type 1 diabetes results from autoimmune destruction of pancreatic β‑cells, leading to absolute insulin deficiency.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "Which statement correctly contrasts the actions of insulin and glucagon on carbohydrate metabolism?",
+      "options": [
+        "Both hormones increase hepatic glycogenolysis",
+        "Insulin promotes glycogen synthesis while glucagon stimulates glycogenolysis",
+        "Insulin stimulates lipolysis whereas glucagon inhibits it",
+        "Both hormones inhibit hepatic gluconeogenesis"
+      ],
+      "answer": 1,
+      "explanation": "Insulin activates glycogen synthase, favoring glycogen storage; glucagon activates glycogen phosphorylase, promoting glycogen breakdown.",
+      "topic": "Insulin"
+    },
+    {
+      "question": "Glucagon exerts its hepatic effects primarily through activation of which second messenger system?",
+      "options": [
+        "Cyclic AMP (cAMP)",
+        "Inositol 1,4,5‑trisphosphate (IP3)",
+        "Diacylglycerol (DAG)",
+        "Intracellular calcium ions"
+      ],
+      "answer": 0,
+      "explanation": "Binding of glucagon to its G‑protein‑coupled receptor activates adenylate cyclase, raising intracellular cAMP, which mediates glycogenolysis and gluconeogenesis.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "Which physiological condition most strongly stimulates glucagon secretion from pancreatic α‑cells?",
+      "options": [
+        "Low blood glucose concentration",
+        "High blood glucose concentration",
+        "Elevated insulin levels",
+        "Elevated cortisol levels"
+      ],
+      "answer": 0,
+      "explanation": "α‑cells sense hypoglycaemia; low plasma glucose is the principal secretagogue for glucagon, whereas high glucose suppresses its release.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "The principal metabolic action of glucagon on the liver is to:",
+      "options": [
+        "Promote glycogen synthesis",
+        "Inhibit gluconeogenesis",
+        "Stimulate glycogenolysis",
+        "Suppress fatty‑acid oxidation"
+      ],
+      "answer": 2,
+      "explanation": "Glucagon activates glycogen phosphorylase via cAMP‑dependent protein kinase, leading to rapid breakdown of glycogen to glucose‑1‑phosphate.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "Glucagon and insulin have opposite effects on which hepatic enzyme?",
+      "options": [
+        "Glycogen synthase",
+        "Hormone‑sensitive lipase",
+        "Phosphofructokinase‑1",
+        "Pyruvate kinase"
+      ],
+      "answer": 0,
+      "explanation": "Insulin activates glycogen synthase, promoting glycogen formation, whereas glucagon phosphorylates and inactivates it, reducing glycogen synthesis.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "A patient with a glucagon‑secreting pancreatic tumor (glucagonoma) most characteristically presents with:",
+      "options": [
+        "Persistent hyperglycaemia",
+        "Recurrent hypoglycaemia",
+        "Polyuria without hyperglycaemia",
+        "Systemic hypertension"
+      ],
+      "answer": 0,
+      "explanation": "Excess glucagon raises hepatic glucose output, leading to chronic hyperglycaemia, which is a hallmark of glucagonoma.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "Regarding glucagon’s influence on lipid metabolism, which statement is correct?",
+      "options": [
+        "It stimulates lipogenesis in adipose tissue",
+        "It inhibits hormone‑sensitive lipase activity",
+        "It promotes lipolysis by activating hormone‑sensitive lipase",
+        "It has no direct effect on lipid metabolism"
+      ],
+      "answer": 2,
+      "explanation": "Glucagon raises cAMP in adipocytes, activating protein kinase A, which phosphorylates and activates hormone‑sensitive lipase, enhancing triglyceride breakdown.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "The glucagon receptor is classified under which family of G‑protein‑coupled receptors?",
+      "options": [
+        "Class A (Rhodopsin‑like)",
+        "Class B (Secretin‑like)",
+        "Class C (Metabotropic glutamate)",
+        "Class D (Frizzled)"
+      ],
+      "answer": 1,
+      "explanation": "Glucagon binds to a Class B (secretin‑like) GPCR, which couples to Gs proteins to stimulate adenylate cyclase and cAMP production.",
+      "topic": "Glucagon"
+    },
+    {
+      "question": "Which hormone primarily lowers blood glucose by promoting glucose uptake in muscle and adipose tissue?",
+      "options": [
+        "Insulin",
+        "Glucagon",
+        "Epinephrine",
+        "Cortisol"
+      ],
+      "answer": 0,
+      "explanation": "Insulin binds to its receptor on muscle and adipose cells, activating GLUT4 translocation to the plasma membrane, thereby increasing glucose uptake and lowering blood glucose.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "In the fasting state, glucagon stimulates hepatic glycogenolysis by activating which enzyme?",
+      "options": [
+        "Glycogen synthase",
+        "Glycogen phosphorylase",
+        "Hexokinase",
+        "Phosphofructokinase-2"
+      ],
+      "answer": 1,
+      "explanation": "Glucagon raises cAMP levels, activating protein kinase A, which phosphorylates and activates glycogen phosphorylase, the key enzyme that cleaves glycogen to glucose‑1‑phosphate.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "Which statement correctly describes the effect of epinephrine on blood glucose?",
+      "options": [
+        "It increases glycolysis in liver",
+        "It decreases hepatic gluconeogenesis",
+        "It stimulates glycogenolysis in liver and muscle",
+        "It inhibits lipolysis in adipose tissue"
+      ],
+      "answer": 2,
+      "explanation": "Epinephrine, via β‑adrenergic receptors, raises cAMP, activating protein kinase A, which promotes glycogen phosphorylase activity, leading to glycogenolysis in liver and muscle and raising blood glucose.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "In type 1 diabetes mellitus, lack of insulin leads to up‑regulation of which hepatic enzyme that contributes to hyperglycaemia?",
+      "options": [
+        "Glycogen synthase",
+        "Glucose‑6‑phosphatase",
+        "Hexokinase",
+        "Phosphofructokinase‑2"
+      ],
+      "answer": 1,
+      "explanation": "Insulin normally suppresses glucose‑6‑phosphatase, a key enzyme of gluconeogenesis and glycogenolysis; its activity rises when insulin is absent, increasing hepatic glucose output.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "Which pancreatic cell type secretes glucagon?",
+      "options": [
+        "Alpha cells",
+        "Beta cells",
+        "Delta cells",
+        "PP cells"
+      ],
+      "answer": 0,
+      "explanation": "Glucagon is produced by the α‑cells of the islets of Langerhans, whereas β‑cells secrete insulin, δ‑cells secrete somatostatin, and PP cells secrete pancreatic polypeptide.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "The principal intracellular signalling pathway activated by insulin in target cells involves which mechanism?",
+      "options": [
+        "cAMP accumulation",
+        "IP₃/DAG generation",
+        "Ca²⁺ influx",
+        "Tyrosine‑kinase mediated phosphorylation"
+      ],
+      "answer": 3,
+      "explanation": "Insulin binding triggers autophosphorylation of its receptor’s tyrosine kinase domain, initiating a cascade of tyrosine‑phosphorylated substrates (IRS proteins) that mediate metabolic effects.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "During prolonged starvation, which hormone predominates to maintain blood glucose, and through which metabolic process?",
+      "options": [
+        "Insulin – glycogenesis",
+        "Glucagon – gluconeogenesis",
+        "Epinephrine – glycolysis",
+        "Cortisol – glycogenolysis"
+      ],
+      "answer": 1,
+      "explanation": "In prolonged fasting, glucagon levels remain high, stimulating hepatic gluconeogenesis from amino acids and glycerol to supply glucose to the brain and red blood cells.",
+      "topic": "Blood glucose regulation"
+    },
+    {
+      "question": "According to the ADA criteria, which fasting plasma glucose level is diagnostic of diabetes mellitus?",
+      "options": [
+        "100 mg/dL",
+        "110 mg/dL",
+        "126 mg/dL",
+        "140 mg/dL"
+      ],
+      "answer": 2,
+      "explanation": "A fasting plasma glucose ≥126 mg/dL on two separate occasions meets the diagnostic threshold for diabetes mellitus.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "The principal pathogenic mechanism in type 1 diabetes mellitus is:",
+      "options": [
+        "Autoimmune destruction of pancreatic β‑cells",
+        "Mutation of the insulin receptor gene",
+        "Predominant increase in hepatic gluconeogenesis",
+        "Decreased secretion of glucagon"
+      ],
+      "answer": 0,
+      "explanation": "Type 1 diabetes results from an autoimmune attack that destroys insulin‑producing β‑cells, leading to absolute insulin deficiency.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which oral antidiabetic drug primarily lowers blood glucose by inhibiting hepatic gluconeogenesis?",
+      "options": [
+        "Metformin",
+        "Glyburide (a sulfonylurea)",
+        "Pioglitazone (a thiazolidinedione)",
+        "Acarbose (an α‑glucosidase inhibitor)"
+      ],
+      "answer": 0,
+      "explanation": "Metformin activates AMP‑activated protein kinase, suppressing hepatic gluconeogenesis and improving peripheral insulin sensitivity.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "A patient with untreated type 1 diabetes presents with abdominal pain, rapid breathing, and fruity‑smelling breath. Which acute metabolic complication is most likely?",
+      "options": [
+        "Lactic acidosis",
+        "Diabetic ketoacidosis",
+        "Hyperosmolar hyperglycemic state",
+        "Iatrogenic hypoglycemia"
+      ],
+      "answer": 1,
+      "explanation": "Absolute insulin deficiency leads to unchecked lipolysis and ketogenesis, producing diabetic ketoacidosis, characterized by metabolic acidosis and ketonemia.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which hormone(s) oppose the action of insulin on peripheral glucose uptake?",
+      "options": [
+        "Glucagon",
+        "Epinephrine",
+        "Cortisol",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Glucagon, epinephrine, and cortisol each promote glycogenolysis or gluconeogenesis and reduce insulin‑mediated glucose uptake, acting antagonistically to insulin.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "The Somogyi effect describes:",
+      "options": [
+        "Rebound hyperglycemia following nocturnal hypoglycemia",
+        "Sustained hyperglycemia due to insulin resistance",
+        "Exaggerated post‑prandial glucose rise",
+        "Increased glucagon release during vigorous exercise"
+      ],
+      "answer": 0,
+      "explanation": "In the Somogyi phenomenon, an episode of overnight hypoglycemia triggers counter‑regulatory hormone release, causing a subsequent rise in blood glucose.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which of the following is a classic microvascular complication of chronic diabetes mellitus?",
+      "options": [
+        "Peripheral neuropathy",
+        "Coronary artery disease",
+        "Ischemic stroke",
+        "Diabetic foot ulcer"
+      ],
+      "answer": 0,
+      "explanation": "Microvascular damage in diabetes leads to peripheral neuropathy, retinopathy, and nephropathy; peripheral neuropathy is a hallmark microvascular complication.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which pair of hormones have opposite effects on blood glucose concentration?",
+      "options": [
+        "Insulin and Glucagon",
+        "Aldosterone and Cortisol",
+        "Calcitonin and PTH",
+        "Thyroxine and Triiodothyronine"
+      ],
+      "answer": 0,
+      "explanation": "Insulin lowers blood glucose by promoting cellular uptake and storage, whereas glucagon raises blood glucose by stimulating glycogenolysis and gluconeogenesis.",
+      "topic": "Hormonal antagonism"
+    },
+    {
+      "question": "Calcitonin and PTH are antagonistic in calcium homeostasis. What is the primary action of calcitonin?",
+      "options": [
+        "Increase renal calcium reabsorption",
+        "Stimulate osteoclast activity",
+        "Decrease bone resorption",
+        "Increase intestinal calcium absorption"
+      ],
+      "answer": 2,
+      "explanation": "Calcitonin secreted by thyroid C‑cells inhibits osteoclasts, thereby reducing bone resorption and lowering plasma calcium levels.",
+      "topic": "Hormonal antagonism"
+    },
+    {
+      "question": "Which hormone opposes the action of insulin on peripheral tissues?",
+      "options": [
+        "Glucagon",
+        "Cortisol",
+        "Aldosterone",
+        "Calcitonin"
+      ],
+      "answer": 1,
+      "explanation": "Cortisol promotes protein catabolism and gluconeogenesis, counteracting insulin’s anabolic and glucose‑lowering effects.",
+      "topic": "Hormonal antagonism"
+    },
+    {
+      "question": "Which hormone reduces renal calcium reabsorption, opposing PTH?",
+      "options": [
+        "Calcitonin",
+        "Aldosterone",
+        "Cortisol",
+        "Glucagon"
+      ],
+      "answer": 0,
+      "explanation": "Calcitonin decreases calcium reabsorption in the kidneys, acting opposite to PTH which enhances renal calcium reabsorption.",
+      "topic": "Hormonal antagonism"
+    },
+    {
+      "question": "Which statement correctly describes the antagonistic relationship between glucagon and insulin?",
+      "options": [
+        "Both increase glycogen synthesis",
+        "Glucagon stimulates lipogenesis while insulin promotes lipolysis",
+        "Insulin lowers blood glucose while glucagon raises it",
+        "Both inhibit gluconeogenesis"
+      ],
+      "answer": 2,
+      "explanation": "Insulin drives glucose uptake and storage, whereas glucagon stimulates glycogen breakdown and glucose production, producing opposite effects on blood glucose.",
+      "topic": "Hormonal antagonism"
+    },
+    {
+      "question": "During prolonged stress, cortisol counteracts which hormone, leading to increased blood glucose?",
+      "options": [
+        "Insulin",
+        "Calcitonin",
+        "Aldosterone",
+        "Thyroxine"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol induces gluconeogenesis and reduces peripheral glucose utilization, antagonizing insulin’s hypoglycaemic action.",
+      "topic": "Hormonal antagonism"
+    },
+    {
+      "question": "In calcium homeostasis, which hormone’s effect is directly opposed by calcitonin?",
+      "options": [
+        "Parathyroid hormone",
+        "Aldosterone",
+        "Cortisol",
+        "Insulin"
+      ],
+      "answer": 0,
+      "explanation": "Parathyroid hormone raises serum calcium by increasing bone resorption, renal reabsorption, and intestinal absorption, actions that calcitonin opposes.",
+      "topic": "Hormonal antagonism"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 28,
+    "mcqCount": 196
+  }
+}
