@@ -1,0 +1,3283 @@
+{
+  "day": 84,
+  "courseDate": "2026-12-07",
+  "publishAt": "2026-12-07T06:00:00+05:30",
+  "title": "Pineal Gland – Hormonal Regulation and Biological Rhythms",
+  "introduction": "The pineal gland, a small endocrine organ in the dorsal midbrain, synthesises melatonin which synchronises internal biological clocks with the external light‑dark cycle. Mastery of its structure, regulation and physiological roles is essential for NEET biology.",
+  "sections": [
+    {
+      "topic": "Pineal gland",
+      "heading": "Structure, Melatonin Synthesis and Biological Functions",
+      "content": "The pineal gland is a pine‑shaped, highly vascularised neuroendocrine organ located near the quadrigeminal plate. It consists of pinealocytes (secretory cells) and supportive glial cells. Melatonin (N‑acetyl‑5‑methoxytryptamine) is produced from tryptophan via serotonin. The pathway: tryptophan → 5‑hydroxytryptophan → serotonin → N‑acetylserotonin → melatonin. Enzymes involved are tryptophan hydroxylase, aromatic L‑amino acid decarboxylase, arylalkylamine N‑acetyltransferase (AANAT) and hydroxyindole O‑methyltransferase (HIOMT). Light received by retinal ganglion cells activates the suprachiasmatic nucleus (SCN), which inhibits sympathetic outflow to the pineal via the superior cervical ganglion, suppressing AANAT activity; darkness removes this inhibition, enhancing melatonin release. Peak secretion occurs between 02:00–04:00 h. Melatonin binds MT1/MT2 receptors in the suprachiasmatic nucleus and peripheral tissues, modulating circadian rhythms, seasonal reproduction, sleep‑wake cycles, and antioxidant defence. Clinically, altered melatonin levels are linked to sleep disorders, jet‑lag, seasonal affective disorder and certain cancers.",
+      "keyPoints": [
+        "Pineal gland is a neuroendocrine organ composed mainly of pinealocytes.",
+        "Melatonin synthesis proceeds via tryptophan → serotonin → N‑acetylserotonin → melatonin.",
+        "AANAT activity is the rate‑limiting step and is inhibited by light through the SCN‑sympathetic pathway.",
+        "Melatonin peaks at night and regulates circadian and seasonal rhythms via MT1/MT2 receptors.",
+        "Disruption of melatonin secretion is associated with sleep disorders and metabolic disturbances."
+      ],
+      "neetTips": [
+        "Remember the enzymatic sequence; AANAT is the key regulatory enzyme for NEET questions.",
+        "Link darkness → increased sympathetic tone → ↑AANAT → ↑melatonin; light does the opposite.",
+        "Focus on melatonin’s role in synchronising the SCN and peripheral clocks – a high‑yield concept.",
+        "Clinical correlations (e.g., jet‑lag, seasonal affective disorder) often appear as source‑function questions."
+      ]
+    },
+    {
+      "topic": "Melatonin",
+      "heading": "Melatonin: Synthesis, Regulation and Functions",
+      "content": "Melatonin (N‑acetyl‑5‑methoxytryptamine) is produced exclusively by the pinealocytes of the pineal gland. It is synthesised from the essential amino acid tryptophan via a four‑step pathway: (1) Tryptophan → 5‑hydroxytryptophan (hydroxylation by tryptophan hydroxylase); (2) 5‑hydroxytryptophan → Serotonin (decarboxylation by aromatic L‑amino acid decarboxylase); (3) Serotonin → N‑acetylserotonin (acetylation by arylalkylamine N‑acetyltransferase, AANAT – the rate‑limiting enzyme); (4) N‑acetylserotonin → Melatonin (methylation by hydroxyindole O‑methyltransferase, HIOMT). Light falling on the retina suppresses AANAT activity via the suprachiasmatic nucleus (SCN), leading to low melatonin at night and high levels during darkness. Melatonin binds to MT1 and MT2 G‑protein coupled receptors in the hypothalamus, pituitary and peripheral tissues, modulating cyclic AMP, calcium signalling and gene transcription. Primary actions include: • entrainment of the circadian clock (sleep‑wake cycle, body temperature, hormone secretion); • regulation of seasonal reproductive cycles in animals (photoperiodic response); • antioxidant activity (scavenging free radicals, up‑regulating antioxidant enzymes); • modulation of immune function and puberty onset. Clinical relevance: exogenous melatonin is used for jet‑lag, shift‑work sleep disorder and as a chronobiotic in certain sleep disorders; abnormal melatonin patterns are linked to mood disorders and certain cancers.",
+      "keyPoints": [
+        "Melatonin is synthesised from tryptophan via serotonin, with AANAT as the rate‑limiting enzyme.",
+        "Light inhibits melatonin synthesis through the SCN‑AANAT pathway.",
+        "MT1/MT2 receptors mediate melatonin’s effects on circadian and seasonal rhythms.",
+        "Peak melatonin secretion occurs during the dark phase, promoting sleep onset.",
+        "Melatonin possesses antioxidant and immunomodulatory properties."
+      ],
+      "neetTips": [
+        "Remember AANAT as the ‘clock enzyme’ – its activity rises in darkness and falls with light exposure.",
+        "Link melatonin’s peak time (night) with NEET questions on sleep‑wake regulation and circadian rhythm disorders.",
+        "Focus on receptor types MT1 and MT2 when answering mechanism‑based MCQs.",
+        "Relate melatonin’s antioxidant role to questions on free‑radical damage and ageing.",
+        "Use the synthesis pathway (tryptophan → serotonin → N‑acetylserotonin → melatonin) to answer source‑function matching items."
+      ]
+    },
+    {
+      "topic": "Biological rhythms",
+      "heading": "Circadian and ultradian rhythms – role of melatonin",
+      "content": "Biological rhythms are endogenous oscillations that persist without external cues. The primary circadian (~24 h) rhythm is generated by the suprachiasmatic nucleus (SCN) of the hypothalamus, which receives photic input via the retinohypothalamic tract. Light inhibits melatonin synthesis in the pineal gland; darkness removes this inhibition, allowing the enzyme arylalkylamine N‑acetyltransferase (AANAT) to convert serotonin to N‑acetylserotonin and then to melatonin. Melatonin secretion peaks between 02:00–04:00 h, signalling night to peripheral tissues, modulating sleep‑wake cycles, body temperature, and hormone release. Ultradian rhythms (e.g., pulsatile release of hormones every 90 min) are superimposed on circadian patterns. Entrainment occurs when external zeitgebers (light, temperature, feeding) reset the SCN, aligning internal clocks with the environment. Disruption of melatonin rhythm is linked to sleep disorders, seasonal affective disorder, and altered reproductive function, making it a high‑yield NEET concept.",
+      "keyPoints": [
+        "Circadian rhythm (~24 h) is driven by the SCN and synchronized by light via the retinohypothalamic tract.",
+        "Melatonin synthesis is activated in darkness; AANAT is the rate‑limiting enzyme.",
+        "Melatonin peaks early morning and suppresses gonadotropin release, influencing reproductive cycles.",
+        "Ultradian rhythms are shorter‑period oscillations superimposed on circadian patterns.",
+        "Entrainment by zeitgebers aligns internal clocks with external environment."
+      ],
+      "neetTips": [
+        "Remember: Light → inhibition of AANAT → ↓ melatonin; Dark → activation of AANAT → ↑ melatonin.",
+        "Link melatonin peak time (02–04 h) with sleep‑inducing effect for quick recall.",
+        "Associate SCN with ‘master clock’; any question on rhythm regulation starts with SCN‑light pathway.",
+        "Use the mnemonic “C‑L‑A‑M” – Circadian, Light, AANAT, Melatonin—to answer source‑function questions."
+      ]
+    },
+    {
+      "topic": "Sleep-wake cycle",
+      "heading": "Melatonin‑mediated Regulation of the Sleep‑Wake Cycle",
+      "content": "The pineal gland synthesises melatonin from serotonin under the control of the suprachiasmatic nucleus (SCN). Light sensed by retinal photoreceptors inhibits the SCN, reducing melatonin release; darkness removes this inhibition, allowing a surge in melatonin that promotes sleep onset. Melatonin binds MT1/MT2 receptors in the hypothalamus, lowering core body temperature and enhancing sleep propensity. The circadian rhythm (~24 h) is entrained by the light‑dark cycle, with peak melatonin levels between 02:00–04:00 h. Disruption of melatonin secretion leads to sleep disorders and can affect reproductive hormones, metabolism and immune function, making it a frequent NEET question theme.",
+      "keyPoints": [
+        "Melatonin is produced from serotonin in the pineal gland; its synthesis is inhibited by light via the SCN",
+        "Peak melatonin secretion occurs during the night, facilitating sleep onset",
+        "Melatonin acts on MT1/MT2 receptors to lower body temperature and promote sleep",
+        "The SCN synchronises peripheral clocks, establishing the ~24 h circadian rhythm",
+        "Altered melatonin levels are linked to sleep disorders, jet‑lag and shift‑work problems"
+      ],
+      "neetTips": [
+        "Remember the light‑dark regulation: light → SCN → ↓ melatonin; darkness → ↑ melatonin"
+      ]
+    },
+    {
+      "topic": "Thymus gland",
+      "heading": "Anatomy, Hormone Production and Immunological Role",
+      "content": "The thymus is a bilobed, soft, encapsulated gland located in the anterior superior mediastinum, posterior to the sternum. It is most active during fetal life and puberty, after which it undergoes involution. Histologically it consists of cortex (rich in immature thymocytes) and medulla (containing mature T‑cells and Hassall’s corpuscles). The principal hormone secreted is thymosin (mainly thymosin α1), a peptide that promotes differentiation of thymocytes into functional T‑lymphocytes and enhances cell‑mediated immunity. Thymic epithelial cells also produce cytokines that aid positive and negative selection of T‑cells, preventing autoimmunity. Clinically, thymic hypoplasia (e.g., DiGeorge syndrome) leads to severe immunodeficiency, while thymic hyperplasia is associated with myasthenia gravis. Thymectomy in early life impairs adaptive immunity, underscoring the gland’s role in long‑term immune competence.",
+      "keyPoints": [
+        "Located in anterior superior mediastinum; encapsulated bilobed organ",
+        "Cortex houses proliferating thymocytes; medulla contains mature T‑cells and Hassall’s corpuscles",
+        "Secretes thymosin (mainly thymosin α1) – peptide hormone that drives T‑cell differentiation",
+        "Facilitates positive and negative selection, preventing autoimmunity",
+        "Active in early life; undergoes involution after puberty",
+        "Thymic defects cause immunodeficiency (DiGeorge) or are linked to myasthenia gravis"
+      ],
+      "neetTips": [
+        "Remember thymosin is the only hormone listed under ‘Thymus gland’ in NEET focus",
+        "Link thymus location with its role in central tolerance – a high‑yield concept",
+        "Associate thymic involution with reduced T‑cell output in adulthood – useful for age‑related questions",
+        "Clinical correlation: DiGeorge syndrome → absent thymus → severe T‑cell deficiency"
+      ]
+    },
+    {
+      "topic": "Thymosin",
+      "heading": "Thymosin – Structure, Source and Function",
+      "content": "Thymosin is a low‑molecular‑weight peptide hormone produced by the thymic epithelial cells. The major biologically active forms are Thymosin α1 (28‑amino‑acid peptide) and Thymosin β4 (43‑amino‑acid peptide). Thymosin α1 enhances differentiation of immature thymocytes into functional CD4⁺ and CD8⁺ T‑cells by up‑regulating T‑cell receptor (TCR) signaling and cytokine production (IL‑2, IFN‑γ). Thymosin β4 participates in actin‑sequestering, wound healing and angiogenesis, but its immunomodulatory role is secondary. The hormone is released into the bloodstream, reaches peripheral lymphoid organs, and exerts its effect via binding to specific surface receptors that activate the MAPK/ERK pathway, leading to gene transcription essential for T‑cell maturation. Thymic involution with age reduces thymosin output, contributing to immunosenescence. Clinically, synthetic Thymosin α1 is used as an immunostimulant in chronic hepatitis, cancer immunotherapy, and as an adjuvant in vaccine formulations.",
+      "keyPoints": [
+        "Thymosin is a peptide hormone secreted by thymic epithelial cells",
+        "Major active forms: Thymosin α1 (immune modulation) and Thymosin β4 (wound healing)",
+        "Promotes differentiation and maturation of thymocytes into CD4⁺ and CD8⁺ T‑cells",
+        "Acts via MAPK/ERK signaling after binding to specific surface receptors",
+        "Thymic involution ↓ thymosin → reduced T‑cell output with ageing",
+        "Synthetic Thymosin α1 is used as an immunostimulant in clinical settings"
+      ],
+      "neetTips": [
+        "Remember the source – thymus; associate thymosin with T‑cell development",
+        "Link Thymosin α1 to its immunostimulatory clinical use (hepatitis, cancer)",
+        "Recall that thymic involution leads to decreased thymosin and immunosenescence – a common NEET fact",
+        "Focus on the MAPK/ERK pathway as the downstream signal for thymosin action"
+      ]
+    },
+    {
+      "topic": "Immune system development",
+      "heading": "Development of the Immune System and Endocrine Regulation",
+      "content": "The immune system originates from mesodermal hematopoietic stem cells in the fetal liver and later shifts to the bone marrow. Primary lymphoid organs—bone marrow and thymus—are sites of lymphocyte maturation. The thymus appears around the 6th week of gestation as paired lobes derived from the third pharyngeal pouch. Cortical epithelial cells present self‑peptides to immature T‑cells, inducing positive selection, while medullary epithelial cells mediate negative selection via AIRE expression. Thymic hormone thymosin (especially thymosin‑α1) is secreted by epithelial cells and enhances T‑cell differentiation and function. Endocrine factors modulate thymic activity: melatonin synchronises thymic output with circadian rhythms; glucocorticoids induce thymic involution; sex steroids (testosterone, estrogen) influence thymic size during puberty. Placental hormones (hCG, hPL) indirectly affect immune tolerance in pregnancy. Other endocrine hormones relevant to immune‑endocrine cross‑talk include ANF (modulates cytokine release), erythropoietin (supports erythroid and immune progenitors), renin‑angiotensin system (influences inflammation), and leptin (acts as a cytokine promoting Th1 responses). Understanding the source‑function relationship of these hormones is essential for source‑hormone‑function type questions in NEET.",
+      "keyPoints": [
+        "Thymus originates from the third pharyngeal pouch and is the primary site for T‑cell maturation",
+        "Thymosin‑α1 is the principal thymic hormone that promotes T‑cell differentiation",
+        "Melatonin regulates thymic activity in accordance with circadian rhythms",
+        "Sex steroids cause thymic involution at puberty; glucocorticoids accelerate it",
+        "Placental hormones (hCG, hPL) contribute to maternal immune tolerance",
+        "Leptin functions as an immunomodulatory cytokine, enhancing Th1 responses"
+      ],
+      "neetTips": [
+        "Remember the embryological origin of the thymus for source‑hormone‑function questions",
+        "Link thymosin directly with T‑cell maturation; avoid confusing with thymic peptides of other organs",
+        "Associate melatonin with biological rhythms and its modulatory effect on immunity",
+        "Sex steroids → thymic involution; glucocorticoids → rapid thymic shrinkage",
+        "Placental hormones are tested as ‘pregnancy‑related immune tolerance’ topics",
+        "Leptin is a hormone‑cytokine; recall its role in promoting Th1 over Th2"
+      ]
+    },
+    {
+      "topic": "Testes as endocrine glands",
+      "heading": "Endocrine Functions of the Testes",
+      "content": "Leydig cells, located in the interstitial tissue of the testes, synthesize and secrete testosterone in response to luteinising hormone (LH). LH binds to G‑protein coupled receptors, activates adenylate cyclase, raises cAMP and stimulates steroidogenic enzymes (cholesterol side‑chain cleavage enzyme, 17β‑hydroxysteroid dehydrogenase) to produce testosterone. Testosterone acts on androgen receptors in target tissues to induce male secondary sexual characteristics, libido, muscle mass and spermatogenesis. It also exerts negative feedback on the hypothalamus (GnRH) and pituitary (LH). Sertoli cells produce inhibin B under the influence of follicle‑stimulating hormone (FSH); inhibin selectively suppresses FSH secretion, fine‑tuning the spermatogenic process. A minor amount of testosterone is aromatised to estradiol within the testes, contributing to bone health and feedback regulation. The testes therefore integrate with the hypothalamic‑pituitary‑gonadal axis, linking endocrine signals to gametogenesis.",
+      "keyPoints": [
+        "Leydig cells secrete testosterone under LH stimulation via cAMP‑dependent pathway",
+        "Testosterone provides negative feedback on GnRH and LH release",
+        "Sertoli cells produce inhibin B which specifically inhibits FSH",
+        "A small fraction of testicular testosterone is converted to estradiol by aromatase",
+        "Testicular hormones regulate secondary sexual characteristics, spermatogenesis and systemic metabolism"
+      ],
+      "neetTips": [
+        "Remember the LH‑cAMP‑testosterone cascade; it is a classic endocrine signalling example",
+        "Link inhibin’s selective inhibition of FSH to its role in regulating spermatogenesis",
+        "Relate testicular estrogen production to bone health questions in NEET",
+        "Use feedback loops (testosterone ↔ hypothalamus‑pituitary) to answer regulation‑type questions"
+      ]
+    },
+    {
+      "topic": "Leydig cells",
+      "heading": "Structure, Hormone Synthesis and Regulation of Leydig Cells",
+      "content": "Leydig cells are interstitial, polygonal cells located in the connective tissue between seminiferous tubules. They contain abundant smooth endoplasmic reticulum and mitochondria with tubular cristae, reflecting their steroidogenic activity. Cholesterol is mobilised from lipid droplets, transported into mitochondria by the steroidogenic acute regulatory protein (StAR), and converted to pregnenolone by side‑chain cleavage enzyme (P450scc). Pregnenolone is further processed to testosterone via 17β‑hydroxysteroid dehydrogenase. LH released from the anterior pituitary binds G‑protein‑coupled receptors on Leydig cells, activating adenylate cyclase → cAMP → protein kinase A, which up‑regulates steroidogenic enzymes. Inhibin B from Sertoli cells and testosterone exert negative feedback on LH secretion. Acute LH surge increases testosterone within minutes; chronic stimulation maintains basal levels. Pathological states include Leydig cell hyperplasia (excess testosterone) and Leydig cell tumor (often estrogenic).",
+      "keyPoints": [
+        "Leydig cells reside in the interstitial tissue of testes and are the main source of testosterone",
+        "Steroidogenesis requires cholesterol transport into mitochondria mediated by StAR protein",
+        "LH acts via cAMP‑PKA pathway to stimulate testosterone synthesis",
+        "Testosterone provides negative feedback on hypothalamic‑pituitary axis",
+        "Clinical relevance: Leydig cell tumor may produce estrogen leading to gynecomastia"
+      ],
+      "neetTips": [
+        "Remember the LH‑cAMP‑PKA cascade as the primary regulator of Leydig cell testosterone production",
+        "Link Leydig cell location (interstitial) with its function of hormone secretion, not sperm production",
+        "Focus on feedback loops: high testosterone ↓ LH, low testosterone ↑ LH – common NEET question pattern",
+        "Associate Leydig cell tumors with estrogenic effects, a frequent source‑hormone‑function query"
+      ]
+    },
+    {
+      "topic": "Testosterone",
+      "heading": "Testosterone: Biosynthesis, Regulation and Functions",
+      "content": "Testosterone is derived from cholesterol via the steroidogenic pathway. In Leydig cells, cholesterol is converted to pregnenolone by cholesterol side‑chain cleavage enzyme (P450scc). Pregnenolone → 17α‑hydroxypregnenolone (via 17α‑hydroxylase) → dehydroepiandrosterone (DHEA) (via 17,20‑lyase) → androstenedione (via 3β‑HSD) → testosterone (via 17β‑HSD). The hypothalamic‑pituitary‑testicular axis controls synthesis: GnRH pulses stimulate LH release; LH binds LHR on Leydig cells, activating cAMP‑PKA signaling that up‑regulates steroidogenic enzymes. Negative feedback is exerted by circulating testosterone on hypothalamic GnRH and pituitary LH secretion. In peripheral tissues, testosterone is converted to dihydrotestosterone (DHT) by 5α‑reductase (potent androgenic effects) or to estradiol by aromatase (estrogenic effects). Primary actions include: • Development of male internal (epididymis, vas deferens) and external genitalia (during fetal life) • Pubertal growth of muscle, bone, and voice deepening • Spermatogenesis (via Sertoli cell support) • Libido, mood, and secondary sexual characteristics • Anabolic effects on protein synthesis and erythropoiesis. Clinical relevance: hypogonadism (low testosterone) presents with delayed puberty, reduced muscle mass, infertility; excess (androgenic tumors, anabolic steroid abuse) leads to precocious puberty, virilization, hepatic dysfunction. Testosterone levels exhibit a diurnal rhythm, peaking in early morning, a point often tested in NEET questions.",
+      "keyPoints": [
+        "Testosterone is synthesized in Leydig cells from cholesterol through a series of enzymatic steps ending with 17β‑HSD.",
+        "LH via cAMP‑PKA is the principal regulator of Leydig cell testosterone production.",
+        "Testosterone exerts negative feedback on GnRH and LH secretion.",
+        "Peripheral conversion: 5α‑reductase → DHT (stronger androgen); aromatase → estradiol (estrogenic).",
+        "Major actions: male sexual differentiation, puberty, spermatogenesis, anabolic effects, maintenance of libido."
+      ],
+      "neetTips": [
+        "Remember the enzyme sequence: cholesterol → pregnenolone → DHEA → androstenedione → testosterone; focus on 17β‑HSD as the final step.",
+        "Link LH surge directly to increased cAMP in Leydig cells – a high‑yield regulation point.",
+        "Diurnal variation of testosterone (peak early morning) is a frequent MCQ stem.",
+        "Distinguish actions of testosterone vs. DHT (DHT = stronger androgen, no aromatization).",
+        "Clinical correlations (hypogonadism, androgen excess) are often asked in source‑function questions."
+      ]
+    },
+    {
+      "topic": "Androgen functions",
+      "heading": "Physiological Roles of Androgens",
+      "content": "Androgens, chiefly testosterone and its more potent derivative dihydrotestosterone (DHT), are synthesized in Leydig cells of the testes and, to a lesser extent, in the adrenal cortex. In males, they drive differentiation of the Wolffian ducts into epididymis, vas deferens, and seminal vesicles, stimulate growth of the prostate and seminal vesicles, and promote development of secondary sexual characteristics such as facial hair, deep voice, and increased muscle mass. Testosterone supports spermatogenesis indirectly by maintaining Sertoli cell function and libido. In females, adrenal and ovarian androgens are precursors for estrogen synthesis and contribute to libido, bone density, and modest anabolic effects. Androgens exert actions via intracellular androgen receptors, forming hormone‑receptor complexes that bind androgen‑responsive elements (AREs) on DNA, modulating transcription of target genes. Non‑genomic actions involve membrane‑associated receptors leading to rapid signaling cascades (e.g., MAPK). Clinical relevance includes androgen deficiency (hypogonadism) causing delayed puberty, reduced muscle mass, and osteoporosis, and androgen excess (e.g., polycystic ovary syndrome) leading to hirsutism and menstrual disturbances.",
+      "keyPoints": [
+        "Testosterone is the principal circulating androgen; DHT is formed locally by 5α‑reductase and is more potent.",
+        "Androgens act through intracellular receptors that regulate gene transcription via androgen‑responsive elements.",
+        "Primary androgen actions: male genital differentiation, secondary sexual characteristics, spermatogenesis, anabolic effects on muscle and bone.",
+        "In females, androgens serve as estrogen precursors and influence libido and bone health.",
+        "Deficiency leads to hypogonadism; excess can cause virilization and PCOS."
+      ],
+      "neetTips": [
+        "Remember the enzyme 5α‑reductase converts testosterone to DHT – crucial for prostate growth and male pattern baldness.",
+        "Link androgen receptor defects to androgen insensitivity syndrome – a classic NEET concept.",
+        "Relate adrenal androgen production to the zona reticularis and its increase during adrenarche.",
+        "Focus on the dual genomic and non‑genomic pathways for high‑yield MCQs."
+      ]
+    },
+    {
+      "topic": "Ovaries as endocrine glands",
+      "heading": "Endocrine Functions of the Ovaries",
+      "content": "The ovaries are primary female gonads that function as endocrine organs by secreting steroid hormones—estrogen (mainly estradiol) and progesterone—under the control of the hypothalamic‑pituitary‑gonadal axis. Gonadotropins (FSH and LH) stimulate follicular development and luteinization. Granulosa cells convert androgens (from theca cells) to estradiol via aromatase; after ovulation, the ruptured follicle transforms into the corpus luteum, which secretes progesterone and moderate estrogen. These hormones regulate the menstrual cycle, prepare the endometrium for implantation, and maintain secondary sexual characteristics. Estrogen exerts feedback on the hypothalamus and pituitary, modulating GnRH and gonadotropin release, while progesterone provides negative feedback during the luteal phase. In pregnancy, the placenta takes over hormone production, but the ovarian reserve remains essential for early gestation. Dysregulation can lead to disorders such as polycystic ovary syndrome (PCOS) and infertility.",
+      "keyPoints": [
+        "Ovaries synthesize estradiol and progesterone, the principal female sex steroids",
+        "Follicular phase: granulosa cells produce estrogen via aromatization of androgens",
+        "Luteal phase: corpus luteum secretes progesterone and moderate estrogen",
+        "FSH and LH from anterior pituitary regulate folliculogenesis and luteinization",
+        "Estrogen provides positive feedback for LH surge; progesterone gives negative feedback in luteal phase",
+        "Ovarian hormones control menstrual cycle, uterine preparation, and secondary sexual traits"
+      ],
+      "neetTips": [
+        "Remember the sequence: FSH → follicle growth → estrogen rise → LH surge → ovulation → corpus luteum → progesterone rise",
+        "Link estrogen’s positive feedback to the LH surge—a high‑yield NEET fact",
+        "Associate progesterone with luteal phase and its role in maintaining endometrium",
+        "Recall that aromatase activity in granulosa cells is the key step for estrogen synthesis"
+      ]
+    },
+    {
+      "topic": "Ovarian follicles",
+      "heading": "Structure, Development and Hormonal Regulation of Ovarian Follicles",
+      "content": "An ovarian follicle is a spherical unit comprising an oocyte surrounded by granulosa cells, theca interna, theca externa and a basal lamina. Folliculogenesis proceeds through primordial, primary, secondary, tertiary (antral) and pre‑ovulatory (Graafian) stages. Primordial follicles contain a flattened granulosa layer; activation transforms them into primary follicles with cuboidal granulosa cells and zona pellucida formation. Theca cells differentiate from stromal cells, forming theca interna (produces androgens) and theca externa (fibrous). In secondary follicles, multiple granulosa layers and a theca surround a fluid‑filled antrum. FSH stimulates granulosa proliferation and aromatase activity, converting androgens (from theca) to estradiol. LH surge triggers the final maturation, luteinization of granulosa cells into luteal cells, and ovulation of the oocyte. Post‑ovulation, the remnant becomes the corpus luteum, secreting progesterone and moderate estrogen. Dysregulation leads to disorders such as polycystic ovary syndrome (excess LH, androgen excess) and premature ovarian failure.",
+      "keyPoints": [
+        "Follicle stages: primordial → primary → secondary → tertiary (antral) → Graafian",
+        "Granulosa cells synthesize estrogen under FSH via aromatase; theca interna supplies androstenedione",
+        "LH surge induces ovulation, luteinization and progesterone production by corpus luteum",
+        "Follicular atresia occurs in >99% of follicles; only one reaches ovulation per cycle",
+        "FSH rise in early follicular phase selects dominant follicle; LH surge is triggered by rising estradiol (>200 pg/mL)"
+      ],
+      "neetTips": [
+        "Remember the two‑cell, two‑gonadotropin model: FSH → granulosa → estrogen; LH → theca → androgen",
+        "Link follicular stage to hormone profile: high estrogen in late follicular phase, progesterone in luteal phase",
+        "Clinical hook: PCOS shows multiple arrested antral follicles with high LH:FSH ratio"
+      ]
+    },
+    {
+      "topic": "Estrogens",
+      "heading": "Estrogens: Biosynthesis, Regulation and Functions",
+      "content": "Estrogens comprise three major natural steroids – estradiol (E2), estrone (E1) and estriol (E3). In pre‑menopausal females the ovary is the principal source; the placenta predominates during pregnancy and the adrenal cortex contributes a minor amount. Biosynthesis starts from cholesterol → pregnenolone → DHEA → androstenedione. Aromatase (CYP19) in granulosa cells converts androstenedione to estrone and testosterone to estradiol; 17β‑hydroxysteroid dehydrogenase then interconverts E1 and E2. Estriol is formed in the placenta from DHEA‑3‑sulfate via aromatization. FSH stimulates aromatase expression in granulosa cells, while LH indirectly enhances estrogen production by promoting theca cell androgen synthesis. Estrogens exert negative feedback on GnRH, LH and FSH secretion, but the pre‑ovulatory estrogen surge switches to positive feedback, triggering the LH surge. Physiologically, estrogens promote development of secondary sexual characteristics, proliferative phase of the endometrium, breast development, bone mineralization, lipid profile modulation and neuroprotective effects. Clinically, estrogen deficiency leads to osteoporosis and menstrual disturbances; excess causes endometrial hyperplasia and increased thrombotic risk. Aromatase inhibitors and selective estrogen receptor modulators are key therapeutic agents.",
+      "keyPoints": [
+        "Estradiol (E2), estrone (E1) and estriol (E3) are the three natural estrogens",
+        "Aromatase in ovarian granulosa cells converts androgens to estrogens",
+        "FSH up‑regulates aromatase; LH supports androgen substrate supply from theca cells",
+        "Estrogen negative feedback on GnRH/LH/FSH switches to positive feedback before ovulation",
+        "Major actions: uterine proliferation, breast development, bone health, lipid metabolism",
+        "Placenta is the main source of estriol during pregnancy",
+        "Clinical relevance: deficiency → osteoporosis, excess → endometrial hyperplasia, thrombo‑embolism"
+      ],
+      "neetTips": [
+        "Remember the two‑cell, two‑hormone model: theca cells produce androgens (LH) and granulosa cells aromatize them to estrogens (FSH)",
+        "Link the pre‑ovulatory estrogen surge to the LH surge – a classic NEET fact pattern",
+        "Aromatase location (ovarian granulosa, placenta, adipose) is frequently asked in source‑function questions",
+        "Recall that estradiol is the most potent estrogen; estriol is significant only in pregnancy"
+      ]
+    },
+    {
+      "topic": "Progesterone",
+      "heading": "Progesterone: Source, Synthesis, Regulation and Functions",
+      "content": "Progesterone is synthesized from cholesterol in the mitochondria of luteal cells of the ovary under the stimulus of luteinizing hormone (LH). After ovulation, the ruptured follicle transforms into the corpus luteum, which secretes progesterone (~10‑20 µg/day). During early pregnancy, human chorionic gonadotropin (hCG) from the syncytiotrophoblast maintains the corpus luteum, prolonging progesterone production until the placenta assumes the role (≈150‑200 µg/day). A minor amount is also produced by the adrenal cortex and, in males, by Leydig cells. Progesterone binds to intracellular progesterone receptors (PR‑A and PR‑B), forming a hormone‑receptor complex that translocates to the nucleus and regulates transcription of target genes. Major actions include: • Conversion of the proliferative endometrium to a secretory state, enhancing glandular secretion and stromal decidualisation; • Suppression of myometrial contractility, preventing premature expulsion of the embryo; • Negative feedback on hypothalamic GnRH and pituitary LH secretion, modulating the menstrual cycle; • Promotion of mammary gland development for lactogenesis; • Modulation of immune tolerance at the maternal‑fetal interface. Clinically, inadequate progesterone leads to luteal phase defect, infertility, and recurrent miscarriage. Exogenous progesterone is used in assisted reproductive techniques, hormonal contraception (combined with estrogen), and hormone replacement therapy. Progesterone antagonists (e.g., mifepristone) are employed for medical termination of pregnancy and Cushing’s syndrome management.",
+      "keyPoints": [
+        "Progesterone is primarily secreted by the corpus luteum under LH control; placenta takes over after ~10 weeks gestation.",
+        "Acts via intracellular nuclear receptors to regulate gene transcription.",
+        "Prepares and maintains a secretory endometrium; inhibits uterine contractions.",
+        "Provides negative feedback on GnRH/LH, shortening the follicular phase.",
+        "Deficiency causes luteal phase defect and early pregnancy loss; therapeutic uses include contraception and IVF support."
+      ],
+      "neetTips": [
+        "Remember the source shift: luteal phase – corpus luteum; pregnancy – placenta (hCG maintains luteum).",
+        "Link progesterone’s negative feedback to the drop in LH surge after ovulation.",
+        "High‑yield fact: progesterone converts proliferative endometrium to secretory – essential for implantation.",
+        "Clinical cue: progesterone deficiency → luteal phase defect → infertility; exogenous progesterone used in IVF cycles."
+      ]
+    },
+    {
+      "topic": "Female reproductive hormone functions",
+      "heading": "Functions of Female Reproductive Hormones",
+      "content": "Estrogen (primarily estradiol) is secreted by ovarian follicles, placenta (during pregnancy) and, to a lesser extent, adipose tissue. It promotes development of secondary sexual characteristics, stimulates proliferation of the uterine endometrium during the follicular phase, up‑regulates LH receptors on theca cells, enhances cervical mucus secretion, and exerts negative feedback on the hypothalamic‑pituitary axis; however, sustained high levels during the late follicular phase switch to positive feedback, triggering the LH surge. Progesterone is produced by the corpus luteum and later by the placenta. It converts the proliferative endometrium to a secretory state, suppresses uterine contractility, maintains the luteal phase, and provides negative feedback on GnRH/LH release. Human chorionic gonadotropin (hCG), synthesized by syncytiotrophoblasts, mimics LH to sustain corpus luteum progesterone production in early pregnancy and is the basis of pregnancy tests. Human placental lactogen (hPL) is secreted by the placenta; it has growth‑hormone‑like effects, promotes lipolysis in maternal adipose tissue, and induces insulin resistance to spare glucose for the fetus. Together, these hormones coordinate the menstrual cycle, prepare the uterus for implantation, support early gestation, and regulate maternal metabolism. Understanding the timing of estrogen‑mediated positive feedback, progesterone‑mediated luteal support, and hCG‑driven luteal rescue is essential for NEET‑type questions on hormone source‑function relationships.",
+      "keyPoints": [
+        "Estrogen: follicular source → endometrial proliferation, LH‑receptor up‑regulation, switches from negative to positive feedback before ovulation",
+        "Progesterone: luteal/placental source → endometrial secretory transformation, uterine quiescence, negative feedback on GnRH/LH",
+        "hCG: placental syncytiotrophoblast → mimics LH, maintains corpus luteum progesterone in early pregnancy",
+        "hPL: placental → growth‑hormone‑like, increases maternal lipolysis and insulin resistance, supplies glucose to fetus"
+      ],
+      "neetTips": [
+        "Remember the \"estrogen positive feedback\" window (late follicular phase) for LH surge questions",
+        "Link hCG to \"pregnancy test\" and luteal rescue in NEET source‑function items",
+        "Associate progesterone with \"secretory endometrium\" and \"uterine relaxation\" for high‑yield marks"
+      ]
+    },
+    {
+      "topic": "Placenta as endocrine tissue",
+      "heading": "Endocrine Functions of the Placenta",
+      "content": "During gestation the placenta produces hCG (human chorionic gonadotropin) which rescues the corpus luteum, ensuring continued progesterone secretion in early pregnancy. It synthesises hPL (human placental lactogen) that induces maternal insulin resistance, sparing glucose for the fetus, and stimulates lipolysis. Placental cells convert maternal cholesterol to large amounts of estrogen (estradiol, estriol) and progesterone, sustaining uterine quiescence and preparing the mammary gland for lactation. Placental growth hormone (PGH) replaces pituitary GH in the second trimester, regulating maternal IGF‑1 and fetal growth. Relaxin from the placenta relaxes pelvic ligaments and softens the cervix. These hormones act in concert with maternal endocrine axes, and their dysregulation underlies conditions such as pre‑eclampsia and gestational diabetes.",
+      "keyPoints": [
+        "hCG maintains corpus luteum and early progesterone production",
+        "hPL induces maternal insulin resistance and lipolysis to supply glucose to fetus",
+        "Placenta converts cholesterol to estrogen and progesterone, crucial for uterine maintenance and mammary development",
+        "Placental growth hormone replaces pituitary GH, modulating maternal IGF‑1 and fetal growth",
+        "Relaxin facilitates pelvic ligament relaxation and cervical softening"
+      ],
+      "neetTips": [
+        "Remember the source‑function link: Placenta → hCG → maintains corpus luteum; Placenta → hPL → maternal metabolic adaptation",
+        "Focus on the timing: hCG peaks 8‑10 weeks, hPL rises in the second trimester, PGH dominates after 20 weeks",
+        "Relate placental estrogen/progesterone to their systemic effects (uterine quiescence, breast preparation) for source‑hormone‑function questions"
+      ]
+    },
+    {
+      "topic": "Human chorionic gonadotropin",
+      "heading": "Human Chorionic Gonadotropin – Structure, Source and Function",
+      "content": "hCG is a heterodimeric glycoprotein composed of an α‑subunit identical to that of LH, FSH and TSH and a β‑subunit unique to hCG, conferring its biological specificity. It is secreted by syncytiotrophoblast cells of the placenta from the time of implantation. The primary action of hCG is to bind LH receptors on the ovarian luteal cells, preventing luteolysis and stimulating continued progesterone production, which is essential for maintaining the endometrial lining. hCG also promotes fetal gonadal steroidogenesis and modulates maternal immune tolerance. Clinically, its rapid rise in maternal serum forms the basis of pregnancy tests, and abnormal levels indicate trophoblastic disease or ectopic pregnancy. hCG shares structural similarity with luteinizing hormone, allowing cross‑reactivity in bioassays, but its prolonged half‑life (≈24 h) due to extensive glycosylation distinguishes its physiological role.",
+      "keyPoints": [
+        "hCG is a placental glycoprotein with α‑subunit common to LH/FSH/TSH and a unique β‑subunit",
+        "Secreted by syncytiotrophoblast from implantation onward",
+        "Binds ovarian LH receptors to maintain corpus luteum and progesterone secretion",
+        "Essential for endometrial support and early pregnancy maintenance",
+        "Elevated serum hCG is the basis of pregnancy tests and indicates trophoblastic pathology"
+      ],
+      "neetTips": [
+        "Remember the β‑subunit confers hormone specificity – a frequent NEET fact‑check point",
+        "Link hCG’s LH‑like action to its role in preventing luteolysis – a high‑yield concept",
+        "Recall that hCG’s prolonged half‑life is due to heavy glycosylation – useful for clinical questions"
+      ]
+    },
+    {
+      "topic": "hCG",
+      "heading": "Structure, Source, and Primary Functions of hCG",
+      "content": "hCG is a heterodimeric glycoprotein composed of an α‑subunit (common to LH, FSH, TSH) and a β‑subunit that confers specificity. It is secreted from the syncytiotrophoblast beginning around day 6 post‑fertilization, peaks at 8‑10 weeks of gestation, and declines thereafter. The β‑subunit mimics LH activity, binding to LH receptors on the ovarian luteal cells, stimulating progesterone synthesis essential for maintaining the endometrial lining. hCG also promotes fetal gonadal steroidogenesis, modulates maternal immune tolerance, and is the basis for pregnancy tests. Clinically, recombinant hCG is used in assisted reproductive techniques and as a tumor marker for trophoblastic diseases.",
+      "keyPoints": [
+        "α‑subunit identical to LH, FSH, TSH; β‑subunit unique to hCG",
+        "Produced by syncytiotrophoblast; detectable in urine from ~10 days post‑conception",
+        "Acts like LH → sustains corpus luteum → progesterone production",
+        "Peak secretion 8‑10 weeks gestation; declines thereafter",
+        "Used as pregnancy test and in fertility treatments"
+      ],
+      "neetTips": [
+        "Remember the LH‑like action of hCG – it rescues the corpus luteum in early pregnancy",
+        "Link the β‑subunit uniqueness to the specificity of pregnancy tests",
+        "High hCG levels in the first trimester are normal; a sudden rise later may indicate molar pregnancy or choriocarcinoma"
+      ]
+    },
+    {
+      "topic": "Human placental lactogen",
+      "heading": "Human Placental Lactogen – Origin, Structure and Metabolic Role",
+      "content": "hPL is synthesized by the syncytiotrophoblast cells of the chorionic villi. Structurally it belongs to the somatotropin‑prolactin family, sharing ~30% amino‑acid similarity with growth hormone (GH) and prolactin. Its secretion rises from the end of the first trimester, peaks in the third trimester and declines after delivery. hPL exerts weak lactogenic activity but a strong anti‑insulin effect: it promotes lipolysis in maternal adipose tissue, raises plasma free fatty acids and glycerol, and reduces maternal glucose utilization, thereby sparing glucose for the fetus. It also stimulates IGF‑1 production in the fetal liver, supporting fetal somatic growth. Clinically, elevated hPL levels are observed in gestational diabetes and can be used as a marker of placental mass; low levels may indicate placental insufficiency. hPL works synergistically with other placental hormones such as hCG, progesterone and estrogen to maintain pregnancy and prepare the mammary gland for lactation.",
+      "keyPoints": [
+        "Synthesized by syncytiotrophoblast of chorionic villi",
+        "Member of somatotropin‑prolactin family; weak lactogenic, strong anti‑insulin activity",
+        "Increases maternal lipolysis and free fatty acids, sparing glucose for fetus",
+        "Stimulates fetal IGF‑1 production, promoting fetal growth",
+        "Levels rise in 2nd‑3rd trimester; high in gestational diabetes, low in placental insufficiency"
+      ],
+      "neetTips": [
+        "Remember hPL’s dual identity: ‘placental GH’ (metabolic) and ‘prolactin‑like’ (lactogenic) – focus on its anti‑insulin effect for NEET questions",
+        "Link hPL to fetal growth via IGF‑1 – a common source‑function query",
+        "High hPL → gestational diabetes; low hPL → placental insufficiency – useful for clinical scenario questions"
+      ]
+    },
+    {
+      "topic": "hPL",
+      "heading": "Human Placental Lactogen (hPL) and Related Endocrine Functions",
+      "content": "Human Placental Lactogen (hPL), also called chorionic somatomammotropin, is secreted by syncytiotrophoblast cells of the placenta from the 8th week of gestation. Structurally similar to growth hormone and prolactin, hPL promotes mammary gland development, lipolysis and insulin resistance to ensure glucose availability for the fetus. It also modulates fetal growth and maternal metabolic adaptation. \n\nMelatonin, produced by the pineal gland, regulates circadian and seasonal rhythms; its nocturnal rise synchronises reproductive hormones. \n\nThymosin, secreted by the thymus, enhances T‑cell differentiation and immune competence, especially in early life. \n\nTestosterone, the principal male androgen, is synthesised in Leydig cells; it drives spermatogenesis, secondary sexual characteristics and anabolic effects. \n\nEstrogen (estradiol) and progesterone, ovarian steroids, coordinate the menstrual cycle, prepare the endometrium for implantation and maintain pregnancy. \n\nPlacental hormones include hCG (maintains corpus luteum), hPL (metabolic adaptation) and progesterone (produced after luteal‑placental shift). \n\nAtrial Natriuretic Factor (ANF) released from atrial myocytes promotes natriuresis, vasodilation and inhibition of renin‑angiotensin system. \n\nErythropoietin, primarily renal, stimulates erythroid progenitors to maintain oxygen‑carrying capacity. \n\nRenin, secreted by juxtaglomerular cells, initiates the renin‑angiotensin‑aldosterone cascade controlling blood pressure and electrolyte balance. \n\nLeptin, adipocyte‑derived, signals energy stores to the hypothalamus, regulating appetite and reproductive axis. \n\nSource‑Hormone‑Function questions: identify the organ (e.g., placenta → hPL, hCG), the hormone (e.g., pineal → melatonin) and its primary action (e.g., melatonin → synchronises circadian rhythm).",
+      "keyPoints": [
+        "hPL is produced by placental syncytiotrophoblasts and mimics growth hormone and prolactin",
+        "Induces maternal insulin resistance and lipolysis to spare glucose for the fetus",
+        "Melatonin governs circadian and seasonal biological rhythms",
+        "Thymosin promotes T‑cell maturation and immune competence",
+        "Testosterone drives male secondary sexual characteristics and spermatogenesis",
+        "Estrogen and progesterone regulate menstrual cycle, implantation and pregnancy maintenance",
+        "Placental hormones (hCG, hPL, progesterone) sustain early gestation and fetal growth",
+        "ANF causes natriuresis, vasodilation and suppresses renin release",
+        "Erythropoietin stimulates red blood cell production in response to hypoxia",
+        "Renin initiates the RAAS cascade for blood pressure control",
+        "Leptin signals adipose energy stores to hypothalamus, influencing appetite and reproduction"
+      ],
+      "neetTips": [
+        "Link hPL to its dual role: metabolic adaptation + mammary development – a common NEET hook",
+        "Remember melatonin peaks at night; associate with sleep‑wake cycle questions",
+        "Thymosin is the only endocrine hormone of the thymus – useful for source‑function matching",
+        "Testosterone synthesis requires LH; recall its anabolic and virilising effects",
+        "Estrogen‑progesterone interplay: estrogen proliferates, progesterone prepares for implantation",
+        "hCG mimics LH – keep in mind its role in maintaining corpus luteum in early pregnancy",
+        "ANF counters the renin‑angiotensin system – a classic antagonistic pair in exams",
+        "Erythropoietin rises in hypoxia; renal origin is a frequent MCQ stem",
+        "Renin release is triggered by low NaCl at macula densa – key for RAAS questions",
+        "Leptin levels reflect fat mass; low leptin signals starvation and can suppress GnRH"
+      ]
+    },
+    {
+      "topic": "Relaxin",
+      "heading": "Relaxin: Source, Structure, and Physiological Role",
+      "content": "Relaxin is a low‑molecular‑weight peptide hormone belonging to the insulin‑like growth factor (IGF) family. In females, the main source is the corpus luteum during the first trimester; later, the placenta contributes to circulating levels. In males, the prostate and seminal vesicles secrete small amounts. Structurally, relaxin consists of two peptide chains (A and B) linked by disulfide bonds, similar to insulin. Its principal actions are mediated through G‑protein coupled receptors (RXFP1 and RXFP2) that activate adenylate cyclase and increase cAMP. Key physiological effects include: • Relaxation of pelvic ligaments and pubic symphysis by stimulating collagenase activity, facilitating parturition. • Inhibition of uterine contractility, promoting uterine quiescence in early pregnancy. • Cervical softening through remodeling of extracellular matrix. • Enhancement of angiogenesis and vasodilation, contributing to increased cardiac output and renal plasma flow. • Modulation of implantation by increasing endometrial receptivity. • Minor roles in male reproductive tract, influencing sperm motility and prostate function. Dysregulation may be linked to preterm labor or pelvic girdle pain.",
+      "keyPoints": [
+        "Relaxin is a peptide hormone of the IGF family secreted mainly by the corpus luteum and later by the placenta.",
+        "Acts via RXFP1/RXFP2 receptors to raise intracellular cAMP.",
+        "Promotes collagen remodeling, leading to relaxation of pelvic ligaments and cervical softening.",
+        "Inhibits uterine contractions, aiding uterine quiescence during early pregnancy.",
+        "Enhances angiogenesis and vasodilation, supporting cardiovascular adaptations in pregnancy."
+      ],
+      "neetTips": [
+        "Remember the source: corpus luteum (early) → placenta (later).",
+        "Link relaxin’s action to collagenase‑mediated ligament relaxation – a classic NEET fact.",
+        "Associate relaxin with uterine quiescence; contrast with oxytocin which stimulates contractions.",
+        "Focus on the receptor type (RXFP1) and second messenger (cAMP) for mechanism‑based questions.",
+        "High‑yield: relaxin’s role in pelvic girdle relaxation explains its relevance in parturition."
+      ]
+    },
+    {
+      "topic": "Hormonal changes during pregnancy",
+      "heading": "Overview of Pregnancy Hormones",
+      "content": "During early pregnancy the corpus luteum, maintained by hCG, secretes progesterone and estrogen until the placenta takes over (luteal‑placental shift). The placenta becomes the principal endocrine organ, releasing hCG, human placental lactogen (hPL), estriol, estradiol, progesterone, relaxin, and prolactin. hCG peaks at 8‑10 weeks and sustains the corpus luteum; it also stimulates fetal testosterone production. hPL (also called human chorionic somatomammotropin) has insulin‑antagonistic effects, increasing maternal lipolysis and providing glucose to the fetus. Placental estrogen (mainly estriol) and progesterone maintain uterine quiescence, stimulate breast development, and modulate maternal immune tolerance. Melatonin secretion rises in the second trimester, reinforcing circadian rhythms and protecting the fetus from oxidative stress. Thymosin levels decline, reflecting thymic involution during pregnancy. Atrial natriuretic factor (ANF) rises due to increased plasma volume, aiding natriuresis and blood pressure regulation. Erythropoietin production is enhanced to meet the higher demand for red cells. Renin‑angiotensin activity escalates, contributing to plasma volume expansion, while leptin, produced by adipose tissue and placenta, rises to regulate energy balance and fetal growth. All these hormonal changes coordinate maternal adaptations, fetal development, and preparation for parturition.",
+      "keyPoints": [
+        "hCG maintains corpus luteum and peaks at 8‑10 weeks; essential for early progesterone production",
+        "Placenta replaces corpus luteum as main source of estrogen and progesterone after ~10 weeks",
+        "hPL promotes maternal lipolysis, insulin resistance and fetal growth",
+        "Estriol is the predominant estrogen in pregnancy; supports uterine blood flow and breast development",
+        "Progesterone maintains uterine quiescence and suppresses myometrial contractions",
+        "Melatonin levels increase, reinforcing circadian rhythm and antioxidant protection",
+        "Thymosin decreases, indicating thymic involution during gestation",
+        "ANF rises with plasma volume, aiding natriuresis and blood pressure control",
+        "Erythropoietin production is up‑regulated to meet increased erythropoiesis",
+        "Renin‑angiotensin system is activated, expanding plasma volume",
+        "Leptin levels rise from adipose and placental sources, modulating energy balance and fetal growth"
+      ],
+      "neetTips": [
+        "Remember the luteal‑placental shift (~10 weeks) – a frequent source‑function question",
+        "Link hCG to both corpus luteum support and fetal testosterone synthesis",
+        "Associate hPL with insulin‑antagonistic action and maternal hyperglycemia",
+        "For source‑function queries, recall: placenta = estrogen, progesterone, hCG (later), hPL; corpus luteum = early progesterone/estrogen",
+        "Melatonin‑circadian link is a high‑yield fact for biological rhythm questions",
+        "High ANF and renin activity explain pregnancy‑induced hypertension patterns"
+      ]
+    },
+    {
+      "topic": "Heart as endocrine organ",
+      "heading": "Endocrine Role of the Heart",
+      "content": "The atria of the heart synthesize and secrete atrial natriuretic factor (ANF), a peptide hormone that promotes natriuresis, diuresis and vasodilation, thereby reducing blood volume and pressure. ANF acts via guanylate cyclase receptors to increase cGMP in target cells. The heart also releases endothelin‑1, a potent vasoconstrictor, balancing ANF actions. Although the heart’s endocrine output is limited, its rapid release of ANF in response to atrial stretch makes it a critical regulator of fluid‑electrolyte balance. For NEET, remember the source‑function pairs of other hormones: melatonin (pineal → circadian rhythm), thymosin (thymus → T‑cell maturation), testosterone (testes → male secondary sexual characteristics), estrogen & progesterone (ovaries → menstrual cycle & pregnancy), placental hormones (placenta → fetal growth), hCG (placenta → maintains corpus luteum), hPL (placenta → maternal lipolysis), erythropoietin (kidney → RBC production), renin (juxtaglomerular cells → angiotensin‑II formation), leptin (adipose tissue → appetite regulation). Source‑hormone‑function questions often ask to match the gland with its principal hormone and its primary action.",
+      "keyPoints": [
+        "ANF is secreted by atrial myocytes in response to stretch and lowers blood pressure by natriuresis and vasodilation",
+        "Endothelin‑1 from the heart counteracts ANF and causes vasoconstriction",
+        "Melatonin regulates sleep‑wake cycles; produced by the pineal gland",
+        "Thymosin promotes T‑cell differentiation in the thymus",
+        "Testosterone drives male sexual development and spermatogenesis",
+        "Estrogen and progesterone control female reproductive cycle and pregnancy",
+        "Placental hormones (hCG, hPL) support corpus luteum maintenance and maternal metabolism",
+        "Erythropoietin from kidney stimulates red blood cell formation",
+        "Renin initiates the renin‑angiotensin‑aldosterone system for blood pressure control",
+        "Leptin signals satiety from adipose tissue"
+      ],
+      "neetTips": [
+        "Link each hormone to its gland and single most important physiological effect for quick recall",
+        "Remember ANF as the heart’s unique hormone; focus on its trigger (atrial stretch) and action (natriuresis)",
+        "Use mnemonic: \"M‑T‑T‑E‑P‑P‑hC‑hP‑E‑R‑L\" for Melatonin, Thymosin, Testosterone, Estrogen, Progesterone, Placental hormones, hCG, hPL, Erythropoietin, Renin, Leptin"
+      ]
+    },
+    {
+      "topic": "Atrial natriuretic factor",
+      "heading": "Atrial Natriuretic Factor (ANF): Source, Mechanism and Clinical Significance",
+      "content": "ANF, also called atrial natriuretic peptide (ANP), is synthesized and stored in the granules of atrial myocytes. Stretch of the atrial wall due to increased blood volume triggers Ca2+‑dependent exocytosis of ANF into the circulation. The peptide binds to guanylate cyclase‑linked receptors (NPR‑A) on renal tubular cells, endothelial cells and adrenal cortex, raising intracellular cGMP. Elevated cGMP promotes natriuresis and diuresis by inhibiting Na⁺‑reabsorption in the proximal tubule and thick ascending limb, and by dilating afferent arterioles, increasing glomerular filtration rate. ANF also suppresses renin release from juxtaglomerular cells, reduces aldosterone secretion from the zona glomerulosa, and inhibits sympathetic outflow, collectively lowering systemic vascular resistance and arterial pressure. Clearance of ANF occurs via receptor‑mediated endocytosis in the lungs and kidneys and by neutral endopeptidase. Pathologically, deficient ANF activity contributes to hypertension, while excess levels are seen in heart failure, serving as a diagnostic marker.",
+      "keyPoints": [
+        "ANF is produced by atrial myocytes in response to atrial stretch",
+        "Acts via NPR‑A receptors increasing intracellular cGMP",
+        "Induces natriuresis, diuresis and vasodilation",
+        "Inhibits renin‑angiotensin‑aldosterone system and sympathetic activity",
+        "Clearance occurs mainly in lungs and kidneys",
+        "Elevated in heart failure; low activity linked to hypertension"
+      ],
+      "neetTips": [
+        "Remember the stimulus: increased blood volume → atrial stretch → ANF release",
+        "Link ANF actions to the three major antihypertensive mechanisms (natriuresis, RAAS inhibition, sympathetic suppression) for quick recall",
+        "Clinical cue: high plasma ANF levels suggest congestive heart failure, a common NEET scenario"
+      ]
+    },
+    {
+      "topic": "ANF",
+      "heading": "Atrial Natriuretic Factor (ANF) – Structure, Release and Action",
+      "content": "ANF (also called atrial natriuretic peptide, ANP) is a 28‑amino‑acid peptide secreted by the atrial myocytes in response to increased atrial stretch due to volume overload. Stretch‑activated ion channels raise intracellular Ca2+, stimulating exocytosis of pre‑formed ANF granules. The hormone binds to guanylate cyclase‑linked receptors on vascular smooth muscle, renal tubular cells and adrenal cortex, raising intracellular cGMP. Elevated cGMP causes vasodilation, increased glomerular filtration rate, inhibition of Na+ reabsorption in the distal tubule and collecting duct, and suppression of renin and aldosterone release. Net effect: natriuresis, diuresis, and reduction of blood pressure. ANF also antagonises the sympathetic nervous system. Clinically, high ANF levels indicate cardiac overload, while therapeutic analogues are explored for hypertension and heart failure.",
+      "keyPoints": [
+        "ANF is a 28‑residue peptide released from atrial myocytes on stretch",
+        "Receptor is a membrane‑bound guanylate cyclase → ↑cGMP",
+        "cGMP mediates vasodilation, ↑GFR, natriuresis, and inhibition of renin‑angiotensin‑aldosterone system",
+        "Acts as a counter‑regulatory hormone to maintain fluid‑electrolyte balance"
+      ],
+      "neetTips": [
+        "Remember the stimulus: atrial stretch due to ↑blood volume",
+        "Link ANF action to cGMP – opposite of catecholamines (cAMP)",
+        "Focus on three major effects: vasodilation, natriuresis, renin suppression"
+      ]
+    },
+    {
+      "topic": "Kidney as endocrine organ",
+      "heading": "Endocrine Functions of the Kidney",
+      "content": "The kidney secretes three principal hormones: (1) Renin – an aspartyl protease released by juxtaglomerular cells in response to reduced renal perfusion, sympathetic stimulation or low NaCl at the macula densa. Renin catalyses the conversion of angiotensinogen (liver) to angiotensin I, initiating the renin‑angiotensin‑aldosterone system (RAAS) that raises systemic blood pressure and Na⁺ reabsorption. (2) Atrial Natriuretic Factor (ANF) – produced by cardiac atria but also released by renal tubular cells; it promotes natriuresis, diuresis and vasodilation, antagonising the actions of RAAS. (3) Erythropoietin (EPO) – a glycoprotein synthesised by interstitial fibroblast‑like cells in the renal cortex in response to hypoxia. EPO stimulates proliferation and differentiation of erythroid progenitors in the bone marrow, increasing red blood cell mass. These hormones illustrate the kidney’s role in fluid‑electrolyte homeostasis, blood pressure regulation and oxygen‑carrying capacity. Although leptin is primarily adipocyte‑derived, renal cells express leptin receptors, linking kidney function to energy balance, a point often examined in integrated NEET questions.",
+      "keyPoints": [
+        "Renin initiates the RAAS cascade to increase blood pressure and Na⁺ reabsorption",
+        "ANF opposes RAAS by promoting natriuresis, diuresis and vasodilation",
+        "Erythropoietin is produced in response to hypoxia and drives erythropoiesis",
+        "Kidney‑derived hormones integrate fluid balance, vascular tone and oxygen transport"
+      ],
+      "neetTips": [
+        "Remember the stimulus‑response sequence: ↓BP/↓NaCl → renin release → angiotensin II → aldosterone"
+      ]
+    },
+    {
+      "topic": "Erythropoietin",
+      "heading": "Erythropoietin: Source, Regulation, Mechanism and Clinical Relevance",
+      "content": "EPO is a glycoprotein hormone secreted mainly by peritubular interstitial fibroblasts of the renal cortex; fetal liver contributes during development. Hypoxia is the primary stimulus: low arterial PO2 stabilises hypoxia‑inducible factor‑α (HIF‑α), which translocates to the nucleus and up‑regulates the EPO gene. Additional stimuli include anemia, high altitude, and increased erythropoietic demand. EPO travels via circulation to the bone‑marrow where it binds the EPO‑R (a cytokine‑type receptor) on colony‑forming unit‑erythroid (CFU‑E) and proerythroblast cells, activating JAK2‑STAT5 signaling. This promotes proliferation, differentiation, and survival of erythroid progenitors, increases hemoglobin synthesis, and reduces apoptosis. The net effect is an elevated reticulocyte count and rise in RBC mass, improving tissue oxygen delivery. Negative feedback occurs when raised RBC mass restores normal PO2, decreasing HIF‑α stability and EPO synthesis. Clinically, recombinant EPO treats anemia of chronic kidney disease and is misused as a performance‑enhancing agent; its detection relies on abnormal hematocrit and serum EPO levels.",
+      "keyPoints": [
+        "Renal cortical fibroblasts are the principal adult source of EPO; fetal liver produces it in utero.",
+        "Hypoxia‑induced HIF‑α stabilization is the key regulatory mechanism for EPO synthesis.",
+        "EPO binds EPO‑R on CFU‑E and proerythroblasts, activating JAK2‑STAT5 to stimulate erythropoiesis.",
+        "Negative feedback via restored oxygen tension suppresses further EPO release.",
+        "Recombinant EPO is used therapeutically for renal anemia and is a banned doping agent."
+      ],
+      "neetTips": [
+        "Remember the organ-specific source: kidney (adult) vs liver (fetus) – a frequent NEET factoid.",
+        "Link hypoxia → HIF‑α → ↑EPO → ↑RBC; this cascade often appears in diagram‑type questions.",
+        "Focus on the JAK2‑STAT5 pathway when asked about intracellular signaling of EPO.",
+        "Clinical relevance (renal failure anemia, doping) is a high‑yield point for application questions."
+      ]
+    },
+    {
+      "topic": "Renin",
+      "heading": "Renin: Source, Regulation and Physiological Role",
+      "content": "Renin is synthesized and stored in the granular (juxtaglomerular) cells of the afferent arteriole in the kidney. It is released into the bloodstream in response to three principal stimuli: (i) a fall in renal perfusion pressure sensed by baroreceptors in the afferent arteriole, (ii) decreased NaCl delivery to the macula densa of the distal tubule, and (iii) sympathetic stimulation via β1‑adrenergic receptors. Once secreted, renin cleaves the circulating plasma protein angiotensinogen (produced by the liver) to form angiotensin I, an inactive decapeptide. Angiotensin‑I is subsequently converted to the potent vasoconstrictor angiotensin‑II by angiotensin‑converting enzyme (ACE) on pulmonary endothelial cells. Angiotensin‑II raises systemic blood pressure by vasoconstriction, stimulates aldosterone secretion from the adrenal zona glomerulosa (promoting Na⁺/H₂O reabsorption), triggers antidiuretic hormone release, and enhances thirst. Negative feedback by elevated arterial pressure and angiotensin‑II suppresses further renin release. Clinically, dysregulated renin activity contributes to hypertension; ACE inhibitors, ARBs and direct renin inhibitors are therapeutic mainstays.",
+      "keyPoints": [
+        "Renin is secreted by juxtaglomerular cells of the kidney afferent arteriole",
+        "Major secretagogues: ↓ renal perfusion pressure, ↓ NaCl at macula densa, β1‑adrenergic stimulation",
+        "Renin converts hepatic angiotensinogen → angiotensin I",
+        "Angiotensin I → angiotensin II via ACE (lung endothelium)",
+        "Angiotensin II actions: vasoconstriction, aldosterone release, ADH secretion, thirst",
+        "Negative feedback by ↑ arterial pressure and angiotensin II"
+      ],
+      "neetTips": [
+        "Remember the three classic triggers of renin release – they are frequent NEET MCQ stems",
+        "Link renin → angiotensinogen → angiotensin I → angiotensin II → aldosterone – a linear cascade to aid recall",
+        "Focus on the site of synthesis (juxtaglomerular cells) and the organ producing the substrate (liver) for source‑function questions",
+        "Clinical relevance: ACE inhibitors block conversion of Ang I to Ang II; direct renin inhibitors act upstream"
+      ]
+    },
+    {
+      "topic": "Adipose tissue endocrine functions",
+      "heading": "Hormonal Secretions of Adipose Tissue",
+      "content": "Adipocytes synthesize and release several bioactive peptides, the most studied being leptin. Leptin, a 16 kDa protein, is proportional to fat mass and acts on the hypothalamic arcuate nucleus to suppress appetite and increase energy expenditure via the JAK‑STAT pathway. It also modulates reproductive axis by influencing GnRH secretion. Other adipokines include adiponectin (enhances insulin sensitivity), resistin (linked to insulin resistance), and cytokines such as TNF‑α and IL‑6 that contribute to low‑grade inflammation. The balance of these hormones integrates nutritional status with metabolic, immune, and reproductive functions.",
+      "keyPoints": [
+        "Leptin is secreted proportionally to adipose mass and reduces food intake via hypothalamic pathways",
+        "Adiponectin improves insulin sensitivity and is inversely related to fat mass",
+        "Resistin and pro‑inflammatory cytokines from adipose tissue link obesity to insulin resistance",
+        "Adipokines influence the hypothalamic‑pituitary‑gonadal axis, affecting puberty and fertility"
+      ],
+      "neetTips": [
+        "Remember leptin’s feedback loop: ↑fat → ↑leptin → ↓appetite; NEET often asks source‑function pairs",
+        "Adiponectin levels fall in obesity – a high‑yield fact for metabolic questions",
+        "Link adipose‑derived cytokines to chronic inflammation in obesity‑related disease scenarios"
+      ]
+    },
+    {
+      "topic": "Leptin",
+      "heading": "Leptin: Source, Mechanism of Action and Biological Roles",
+      "content": "Leptin is a 16 kDa non‑glycosylated protein encoded by the LEP gene on chromosome 7. It is synthesized and released proportionally to the size of adipose tissue, making circulating levels a reliable index of total body fat. The hormone enters the bloodstream and crosses the blood‑brain barrier to bind the long‑form leptin receptor (Ob‑Rb) in the arcuate nucleus of the hypothalamus. Binding activates the JAK2‑STAT3 signaling cascade, leading to transcription of anorexigenic neuropeptides (POMC, CART) and inhibition of orexigenic neuropeptides (NPY, AgRP), thereby suppressing appetite and increasing energy expenditure. Leptin also modulates the hypothalamic‑pituitary‑gonadal axis, influencing puberty onset, and has immunomodulatory effects by stimulating Th1 responses. Its secretion is up‑regulated by insulin and glucocorticoids and down‑regulated by fasting, catecholamines and sympathetic activity. Clinically, leptin deficiency causes severe early‑onset obesity, while leptin resistance is a hallmark of common obesity. Therapeutic recombinant leptin is used in congenital leptin deficiency and lipodystrophy.",
+      "keyPoints": [
+        "Leptin is secreted mainly by white adipocytes; plasma level reflects fat mass.",
+        "Acts on hypothalamic Ob‑Rb receptors via JAK2‑STAT3 pathway to suppress appetite.",
+        "Stimulates anorexigenic (POMC/CART) and inhibits orexigenic (NPY/AgRP) neuropeptides.",
+        "Regulates reproductive axis, puberty and immune function.",
+        "Leptin levels rise with feeding/insulin and fall during fasting.",
+        "Leptin deficiency → severe obesity; common obesity often shows leptin resistance."
+      ],
+      "neetTips": [
+        "Remember the source‑function link: adipose tissue → satiety hormone.",
+        "Focus on JAK‑STAT signaling as the key intracellular pathway.",
+        "Leptin’s role in puberty and reproduction is a high‑yield NEET fact.",
+        "Distinguish between leptin deficiency (treatable) and leptin resistance (common obesity)."
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Describe the anatomy and cellular composition of the pineal gland.",
+    "Explain the biochemical pathway of melatonin synthesis and its regulation by light.",
+    "Interpret the physiological actions of melatonin on circadian and seasonal rhythms.",
+    "Apply knowledge of pineal function to solve source‑function and clinical NEET‑type questions.",
+    "Describe the complete biosynthetic pathway of melatonin from tryptophan.",
+    "Explain how light influences melatonin secretion via the SCN and AANAT.",
+    "Identify the clinical applications and relevance of melatonin in NEET‑UG examinations.",
+    "Describe the generation and regulation of circadian rhythms in humans.",
+    "Explain the biochemical pathway of melatonin synthesis and its night‑time peak.",
+    "Relate melatonin’s physiological actions to sleep‑wake cycles and reproductive hormone modulation.",
+    "Describe the synthesis pathway and regulation of melatonin in the sleep‑wake cycle",
+    "Explain how the suprachiasmatic nucleus coordinates circadian rhythms",
+    "Identify key features of melatonin action relevant to NEET questions",
+    "Describe the anatomical position and histology of the thymus gland",
+    "Explain the synthesis and action of thymosin in T‑cell maturation",
+    "Identify the role of the thymus in central tolerance and immune competence",
+    "Correlate thymic abnormalities with clinical conditions relevant to NEET exams",
+    "Identify the source and structural types of thymosin",
+    "Explain the mechanism by which thymosin promotes T‑cell maturation",
+    "Relate thymic involution to reduced thymosin levels and immune ageing",
+    "Recall clinical applications of synthetic thymosin in NEET‑level questions",
+    "Describe the embryological development and functional architecture of the thymus",
+    "Explain the role of thymic hormones, especially thymosin, in T‑cell maturation",
+    "Correlate major endocrine hormones (melatonin, sex steroids, glucocorticoids, leptin, placental hormones) with immune system modulation",
+    "Apply source‑hormone‑function relationships to solve NEET‑type questions",
+    "Describe the cellular sources of hormones within the testes",
+    "Explain the LH‑stimulated testosterone synthesis pathway",
+    "Interpret the feedback mechanisms governing the hypothalamic‑pituitary‑testicular axis",
+    "Identify the role of inhibin B in regulating FSH and spermatogenesis",
+    "Apply knowledge of testicular endocrine functions to NEET‑style clinical scenarios",
+    "Describe the histological features and anatomical location of Leydig cells",
+    "Explain the biochemical pathway of testosterone synthesis in Leydig cells",
+    "Analyse the hormonal regulation of Leydig cells and its clinical significance",
+    "Describe the complete biosynthetic pathway of testosterone from cholesterol.",
+    "Explain the hypothalamic‑pituitary‑testicular regulation of testosterone secretion.",
+    "Identify the peripheral conversions of testosterone and their physiological significance.",
+    "List the major physiological actions and clinical implications of testosterone.",
+    "Describe the biosynthesis sites and conversion of testosterone to DHT.",
+    "Explain the genomic mechanism of androgen action via androgen‑responsive elements.",
+    "Identify the major physiological effects of androgens in males and females.",
+    "Correlate clinical conditions with androgen excess or deficiency.",
+    "Describe the endocrine functions of the ovaries and the hormones they produce",
+    "Explain the regulation of estrogen and progesterone during the menstrual cycle",
+    "Identify the cellular sources of ovarian steroids and their feedback mechanisms",
+    "Apply knowledge of ovarian hormone dynamics to NEET‑style clinical scenarios",
+    "Describe the structural components and stages of ovarian follicle development",
+    "Explain the hormonal regulation of folliculogenesis and ovulation",
+    "Correlate follicular dynamics with clinical conditions relevant to NEET‑UG",
+    "Describe the biosynthetic pathway of estrogens from cholesterol",
+    "Explain the hormonal regulation of estrogen synthesis by FSH and LH",
+    "Identify the physiological actions of estrogens and their feedback on the hypothalamic‑pituitary axis",
+    "Interpret clinical scenarios related to estrogen deficiency or excess",
+    "Describe the sites and hormonal regulation of progesterone synthesis.",
+    "Explain the mechanism of action of progesterone through nuclear receptors.",
+    "Identify the key physiological roles of progesterone in the menstrual cycle and early pregnancy.",
+    "Correlate progesterone deficiency with clinical conditions and therapeutic applications.",
+    "Describe the sources and primary actions of estrogen, progesterone, hCG and hPL in the female reproductive system",
+    "Explain the feedback mechanisms governing the menstrual cycle and early pregnancy",
+    "Apply knowledge of hormone source‑function relationships to solve NEET‑style questions",
+    "Describe the major hormones secreted by the placenta and their physiological roles",
+    "Explain how placental hormones interact with maternal endocrine systems to support pregnancy",
+    "Apply knowledge of placental endocrine functions to NEET source‑hormone‑function type questions",
+    "Describe the origin, structure and biochemical nature of human chorionic gonadotropin",
+    "Explain how hCG maintains the corpus luteum and progesterone production during early pregnancy",
+    "Interpret clinical scenarios involving abnormal hCG levels in NEET‑style questions",
+    "Describe the origin, structure, and secretion pattern of hCG",
+    "Explain how hCG maintains the corpus luteum and supports progesterone synthesis",
+    "Interpret the clinical relevance of hCG in pregnancy testing and reproductive medicine",
+    "Identify the source and structural classification of human placental lactogen",
+    "Explain the metabolic actions of hPL on maternal and fetal physiology",
+    "Correlate abnormal hPL levels with clinical conditions relevant to NEET",
+    "Identify the source, structure and physiological actions of hPL and other endocrine hormones listed",
+    "Explain how each hormone integrates with metabolic, reproductive or cardiovascular systems",
+    "Apply source‑hormone‑function relationships to solve NEET‑style matching questions",
+    "Identify the source and structural classification of relaxin.",
+    "Explain the receptor‑mediated signaling pathway of relaxin.",
+    "Describe the major physiological actions of relaxin during pregnancy and their clinical relevance.",
+    "Identify the primary sources of pregnancy hormones and the timing of the luteal‑placental shift",
+    "Explain the physiological roles of hCG, hPL, estrogen, progesterone, melatonin, ANF, erythropoietin, renin and leptin during gestation",
+    "Apply source‑function relationships to solve NEET‑style endocrine questions",
+    "Identify the heart as an endocrine organ and describe the synthesis and action of ANF",
+    "Recall the source, primary function and clinical relevance of major NEET‑focused hormones",
+    "Apply source‑hormone‑function matching to solve typical NEET questions",
+    "Identify the source and stimulus for ANF secretion",
+    "Explain the signal transduction pathway of ANF via cGMP",
+    "Describe the renal, vascular and endocrine effects of ANF in blood pressure regulation",
+    "Correlate abnormal ANF levels with clinical conditions such as hypertension and heart failure",
+    "Describe the source and stimulus for ANF secretion",
+    "Explain the cGMP‑mediated mechanism of ANF action on kidney and vasculature",
+    "Identify the physiological outcomes of ANF release relevant to NEET questions",
+    "Describe the renal sources of renin, ANF and erythropoietin",
+    "Explain the physiological actions of renin‑angiotensin‑aldosterone system, ANF and erythropoietin",
+    "Apply knowledge of kidney endocrine functions to source‑function NEET questions",
+    "Identify the primary source of erythropoietin in adults and its fetal source.",
+    "Explain how hypoxia regulates EPO synthesis through the HIF pathway.",
+    "Describe the cellular mechanism by which EPO stimulates erythropoiesis and its feedback control.",
+    "Apply knowledge of EPO in clinical contexts such as anemia treatment and doping detection.",
+    "Identify the source and cellular origin of renin",
+    "Explain the physiological stimuli that regulate renin secretion",
+    "Describe the stepwise conversion of angiotensinogen to angiotensin II and its systemic effects",
+    "Apply knowledge of the renin‑angiotensin system to solve NEET‑style source‑function and clinical scenario questions",
+    "Explain the endocrine role of adipose tissue and identify its major hormones",
+    "Describe the mechanism of leptin action on appetite regulation",
+    "Correlate adipokine imbalances with metabolic and reproductive disorders",
+    "Identify the source and regulatory factors controlling leptin secretion.",
+    "Explain the leptin‑hypothalamus signaling mechanism and its effect on appetite regulation.",
+    "Correlate leptin’s physiological roles with clinical conditions relevant to NEET."
+  ],
+  "mcqs": [
+    {
+      "question": "Which hormone is primarily secreted by the pineal gland?",
+      "options": [
+        "Melatonin",
+        "Cortisol",
+        "Thyroxine",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "The pineal gland synthesizes and releases melatonin, the hormone that regulates circadian rhythms.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Which enzyme catalyzes the final step of melatonin synthesis from serotonin in pinealocytes?",
+      "options": [
+        "Hydroxyindole O-methyltransferase (HIOMT)",
+        "Tyrosine hydroxylase",
+        "Aromatase",
+        "5α-reductase"
+      ],
+      "answer": 0,
+      "explanation": "HIOMT (also called acetylserotonin O-methyltransferase) methylates N-acetylserotonin to produce melatonin.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Light information reaching the pineal gland is relayed through which hypothalamic nucleus?",
+      "options": [
+        "Suprachiasmatic nucleus (SCN)",
+        "Lateral geniculate nucleus",
+        "Superior colliculus",
+        "Ventral tegmental area"
+      ],
+      "answer": 0,
+      "explanation": "Retinal signals are transmitted to the SCN, the master circadian clock, which then influences the pineal via sympathetic pathways.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Experimental pinealectomy in animals most commonly results in which physiological alteration?",
+      "options": [
+        "Disruption of circadian rhythm of body temperature",
+        "Increased secretion of growth hormone",
+        "Hyperthyroidism",
+        "Decreased renal erythropoietin production"
+      ],
+      "answer": 0,
+      "explanation": "Removal of the pineal gland abolishes melatonin secretion, leading to loss of normal circadian patterns such as body‑temperature rhythm.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Which statement about pineal calcification (brain sand) is correct?",
+      "options": [
+        "It increases with age and is usually asymptomatic",
+        "It causes hypermelatonemia",
+        "It is a hallmark of Parkinson's disease",
+        "It results from excess calcium intake"
+      ],
+      "answer": 0,
+      "explanation": "Pineal calcification is a common age‑related finding, often incidental on imaging, and typically does not produce symptoms.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Which neurotransmitter released from sympathetic fibers stimulates melatonin synthesis in pinealocytes?",
+      "options": [
+        "Norepinephrine",
+        "Acetylcholine",
+        "Dopamine",
+        "Serotonin"
+      ],
+      "answer": 0,
+      "explanation": "Sympathetic post‑ganglionic fibers release norepinephrine, which binds β‑adrenergic receptors to activate the melatonin synthetic pathway.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Excessive melatonin production by the pineal gland is most directly linked to which disorder?",
+      "options": [
+        "Seasonal affective disorder",
+        "Precocious puberty",
+        "Diabetes insipidus",
+        "Hyperparathyroidism"
+      ],
+      "answer": 0,
+      "explanation": "High melatonin levels are implicated in seasonal affective disorder, where altered photoperiod affects mood via the pineal.",
+      "topic": "Pineal gland"
+    },
+    {
+      "question": "Which neurotransmitter serves as the immediate precursor for melatonin synthesis in the pineal gland?",
+      "options": [
+        "Serotonin",
+        "Dopamine",
+        "Norepinephrine",
+        "GABA"
+      ],
+      "answer": 0,
+      "explanation": "Serotonin is acetylated and then methylated to form melatonin, making it the immediate precursor in the biosynthetic pathway.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "Light exposure suppresses melatonin secretion primarily via which neural pathway?",
+      "options": [
+        "Retinohypothalamic tract to suprachiasmatic nucleus inhibiting pineal",
+        "Direct retinal innervation of pineal",
+        "Optic nerve to hypothalamus stimulating melatonin",
+        "Light stimulates melatonin directly"
+      ],
+      "answer": 0,
+      "explanation": "Photoreceptive retinal ganglion cells project through the retinohypothalamic tract to the SCN, which then inhibits the sympathetic outflow to the pineal, reducing melatonin release.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "Melatonin exerts most of its physiological actions through which type of receptor?",
+      "options": [
+        "G protein‑coupled MT1 and MT2 receptors",
+        "Nuclear steroid receptors",
+        "Ion channel receptors",
+        "Tyrosine kinase receptors"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin binds to the G‑protein‑coupled MT1 and MT2 receptors located in the brain and peripheral tissues, mediating its effects on circadian rhythms and sleep.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "What is the typical diurnal pattern of melatonin secretion in humans?",
+      "options": [
+        "Peaks during night, low during day",
+        "Peaks during day, low at night",
+        "Constant throughout 24 h",
+        "Peaks at sunrise"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin levels rise in the evening, reach a maximum during the night, and fall to low daytime concentrations, aligning with the sleep‑wake cycle.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "Melatonin can inhibit the release of which hypothalamic hormone, influencing seasonal reproduction?",
+      "options": [
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Growth hormone‑releasing hormone (GHRH)",
+        "Corticotropin‑releasing hormone (CRH)"
+      ],
+      "answer": 0,
+      "explanation": "Elevated melatonin during longer nights suppresses GnRH secretion, thereby modulating reproductive activity in many seasonal breeders.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "Which statement correctly describes melatonin’s role in sleep regulation?",
+      "options": [
+        "It reduces sleep latency and promotes REM sleep",
+        "It increases core body temperature",
+        "It antagonizes GABAergic transmission",
+        "It is secreted in response to darkness to facilitate sleep onset"
+      ],
+      "answer": 3,
+      "explanation": "Melatonin is released in darkness, helping to lower alertness and promote the onset of sleep, without directly affecting REM architecture.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "Which condition is most likely to cause markedly reduced nocturnal melatonin levels?",
+      "options": [
+        "Total blindness due to loss of retinal ganglion cells",
+        "Total blindness with intact ganglion cells",
+        "Chronic exposure to bright light at night",
+        "All of the above"
+      ],
+      "answer": 2,
+      "explanation": "Bright light exposure at night strongly suppresses pineal melatonin synthesis, leading to lower nocturnal concentrations.",
+      "topic": "Melatonin"
+    },
+    {
+      "question": "Which of the following best describes a circadian rhythm?",
+      "options": [
+        "A physiological cycle that repeats roughly every 24 hours",
+        "A hormonal surge that occurs only during puberty",
+        "A seasonal change in reproductive activity",
+        "A rapid fluctuation occurring several times per minute"
+      ],
+      "answer": 0,
+      "explanation": "Circadian rhythms are endogenous cycles with a period of about 24 hours, governing sleep-wake, hormone secretion, etc.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "The primary hormone that conveys information about darkness to the body is:",
+      "options": [
+        "Melatonin",
+        "Cortisol",
+        "Thyroxine",
+        "Growth hormone"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin is synthesized by the pineal gland during darkness and signals the night phase to peripheral tissues.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "The master clock that synchronises peripheral clocks in mammals is located in:",
+      "options": [
+        "Suprachiasmatic nucleus of the hypothalamus",
+        "Anterior pituitary gland",
+        "Medulla oblongata",
+        "Supraoptic nucleus"
+      ],
+      "answer": 0,
+      "explanation": "The suprachiasmatic nucleus (SCN) in the anterior hypothalamus is the central pacemaker of circadian rhythms.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "In a normal human, the intrinsic (free‑running) period of the circadian pacemaker in the absence of external cues is closest to:",
+      "options": [
+        "24.2 hours",
+        "22.5 hours",
+        "26.0 hours",
+        "20.0 hours"
+      ],
+      "answer": 0,
+      "explanation": "Human circadian clocks run slightly longer than 24 h, about 24.1–24.3 h, requiring daily entrainment by light.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "Exposure to bright light in the early evening typically causes a phase:",
+      "options": [
+        "Delay of the circadian rhythm",
+        "Advance of the circadian rhythm",
+        "No change in phase",
+        "Shortening of the period"
+      ],
+      "answer": 0,
+      "explanation": "Evening light exposure delays the circadian clock, shifting sleep onset to a later time.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "Which of the following is an example of an ultradian rhythm?",
+      "options": [
+        "The 90‑minute sleep cycle",
+        "The 24‑hour melatonin secretion pattern",
+        "Seasonal breeding in mammals",
+        "Annual migration of birds"
+      ],
+      "answer": 0,
+      "explanation": "Ultradian rhythms have periods shorter than 24 h; the sleep cycle (~90 min) is a classic ultradian rhythm.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "Jet lag occurs because:",
+      "options": [
+        "The internal circadian clock is out of synchrony with the new light‑dark schedule",
+        "Melatonin production stops completely during travel",
+        "The suprachiasmatic nucleus is destroyed by rapid travel",
+        "Peripheral clocks become permanently arrhythmic"
+      ],
+      "answer": 0,
+      "explanation": "Jet lag results from a mismatch between the endogenous circadian rhythm and the external time cues at the destination, requiring re‑entrainment.",
+      "topic": "Biological rhythms"
+    },
+    {
+      "question": "Which hormone primarily regulates the sleep-wake cycle in humans?",
+      "options": [
+        "Melatonin",
+        "Cortisol",
+        "Growth hormone",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin, secreted by the pineal gland, conveys information about darkness and promotes sleep, making it the chief hormone controlling the sleep‑wake cycle.",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "The secretion of melatonin from the pineal gland is maximal during which period?",
+      "options": [
+        "Early morning (6-9 am)",
+        "Midday (12-2 pm)",
+        "Evening (6-9 pm)",
+        "Night (midnight to early morning)"
+      ],
+      "answer": 3,
+      "explanation": "Melatonin synthesis is stimulated by darkness and reaches its peak during the night, especially between midnight and early morning.",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "Which part of the brain acts as the master circadian pacemaker controlling the sleep-wake cycle?",
+      "options": [
+        "Suprachiasmatic nucleus (SCN)",
+        "Hippocampus",
+        "Amygdala",
+        "Medulla oblongata"
+      ],
+      "answer": 0,
+      "explanation": "The SCN, located in the anterior hypothalamus, receives light information and synchronizes peripheral clocks, governing the sleep‑wake rhythm.",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "Light exposure to the retina influences melatonin secretion via which pathway?",
+      "options": [
+        "Direct inhibition of pinealocytes",
+        "Stimulation of the retinohypothalamic tract to SCN leading to inhibition of pineal gland",
+        "Activation of the hypothalamic‑pituitary‑adrenal axis",
+        "Increase in sympathetic tone to the adrenal medulla"
+      ],
+      "answer": 1,
+      "explanation": "Photoreceptors send signals through the retinohypothalamic tract to the SCN, which then suppresses the sympathetic input to the pineal gland, reducing melatonin release.",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "In shift workers experiencing chronic disruption of the sleep-wake cycle, which of the following changes is most commonly observed?",
+      "options": [
+        "Decreased cortisol levels",
+        "Increased melatonin amplitude",
+        "Phase delay of circadian rhythm",
+        "Reduced body temperature amplitude"
+      ],
+      "answer": 2,
+      "explanation": "Irregular work hours often cause a phase delay (or shift) of the internal circadian clock, leading to misalignment between endogenous rhythms and external cues.",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "Which of the following best describes the relationship between the sleep-wake cycle and the core body temperature rhythm?",
+      "options": [
+        "Core temperature peaks during REM sleep",
+        "Core temperature is lowest during the early night sleep",
+        "Core temperature peaks in the late afternoon and declines before sleep onset",
+        "Core temperature remains constant throughout 24 h"
+      ],
+      "answer": 2,
+      "explanation": "Core body temperature follows a circadian pattern, reaching its maximum in the late afternoon and falling in the evening, facilitating sleep onset.",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "Which experimental manipulation would most likely advance the phase of the human sleep-wake cycle?",
+      "options": [
+        "Exposure to bright light at 2 am",
+        "Administration of melatonin at 9 pm",
+        "Consumption of caffeine at 6 pm",
+        "Physical exercise at 8 am"
+      ],
+      "answer": 1,
+      "explanation": "Evening melatonin administration mimics the natural rise of melatonin, causing the circadian clock to shift earlier (phase advance).",
+      "topic": "Sleep-wake cycle"
+    },
+    {
+      "question": "The thymus gland is situated in which anatomical region?",
+      "options": [
+        "Posterior mediastinum",
+        "Anterior mediastinum",
+        "Deep to the sternocleidomastoid in the neck",
+        "Retroperitoneal space"
+      ],
+      "answer": 1,
+      "explanation": "The thymus lies in the anterior mediastinum, extending from the lower neck to the level of the fourth costal cartilage.",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "Which part of the thymus is primarily responsible for the proliferation of immature T‑lymphocytes?",
+      "options": [
+        "Medulla",
+        "Cortex",
+        "Hassall's corpuscles",
+        "Capsule"
+      ],
+      "answer": 1,
+      "explanation": "The cortex contains densely packed immature thymocytes that undergo rapid proliferation before moving to the medulla for further maturation.",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "The peptide hormone secreted by thymic epithelial cells that promotes the differentiation of thymocytes into functional T‑cells is:",
+      "options": [
+        "Thymopoietin",
+        "Thymosin",
+        "Thymulin",
+        "Thymic factor"
+      ],
+      "answer": 1,
+      "explanation": "Thymosin, especially thymosin α, is produced by thymic epithelial cells and stimulates the differentiation and maturation of T‑lymphocytes.",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "Chronic exposure to high levels of glucocorticoids leads to which change in the thymus?",
+      "options": [
+        "Hypertrophy",
+        "Hyperplasia",
+        "Involution (shrinkage)",
+        "Calcification"
+      ],
+      "answer": 2,
+      "explanation": "Glucocorticoids induce apoptosis of thymocytes, causing thymic involution, a reduction in size and cellularity.",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "Absence of the thymus due to a 22q11.2 deletion is characteristic of which syndrome?",
+      "options": [
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "DiGeorge syndrome",
+        "Marfan syndrome"
+      ],
+      "answer": 2,
+      "explanation": "DiGeorge syndrome results from a 22q11.2 microdeletion, leading to thymic aplasia and consequent immunodeficiency.",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "Negative selection of autoreactive T‑cells primarily occurs in which thymic structure?",
+      "options": [
+        "Cortical epithelial cells",
+        "Medullary epithelial cells",
+        "Hassall's corpuscles",
+        "Subcapsular zone"
+      ],
+      "answer": 1,
+      "explanation": "Medullary epithelial cells, together with dendritic cells, present self‑antigens to developing T‑cells, eliminating those with high affinity for self (negative selection).",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "Thymosin α1, a synthetic analogue used clinically, exerts its immunomodulatory effect mainly by:",
+      "options": [
+        "Stimulating B‑cell antibody production",
+        "Enhancing NK cell cytotoxicity",
+        "Promoting maturation of T‑cells and cytokine production",
+        "Inhibiting macrophage phagocytosis"
+      ],
+      "answer": 2,
+      "explanation": "Thymosin α1 enhances T‑cell differentiation and induces cytokine release, thereby augmenting cell‑mediated immunity.",
+      "topic": "Thymus gland"
+    },
+    {
+      "question": "Which peptide is primarily secreted by thymic epithelial cells and plays a crucial role in the differentiation of immature T‑lymphocytes?",
+      "options": [
+        "Thymosin α1",
+        "Thymosin β4",
+        "Thymopoietin",
+        "Thyroxine"
+      ],
+      "answer": 0,
+      "explanation": "Thymosin α1 is a thymic peptide hormone that promotes the maturation and differentiation of T‑cell precursors in the thymus.",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "Thymosin β4 is best known for its function in:",
+      "options": [
+        "Regulating circadian rhythms",
+        "Promoting actin polymerization and wound healing",
+        "Stimulating erythropoiesis",
+        "Increasing renal sodium excretion"
+      ],
+      "answer": 1,
+      "explanation": "Thymosin β4 binds G-actin, facilitating actin polymerization, and is involved in tissue repair and angiogenesis.",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "A deficiency of thymosin during early life would most likely result in:",
+      "options": [
+        "Hyperthyroidism",
+        "Severe combined immunodeficiency",
+        "Elevated blood glucose",
+        "Increased bone density"
+      ],
+      "answer": 1,
+      "explanation": "Lack of thymic hormones like thymosin impairs T‑cell development, leading to severe combined immunodeficiency (SCID).",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "Thymosin α1 is used therapeutically as an immunomodulator in which of the following conditions?",
+      "options": [
+        "Chronic hepatitis B infection",
+        "Type 1 diabetes mellitus",
+        "Hypertension",
+        "Hyperlipidemia"
+      ],
+      "answer": 0,
+      "explanation": "Thymosin α1 has been approved as an adjunct therapy for chronic viral infections such as hepatitis B and C due to its ability to enhance cellular immunity.",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "The gene encoding thymosin β4 is located on which human chromosome?",
+      "options": [
+        "Chromosome 12",
+        "Chromosome 20",
+        "Chromosome X",
+        "Chromosome 7"
+      ],
+      "answer": 1,
+      "explanation": "The TMSB4X gene, which encodes thymosin β4, is situated on the short arm of chromosome 20 (20p13).",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "Which of the following statements about thymosin is FALSE?",
+      "options": [
+        "It is a peptide hormone produced by the thymus",
+        "It directly stimulates the production of red blood cells",
+        "It contributes to T‑cell maturation",
+        "It has isoforms such as α1 and β4"
+      ],
+      "answer": 1,
+      "explanation": "Thymosin does not stimulate erythropoiesis; red blood cell production is regulated mainly by erythropoietin from the kidney.",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "During puberty, the level of thymic output of thymosin:",
+      "options": [
+        "Increases markedly",
+        "Remains unchanged",
+        "Decreases due to thymic involution",
+        "Fluctuates with menstrual cycle"
+      ],
+      "answer": 2,
+      "explanation": "Thymic tissue undergoes involution after puberty, leading to reduced secretion of thymic hormones like thymosin.",
+      "topic": "Thymosin"
+    },
+    {
+      "question": "What is the primary role of the thymus during early post‑natal life?",
+      "options": [
+        "Production of antibodies by plasma cells",
+        "Maturation of naive T lymphocytes",
+        "Differentiation of B lymphocytes in the bone marrow",
+        "Storage of mature lymphocytes for rapid immune response"
+      ],
+      "answer": 1,
+      "explanation": "The thymus is the central primary lymphoid organ where immature T‑cell precursors undergo maturation and acquire functional competence before migrating to peripheral lymphoid tissues.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "Thymosin, a hormone that promotes T‑cell development, is secreted mainly by which part of the thymus?",
+      "options": [
+        "Cortical epithelial cells",
+        "Medullary epithelial cells",
+        "Hassall's corpuscles",
+        "Capsular fibroblasts"
+      ],
+      "answer": 0,
+      "explanation": "Cortical thymic epithelial cells produce thymosin, which stimulates the proliferation and differentiation of thymocyte precursors in the cortex.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "Positive selection of thymocytes occurs in which thymic region and what criterion is applied?",
+      "options": [
+        "Medulla; only cells that bind strongly to self‑MHC are selected",
+        "Cortex; cells that can moderately bind self‑MHC are selected",
+        "Subcapsular zone; cells that do not bind self‑MHC are eliminated",
+        "Hassall's corpuscles; cytokine‑producing cells are selected"
+      ],
+      "answer": 1,
+      "explanation": "Positive selection takes place in the cortex where thymocytes that recognize self‑MHC molecules with low to moderate affinity receive survival signals; those that cannot recognize self‑MHC die by neglect.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "Negative selection in the thymus eliminates thymocytes that:",
+      "options": [
+        "Fail to recognize self‑MHC molecules",
+        "Recognize self‑antigens with high affinity",
+        "Express only CD8 co‑receptor",
+        "Are unable to undergo V(D)J recombination"
+      ],
+      "answer": 1,
+      "explanation": "During negative selection, mainly in the medulla, thymocytes that bind self‑peptides presented by MHC with high affinity are induced to undergo apoptosis, preventing autoimmunity.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "The age‑related decrease in size and functional activity of the thymus after puberty is termed:",
+      "options": [
+        "Atrophy",
+        "Involution",
+        "Hypertrophy",
+        "Hyperplasia"
+      ],
+      "answer": 1,
+      "explanation": "Thymic involution refers to the progressive replacement of functional thymic tissue by adipose tissue, leading to reduced output of new naive T cells with advancing age.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "Which statement correctly describes a mechanism by which the thymus contributes to central tolerance?",
+      "options": [
+        "It presents peripheral tissue antigens to developing T cells",
+        "It eliminates all self‑reactive T cells via apoptosis",
+        "It generates regulatory T cells that suppress autoimmunity",
+        "It produces antibodies against self‑antigens"
+      ],
+      "answer": 2,
+      "explanation": "The thymus educates a subset of CD4⁺ T cells to become regulatory T cells (Tregs) that later help maintain peripheral tolerance by suppressing autoreactive immune responses.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "During fetal development, the first primary lymphoid organ to become functional is:",
+      "options": [
+        "Spleen",
+        "Thymus",
+        "Bone marrow",
+        "Lymph nodes"
+      ],
+      "answer": 2,
+      "explanation": "Hematopoiesis begins in the fetal liver and later shifts to the bone marrow, which starts producing lymphoid progenitors before the thymus is colonized and becomes operational for T‑cell maturation.",
+      "topic": "Immune system development"
+    },
+    {
+      "question": "Which cell type in the testes is primarily responsible for the synthesis of testosterone?",
+      "options": [
+        "Sertoli cells",
+        "Leydig cells",
+        "Germ cells",
+        "Peritubular myoid cells"
+      ],
+      "answer": 1,
+      "explanation": "Leydig cells, located in the interstitial tissue of the testes, contain the enzymes required for steroidogenesis and are the main source of testosterone.",
+      "topic": "Testes as endocrine glands"
+    },
+    {
+      "question": "Luteinizing hormone (LH) stimulates testosterone production in Leydig cells through which second messenger system?",
+      "options": [
+        "cAMP",
+        "IP3",
+        "DAG",
+        "Ca2+"
+      ],
+      "answer": 0,
+      "explanation": "LH binds to Gs‑protein coupled receptors on Leydig cells, activating adenylate cyclase and increasing intracellular cAMP, which drives steroidogenic enzyme activity.",
+      "topic": "Testes as endocrine glands"
+    },
+    {
+      "question": "Which hormone provides the primary negative feedback on LH secretion from the anterior pituitary?",
+      "options": [
+        "Inhibin",
+        "Testosterone",
+        "Follicle‑stimulating hormone (FSH)",
+        "Gonadotropin‑releasing hormone (GnRH)"
+      ],
+      "answer": 1,
+      "explanation": "Elevated circulating testosterone suppresses hypothalamic GnRH and pituitary LH release, constituting the main negative feedback loop for LH.",
+      "topic": "Testes as endocrine glands"
+    },
+    {
+      "question": "Which of the following is NOT a direct physiological action of testosterone secreted by the testes?",
+      "options": [
+        "Development of male internal genitalia",
+        "Promotion of facial hair growth",
+        "Increase in muscle mass",
+        "Regulation of blood pressure via the renin‑angiotensin system"
+      ],
+      "answer": 3,
+      "explanation": "Testosterone influences genital development, secondary sexual characteristics, and muscle growth, but it does not directly regulate blood pressure through the renin‑angiotensin system.",
+      "topic": "Testes as endocrine glands"
+    },
+    {
+      "question": "The conversion of testosterone to the more potent androgen dihydrotestosterone (DHT) predominantly occurs in which tissue?",
+      "options": [
+        "Testes",
+        "Liver",
+        "Prostate gland",
+        "Adrenal cortex"
+      ],
+      "answer": 2,
+      "explanation": "5α‑reductase present in target tissues such as the prostate gland converts testosterone to DHT, which has a higher affinity for androgen receptors.",
+      "topic": "Testes as endocrine glands"
+    },
+    {
+      "question": "Which hormone secreted by Sertoli cells exerts negative feedback on follicle‑stimulating hormone (FSH) secretion?",
+      "options": [
+        "Inhibin",
+        "Testosterone",
+        "Estradiol",
+        "Progesterone"
+      ],
+      "answer": 0,
+      "explanation": "Inhibin, produced by Sertoli cells, specifically inhibits FSH release from the anterior pituitary, providing feedback distinct from the testosterone‑LH loop.",
+      "topic": "Testes as endocrine glands"
+    },
+    {
+      "question": "Which hormone primarily stimulates Leydig cells to produce testosterone?",
+      "options": [
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "LH released from the anterior pituitary binds receptors on Leydig cells and activates the steroidogenic pathway leading to testosterone synthesis.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "The rate‑limiting step in testosterone synthesis in Leydig cells is the conversion of cholesterol to which intermediate?",
+      "options": [
+        "Pregnenolone",
+        "Progesterone",
+        "Androstenedione",
+        "Testosterone"
+      ],
+      "answer": 0,
+      "explanation": "The cholesterol side‑chain cleavage enzyme (P450scc) converts cholesterol to pregnenolone, the first and rate‑limiting step of steroidogenesis in Leydig cells.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "Which enzyme is NOT involved in the Leydig cell steroidogenic pathway?",
+      "options": [
+        "17β‑hydroxysteroid dehydrogenase",
+        "21‑hydroxylase",
+        "3β‑hydroxysteroid dehydrogenase",
+        "17α‑hydroxylase"
+      ],
+      "answer": 1,
+      "explanation": "21‑hydroxylase is present in adrenal cortex for glucocorticoid synthesis and is absent in Leydig cells, which use 17α‑hydroxylase, 3β‑HSD and 17β‑HSD.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "Testosterone produced by Leydig cells exerts negative feedback mainly on which of the following?",
+      "options": [
+        "Anterior pituitary LH secretion",
+        "Anterior pituitary FSH secretion",
+        "Hypothalamic GnRH secretion",
+        "Testicular Sertoli cell activity"
+      ],
+      "answer": 0,
+      "explanation": "Elevated testosterone suppresses LH release from the anterior pituitary (and also reduces GnRH output), thereby providing the principal negative feedback loop.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "Which description best matches the histological appearance of Leydig cells in the testis?",
+      "options": [
+        "Large polygonal cells with abundant eosinophilic cytoplasm and central nuclei",
+        "Small cuboidal cells lining the seminiferous tubules",
+        "Spindle‑shaped interstitial cells with basophilic cytoplasm",
+        "Multinucleated giant cells in the interstitium"
+      ],
+      "answer": 0,
+      "explanation": "Leydig cells are large, polygonal, eosinophilic due to abundant smooth endoplasmic reticulum, and possess centrally placed round nuclei.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "A deficiency of 17β‑hydroxysteroid dehydrogenase in Leydig cells would most likely cause which hormonal change?",
+      "options": [
+        "Decreased testosterone with increased androstenedione",
+        "Increased estrogen production",
+        "Elevated cortisol levels",
+        "Hyperthyroidism"
+      ],
+      "answer": 0,
+      "explanation": "17β‑HSD converts androstenedione to testosterone; its deficiency leads to low testosterone and accumulation of androstenedione.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "During puberty, which change occurs in Leydig cells?",
+      "options": [
+        "Their number and size increase under LH stimulation",
+        "They regress completely after puberty",
+        "They are derived from Sertoli cells",
+        "They primarily produce estrogen"
+      ],
+      "answer": 0,
+      "explanation": "Pubertal rise in LH triggers proliferation and hypertrophy of Leydig cells, enhancing testosterone output essential for male secondary sexual characteristics.",
+      "topic": "Leydig cells"
+    },
+    {
+      "question": "What is the primary site of testosterone synthesis in males?",
+      "options": [
+        "Leydig cells of the testes",
+        "Sertoli cells of the testes",
+        "Adrenal cortex",
+        "Anterior pituitary gland"
+      ],
+      "answer": 0,
+      "explanation": "Leydig cells in the interstitial tissue of the testes are the main source of testosterone production under LH stimulation.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "Which enzyme catalyzes the conversion of testosterone to the more potent androgen dihydrotestosterone (DHT) in target tissues?",
+      "options": [
+        "5α‑reductase",
+        "Aromatase",
+        "17β‑hydroxysteroid dehydrogenase",
+        "21‑hydroxylase"
+      ],
+      "answer": 0,
+      "explanation": "5α‑reductase reduces the Δ4,5 double bond of testosterone, forming DHT, which has higher affinity for androgen receptors.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "Elevated circulating testosterone exerts negative feedback primarily on which hypothalamic hormone?",
+      "options": [
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "High testosterone suppresses GnRH release from the hypothalamus, thereby reducing pituitary LH secretion.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "Which of the following is NOT an androgenic effect of testosterone in males?",
+      "options": [
+        "Deepening of the voice during puberty",
+        "Increase in skeletal muscle mass",
+        "Growth of the uterine lining",
+        "Development of facial hair"
+      ],
+      "answer": 2,
+      "explanation": "Testosterone does not stimulate uterine lining growth; that is an estrogenic effect in females.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "Testosterone supports spermatogenesis by acting on which testicular cell type?",
+      "options": [
+        "Sertoli cells",
+        "Leydig cells",
+        "Spermatogonia directly",
+        "Peritubular myoid cells"
+      ],
+      "answer": 0,
+      "explanation": "Testosterone binds to androgen receptors on Sertoli cells, enabling them to nurture developing germ cells.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "During male puberty, the rise in testosterone levels occurs:",
+      "options": [
+        "Before the increase in LH secretion",
+        "After the LH surge that stimulates Leydig cells",
+        "Without any change in LH levels",
+        "Following a decline in FSH"
+      ],
+      "answer": 1,
+      "explanation": "LH surge stimulates Leydig cells, leading to a marked increase in testosterone during puberty.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "A male with normal serum testosterone but ambiguous genitalia due to a defective androgen receptor is diagnosed with:",
+      "options": [
+        "Androgen insensitivity syndrome",
+        "Klinefelter syndrome",
+        "Turner syndrome",
+        "Leydig cell hypoplasia"
+      ],
+      "answer": 0,
+      "explanation": "Androgen insensitivity syndrome results from mutations in the androgen receptor, causing tissues to be unresponsive to testosterone despite normal levels.",
+      "topic": "Testosterone"
+    },
+    {
+      "question": "Which of the following is NOT a physiological effect of androgens in males?",
+      "options": [
+        "Development of seminal vesicles",
+        "Growth of facial hair",
+        "Deepening of voice",
+        "Enlargement of the uterus"
+      ],
+      "answer": 3,
+      "explanation": "Androgens promote development of male reproductive organs and secondary sexual characteristics; they do not cause uterine enlargement, which is estrogen‑driven.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "Androgens exert their effects primarily by binding to which intracellular receptor?",
+      "options": [
+        "Estrogen receptor",
+        "Androgen receptor",
+        "Progesterone receptor",
+        "Thyroid hormone receptor"
+      ],
+      "answer": 1,
+      "explanation": "Testosterone and DHT bind to the cytoplasmic androgen receptor, forming a complex that translocates to the nucleus to regulate gene expression.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "The conversion of testosterone to dihydrotestosterone (DHT) by 5α‑reductase is essential for which androgenic effect?",
+      "options": [
+        "Growth of the prostate gland",
+        "Increase in red blood cell mass",
+        "Development of the male internal genitalia",
+        "Regulation of the hypothalamic‑pituitary axis"
+      ],
+      "answer": 0,
+      "explanation": "DHT, a more potent androgen formed by 5α‑reductase, is crucial for prostate development and enlargement.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "Which androgen is primarily responsible for the anabolic effects on muscle protein synthesis?",
+      "options": [
+        "Testosterone",
+        "Estradiol",
+        "Progesterone",
+        "Cortisol"
+      ],
+      "answer": 0,
+      "explanation": "Testosterone promotes muscle protein synthesis and increases lean body mass; it is the main anabolic androgen.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "In females, excess androgen production can lead to which clinical condition?",
+      "options": [
+        "Polycystic ovary syndrome",
+        "Premature ovarian failure",
+        "Endometriosis",
+        "Hyperprolactinemia"
+      ],
+      "answer": 0,
+      "explanation": "Hyperandrogenism is a hallmark of PCOS, causing hirsutism, acne, and ovulatory dysfunction.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "Androgen deficiency in adult males is most likely to cause which of the following?",
+      "options": [
+        "Osteoporosis",
+        "Hyperthyroidism",
+        "Hyperglycemia",
+        "Hyperpigmentation"
+      ],
+      "answer": 0,
+      "explanation": "Low testosterone reduces bone mineral density, predisposing to osteoporosis.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "Which of the following statements about the feedback regulation of androgen secretion is correct?",
+      "options": [
+        "High testosterone levels stimulate GnRH release",
+        "Low testosterone levels inhibit LH secretion",
+        "High testosterone exerts negative feedback on hypothalamus and pituitary",
+        "Androgens have no feedback effect on the HPG axis"
+      ],
+      "answer": 2,
+      "explanation": "Elevated testosterone provides negative feedback to both hypothalamus and pituitary, decreasing GnRH and LH secretion.",
+      "topic": "Androgen functions"
+    },
+    {
+      "question": "Which ovarian cell type is the principal source of estrogen during the follicular phase?",
+      "options": [
+        "Granulosa cells",
+        "Theca interna cells",
+        "Corpus luteum cells",
+        "Oocytes"
+      ],
+      "answer": 0,
+      "explanation": "Granulosa cells express aromatase and convert androstenedione from theca cells into estradiol, making them the main estrogen‑producing cells in the follicular phase.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "After ovulation, the corpus luteum primarily secretes which hormone?",
+      "options": [
+        "Estrogen",
+        "Progesterone",
+        "Inhibin",
+        "Relaxin"
+      ],
+      "answer": 1,
+      "explanation": "The corpus luteum synthesizes large amounts of progesterone, which prepares the endometrium for implantation and maintains early pregnancy.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "During the mid‑luteal phase, the combined high levels of estrogen and progesterone exert what feedback on the hypothalamic‑pituitary axis?",
+      "options": [
+        "Positive feedback on LH release",
+        "Negative feedback on FSH secretion",
+        "Positive feedback on GnRH pulse frequency",
+        "Negative feedback on both LH and FSH secretion"
+      ],
+      "answer": 3,
+      "explanation": "Elevated estrogen and progesterone in the mid‑luteal phase suppress the release of both LH and FSH, preventing another ovulation during the same cycle.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "The enzymatic conversion of androstenedione to estradiol in the ovarian follicle is catalyzed by which enzyme?",
+      "options": [
+        "5α‑reductase",
+        "Aromatase",
+        "21‑hydroxylase",
+        "17β‑hydroxysteroid dehydrogenase"
+      ],
+      "answer": 1,
+      "explanation": "Aromatase, present in granulosa cells, adds an aromatic ring to androstenedione, producing estradiol, the principal estrogen of the follicular phase.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "Which ovarian hormone is chiefly responsible for the development of female secondary sexual characteristics?",
+      "options": [
+        "Progesterone",
+        "Estrogen",
+        "Inhibin",
+        "Activin"
+      ],
+      "answer": 1,
+      "explanation": "Estrogen stimulates the growth of breasts, widening of hips, and other secondary sexual traits characteristic of females.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "The surge of which hormone from the ovary triggers the pre‑ovulatory LH surge?",
+      "options": [
+        "Progesterone",
+        "Estradiol",
+        "Inhibin",
+        "Relaxin"
+      ],
+      "answer": 1,
+      "explanation": "A rapid rise in estradiol during the late follicular phase provides positive feedback to the hypothalamus and pituitary, inducing the LH surge that leads to ovulation.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "Which ovarian hormone prepares the endometrium for implantation by converting the proliferative phase into the secretory phase?",
+      "options": [
+        "Estrogen",
+        "Progesterone",
+        "LH",
+        "FSH"
+      ],
+      "answer": 1,
+      "explanation": "Progesterone, secreted by the corpus luteum after ovulation, transforms the estrogen‑primed endometrium into a secretory state suitable for embryo implantation.",
+      "topic": "Ovaries as endocrine glands"
+    },
+    {
+      "question": "Which stage of follicular development is characterized by the formation of a fluid-filled antrum?",
+      "options": [
+        "Primordial follicle",
+        "Primary follicle",
+        "Secondary follicle",
+        "Graafian follicle"
+      ],
+      "answer": 2,
+      "explanation": "The antrum first appears during the secondary (antral) stage, converting the follicle into a tertiary or antral follicle.",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "Which cell type in the ovarian follicle is primarily responsible for estrogen synthesis under the influence of FSH?",
+      "options": [
+        "Theca interna cells",
+        "Granulosa cells",
+        "Corpus luteum cells",
+        "Oocyte"
+      ],
+      "answer": 1,
+      "explanation": "Granulosa cells, stimulated by FSH, convert androgens from theca cells into estrogens via aromatase.",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "At which follicular stage does the follicle become responsive to the mid‑cycle LH surge that triggers ovulation?",
+      "options": [
+        "Primordial follicle",
+        "Primary follicle",
+        "Secondary follicle",
+        "Graafian (pre‑ovulatory) follicle"
+      ],
+      "answer": 3,
+      "explanation": "Only the mature Graafian (pre‑ovulatory) follicle expresses sufficient LH receptors to respond to the LH surge and undergo ovulation.",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "Which hormone plays the key role in the selection of the dominant follicle during the early follicular phase?",
+      "options": [
+        "Follicle‑stimulating hormone (FSH)",
+        "Luteinizing hormone (LH)",
+        "Estrogen",
+        "Inhibin"
+      ],
+      "answer": 0,
+      "explanation": "FSH promotes growth of multiple follicles, but the follicle that acquires the highest FSH receptor density outcompetes others and becomes dominant.",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "Atresia, the degeneration of ovarian follicles, occurs most frequently at which stage?",
+      "options": [
+        "Primordial follicles",
+        "Primary follicles",
+        "Secondary follicles",
+        "Graafian follicles"
+      ],
+      "answer": 0,
+      "explanation": "The majority of follicles undergo atresia while still in the primordial pool; only a small fraction reach later stages.",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "The fluid that fills the antrum of an antral follicle is derived mainly from:",
+      "options": [
+        "Plasma transudate",
+        "Secretions from granulosa cells",
+        "Secretions from theca cells",
+        "Oocyte cytoplasm"
+      ],
+      "answer": 1,
+      "explanation": "Granulosa cells actively secrete follicular fluid, which accumulates to form the antrum.",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "What is the principal action of LH on a mature follicle just before ovulation?",
+      "options": [
+        "Stimulates granulosa cell proliferation",
+        "Triggers ovulation and luteinization",
+        "Maintains theca cell androgen production",
+        "Inhibits estrogen synthesis"
+      ],
+      "answer": 1,
+      "explanation": "A surge of LH induces enzymatic changes that lead to follicular rupture (ovulation) and conversion of the follicle into the corpus luteum (luteinization).",
+      "topic": "Ovarian follicles"
+    },
+    {
+      "question": "Which estrogen is the predominant circulating form during the reproductive years in females?",
+      "options": [
+        "Estradiol (E2)",
+        "Estrone (E1)",
+        "Estriol (E3)",
+        "Progesterone"
+      ],
+      "answer": 0,
+      "explanation": "Estradiol is the major estrogen produced by ovarian follicles and is the most biologically active form during the reproductive period.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "Aromatase catalyzes the conversion of which androgenic substrate directly into an estrogen?",
+      "options": [
+        "Testosterone to estradiol",
+        "Progesterone to estrone",
+        "Cortisol to estradiol",
+        "Aldosterone to estrone"
+      ],
+      "answer": 0,
+      "explanation": "Aromatase adds an aromatic ring to the A‑ring of testosterone, converting it into estradiol, and similarly converts androstenedione to estrone.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "After menopause, the principal extra‑ovarian source of estrogen in women is:",
+      "options": [
+        "Ovarian follicles",
+        "Placenta",
+        "Adipose tissue",
+        "Pituitary gland"
+      ],
+      "answer": 2,
+      "explanation": "Post‑menopausal estrogen is mainly produced by peripheral aromatization of androgens in adipose tissue.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "Estrogen exerts its classic genomic actions by binding to which type of receptor?",
+      "options": [
+        "G‑protein coupled receptor",
+        "Cytoplasmic kinase receptor",
+        "Nuclear estrogen receptor",
+        "Membrane ion channel"
+      ],
+      "answer": 2,
+      "explanation": "The nuclear estrogen receptors (ERα and ERβ) function as ligand‑dependent transcription factors that regulate gene expression.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "A rapid rise in estrogen that triggers the LH surge occurs during which phase of the menstrual cycle?",
+      "options": [
+        "Menstrual phase",
+        "Early follicular phase",
+        "Late follicular phase",
+        "Luteal phase"
+      ],
+      "answer": 2,
+      "explanation": "During the late follicular (pre‑ovulatory) phase, high estradiol levels induce a positive feedback on the hypothalamus‑pituitary axis, leading to the LH surge.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "Long‑term estrogen deficiency in women most commonly predisposes to which condition?",
+      "options": [
+        "Hypertension",
+        "Osteoporosis",
+        "Hyperthyroidism",
+        "Diabetes mellitus"
+      ],
+      "answer": 1,
+      "explanation": "Estrogen maintains bone remodeling; its deficiency accelerates bone resorption, increasing the risk of osteoporosis.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "Which estrogen is produced in large quantities by the placenta during pregnancy?",
+      "options": [
+        "Estradiol (E2)",
+        "Estrone (E1)",
+        "Estriol (E3)",
+        "Testosterone"
+      ],
+      "answer": 2,
+      "explanation": "Estriol is the major estrogen synthesized by the placenta from fetal adrenal precursors and maternal androgens.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "The estrogen receptor subtype ERβ is most abundantly expressed in which of the following tissues?",
+      "options": [
+        "Liver",
+        "Ovary",
+        "Skeletal muscle",
+        "Pancreas"
+      ],
+      "answer": 1,
+      "explanation": "ERβ shows high expression in ovarian tissue, as well as in prostate, lung and cardiovascular tissues, mediating distinct estrogenic effects.",
+      "topic": "Estrogens"
+    },
+    {
+      "question": "What is the primary source of progesterone secretion in the non‑pregnant female cycle?",
+      "options": [
+        "Corpus luteum",
+        "Ovarian follicles",
+        "Adrenal cortex",
+        "Placenta"
+      ],
+      "answer": 0,
+      "explanation": "After ovulation, the ruptured follicle transforms into the corpus luteum, which synthesizes large amounts of progesterone to maintain the luteal phase.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "Progesterone prepares the uterine lining for implantation mainly by:",
+      "options": [
+        "Stimulating proliferation of the stratum functionalis",
+        "Inhibiting estrogen receptors",
+        "Promoting secretory transformation of the endometrium",
+        "Inducing decidualization of the myometrium"
+      ],
+      "answer": 2,
+      "explanation": "Progesterone converts the proliferative endometrium into a secretory one, increasing glycogen and nutrient secretion essential for embryo implantation.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "During the luteal phase, progesterone exerts which feedback effect on the hypothalamic‑pituitary axis?",
+      "options": [
+        "Positive feedback on LH",
+        "Negative feedback on GnRH",
+        "Positive feedback on FSH",
+        "No feedback"
+      ],
+      "answer": 1,
+      "explanation": "High progesterone levels suppress GnRH pulse frequency, leading to reduced LH and FSH secretion, preventing a new ovulation during the luteal phase.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "Through which type of receptor does progesterone mainly act?",
+      "options": [
+        "Cytoplasmic enzyme",
+        "G‑protein coupled receptor",
+        "Intracellular nuclear receptor",
+        "Membrane ion channel"
+      ],
+      "answer": 2,
+      "explanation": "Progesterone binds to intracellular nuclear receptors that function as transcription factors, regulating gene expression in target tissues.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "After about 10 weeks of gestation, the main source of progesterone shifts from:",
+      "options": [
+        "Corpus luteum to placenta",
+        "Adrenal cortex to ovary",
+        "Placenta to fetal liver",
+        "Corpus luteum to adrenal cortex"
+      ],
+      "answer": 0,
+      "explanation": "The placenta takes over progesterone production (luteo‑placental shift), ensuring sustained hormone levels throughout pregnancy.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "Inadequate progesterone secretion is most directly implicated in which condition?",
+      "options": [
+        "Polycystic ovary syndrome",
+        "Premature ovarian failure",
+        "Luteal phase defect",
+        "Menopause"
+      ],
+      "answer": 2,
+      "explanation": "A luteal phase defect involves insufficient progesterone, leading to poor endometrial support and recurrent early pregnancy loss.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "Progesterone counteracts estrogen‑induced effects on:",
+      "options": [
+        "Upregulation of LH receptors in theca cells",
+        "Upregulation of prolactin",
+        "Upregulation of cervical mucus secretion",
+        "Upregulation of endometrial proliferation"
+      ],
+      "answer": 3,
+      "explanation": "While estrogen stimulates endometrial proliferation, progesterone opposes this by promoting differentiation and secretory changes, preventing excessive growth.",
+      "topic": "Progesterone"
+    },
+    {
+      "question": "Which hormone is primarily responsible for the proliferative phase of the endometrium during the menstrual cycle?",
+      "options": [
+        "Progesterone",
+        "Estrogen",
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)"
+      ],
+      "answer": 1,
+      "explanation": "Estrogen stimulates the proliferation of the endometrial lining in the follicular (proliferative) phase, preparing it for possible implantation.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "Progesterone prepares the uterus for implantation mainly by:",
+      "options": [
+        "Stimulating endometrial cell proliferation",
+        "Increasing uterine contractility",
+        "Inducing the secretory transformation of the endometrium",
+        "Inhibiting cervical mucus production"
+      ],
+      "answer": 2,
+      "explanation": "Progesterone converts the proliferative endometrium into a secretory one, producing glycogen‑rich secretions essential for embryo implantation.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "The positive feedback effect of estrogen that triggers the LH surge occurs during which phase of the menstrual cycle?",
+      "options": [
+        "Late follicular phase",
+        "Luteal phase",
+        "Menstrual phase",
+        "Early follicular phase"
+      ],
+      "answer": 0,
+      "explanation": "A sustained rise in estrogen during the late follicular phase switches from negative to positive feedback on the hypothalamus‑pituitary, causing the pre‑ovulatory LH surge.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "Which of the following is NOT a physiological function of estrogen in females?",
+      "options": [
+        "Maintenance of bone density",
+        "Stimulation of milk production",
+        "Regulation of cervical mucus viscosity",
+        "Development of secondary sexual characteristics"
+      ],
+      "answer": 1,
+      "explanation": "Milk production is primarily under prolactin control; estrogen does not directly stimulate lactogenesis.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "High levels of progesterone during pregnancy mainly act on the maternal immune system to:",
+      "options": [
+        "Enhance cell‑mediated immunity",
+        "Suppress immune response toward fetal antigens",
+        "Increase IgE synthesis",
+        "Activate the complement cascade"
+      ],
+      "answer": 1,
+      "explanation": "Progesterone induces immunological tolerance by dampening maternal cell‑mediated immunity, allowing the semi‑allogenic fetus to survive.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "Estrogen exerts negative feedback on which pituitary hormone to limit excessive follicular development?",
+      "options": [
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Thyroid‑stimulating hormone (TSH)"
+      ],
+      "answer": 1,
+      "explanation": "Elevated estrogen levels inhibit the secretion of FSH from the anterior pituitary, preventing the recruitment of too many follicles.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "The development of the mammary ductal system during puberty is primarily driven by:",
+      "options": [
+        "Progesterone",
+        "Estrogen",
+        "Prolactin",
+        "Oxytocin"
+      ],
+      "answer": 1,
+      "explanation": "Estrogen stimulates ductal elongation and branching in the developing breast, whereas progesterone mainly influences lobulo‑alveolar development later.",
+      "topic": "Female reproductive hormone functions"
+    },
+    {
+      "question": "Which hormone secreted by the placenta is primarily responsible for maintaining the corpus luteum during early pregnancy?",
+      "options": [
+        "Human chorionic gonadotropin (hCG)",
+        "Human placental lactogen (hPL)",
+        "Progesterone",
+        "Relaxin"
+      ],
+      "answer": 0,
+      "explanation": "hCG, produced by syncytiotrophoblast, binds LH receptors on the corpus luteum, sustaining progesterone secretion essential for early pregnancy.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "The predominant estrogen produced by the placenta throughout pregnancy is:",
+      "options": [
+        "Estradiol",
+        "Estrone",
+        "Estriol",
+        "Progesterone"
+      ],
+      "answer": 2,
+      "explanation": "Placental estrogen synthesis mainly yields estriol, derived from fetal DHEA‑S, and it becomes the major circulating estrogen in pregnancy.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "Human placental lactogen (hPL) exerts metabolic effects most similar to which pituitary hormone?",
+      "options": [
+        "Thyroid‑stimulating hormone (TSH)",
+        "Growth hormone (GH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Prolactin"
+      ],
+      "answer": 1,
+      "explanation": "hPL has growth‑hormone‑like activity, promoting lipolysis and inducing insulin resistance in the mother.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "Which placental hormone is chiefly responsible for softening the cervix and relaxing pelvic ligaments in preparation for parturition?",
+      "options": [
+        "hCG",
+        "hPL",
+        "Relaxin",
+        "Progesterone"
+      ],
+      "answer": 2,
+      "explanation": "Relaxin, secreted by the placenta and decidua, relaxes collagen fibers of the cervix and pelvic ligaments, facilitating delivery.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "After the first trimester, the main source of progesterone in pregnancy is:",
+      "options": [
+        "Corpus luteum",
+        "Placenta",
+        "Adrenal cortex",
+        "Ovarian follicles"
+      ],
+      "answer": 1,
+      "explanation": "From about 10 weeks onward, the placenta takes over progesterone synthesis (luteal‑placental shift), maintaining uterine quiescence.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "Markedly elevated maternal serum hCG levels in the first trimester most strongly suggest:",
+      "options": [
+        "Molar pregnancy",
+        "Ectopic pregnancy",
+        "Normal twin pregnancy",
+        "Placental insufficiency"
+      ],
+      "answer": 0,
+      "explanation": "Hydatidiform mole involves proliferative trophoblastic tissue, leading to excessively high hCG concentrations.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "Which of the following statements about placental hormones is FALSE?",
+      "options": [
+        "hCG shares the same α‑subunit as LH, FSH, and TSH",
+        "hPL has anti‑insulin (insulin‑resistant) effects",
+        "Placental estrogen is primarily estradiol",
+        "Relaxin is produced by syncytiotrophoblast"
+      ],
+      "answer": 2,
+      "explanation": "The placenta predominantly produces estriol, not estradiol; the other statements are correct.",
+      "topic": "Placenta as endocrine tissue"
+    },
+    {
+      "question": "Which placental cells are the primary source of human chorionic gonadotropin (hCG)?",
+      "options": [
+        "Syncytiotrophoblast",
+        "Cytotrophoblast",
+        "Decidual cells",
+        "Endothelial cells"
+      ],
+      "answer": 0,
+      "explanation": "The syncytiotrophoblast, the outer multinucleated layer of the chorionic villi, synthesizes and secretes the bulk of hCG during pregnancy.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "hCG shares its alpha subunit with which other pituitary glycoprotein hormones?",
+      "options": [
+        "Luteinizing hormone (LH)",
+        "Follicle‑stimulating hormone (FSH)",
+        "Thyroid‑stimulating hormone (TSH)",
+        "All of the above"
+      ],
+      "answer": 0,
+      "explanation": "The alpha subunit of hCG is identical to the alpha subunits of LH, FSH and TSH; only the beta subunit confers hormone specificity.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "The principal physiological role of hCG in early pregnancy is to:",
+      "options": [
+        "Stimulate fetal organogenesis",
+        "Maintain the corpus luteum and its progesterone secretion",
+        "Induce uterine contractions for labor",
+        "Increase maternal insulin resistance"
+      ],
+      "answer": 1,
+      "explanation": "hCG binds LH receptors on the corpus luteum, preventing its regression and ensuring continued progesterone production essential for uterine lining maintenance.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "When can hCG be reliably detected in a woman's urine using a home pregnancy test?",
+      "options": [
+        "From day 5 after fertilisation",
+        "After implantation of the blastocyst",
+        "Only after fetal heart activity is visualised",
+        "Not until 12 weeks of gestation"
+      ],
+      "answer": 1,
+      "explanation": "Implantation occurs about 6‑10 days post‑fertilisation; hCG becomes sufficiently abundant in maternal blood and urine shortly thereafter, allowing detection around 12‑14 days after conception.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "Hyperglycosylated hCG is most closely associated with:",
+      "options": [
+        "Normal early pregnancy",
+        "Gestational trophoblastic tumours",
+        "Menopause",
+        "Lactation"
+      ],
+      "answer": 1,
+      "explanation": "Hyperglycosylated hCG, a heavily glycosylated variant, is produced in excess by trophoblastic tumours and is used as a tumour marker.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "The beta subunit of hCG differs from the beta subunit of LH by:",
+      "options": [
+        "Two amino acids",
+        "One amino acid",
+        "No difference",
+        "Three amino acids"
+      ],
+      "answer": 3,
+      "explanation": "The hCG beta chain is 145 amino acids long and differs from LH beta by three amino‑acid residues at the C‑terminal end, conferring its unique biological activity.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "In monitoring gestational trophoblastic disease, serum hCG measurement is primarily used to assess:",
+      "options": [
+        "Tumour size",
+        "Placental weight",
+        "Maternal blood pressure",
+        "Disease activity and remission"
+      ],
+      "answer": 3,
+      "explanation": "Serial quantitative hCG levels reflect the activity of trophoblastic tissue; falling levels indicate remission, while rising levels suggest persistent disease.",
+      "topic": "Human chorionic gonadotropin"
+    },
+    {
+      "question": "Which structure is the primary source of human chorionic gonadotropin (hCG) during the first trimester of pregnancy?",
+      "options": [
+        "Corpus luteum",
+        "Syncytiotrophoblast of placenta",
+        "Decidual cells",
+        "Ovarian granulosa cells"
+      ],
+      "answer": 1,
+      "explanation": "The syncytiotrophoblast, the outer layer of the developing placenta, synthesizes and secretes large amounts of hCG in early pregnancy.",
+      "topic": "hCG"
+    },
+    {
+      "question": "hCG exerts its luteotropic effect because it is structurally most similar to which pituitary hormone?",
+      "options": [
+        "Luteinizing hormone (LH)",
+        "Follicle-stimulating hormone (FSH)",
+        "Thyroid-stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)"
+      ],
+      "answer": 0,
+      "explanation": "hCG shares the same α-subunit as LH and has a β-subunit that mimics LH, allowing it to bind the LH/CG receptor and maintain the corpus luteum.",
+      "topic": "hCG"
+    },
+    {
+      "question": "Through which receptor does hCG mediate its biological actions?",
+      "options": [
+        "LH/CG receptor",
+        "GnRH receptor",
+        "FSH receptor",
+        "Prolactin receptor"
+      ],
+      "answer": 0,
+      "explanation": "hCG binds to the LH/CG receptor, a G‑protein coupled receptor present on luteal cells and Leydig cells, triggering cAMP‑dependent signaling.",
+      "topic": "hCG"
+    },
+    {
+      "question": "A standard urine pregnancy test detects which component of hCG?",
+      "options": [
+        "α‑subunit",
+        "β‑subunit",
+        "intact hCG molecule",
+        "LH"
+      ],
+      "answer": 1,
+      "explanation": "The β‑subunit of hCG is unique to this hormone; immunoassays target it to avoid cross‑reactivity with LH, which shares the α‑subunit.",
+      "topic": "hCG"
+    },
+    {
+      "question": "Abnormally high serum hCG levels in a non‑pregnant woman most commonly indicate which condition?",
+      "options": [
+        "Gestational trophoblastic disease",
+        "Polycystic ovary syndrome",
+        "Premature ovarian failure",
+        "Endometriosis"
+      ],
+      "answer": 0,
+      "explanation": "Gestational trophoblastic diseases such as choriocarcinoma produce excess hCG, leading to markedly elevated levels even without a viable pregnancy.",
+      "topic": "hCG"
+    },
+    {
+      "question": "In the male fetus, hCG stimulates production of testosterone by acting on which cell type?",
+      "options": [
+        "Leydig cells",
+        "Sertoli cells",
+        "Granulosa cells",
+        "Theca cells"
+      ],
+      "answer": 0,
+      "explanation": "hCG binds to LH/CG receptors on fetal Leydig cells, promoting testosterone synthesis essential for male sexual differentiation.",
+      "topic": "hCG"
+    },
+    {
+      "question": "What is the approximate half‑life of the β‑subunit of hCG in maternal circulation?",
+      "options": [
+        "12 hours",
+        "24 hours",
+        "36 hours",
+        "48 hours"
+      ],
+      "answer": 1,
+      "explanation": "The β‑subunit of hCG has a half‑life of about 24 hours, which is why hCG levels rise and fall predictably during early pregnancy.",
+      "topic": "hCG"
+    },
+    {
+      "question": "Which placental cells are the primary source of human placental lactogen (hPL)?",
+      "options": [
+        "Syncytiotrophoblast",
+        "Cytotrophoblast",
+        "Decidual cells",
+        "Maternal endometrial cells"
+      ],
+      "answer": 0,
+      "explanation": "hPL is synthesized and secreted by the syncytiotrophoblast layer of the chorionic villi, the main endocrine tissue of the placenta.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "The predominant metabolic effect of hPL on the mother during pregnancy is to:",
+      "options": [
+        "Increase maternal insulin secretion",
+        "Decrease maternal glucose utilization",
+        "Increase lipolysis and reduce maternal insulin sensitivity",
+        "Stimulate maternal protein synthesis"
+      ],
+      "answer": 2,
+      "explanation": "hPL induces insulin resistance in the mother, promoting lipolysis and sparing glucose for the fetus.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "Human placental lactogen is structurally most similar to which hormone?",
+      "options": [
+        "Prolactin",
+        "Growth hormone",
+        "Thyroid stimulating hormone",
+        "Follicle stimulating hormone"
+      ],
+      "answer": 0,
+      "explanation": "hPL shares considerable amino‑acid sequence homology with prolactin, reflecting its origin from the same gene family.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "One of the physiological roles of hPL in the mother is to:",
+      "options": [
+        "Promote development of mammary glands for lactation",
+        "Initiate labor",
+        "Facilitate placental implantation",
+        "Induce fetal lung maturation"
+      ],
+      "answer": 0,
+      "explanation": "hPL contributes to mammary gland development, preparing the mother for lactation after delivery.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "Maternal serum concentration of hPL reaches its peak at approximately:",
+      "options": [
+        "End of first trimester (12 weeks)",
+        "Mid‑second trimester (20 weeks)",
+        "Late second/early third trimester (30 weeks)",
+        "At term (38 weeks)"
+      ],
+      "answer": 2,
+      "explanation": "hPL levels rise steadily and peak around 30 weeks of gestation, then plateau towards term.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "hPL exerts most of its actions by binding to receptors that are primarily those of which hormone?",
+      "options": [
+        "Insulin receptors",
+        "Prolactin receptors",
+        "Glucocorticoid receptors",
+        "Thyroid hormone receptors"
+      ],
+      "answer": 1,
+      "explanation": "hPL binds to prolactin receptors on maternal tissues, mediating its metabolic and growth‑promoting effects.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "Which statement about human placental lactogen is FALSE?",
+      "options": [
+        "It is a peptide hormone of about 22 kDa",
+        "It is produced by the fetal adrenal gland",
+        "It promotes lipolysis in the mother",
+        "Its levels rise progressively throughout pregnancy"
+      ],
+      "answer": 1,
+      "explanation": "hPL is produced by the placenta (syncytiotrophoblast), not by the fetal adrenal gland; the other statements are correct.",
+      "topic": "Human placental lactogen"
+    },
+    {
+      "question": "Which placental cells secrete human placental lactogen (hPL)?",
+      "options": [
+        "Syncytiotrophoblasts",
+        "Cytotrophoblasts",
+        "Decidual cells",
+        "Chorionic villi fibroblasts"
+      ],
+      "answer": 0,
+      "explanation": "hPL is synthesized and released by the syncytiotrophoblast layer of the placenta.",
+      "topic": "hPL"
+    },
+    {
+      "question": "The primary metabolic effect of hPL during pregnancy is to:",
+      "options": [
+        "Promote lipolysis in the mother",
+        "Increase maternal insulin secretion",
+        "Decrease maternal blood glucose",
+        "Stimulate fetal erythropoiesis"
+      ],
+      "answer": 0,
+      "explanation": "hPL has anti‑insulin activity, stimulating maternal lipolysis and providing free fatty acids and glycerol for fetal energy.",
+      "topic": "hPL"
+    },
+    {
+      "question": "Human placental lactogen (hPL) is structurally most similar to which hormone?",
+      "options": [
+        "Prolactin",
+        "Growth hormone",
+        "Insulin",
+        "Thyroid‑stimulating hormone"
+      ],
+      "answer": 0,
+      "explanation": "hPL shares considerable amino‑acid sequence homology with prolactin (and to a lesser extent growth hormone).",
+      "topic": "hPL"
+    },
+    {
+      "question": "hPL contributes to which of the following processes in the mother during pregnancy?",
+      "options": [
+        "Initiation of lactogenesis",
+        "Development of mammary alveolar tissue",
+        "Suppression of milk secretion",
+        "Inhibition of prolactin release"
+      ],
+      "answer": 1,
+      "explanation": "Together with estrogen and progesterone, hPL prepares the mammary gland by promoting alveolar development, priming it for lactation after delivery.",
+      "topic": "hPL"
+    },
+    {
+      "question": "At which stage of pregnancy are serum concentrations of hPL highest?",
+      "options": [
+        "First trimester",
+        "Second trimester",
+        "Third trimester",
+        "At delivery"
+      ],
+      "answer": 2,
+      "explanation": "hPL levels rise progressively throughout gestation and reach their peak in the third trimester, near term.",
+      "topic": "hPL"
+    },
+    {
+      "question": "Elevated maternal serum hPL levels are most indicative of which condition?",
+      "options": [
+        "Placental insufficiency",
+        "Gestational diabetes mellitus",
+        "Multiple gestation",
+        "Preeclampsia"
+      ],
+      "answer": 2,
+      "explanation": "hPL correlates with placental mass; pregnancies with multiple fetuses have larger placental tissue and therefore higher hPL concentrations.",
+      "topic": "hPL"
+    },
+    {
+      "question": "Which of the following is the primary source of relaxin during early pregnancy in humans?",
+      "options": [
+        "Corpus luteum",
+        "Placenta",
+        "Ovarian follicles",
+        "Adrenal cortex"
+      ],
+      "answer": 0,
+      "explanation": "In early pregnancy, the corpus luteum is the main producer of relaxin, with its levels peaking in the first trimester.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "Relaxin exerts most of its physiological effects by binding to which type of receptor?",
+      "options": [
+        "Nuclear steroid receptor",
+        "Tyrosine kinase receptor",
+        "G protein‑coupled receptor (RXFP1)",
+        "Ion channel receptor"
+      ],
+      "answer": 2,
+      "explanation": "Relaxin binds to the G protein‑coupled receptor known as RXFP1, leading to activation of adenylate cyclase and increased cAMP.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "One of the key actions of relaxin on the female reproductive tract is to:",
+      "options": [
+        "Stimulate ovulation of the dominant follicle",
+        "Promote cervical ripening by remodeling collagen",
+        "Increase progesterone synthesis by the corpus luteum",
+        "Inhibit estrogen receptors in the endometrium"
+      ],
+      "answer": 1,
+      "explanation": "Relaxin promotes cervical ripening and softening of the pelvic ligaments by stimulating collagen remodeling and degradation.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "During pregnancy, relaxin contributes to increased renal plasma flow primarily by:",
+      "options": [
+        "Increasing glomerular filtration rate through direct vasodilation",
+        "Stimulating renin release from juxtaglomerular cells",
+        "Enhancing nitric oxide production in renal vasculature",
+        "Inhibiting antidiuretic hormone secretion"
+      ],
+      "answer": 2,
+      "explanation": "Relaxin enhances nitric oxide synthesis in renal blood vessels, leading to vasodilation and a rise in renal plasma flow.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "Which of the following statements best describes the effect of relaxin on uterine contractility?",
+      "options": [
+        "It directly stimulates myometrial contraction to aid labor",
+        "It has no effect on uterine muscle activity",
+        "It inhibits myometrial contractility by increasing cAMP",
+        "It converts oxytocin receptors to a non‑functional form"
+      ],
+      "answer": 2,
+      "explanation": "Relaxin raises intracellular cAMP in myometrial cells, thereby reducing contractility and helping maintain uterine quiescence during early pregnancy.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "Relaxin influences the synthesis of which prostaglandin that is important for cervical softening?",
+      "options": [
+        "Prostaglandin E2 (PGE2)",
+        "Prostaglandin F2α (PGF2α)",
+        "Thromboxane A2",
+        "Prostaglandin I2 (PGI2)"
+      ],
+      "answer": 0,
+      "explanation": "Relaxin up‑regulates enzymes that increase production of PGE2, a prostaglandin that promotes cervical ripening and relaxation of pelvic ligaments.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "In males, relaxin is secreted by which organ and what is its reported function?",
+      "options": [
+        "Testes; stimulates spermatogenesis",
+        "Prostate gland; modulates collagen turnover in the reproductive tract",
+        "Seminal vesicles; enhances seminal fluid volume",
+        "Pituitary gland; regulates luteinizing hormone release"
+      ],
+      "answer": 1,
+      "explanation": "In males, relaxin is produced by the prostate and is thought to modulate collagen metabolism, aiding in the remodeling of the reproductive tract.",
+      "topic": "Relaxin"
+    },
+    {
+      "question": "Which hormone produced by the syncytiotrophoblast is primarily responsible for maintaining the corpus luteum during early pregnancy?",
+      "options": [
+        "Human chorionic gonadotropin (hCG)",
+        "Progesterone",
+        "Estradiol",
+        "Relaxin"
+      ],
+      "answer": 0,
+      "explanation": "hCG secreted by the syncytiotrophoblast binds LH receptors on the corpus luteum, stimulating progesterone production essential for early pregnancy maintenance.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "After the first trimester, the major source of progesterone in pregnancy is:",
+      "options": [
+        "Corpus luteum",
+        "Placenta",
+        "Ovarian follicles",
+        "Adrenal cortex"
+      ],
+      "answer": 1,
+      "explanation": "From around 10-12 weeks onward, the placenta takes over progesterone synthesis, producing large amounts to sustain the uterine lining.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "Human placental lactogen (hPL) exerts metabolic effects most similar to which pituitary hormone?",
+      "options": [
+        "Prolactin",
+        "Growth hormone",
+        "ACTH",
+        "Thyroid‑stimulating hormone"
+      ],
+      "answer": 1,
+      "explanation": "hPL has anti‑insulin and lipolytic actions resembling growth hormone, promoting maternal insulin resistance and nutrient availability for the fetus.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "Which hormone is chiefly responsible for relaxing the pelvic ligaments and softening the cervix in preparation for parturition?",
+      "options": [
+        "Relaxin",
+        "Oxytocin",
+        "Progesterone",
+        "Estrogen"
+      ],
+      "answer": 0,
+      "explanation": "Relaxin, produced by the corpus luteum and later the placenta, relaxes the pubic symphysis and cervical connective tissue, facilitating delivery.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "The predominant estrogen that rises markedly during pregnancy is:",
+      "options": [
+        "Estradiol (E2)",
+        "Estrone (E1)",
+        "Estriol (E3)",
+        "Testosterone"
+      ],
+      "answer": 2,
+      "explanation": "Estriol, synthesized in large amounts by the fetal‑placental unit, becomes the major circulating estrogen in pregnancy.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "Which hormone plays a key role in suppressing the maternal immune response to permit fetal tolerance?",
+      "options": [
+        "Human chorionic gonadotropin (hCG)",
+        "Progesterone",
+        "Cortisol",
+        "All of the above"
+      ],
+      "answer": 1,
+      "explanation": "Progesterone exerts immunomodulatory effects, shifting the maternal immune system toward a Th2‑dominant profile that protects the semi‑allogeneic fetus.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "Elevated estrogen during pregnancy increases maternal thyroid‑binding globulin (TBG). What is the main clinical consequence?",
+      "options": [
+        "Decreased free T4 levels",
+        "Increased total T4 levels",
+        "Decreased TSH secretion",
+        "No change in thyroid function"
+      ],
+      "answer": 1,
+      "explanation": "Higher TBG binds more thyroid hormones, raising total T4 and T3 concentrations while free hormone levels remain normal, so thyroid function tests show increased total hormone values.",
+      "topic": "Hormonal changes during pregnancy"
+    },
+    {
+      "question": "Which cardiac chamber primarily synthesizes atrial natriuretic factor (ANF)?",
+      "options": [
+        "Atrial myocytes of the right atrium",
+        "Left ventricular myocytes",
+        "Right ventricular myocytes",
+        "Interventricular septal cells"
+      ],
+      "answer": 0,
+      "explanation": "ANF is produced and stored mainly in the atrial myocytes, especially those of the right atrium, and released in response to atrial stretch.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "The main physiological trigger for release of ANF from the cardiac atria is:",
+      "options": [
+        "Decrease in plasma osmolarity",
+        "Increase in atrial wall stretch due to elevated venous return",
+        "Decrease in sympathetic tone",
+        "Rise in plasma calcium concentration"
+      ],
+      "answer": 1,
+      "explanation": "Mechanical stretching of atrial walls caused by increased blood volume or venous return stimulates ANF secretion.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "ANF exerts most of its target‑cell effects by increasing which second messenger?",
+      "options": [
+        "cAMP",
+        "cGMP",
+        "IP3",
+        "DAG"
+      ],
+      "answer": 1,
+      "explanation": "ANF binds to receptors coupled to particulate guanylate cyclase, leading to elevated intracellular cGMP, which mediates vasodilation and natriuresis.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "Which of the following is NOT an action of atrial natriuretic factor?",
+      "options": [
+        "Vasodilation of arterioles",
+        "Stimulation of aldosterone secretion",
+        "Increase in glomerular filtration rate",
+        "Inhibition of renin release"
+      ],
+      "answer": 1,
+      "explanation": "ANF inhibits aldosterone secretion; it does not stimulate it. The other listed actions are typical effects of ANF.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "ANF reduces blood pressure by all of the following EXCEPT:",
+      "options": [
+        "Promoting natriuresis",
+        "Increasing sympathetic outflow",
+        "Inhibiting the renin‑angiotensin system",
+        "Dilating afferent arterioles"
+      ],
+      "answer": 1,
+      "explanation": "ANF actually decreases sympathetic activity; it does not increase sympathetic outflow.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "Which peptide, secreted mainly by ventricular myocytes, is used clinically as a marker of heart failure?",
+      "options": [
+        "Atrial natriuretic peptide (ANP)",
+        "Brain natriuretic peptide (BNP)",
+        "C-type natriuretic peptide (CNP)",
+        "Endothelin‑1"
+      ],
+      "answer": 1,
+      "explanation": "BNP is released from ventricular myocardium in response to pressure overload and is measured to assess heart failure severity.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "The receptor for ANF is coupled to which intracellular enzyme?",
+      "options": [
+        "Adenylate cyclase",
+        "Guanylate cyclase",
+        "Phospholipase C",
+        "Tyrosine kinase"
+      ],
+      "answer": 1,
+      "explanation": "ANF receptors possess intrinsic particulate guanylate cyclase activity, generating cGMP upon hormone binding.",
+      "topic": "Heart as endocrine organ"
+    },
+    {
+      "question": "Where is atrial natriuretic factor (ANF) primarily synthesized?",
+      "options": [
+        "Atrial myocytes",
+        "Ventricular myocytes",
+        "Endothelial cells",
+        "Adrenal cortex"
+      ],
+      "answer": 0,
+      "explanation": "ANF is produced and stored in the granules of atrial cardiomyocytes and released in response to atrial stretch.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "What is the principal renal effect of ANF?",
+      "options": [
+        "Increase Na+ reabsorption in the proximal tubule",
+        "Decrease glomerular filtration rate",
+        "Increase glomerular filtration rate and promote natriuresis",
+        "Stimulate aldosterone secretion from the adrenal cortex"
+      ],
+      "answer": 2,
+      "explanation": "ANF dilates afferent arterioles and constricts efferent arterioles, raising GFR and reducing Na+ reabsorption, leading to increased urine output and natriuresis.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "Which second messenger mediates most of the actions of ANF in its target cells?",
+      "options": [
+        "cAMP",
+        "cGMP",
+        "IP3/DAG",
+        "Intracellular Ca2+"
+      ],
+      "answer": 1,
+      "explanation": "ANF binds to its receptor with intrinsic guanylate cyclase activity, raising intracellular cGMP, which triggers downstream effects.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "ANF exerts an inhibitory effect on which component of the renin‑angiotensin‑aldosterone system?",
+      "options": [
+        "Renin release from juxtaglomerular cells",
+        "Atrial natriuretic peptide synthesis",
+        "Sodium reabsorption in the distal tubule",
+        "Glomerular filtration rate"
+      ],
+      "answer": 0,
+      "explanation": "ANF suppresses renin secretion, thereby reducing angiotensin II and aldosterone levels.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "In which clinical condition are circulating ANF levels characteristically elevated?",
+      "options": [
+        "Congestive heart failure",
+        "Dehydration",
+        "Primary hyperaldosteronism",
+        "Syndrome of inappropriate ADH secretion (SIADH)"
+      ],
+      "answer": 0,
+      "explanation": "Atrial stretch due to volume overload in heart failure stimulates ANF release, making its plasma concentration high.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "ANF causes vasodilation mainly by:",
+      "options": [
+        "Inducing endothelial nitric oxide release",
+        "Directly relaxing vascular smooth muscle via cGMP",
+        "Inhibiting sympathetic nerve activity",
+        "Blocking angiotensin II receptors"
+      ],
+      "answer": 1,
+      "explanation": "ANF activates guanylate cyclase in smooth‑muscle cells, increasing cGMP, which leads to relaxation and vasodilation.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "The secretion of ANF is best described as:",
+      "options": [
+        "Stimulated by increased aldosterone",
+        "Triggered by high plasma osmolality",
+        "Stimulated by atrial stretch due to increased blood volume",
+        "Released in response to low blood pressure via baroreceptor reflex"
+      ],
+      "answer": 2,
+      "explanation": "Mechanical stretch of atrial walls caused by elevated venous return or blood volume is the primary stimulus for ANF release.",
+      "topic": "Atrial natriuretic factor"
+    },
+    {
+      "question": "The atrial natriuretic factor (ANF) is primarily synthesized and stored in which cardiac structure?",
+      "options": [
+        "Ventricular myocardium",
+        "Atrial myocytes",
+        "Purkinje fibers",
+        "Cardiac valves"
+      ],
+      "answer": 1,
+      "explanation": "ANF is produced by specialized myocytes in the atrial walls and stored in granules for release in response to atrial stretch.",
+      "topic": "ANF"
+    },
+    {
+      "question": "ANF lowers blood pressure mainly by counteracting which of the following systems?",
+      "options": [
+        "Sympathetic nervous system",
+        "Renin-angiotensin-aldosterone system",
+        "Thyroid hormone axis",
+        "Hypothalamic-pituitary-adrenal axis"
+      ],
+      "answer": 1,
+      "explanation": "ANF inhibits renin release, reduces angiotensin II and aldosterone levels, thereby opposing the renin‑angiotensin‑aldosterone system.",
+      "topic": "ANF"
+    },
+    {
+      "question": "The principal second messenger activated by ANF binding to its receptor in renal tubular cells is:",
+      "options": [
+        "cAMP",
+        "cGMP",
+        "IP3",
+        "Calcium ions"
+      ],
+      "answer": 1,
+      "explanation": "ANF receptors possess intrinsic guanylate cyclase activity, leading to increased intracellular cGMP as the main second messenger.",
+      "topic": "ANF"
+    },
+    {
+      "question": "ANF increases the glomerular filtration rate (GFR) by:",
+      "options": [
+        "Constriction of afferent arteriole",
+        "Dilation of efferent arteriole",
+        "Dilation of afferent arteriole and constriction of efferent arteriole",
+        "Increasing plasma oncotic pressure"
+      ],
+      "answer": 2,
+      "explanation": "ANF dilates the afferent arteriole and constricts the efferent arteriole, raising glomerular capillary hydrostatic pressure and thus GFR.",
+      "topic": "ANF"
+    },
+    {
+      "question": "In the collecting duct, ANF reduces sodium reabsorption by inhibiting which transporter?",
+      "options": [
+        "Na⁺/K⁺-ATPase",
+        "Na⁺/Cl⁻ cotransporter (NCC)",
+        "Epithelial Na⁺ channel (ENaC)",
+        "Na⁺/H⁺ exchanger (NHE3)"
+      ],
+      "answer": 2,
+      "explanation": "cGMP generated by ANF signaling phosphorylates and inhibits ENaC, decreasing Na⁺ reabsorption in the principal cells of the collecting duct.",
+      "topic": "ANF"
+    },
+    {
+      "question": "Which clinical condition is most likely associated with markedly elevated plasma ANF levels?",
+      "options": [
+        "Dehydration",
+        "Congestive heart failure",
+        "Hypothyroidism",
+        "Cushing's syndrome"
+      ],
+      "answer": 1,
+      "explanation": "In congestive heart failure, increased atrial pressure stretches atrial myocytes, leading to excessive ANF release.",
+      "topic": "ANF"
+    },
+    {
+      "question": "The receptor for ANF belongs to which class of receptors?",
+      "options": [
+        "G protein-coupled receptor",
+        "Receptor tyrosine kinase",
+        "Guanylate cyclase-linked receptor",
+        "Ligand-gated ion channel"
+      ],
+      "answer": 2,
+      "explanation": "ANF binds to a membrane-bound receptor that has intrinsic guanylate cyclase activity, classifying it as a guanylate cyclase-linked receptor.",
+      "topic": "ANF"
+    },
+    {
+      "question": "Which hormone is primarily produced by interstitial fibroblast-like cells of the kidney in response to hypoxia?",
+      "options": [
+        "Erythropoietin",
+        "Renin",
+        "Calcitonin",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "Hypoxic renal cells synthesize erythropoietin, which then travels to the bone marrow to stimulate red blood cell production.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "The enzyme that converts 25‑hydroxyvitamin D to its active form 1,25‑dihydroxyvitamin D (calcitriol) is predominantly present in which organ?",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Parathyroid gland",
+        "Small intestine"
+      ],
+      "answer": 1,
+      "explanation": "1α‑hydroxylase, the enzyme responsible for this conversion, is mainly expressed in the proximal tubules of the kidney.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "Renin release from juxtaglomerular cells is stimulated by all EXCEPT:",
+      "options": [
+        "Decreased renal perfusion pressure",
+        "Increased sympathetic activity",
+        "Elevated plasma Na⁺ concentration",
+        "β1‑adrenergic stimulation"
+      ],
+      "answer": 2,
+      "explanation": "High plasma sodium suppresses renin secretion, whereas low pressure, sympathetic tone, and β1 stimulation promote its release.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "The primary physiological effect of erythropoietin is to:",
+      "options": [
+        "Increase renal sodium reabsorption",
+        "Stimulate proliferation of erythroid progenitors in bone marrow",
+        "Promote vasoconstriction of afferent arterioles",
+        "Enhance calcium absorption in gut"
+      ],
+      "answer": 1,
+      "explanation": "Erythropoietin acts on erythroid stem cells in the bone marrow, accelerating their differentiation into mature red blood cells.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "In the renin‑angiotensin‑aldosterone system, angiotensin‑II exerts its major vasoconstrictive effect by binding to receptors located on:",
+      "options": [
+        "Endothelial cells",
+        "Vascular smooth muscle cells",
+        "Cardiac myocytes",
+        "Adrenal cortex"
+      ],
+      "answer": 1,
+      "explanation": "Angiotensin‑II binds AT₁ receptors on vascular smooth muscle, causing potent vasoconstriction and raising blood pressure.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "A deficiency of which renal hormone is most directly associated with anemia of chronic kidney disease?",
+      "options": [
+        "Renin",
+        "Erythropoietin",
+        "Calcitonin",
+        "Atrial natriuretic peptide"
+      ],
+      "answer": 1,
+      "explanation": "Reduced erythropoietin synthesis by diseased kidneys leads to insufficient red blood cell production, causing anemia.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "Which of the following statements about renal production of calcitriol is correct?",
+      "options": [
+        "It is stimulated by high plasma calcium",
+        "It is inhibited by parathyroid hormone",
+        "It increases intestinal absorption of calcium and phosphate",
+        "It is synthesized in the proximal tubule only during fasting"
+      ],
+      "answer": 2,
+      "explanation": "Active vitamin D (calcitriol) produced by the kidney enhances intestinal uptake of calcium and phosphate, aiding mineral homeostasis.",
+      "topic": "Kidney as endocrine organ"
+    },
+    {
+      "question": "In a healthy adult, which organ is the predominant source of erythropoietin (EPO) production?",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Spleen",
+        "Bone marrow"
+      ],
+      "answer": 1,
+      "explanation": "In adults, the peritubular interstitial fibroblasts of the kidney are the main site of EPO synthesis, whereas the fetal liver is the primary source during development.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "What is the primary physiological stimulus that triggers the release of erythropoietin into the bloodstream?",
+      "options": [
+        "Elevated plasma calcium",
+        "Decreased arterial oxygen tension",
+        "Increased plasma glucose",
+        "High serum iron levels"
+      ],
+      "answer": 1,
+      "explanation": "Hypoxia, sensed as a fall in arterial oxygen tension, stimulates renal peritubular cells to produce and secrete EPO via the hypoxia‑inducible factor (HIF) pathway.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "Erythropoietin exerts its effect on erythroid progenitors by binding to a receptor that belongs to which class of receptors?",
+      "options": [
+        "G‑protein coupled receptor",
+        "Receptor tyrosine kinase",
+        "Ligand‑gated ion channel",
+        "Nuclear hormone receptor"
+      ],
+      "answer": 1,
+      "explanation": "The EPO receptor (EPOR) is a member of the cytokine receptor superfamily and signals through associated Janus kinase 2 (JAK2), a tyrosine kinase, leading to proliferation and differentiation of erythroid precursors.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "Recombinant human erythropoietin (rhEPO) is most commonly used therapeutically for which of the following conditions?",
+      "options": [
+        "Iron deficiency anemia",
+        "Aplastic anemia",
+        "Anemia of chronic kidney disease",
+        "Sickle cell disease"
+      ],
+      "answer": 2,
+      "explanation": "Patients with chronic kidney disease have impaired endogenous EPO production, and rhEPO is administered to correct the resulting normocytic anemia.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "In chronic kidney disease, the level of circulating erythropoietin is typically:",
+      "options": [
+        "Elevated due to increased renal clearance",
+        "Unchanged because the liver compensates",
+        "Reduced because damaged kidneys cannot synthesize adequate EPO",
+        "Fluctuating widely with dietary protein intake"
+      ],
+      "answer": 2,
+      "explanation": "Damaged renal tissue loses its capacity to produce EPO, leading to reduced circulating levels and consequent anemia.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "Which of the following statements about the regulation of erythropoietin gene transcription is correct?",
+      "options": [
+        "High arterial CO₂ directly up‑regulates EPO transcription",
+        "Hyperoxia suppresses EPO gene expression via degradation of HIF‑α",
+        "Elevated plasma insulin stimulates EPO synthesis",
+        "Low plasma sodium enhances EPO release"
+      ],
+      "answer": 1,
+      "explanation": "Under hyperoxic conditions, HIF‑α subunits are hydroxylated and degraded, leading to suppression of the EPO gene; hypoxia stabilizes HIF‑α and promotes transcription.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "A deficiency of erythropoietin primarily leads to which type of anemia?",
+      "options": [
+        "Microcytic hypochromic anemia",
+        "Macrocytic megaloblastic anemia",
+        "Normocytic normochromic anemia",
+        "Sideroblastic anemia"
+      ],
+      "answer": 2,
+      "explanation": "EPO deficiency reduces red cell production without affecting hemoglobin synthesis, resulting in a normocytic, normochromic anemia characteristic of renal failure.",
+      "topic": "Erythropoietin"
+    },
+    {
+      "question": "Which cells are the primary source of renin secretion in the kidney?",
+      "options": [
+        "Juxtaglomerular cells of the afferent arteriole",
+        "Podocytes",
+        "Proximal tubule cells",
+        "Collecting duct cells"
+      ],
+      "answer": 0,
+      "explanation": "Renin is synthesized and released by the juxtaglomerular (JG) cells located in the wall of the afferent arteriole of each glomerulus.",
+      "topic": "Renin"
+    },
+    {
+      "question": "Renin acts on which circulating substrate to initiate the renin‑angiotensin system?",
+      "options": [
+        "Renin",
+        "Angiotensinogen",
+        "Aldosterone",
+        "Vasopressin"
+      ],
+      "answer": 1,
+      "explanation": "Renin cleaves the liver‑derived plasma protein angiotensinogen to produce angiotensin I, the first step of the RAAS cascade.",
+      "topic": "Renin"
+    },
+    {
+      "question": "The most important physiological stimulus for renin release is:",
+      "options": [
+        "High plasma osmolality",
+        "Elevated atrial natriuretic peptide levels",
+        "Decreased renal perfusion pressure",
+        "Increased plasma calcium concentration"
+      ],
+      "answer": 2,
+      "explanation": "A fall in renal arterial (perfusional) pressure is sensed by the JG cells and triggers renin secretion to restore blood pressure.",
+      "topic": "Renin"
+    },
+    {
+      "question": "Activation of renin ultimately leads to which of the following effects on blood pressure?",
+      "options": [
+        "Decrease in heart rate",
+        "Promotion of natriuresis",
+        "Inhibition of antidiuretic hormone release",
+        "Vasoconstriction and aldosterone secretion leading to increased blood pressure"
+      ],
+      "answer": 3,
+      "explanation": "Renin generates angiotensin I, which is converted to angiotensin II; Ang II causes potent vasoconstriction and stimulates aldosterone release, both raising systemic blood pressure.",
+      "topic": "Renin"
+    },
+    {
+      "question": "Which drug directly inhibits renin activity?",
+      "options": [
+        "Aliskiren",
+        "Losartan",
+        "Captopril",
+        "Spironolactone"
+      ],
+      "answer": 0,
+      "explanation": "Aliskiren is a specific renin inhibitor that blocks the conversion of angiotensinogen to angiotensin I.",
+      "topic": "Renin"
+    },
+    {
+      "question": "In a patient with unilateral renal artery stenosis, plasma renin activity is expected to be:",
+      "options": [
+        "Decreased",
+        "Elevated",
+        "Unchanged",
+        "Variable depending on dietary salt intake"
+      ],
+      "answer": 1,
+      "explanation": "Reduced renal perfusion due to arterial narrowing stimulates the affected kidney to release more renin, raising plasma renin activity.",
+      "topic": "Renin"
+    },
+    {
+      "question": "Which statement about renin is FALSE?",
+      "options": [
+        "Renin release is enhanced by sympathetic β1‑adrenergic stimulation",
+        "Renin cleaves angiotensinogen to form angiotensin I",
+        "Renin directly converts angiotensin I to angiotensin II",
+        "Increased NaCl delivery to the macula densa inhibits renin secretion"
+      ],
+      "answer": 2,
+      "explanation": "Renin does not convert angiotensin I to angiotensin II; this conversion is performed by angiotensin‑converting enzyme (ACE) in the lungs.",
+      "topic": "Renin"
+    },
+    {
+      "question": "Which hormone is secreted primarily by white adipose tissue and acts on the hypothalamus to suppress appetite?",
+      "options": [
+        "Leptin",
+        "Ghrelin",
+        "Insulin",
+        "Cortisol"
+      ],
+      "answer": 0,
+      "explanation": "Leptin is produced by adipocytes and signals the hypothalamus to reduce food intake.",
+      "topic": "Adipose tissue endocrine functions"
+    },
+    {
+      "question": "Leptin levels in the blood are positively correlated with which of the following?",
+      "options": [
+        "Body fat mass",
+        "Fasting blood glucose",
+        "Thyroid hormone concentration",
+        "Serum cortisol"
+      ],
+      "answer": 0,
+      "explanation": "Higher adipose tissue mass leads to increased leptin secretion, so circulating leptin rises with body fat.",
+      "topic": "Adipose tissue endocrine functions"
+    },
+    {
+      "question": "A person with leptin deficiency or leptin resistance is most likely to exhibit which clinical feature?",
+      "options": [
+        "Decreased appetite",
+        "Increased basal metabolic rate",
+        "Hyperphagia leading to obesity",
+        "Reduced sympathetic nervous activity"
+      ],
+      "answer": 2,
+      "explanation": "Lack of leptin signaling fails to suppress appetite, causing excessive food intake (hyperphagia) and weight gain.",
+      "topic": "Adipose tissue endocrine functions"
+    },
+    {
+      "question": "Which statement about adipose‑derived cytokines (adipokines) is correct?",
+      "options": [
+        "Adiponectin enhances insulin sensitivity",
+        "Resistin promotes glucose uptake by muscle cells",
+        "TNF‑α is secreted only by brown adipose tissue",
+        "Leptin is the only adipokine that does not affect immune cells"
+      ],
+      "answer": 0,
+      "explanation": "Adiponectin, secreted by adipocytes, improves insulin sensitivity; the other statements are inaccurate.",
+      "topic": "Adipose tissue endocrine functions"
+    },
+    {
+      "question": "The principal action of leptin on neurons of the hypothalamic arcuate nucleus is to:",
+      "options": [
+        "Stimulate NPY/AgRP neurons",
+        "Inhibit POMC neurons",
+        "Stimulate POMC neurons and inhibit NPY/AgRP neurons",
+        "Increase GHRH release"
+      ],
+      "answer": 2,
+      "explanation": "Leptin activates anorexigenic POMC neurons and suppresses orexigenic NPY/AgRP neurons, reducing food intake.",
+      "topic": "Adipose tissue endocrine functions"
+    },
+    {
+      "question": "Elevated circulating leptin levels despite increased adiposity are most characteristic of which condition?",
+      "options": [
+        "Congenital leptin deficiency",
+        "Leptin resistance",
+        "Anorexia nervosa",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "In leptin resistance, adipose tissue secretes high amounts of leptin, but target tissues fail to respond, so levels remain high.",
+      "topic": "Adipose tissue endocrine functions"
+    },
+    {
+      "question": "The main cellular source of the hormone leptin in humans is:",
+      "options": [
+        "Pancreatic β‑cells",
+        "Adipocytes",
+        "Thyroid follicular cells",
+        "Pituitary somatotrophs"
+      ],
+      "answer": 1,
+      "explanation": "Leptin is secreted predominantly by white adipose tissue adipocytes, reflecting the size of energy stores.",
+      "topic": "Leptin"
+    },
+    {
+      "question": "Leptin exerts its anorexigenic effect by stimulating which hypothalamic neuronal population?",
+      "options": [
+        "Neuropeptide Y (NPY)/Agouti‑related peptide (AgRP) neurons",
+        "Proopiomelanocortin (POMC) neurons",
+        "Corticotropin‑releasing hormone neurons",
+        "Galanin neurons"
+      ],
+      "answer": 1,
+      "explanation": "Leptin activates POMC neurons, which release α‑MSH that suppresses appetite, while inhibiting NPY/AgRP orexigenic neurons.",
+      "topic": "Leptin"
+    },
+    {
+      "question": "Binding of leptin to its long isoform receptor (Ob‑Rb) primarily activates which intracellular signaling cascade?",
+      "options": [
+        "cAMP‑PKA pathway",
+        "JAK2‑STAT3 pathway",
+        "MAPK‑ERK pathway",
+        "PI3K‑Akt pathway"
+      ],
+      "answer": 1,
+      "explanation": "The Ob‑Rb receptor engages JAK2, leading to phosphorylation of STAT3, which translocates to the nucleus to regulate target genes.",
+      "topic": "Leptin"
+    },
+    {
+      "question": "In obese individuals, circulating leptin levels are often elevated but appetite is not suppressed. This phenomenon is best described as:",
+      "options": [
+        "Leptin deficiency",
+        "Leptin resistance",
+        "Hyperthyroidism",
+        "Hypothalamic amenorrhea"
+      ],
+      "answer": 1,
+      "explanation": "High leptin with diminished physiological response indicates leptin resistance, a common feature of common obesity.",
+      "topic": "Leptin"
+    },
+    {
+      "question": "Which statement correctly describes the role of leptin in the onset of puberty?",
+      "options": [
+        "Leptin signals adequate energy reserves, thereby permitting activation of the hypothalamic‑pituitary‑gonadal axis",
+        "Leptin suppresses GnRH secretion",
+        "Leptin is required for luteinizing hormone surge only in females",
+        "Leptin has no role in puberty"
+      ],
+      "answer": 0,
+      "explanation": "Leptin conveys nutritional status to the brain; sufficient leptin permits GnRH release and initiation of the reproductive axis.",
+      "topic": "Leptin"
+    },
+    {
+      "question": "The phenotype of the ob/ob mouse, which lacks functional leptin, includes all EXCEPT:",
+      "options": [
+        "Severe obesity",
+        "Hyperphagia",
+        "Infertility",
+        "Increased basal metabolic rate"
+      ],
+      "answer": 3,
+      "explanation": "Ob/ob mice exhibit reduced basal metabolic rate, not increased; they are obese, hyperphagic, and infertile.",
+      "topic": "Leptin"
+    },
+    {
+      "question": "Which therapeutic agent is a recombinant form of leptin used to treat a rare form of congenital leptin deficiency?",
+      "options": [
+        "Metreleptin",
+        "Exenatide",
+        "Somatropin",
+        "Insulin glargine"
+      ],
+      "answer": 0,
+      "explanation": "Metreleptin is a recombinant human leptin approved for patients with congenital leptin deficiency and certain lipodystrophies.",
+      "topic": "Leptin"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 31,
+    "mcqCount": 215
+  }
+}
