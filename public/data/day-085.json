@@ -1,0 +1,2742 @@
+{
+  "day": 85,
+  "courseDate": "2026-12-08",
+  "publishAt": "2026-12-08T06:00:00+05:30",
+  "title": "Hormonal Disorders and Complete Chemical Coordination",
+  "introduction": "This lesson integrates the major hormonal disorders with the principles of chemical coordination, emphasizing pathophysiology, clinical features and NEET‑focused differentials.",
+  "sections": [
+    {
+      "topic": "Hormonal disorders",
+      "heading": "Overview of Hormonal Disorders and Their Integration",
+      "content": "Major endocrine disorders arise from excess or deficiency of hormones. Hypothyroidism presents with fatigue, weight gain, cold intolerance and elevated TSH, whereas hyperthyroidism shows heat intolerance, weight loss, tachycardia and suppressed TSH. Goitre, an enlargement of the thyroid, is commonly due to iodine deficiency; low dietary iodine reduces thyroid hormone synthesis, leading to compensatory TSH rise and glandular hypertrophy. Cushing's syndrome results from chronic glucocorticoid excess (ACTH‑dependent or independent) causing central obesity, moon face, hypertension and hyperglycaemia. Addison's disease is primary adrenal insufficiency characterised by cortisol and aldosterone deficiency, leading to hyperpigmentation, hypotension and hyponatraemia. Diabetes mellitus (type 1 autoimmune β‑cell destruction, type 2 insulin resistance) manifests with hyperglycaemia, polyuria, polydipsia, whereas diabetes insipidus is a water‑balance disorder due to ADH deficiency or renal resistance, causing dilute polyuria and hypernatremia. Growth hormone disorders include gigantism (excess GH before epiphyseal closure) and dwarfism (GH deficiency). All these conditions are regulated by negative feedback loops: elevated hormone levels inhibit releasing or stimulating factors at hypothalamic or pituitary level. Neural versus endocrine coordination differs in speed and duration; neural signals act within milliseconds via synaptic transmission, while endocrine signals act over seconds to days via hormone diffusion. The complete chemical coordination system integrates neural inputs, hormonal outputs, feedback mechanisms and target‑organ responses, ensuring homeostasis across metabolism, growth, stress and fluid balance.",
+      "keyPoints": [
+        "Hypothyroidism: ↑TSH, ↓T3/T4; Hyperthyroidism: ↓TSH, ↑T3/T4",
+        "Iodine deficiency → goitre via increased TSH stimulation",
+        "Cushing's: glucocorticoid excess; Addison's: glucocorticoid & mineralocorticoid deficiency",
+        "DM: hyperglycaemia; DI: dilute polyuria due to ADH defect",
+        "GH excess → gigantism; GH deficiency → dwarfism",
+        "Negative feedback maintains hormone homeostasis",
+        "Neural signals are rapid; endocrine signals are slower but prolonged"
+      ],
+      "neetTips": [
+        "Memorise the contrasting clinical features of hypo‑ vs hyper‑thyroidism for quick recall",
+        "Link goitre to dietary iodine status – a high‑yield fact",
+        "Remember Cushing’s vs Addison’s by ‘Cortisol excess vs deficiency’ mnemonic",
+        "Differentiate DM and DI by presence of glucose in urine and serum osmolality",
+        "Associate GH disorders with age of onset (pre‑ vs post‑pubertal)",
+        "Focus on feedback loops: hormone ↑ → releasing factor ↓",
+        "Compare speed of neural vs endocrine actions for integration questions"
+      ]
+    },
+    {
+      "topic": "Hypothyroidism",
+      "heading": "Understanding Hypothyroidism",
+      "content": "Hypothyroidism is a state of deficient thyroid hormone production (T3 and T4) leading to a reduced basal metabolic rate. Primary hypothyroidism originates from intrinsic thyroid gland failure, often due to autoimmune thyroiditis (Hashimoto's), iodine deficiency, or post‑radioiodine therapy. Secondary and tertiary forms result from pituitary or hypothalamic dysfunction, respectively, causing inadequate TSH or TRH secretion. The low circulating T4 reduces negative feedback on the hypothalamus‑pituitary axis, causing a compensatory rise in TSH (except in secondary/tertiary cases). Clinically, patients present with fatigue, weight gain, cold intolerance, constipation, bradycardia, dry skin, and coarse hair. A diffuse goitre may develop, especially in iodine‑deficient regions, where thyroid hyperplasia attempts to capture more iodine. Laboratory diagnosis shows elevated TSH with low free T4 in primary disease; secondary disease shows low/normal TSH with low T4. Management includes levothyroxine replacement, dose titrated to normalize TSH, and iodine supplementation in deficient populations. Differentiation from hyperthyroidism hinges on opposite hormone levels, metabolic signs, and TSH response.",
+      "keyPoints": [
+        "Primary hypothyroidism is most commonly due to autoimmune (Hashimoto's) or iodine deficiency.",
+        "Low T4 reduces negative feedback, leading to elevated TSH in primary disease.",
+        "Clinical features: fatigue, weight gain, cold intolerance, bradycardia, dry skin, goitre.",
+        "Lab pattern: high TSH, low free T4 (primary); low/normal TSH, low T4 (secondary).",
+        "Treatment: daily levothyroxine; dose adjusted to keep TSH within reference range."
+      ],
+      "neetTips": [
+        "Remember the inverse relationship: high TSH → primary hypothyroidism; low TSH → hyperthyroidism.",
+        "Link goitre with iodine deficiency; in hypothyroidism goitre is usually diffuse and non‑toxic.",
+        "Focus on the feedback loop: low thyroid hormones → increased TRH/TSH (unless pituitary/hypothalamus is impaired).",
+        "In NEET questions, differentiate primary vs secondary based on TSH levels and underlying cause."
+      ]
+    },
+    {
+      "topic": "Hyperthyroidism",
+      "heading": "Pathophysiology, Clinical Features and Management of Hyperthyroidism",
+      "content": "Thyroid hormones (T3, T4) are synthesized from iodide under TSH stimulation. In hyperthyroidism, autonomous thyroid tissue (e.g., Graves' disease, toxic multinodular goitre) secretes excess T3/T4 independent of TSH, suppressing pituitary TSH via negative feedback. Elevated hormones increase basal metabolic rate, up‑regulate β‑adrenergic receptors, and enhance glycogenolysis, lipolysis and protein catabolism. Common causes: Graves' disease (autoimmune TSH‑receptor antibodies), toxic adenoma, toxic multinodular goitre, thyroiditis. Clinical manifestations include weight loss despite increased appetite, heat intolerance, tremor, palpitations, tachycardia, atrial fibrillation, widened pulse pressure, exophthalmos (Graves'), pretibial myxedema, hyperdefecation, menstrual irregularities, and goitre. Laboratory diagnosis: suppressed serum TSH, elevated free T4 and/or T3, positive TSH‑receptor antibodies in Graves'. Radioiodine uptake scan differentiates causes (diffuse high uptake in Graves', focal uptake in toxic nodules). Management: symptomatic control with β‑blockers, definitive therapy with antithyroid drugs (propylthiouracil, methimazole), radioactive iodine ablation, or surgery. Long‑term monitoring of thyroid function tests is essential to avoid hypothyroidism post‑treatment.",
+      "keyPoints": [
+        "Excess thyroid hormones suppress TSH via negative feedback",
+        "Graves' disease is mediated by TSH‑receptor stimulating antibodies",
+        "Common signs: weight loss, heat intolerance, tremor, tachycardia, exophthalmos",
+        "Diagnosis: low TSH, high free T4/T3, positive TSH‑R antibodies",
+        "Definitive treatment options: antithyroid drugs, radioiodine, surgery"
+      ],
+      "neetTips": [
+        "Remember the mnemonic \"THYROID\" for hyperthyroid signs: Tremor, Heat intolerance, Yawning (fatigue), Restlessness, Increased appetite, Ocular signs, Diarrhoea"
+      ]
+    },
+    {
+      "topic": "Goitre",
+      "heading": "Goitre: Pathophysiology, Clinical Features and Management",
+      "content": "Goitre results from sustained stimulation of thyroid follicular cells by thyroid‑stimulating hormone (TSH) due to reduced thyroid hormone output or impaired hormone synthesis. Iodine deficiency limits iodination of thyroglobulin, leading to decreased T3/T4, loss of negative feedback, and chronic TSH elevation, which causes hypertrophy and hyperplasia of follicular cells—clinically evident as diffuse or nodular goitre. In iodine‑sufficient regions, goitre may arise from autoimmune thyroiditis (Hashimoto's) or Graves' disease, each producing distinct hormonal states: hypothyroidism in Hashimoto's (low T3/T4, high TSH) and hyperthyroidism in Graves' (high T3/T4, suppressed TSH). Clinically, goitre may be asymptomatic or present with neck swelling, compressive symptoms, and signs of altered thyroid function. Diagnosis relies on physical examination, serum TSH, T3/T4 levels, and ultrasonography; radioactive iodine uptake differentiates toxic from non‑toxic goitre. Management includes iodine supplementation in deficiency states, antithyroid drugs for toxic goitre, levothyroxine for hypothyroid goitre, and surgery for large or suspicious nodules.",
+      "keyPoints": [
+        "Goitre is thyroid enlargement due to chronic TSH stimulation",
+        "Iodine deficiency impairs T3/T4 synthesis, causing compensatory TSH rise",
+        "Hypothyroid goitre: low T3/T4, high TSH (e.g., Hashimoto's)",
+        "Toxic (hyperthyroid) goitre: high T3/T4, low TSH (e.g., Graves')",
+        "Diffuse goitre is uniform; nodular goitre has discrete nodules",
+        "Diagnosis: TSH assay, serum T3/T4, ultrasound, radioactive iodine uptake",
+        "Treatment: iodine repletion, antithyroid drugs, levothyroxine, surgery"
+      ],
+      "neetTips": [
+        "Remember the direct link: Iodine deficiency → ↓T3/T4 → ↑TSH → goitre",
+        "Differentiate goitre types by thyroid function tests, not just size",
+        "High‑yield: In iodine‑deficient areas, diffuse goitre is most common",
+        "Link goitre to feedback loops: loss of negative feedback drives enlargement",
+        "For NEET, associate Hashimoto's with hypothyroidism and Graves' with hyperthyroidism"
+      ]
+    },
+    {
+      "topic": "Exophthalmic goitre",
+      "heading": "Exophthalmic Goitre (Graves Disease)",
+      "content": "Exophthalmic goitre is a diffuse, non‑nodular enlargement of the thyroid gland associated with hyperthyroidism. Autoantibodies (thyroid‑stimulating immunoglobulins, TSI) bind to and activate the TSH receptor, leading to increased synthesis and release of T3 and T4. The excess hormones suppress pituitary TSH via negative feedback, but the autoantibodies continue to stimulate the gland. Clinical features include a smooth, symmetrically enlarged thyroid, ophthalmopathy (proptosis, periorbital edema, diplopia), pretibial myxedema, tachycardia, heat intolerance, weight loss, and tremor. Laboratory findings show elevated T3/T4, suppressed TSH, and positive TSH‑receptor antibodies. Iodine status influences goitre size; in iodine‑deficient regions, goitre may be more prominent. Management options are antithyroid drugs (methimazole, propylthiouracil), radioactive iodine ablation, and thyroidectomy, each chosen based on age, severity, and presence of ophthalmopathy. Beta‑blockers control adrenergic symptoms. Long‑term follow‑up monitors for relapse, hypothyroidism, and complications such as atrial fibrillation.",
+      "keyPoints": [
+        "Autoimmune stimulation of TSH receptors by TSI causes excess thyroid hormone production",
+        "Diffuse, smooth goitre with characteristic ophthalmopathy distinguishes it from other hyperthyroid states",
+        "Laboratory profile: high T3/T4, low TSH, positive TSH‑receptor antibodies",
+        "Negative feedback fails to suppress autoantibody activity, sustaining hyperthyroidism",
+        "Management includes antithyroid drugs, radioactive iodine, or surgery; beta‑blockers control symptoms"
+      ],
+      "neetTips": [
+        "Link the presence of exophthalmos directly to Graves disease to avoid confusion with other goitres",
+        "Remember that TSH‑receptor antibodies are the hallmark diagnostic marker",
+        "In iodine‑deficient areas, goitre may be larger but the underlying mechanism remains autoimmune",
+        "Focus on the negative feedback loop: high T3/T4 suppresses TSH but not TSI",
+        "Treatment choice depends on age, severity, and presence of eye disease; radioactive iodine is contraindicated in active ophthalmopathy"
+      ]
+    },
+    {
+      "topic": "Cretinism",
+      "heading": "Cretinism (Congenital Hypothyroidism)",
+      "content": "Cretinism results from inadequate synthesis or secretion of thyroid hormones (T3, T4) during fetal life or early infancy. The most common causes are thyroid dysgenesis (aplasia, ectopy, hypoplasia) and dyshormonogenesis due to enzyme defects; severe maternal iodine deficiency also contributes. Lack of T4 impairs the negative feedback on the hypothalamic‑pituitary axis, causing persistently elevated TRH and TSH. Clinically, infants present with coarse facial features, macroglossia, umbilical hernia, prolonged jaundice, hypotonia, and delayed bone age. Neurocognitive development is markedly affected, leading to irreversible mental retardation if untreated. Laboratory diagnosis shows markedly raised TSH with low free T4. Newborn screening programs detect elevated TSH within the first week of life, allowing early initiation of levothyroxine (10‑15 µg/kg/day). Prompt treatment before 2‑3 weeks of age prevents most neurodevelopmental deficits. Long‑term management requires regular monitoring of growth parameters, thyroid function tests, and dose adjustments during growth spurts. Iodine prophylaxis in pregnant women and universal newborn screening are key preventive strategies.",
+      "keyPoints": [
+        "Congenital hypothyroidism is the underlying cause of cretinism",
+        "Primary causes: thyroid dysgenesis, dyshormonogenesis, severe iodine deficiency",
+        "Deficiency of T3/T4 removes negative feedback → high TRH and TSH",
+        "Typical features: coarse facies, macroglossia, umbilical hernia, growth retardation, mental retardation",
+        "Neonatal screening (elevated TSH) enables early diagnosis",
+        "Levothyroxine replacement started within 2‑3 weeks prevents irreversible damage",
+        "Regular monitoring of TSH, T4, growth and development is mandatory"
+      ],
+      "neetTips": [
+        "Remember \"Cretinism = congenital hypothyroidism\" for quick recall",
+        "Link clinical features (macroglossia, umbilical hernia) to thyroid hormone deficiency",
+        "High TSH + low T4 is the diagnostic hallmark – opposite of primary hyperthyroidism",
+        "Emphasize the importance of early treatment (<3 weeks) for NEET answer justification",
+        "Iodine deficiency is a preventable cause – connect with goitre and public‑health measures"
+      ]
+    },
+    {
+      "topic": "Myxoedema",
+      "heading": "Myxoedema: Severe Hypothyroidism",
+      "content": "Myxoedema occurs when thyroid hormone production falls drastically, usually due to chronic iodine deficiency, autoimmune thyroiditis, or post‑thyroidectomy without adequate replacement. The deficiency reduces basal metabolic rate, leading to accumulation of mucopolysaccharides in the dermis and subcutaneous tissue, causing non‑pitting edema. Systemic effects include bradycardia, hypothermia, constipation, myalgia, and neurocognitive slowing. Laboratory findings show markedly elevated TSH with low T3/T4. The condition exemplifies negative feedback failure: low peripheral hormone fails to suppress pituitary TSH, causing its rise. Prompt levothyroxine replacement reverses symptoms; however, rapid correction can precipitate cardiac complications, so dosing is titrated. Myxoedema also highlights the link between iodine deficiency, goitre formation, and hypothyroid disorders, reinforcing the importance of dietary iodine in endocrine health.",
+      "keyPoints": [
+        "Severe hypothyroidism leads to mucopolysaccharide deposition causing non‑pitting edema",
+        "Common causes: iodine deficiency, autoimmune thyroiditis, post‑surgical thyroid loss",
+        "Lab pattern: high TSH, low T3/T4 indicating loss of negative feedback",
+        "Clinical picture: cold intolerance, bradycardia, dry skin, lethargy, myalgia",
+        "Treatment: gradual levothyroxine replacement to avoid cardiac overload"
+      ],
+      "neetTips": [
+        "Remember Myxoedema = extreme hypothyroidism; contrast with thyrotoxic storm in hyperthyroidism",
+        "High TSH with low T3/T4 is diagnostic – opposite of Graves’ disease",
+        "Iodine deficiency links goitre and Myxoedema – a key NEET fact",
+        "Gradual hormone replacement prevents precipitating arrhythmias – a common exam point"
+      ]
+    },
+    {
+      "topic": "Hyperparathyroidism",
+      "heading": "Hyperparathyroidism – Pathophysiology, Clinical Features and Management",
+      "content": "Hyperparathyroidism is classified into primary, secondary and tertiary forms. Primary hyperparathyroidism results from autonomous hyperfunction of one or more parathyroid glands, most commonly due to a solitary adenoma (≈85%). Secondary hyperparathyroidism is a compensatory response to chronic hypocalcaemia, usually caused by vitamin D deficiency or chronic renal failure, leading to diffuse hyperplasia of all glands. Tertiary hyperparathyroidism occurs when prolonged secondary stimulation causes autonomous PTH secretion, often after renal transplantation. Excess PTH raises serum calcium by stimulating osteoclastic bone resorption, increasing renal tubular calcium reabsorption, and activating 1α‑hydroxylase to enhance intestinal calcium absorption. Concurrently, PTH lowers serum phosphate by reducing renal reabsorption. The classic \"stones, bones, groans and psychiatric overtones\" reflect renal calculi, skeletal demineralisation, abdominal discomfort and neuropsychiatric disturbances. Biochemically, primary hyperparathyroidism shows hypercalcaemia, hypophosphataemia, elevated PTH and alkaline phosphatase. Diagnosis relies on serum calcium, phosphate, PTH levels and localisation studies (Sestamibi scan, ultrasound). Management of symptomatic primary disease is surgical excision of the adenoma; asymptomatic cases are monitored. Calcimimetics (e.g., cinacalcet) are useful in secondary/tertiary forms or when surgery is contraindicated. Understanding the negative feedback loop—high calcium suppresses PTH secretion—is essential for interpreting laboratory results and therapeutic strategies.",
+      "keyPoints": [
+        "Primary hyperparathyroidism is most often due to a solitary parathyroid adenoma.",
+        "Secondary hyperparathyroidism is a physiological response to chronic hypocalcaemia (e.g., vitamin D deficiency, chronic renal disease).",
+        "Excess PTH causes hypercalcaemia, hypophosphataemia, bone resorption and renal calcium reabsorption.",
+        "Clinical mnemonic: \"stones, bones, groans, psychiatric overtones\".",
+        "Diagnosis: ↑ serum Ca, ↓ PO4, ↑ PTH, ↑ ALP; localisation by Sestamibi scan or USG.",
+        "Treatment: surgical removal of adenoma for primary disease; calcimimetics for secondary/tertiary cases."
+      ],
+      "neetTips": [
+        "Remember the distinction: primary = autonomous gland; secondary = response to low Ca; tertiary = autonomous after prolonged secondary stimulus.",
+        "High serum Ca with inappropriately high PTH is pathognomonic for primary hyperparathyroidism.",
+        "Renal calculi in hyperparathyroidism are typically calcium oxalate; differentiate from hypercalciuria of hyperthyroidism.",
+        "Negative feedback: elevated Ca suppresses PTH – loss of this feedback indicates pathology."
+      ]
+    },
+    {
+      "topic": "Hypoparathyroidism",
+      "heading": "Pathophysiology, Clinical Features and Management of Hypoparathyroidism",
+      "content": "Hypoparathyroidism results from deficient secretion or action of parathyroid hormone (PTH), leading to reduced renal calcium reabsorption, decreased activation of vitamin D, and impaired bone resorption. The most common cause is accidental removal or damage to the parathyroid glands during thyroid surgery; other causes include autoimmune destruction, genetic mutations (e.g., CASR gain‑of‑function), and infiltrative diseases. The hallmark biochemical abnormalities are hypocalcaemia (serum Ca2+ <8.5 mg/dL) and hyperphosphataemia (serum PO4 >4.5 mg/dL) with low or inappropriately normal PTH levels. Clinically, patients present with neuromuscular irritability: perioral numbness, paresthesias, carpopedal spasm, tetany, and in severe cases, seizures or cardiac arrhythmias due to prolonged QT interval. Chronic hypocalcaemia may cause cataracts and basal ganglia calcifications. Diagnosis relies on serum calcium, phosphate, PTH, and 25‑hydroxyvitamin D measurements. Management aims to restore and maintain normocalcaemia: acute attacks are treated with intravenous calcium gluconate; chronic therapy includes oral calcium salts (e.g., calcium carbonate) combined with active vitamin D analogues (calcitriol or alfacalcidol) to enhance intestinal calcium absorption. Monitoring of serum calcium, phosphate, and urinary calcium excretion is essential to avoid hypercalciuria and nephrolithiasis. In refractory cases, recombinant human PTH (1‑34) may be used, but cost limits its routine use. Understanding the negative feedback loop—low calcium stimulates PTH release, which in turn raises calcium—helps explain why exogenous calcium and vitamin D suppress any residual PTH activity, necessitating careful dose titration.",
+      "keyPoints": [
+        "Deficient PTH secretion leads to hypocalcaemia and hyperphosphataemia",
+        "Common cause: accidental removal of parathyroids during thyroidectomy",
+        "Acute symptoms: tetany, seizures, prolonged QT interval",
+        "Chronic signs: cataracts, basal ganglia calcifications",
+        "Treatment: oral calcium + active vitamin D; IV calcium for emergencies"
+      ],
+      "neetTips": [
+        "Remember the inverse relationship: low Ca2+ → ↑PTH; in hypoparathyroidism this feedback is broken",
+        "Distinguish from hypocalcaemia due to vitamin D deficiency – PTH is low in hypoparathyroidism but high in vitamin D deficiency",
+        "Focus on surgical history as a key clue in NEET clinical vignettes"
+      ]
+    },
+    {
+      "topic": "Cushing's syndrome",
+      "heading": "Cushing's Syndrome – Etiology, Pathophysiology & Clinical Features",
+      "content": "Excess cortisol may arise from endogenous sources (ACTH‑secreting pituitary adenoma – Cushing’s disease, ectopic ACTH production, adrenal cortical adenoma/carcinoma) or exogenous administration of glucocorticoids. The syndrome reflects disruption of the hypothalamic‑pituitary‑adrenal (HPA) negative feedback loop, leading to hyperglycaemia, protein catabolism, lipolysis and immunosuppression. Classic signs include central obesity with ‘moon face’, dorsocervical fat pad (‘buffalo hump’), thin skin with easy bruising, proximal muscle weakness, hypertension, glucose intolerance/diabetes, osteopenia and psychiatric disturbances. Diagnostic work‑up involves 24‑h urinary free cortisol, low‑dose dexamethasone suppression test, and measurement of plasma ACTH to differentiate ACTH‑dependent from ACTH‑independent causes. Imaging (MRI pituitary, CT adrenal) localises the lesion.",
+      "keyPoints": [
+        "Excess cortisol → Cushing’s syndrome; sources: pituitary (ACTH), ectopic ACTH, adrenal tumour, exogenous steroids",
+        "Negative feedback failure leads to persistent cortisol elevation",
+        "Typical features: central obesity, moon face, buffalo hump, skin thinning, hypertension, hyperglycaemia",
+        "Low‑dose dexamethasone suppression test distinguishes normal from pathological cortisol secretion",
+        "Plasma ACTH level differentiates ACTH‑dependent (high) from ACTH‑independent (low) causes"
+      ],
+      "neetTips": [
+        "Remember ‘CUSHING = CORTISOL excess’; link each clinical sign to cortisol’s catabolic actions",
+        "Low‑dose dexamethasone test: cortisol >1.8 µg/dL after 1 mg dexamethasone suggests Cushing’s",
+        "High ACTH → pituitary or ectopic; low ACTH → adrenal tumour – a key NEET discrimination point",
+        "Exogenous steroid use mimics Cushing’s; always ask drug history in MCQs"
+      ]
+    },
+    {
+      "topic": "Addison's disease",
+      "heading": "Pathophysiology, Clinical Features and Management",
+      "content": "Addison's disease results from destruction or dysfunction of the adrenal cortex, most commonly due to autoimmune adrenalitis, tuberculosis, metastasis or adrenal hemorrhage. The loss of cortisol impairs gluconeogenesis, reduces vascular responsiveness to catecholamines and removes negative feedback on the hypothalamic‑pituitary‑adrenal (HPA) axis, causing elevated CRH and ACTH levels. Lack of aldosterone leads to sodium loss, potassium retention and volume depletion, producing hypotension, hyperkalaemia and metabolic acidosis. Typical symptoms include chronic fatigue, weight loss, hyperpigmentation of skin and mucosa (due to excess ACTH‑derived melanocyte‑stimulating hormone), salt craving, orthostatic hypotension and gastrointestinal upset. Laboratory findings show low serum cortisol, low aldosterone, high ACTH, hyponatraemia, hyperkalaemia and metabolic acidosis. Diagnosis is confirmed by ACTH stimulation test (failure to raise cortisol). Management involves lifelong glucocorticoid replacement (hydrocortisone or prednisolone) and mineralocorticoid replacement (fludrocortisone), with stress‑dosing during illness. Patient education on emergency injection of hydrocortisone and wearing medical alert is crucial.",
+      "keyPoints": [
+        "Primary adrenal insufficiency → deficient cortisol and aldosterone",
+        "Autoimmune adrenalitis is the commonest cause in India",
+        "Elevated ACTH causes diffuse hyperpigmentation",
+        "Hyponatraemia, hyperkalaemia and metabolic acidosis are hallmark electrolyte changes",
+        "ACTH stimulation test is diagnostic; cortisol fails to rise",
+        "Treatment: glucocorticoid + mineralocorticoid replacement; stress dosing required"
+      ],
+      "neetTips": [
+        "Remember the triad: fatigue, hyperpigmentation, hypotension for quick recall",
+        "Link low cortisol to loss of negative feedback → high ACTH – a frequent NEET question pattern",
+        "Focus on electrolyte pattern (↓Na+, ↑K+) to differentiate from Cushing’s syndrome",
+        "ACTH stimulation test is the gold‑standard diagnostic tool – memorize the interpretation"
+      ]
+    },
+    {
+      "topic": "Diabetes mellitus",
+      "heading": "Pathophysiology, Types, Clinical Features and Management",
+      "content": "Diabetes mellitus (DM) is a chronic metabolic disorder characterized by hyperglycaemia resulting from defects in insulin secretion, insulin action, or both. The two principal types are: • Type 1 DM – autoimmune destruction of pancreatic β‑cells leading to absolute insulin deficiency; onset is usually in childhood or adolescence. • Type 2 DM – progressive insulin resistance combined with relative insulin secretory defect; strongly associated with obesity, sedentary lifestyle and genetic predisposition. Gestational diabetes occurs during pregnancy due to placental hormones antagonising insulin. Hyperglycaemia exceeds the renal threshold, causing polyuria, polydipsia and polyphagia. Chronic elevation damages micro‑vascular (retinopathy, nephropathy, neuropathy) and macro‑vascular (atherosclerosis) systems. Diagnosis follows the ADA criteria: fasting plasma glucose ≥126 mg/dL, 2‑hour OGTT ≥200 mg/dL, or HbA1c ≥6.5 %. Management includes lifestyle modification, oral hypoglycaemic agents (e.g., metformin, sulfonylureas) for Type 2, and lifelong insulin therapy for Type 1. Monitoring of blood glucose, HbA1c, lipid profile and renal function is essential. The disease exemplifies negative feedback disruption: lack of insulin prevents glucose‑induced insulin release, perpetuating hyperglycaemia. Distinguish DM from diabetes insipidus, which involves ADH deficiency or renal unresponsiveness, leading to dilute polyuria without hyperglycaemia.",
+      "keyPoints": [
+        "DM results from absolute (Type 1) or relative (Type 2) insulin deficiency.",
+        "Hyperglycaemia causes osmotic diuresis → polyuria, polydipsia, polyphagia.",
+        "Diagnostic thresholds: FPG ≥ 126 mg/dL, 2‑hr OGTT ≥ 200 mg/dL, HbA1c ≥ 6.5 %.",
+        "Chronic complications: retinopathy, nephropathy, neuropathy, cardiovascular disease.",
+        "Management: diet, exercise, oral agents (Type 2), insulin (Type 1).",
+        "Negative feedback loop of insulin secretion is impaired in DM."
+      ],
+      "neetTips": [
+        "Remember the three ADA diagnostic criteria; they are frequent NEET MCQs.",
+        "Link the autoimmune basis of Type 1 DM to other organ‑specific autoimmunity (e.g., Hashimoto).",
+        "Differentiate DM from diabetes insipidus by focusing on glucose levels and urine osmolality.",
+        "Focus on insulin’s role in glucose uptake by muscle and adipose tissue – a high‑yield concept."
+      ]
+    },
+    {
+      "topic": "Diabetes insipidus",
+      "heading": "Diabetes Insipidus – Types, Mechanism and Clinical Management",
+      "content": "Diabetes Insipidus is characterised by polyuria (>3 L/day) and polydipsia due to inability to concentrate urine. Two major types exist: (1) Central DI – decreased synthesis or release of ADH from the posterior pituitary, often after head injury, tumors, or idiopathic causes. (2) Nephrogenic DI – renal collecting‑duct cells are unresponsive to ADH, commonly due to V2‑receptor mutations, lithium therapy, or hypercalcemia. ADH (vasopressin) normally binds V2 receptors, activates adenylate cyclase, raises cAMP, and inserts aquaporin‑2 channels into the apical membrane, permitting water reabsorption. In DI, this pathway is disrupted, leading to excretion of large volumes of hypotonic urine (specific gravity ≈ 1.005). Serum osmolality rises, stimulating thirst (primary polydipsia). Diagnostic work‑up includes water deprivation test (failure to concentrate urine) and desmopressin challenge (central DI shows >50 % rise in urine osmolality, nephrogenic does not). Management: Central DI – desmopressin (DDAVP) nasal spray or oral tablets; Nephrogenic DI – thiazide diuretics, low‑salt diet, NSAIDs, and addressing underlying cause. Differentiation from Diabetes Mellitus: DI has no glucosuria, normal blood glucose, and urine is dilute, whereas DM shows hyperglycemia and osmotic diuresis with concentrated urine. Understanding negative feedback: increased plasma osmolality stimulates ADH release; in central DI this feedback is blunted, while in nephrogenic DI feedback remains intact but ineffective at the kidney.",
+      "keyPoints": [
+        "Polyuria and polydipsia with dilute urine are hallmarks of DI",
+        "Central DI results from ADH deficiency; nephrogenic DI from renal resistance",
+        "Desmopressin corrects central DI but not nephrogenic DI",
+        "Water deprivation test distinguishes DI from primary polydipsia",
+        "Thiazides paradoxically reduce urine output in nephrogenic DI"
+      ],
+      "neetTips": [
+        "Remember: ADH → V2 receptor → cAMP → aquaporin‑2 insertion"
+      ]
+    },
+    {
+      "topic": "Acromegaly",
+      "heading": "Acromegaly: Pathophysiology, Clinical Features, Diagnosis & Management",
+      "content": "GH is secreted by somatotrophs of the anterior pituitary under hypothalamic GHRH stimulation and somatostatin inhibition. In acromegaly, a GH‑secreting pituitary adenoma (usually monoclonal) escapes normal negative feedback, causing persistently high serum GH and elevated insulin‑like growth factor‑1 (IGF‑1) from hepatic synthesis. Elevated IGF‑1 mediates tissue overgrowth, cartilage proliferation, and metabolic effects such as insulin resistance. Clinical manifestations appear gradually after epiphyseal closure and include coarse facial features (enlarged nose, lips, tongue), prognathism, enlarged hands/feet, arthralgia, skin thickening, organomegaly, hypertension, cardiomyopathy, and increased risk of colon polyps. Biochemical diagnosis relies on lack of GH suppression (<1 ng/mL) during an oral glucose tolerance test and raised age‑adjusted IGF‑1 levels. MRI of the sellar region confirms adenoma size and invasiveness. First‑line treatment is transsphenoidal surgical resection; refractory or residual disease is managed with somatostatin analogues (octreotide, lanreotide), GH receptor antagonists (pegvisomant), or dopamine agonists (cabergoline). Long‑term monitoring of IGF‑1 and MRI is mandatory to detect recurrence.",
+      "keyPoints": [
+        "GH excess after epiphyseal closure → acromegaly",
+        "Pituitary somatotroph adenoma resists somatostatin negative feedback",
+        "Elevated IGF‑1 mediates somatic overgrowth and metabolic effects",
+        "Diagnostic hallmarks: failure of GH suppression on OGTT and high IGF‑1",
+        "Transsphenoidal surgery is primary therapy; medical options for residual disease"
+      ],
+      "neetTips": [
+        "Remember the OGTT paradox: GH rises instead of suppresses in acromegaly",
+        "Link coarse facial features and enlarged extremities to chronic IGF‑1 excess",
+        "Correlate hypertension, cardiomyopathy and insulin resistance with GH‑induced metabolic changes",
+        "Surgical resection is curative in ~70 % of microadenomas – a high‑yield fact for NEET",
+        "For drug therapy, associate octreotide with somatostatin mimetic action"
+      ]
+    },
+    {
+      "topic": "Gigantism",
+      "heading": "Pathophysiology, Clinical Features and Management of Gigantism",
+      "content": "Excess GH in childhood is usually due to a pituitary adenoma (somatotroph adenoma) or, rarely, ectopic GH‑releasing hormone secretion. The hypersecretion stimulates hepatic production of insulin‑like growth factor‑1 (IGF‑1), which acts on cartilage and bone to prolong epiphyseal plate activity, resulting in increased height and enlarged hands, feet, and facial bones. Clinical features include rapid growth velocity, macrocephaly, coarse facial features, and organomegaly. Diagnosis relies on elevated serum GH (failure to suppress below 1 ng/mL after oral glucose tolerance test) and raised IGF‑1 levels, confirmed by MRI of the sellar region. Management aims to normalize GH/IGF‑1 via transsphenoidal surgical removal of the adenoma, followed by medical therapy (somatostatin analogues, GH receptor antagonists) or radiotherapy for residual disease. Early treatment before epiphyseal closure can prevent further height increase, while delayed treatment may result in permanent tall stature and metabolic complications such as insulin resistance.",
+      "keyPoints": [
+        "Excess GH before epiphyseal closure → gigantism; most commonly pituitary somatotroph adenoma",
+        "GH stimulates hepatic IGF‑1; IGF‑1 mediates bone and tissue overgrowth",
+        "Diagnostic hallmark: lack of GH suppression after oral glucose tolerance test",
+        "MRI identifies pituitary adenoma; serum IGF‑1 correlates with disease activity",
+        "First‑line treatment: transsphenoidal surgery; medical therapy for residual disease",
+        "If epiphyses close, condition converts to acromegaly"
+      ],
+      "neetTips": [
+        "Remember the glucose suppression test: GH < 1 ng/mL rules out gigantism/acromegaly",
+        "Link pituitary adenoma → excess GH → elevated IGF‑1 → increased linear growth",
+        "Distinguish gigantism (pre‑pubertal) from acromegaly (post‑pubertal) in NEET questions",
+        "Focus on treatment hierarchy: surgery → somatostatin analogues → GH receptor antagonists"
+      ]
+    },
+    {
+      "topic": "Dwarfism",
+      "heading": "Types, Mechanisms and Clinical Features of Dwarfism",
+      "content": "Dwarfism is defined as adult height < 150 cm in males or < 145 cm in females. It is broadly classified into proportionate and disproportionate forms. Proportionate dwarfism results from deficiencies in the growth hormone (GH)–IGF‑1 axis: pituitary GH deficiency, hypothalamic GHRH deficiency, or peripheral resistance to GH/IGF‑1. The lack of GH reduces hepatic synthesis of insulin‑like growth factor‑1 (IGF‑1), leading to decreased chondrocyte proliferation at the epiphyseal plates and reduced longitudinal bone growth. Disproportionate dwarfism is usually due to skeletal dysplasias such as achondroplasia, caused by activating mutations in FGFR3 that inhibit cartilage proliferation, independent of GH. Endocrine disorders like severe hypothyroidism can also produce proportionate short stature by impairing GH secretion and directly slowing metabolism. Diagnosis involves auxological measurements, serum GH stimulation tests, IGF‑1 levels, thyroid profile, and radiographic assessment of bone age. Treatment of GH‑deficient dwarfism includes recombinant GH therapy, initiated early to maximise height gain, while achondroplasia management is largely orthopedic and supportive.",
+      "keyPoints": [
+        "Adult height <150 cm (male) or <145 cm (female) defines dwarfism",
+        "Proportionate dwarfism stems from GH‑IGF‑1 axis defects",
+        "Disproportionate dwarfism is usually due to skeletal dysplasia (e.g., achondroplasia)",
+        "GH deficiency → low IGF‑1 → reduced epiphyseal cartilage proliferation",
+        "Severe hypothyroidism can mimic GH deficiency by suppressing GH secretion",
+        "Diagnosis: auxology, GH stimulation test, IGF‑1, thyroid profile, bone age X‑ray",
+        "Recombinant GH therapy is the mainstay for GH‑deficient dwarfism"
+      ],
+      "neetTips": [
+        "Remember the height cut‑offs for defining dwarfism – they are frequently asked in NEET tables",
+        "Link proportionate short stature directly to GH‑IGF‑1 axis defects; link disproportionate forms to FGFR3 mutations",
+        "GH stimulation test and low IGF‑1 together confirm GH deficiency – a high‑yield diagnostic combo",
+        "Distinguish hypothyroid short stature (low T4, high TSH) from GH deficiency (normal thyroid)"
+      ]
+    },
+    {
+      "topic": "Hormonal feedback mechanisms",
+      "heading": "Feedback Control in the Endocrine System",
+      "content": "Hormonal feedback refers to the regulation of hormone secretion by the concentration of the hormone itself or its downstream effectors. The predominant mode is negative feedback, where an increase in the end‑product suppresses further release, stabilising physiological parameters. Classic examples include: (1) Thyroid axis – elevated T3/T4 inhibit TRH (hypothalamus) and TSH (pituitary); hypothyroidism (low T3/T4) removes inhibition, causing high TSH and goitre, especially with iodine deficiency. (2) Adrenal axis – cortisol suppresses CRH and ACTH; loss of this inhibition leads to Cushing's syndrome (excess cortisol) or Addison's disease (deficient cortisol). (3) Pancreatic axis – high blood glucose raises insulin, which promotes glucose uptake and suppresses further insulin release; insufficient insulin causes diabetes mellitus, whereas lack of ADH leads to diabetes insipidus. Positive feedback is rare but occurs in ovulation (LH surge). Neural‑endocrine coordination integrates rapid neuronal signals (e.g., sympathetic stimulation of adrenal medulla) with slower hormonal responses, ensuring complete chemical coordination. Understanding these loops aids in diagnosing disorders such as growth hormone excess (acromegaly) or deficiency (dwarfism), and in interpreting laboratory values during revision.",
+      "keyPoints": [
+        "Negative feedback maintains hormonal homeostasis; primary examples are thyroid, adrenal and pancreatic axes.",
+        "Hypothyroidism shows high TSH and goitre; hyperthyroidism shows low TSH with elevated T3/T4.",
+        "Cushing's syndrome results from excess cortisol feedback failure; Addison's disease from cortisol deficiency.",
+        "Diabetes mellitus is due to insulin deficiency/resistance; diabetes insipidus stems from ADH deficiency.",
+        "Growth hormone excess leads to acromegaly; deficiency causes pituitary dwarfism.",
+        "Neural signals provide rapid response; endocrine signals provide prolonged, systemic effects.",
+        "Positive feedback is limited to events like LH surge during ovulation."
+      ],
+      "neetTips": [
+        "Memorise the direction of each feedback loop (high hormone → ↓ releasing hormone).",
+        "Link clinical features to feedback failure: goitre ↔ loss of TSH inhibition; Cushing's ↔ cortisol excess.",
+        "Differentiate diabetes mellitus (glucose‑related) from diabetes insipidus (water‑related) by hormone involved.",
+        "Recall that iodine deficiency impairs thyroid hormone synthesis, leading to compensatory TSH rise and goitre.",
+        "Use flow‑charts to visualise hypothalamus‑pituitary‑target gland axes for quick revision."
+      ]
+    },
+    {
+      "topic": "Negative feedback",
+      "heading": "Mechanism and Significance of Negative Feedback",
+      "content": "Negative feedback operates when a rise in the level of a hormone or its physiological effect triggers a response that suppresses further secretion of that hormone. The classic axis involves a peripheral gland releasing a hormone that acts on a target organ; the resulting physiological change is sensed by the hypothalamus or pituitary, which then reduces releasing or stimulating hormone output. Example: Elevated plasma calcium stimulates calcitonin release from thyroid C‑cells; calcitonin lowers calcium, and the reduced calcium level diminishes further calcitonin secretion. Similarly, high cortisol levels inhibit CRH release from the hypothalamus and ACTH release from the anterior pituitary, curbing adrenal cortisol output. The loop includes sensors (receptors), integrators (hypothalamus/pituitary), and effectors (target glands). Negative feedback provides rapid correction, prevents hormone excess, and stabilises metabolic, growth, and stress responses.",
+      "keyPoints": [
+        "Negative feedback reduces hormone secretion when its plasma level or effect exceeds the set point",
+        "Central integrators (hypothalamus, pituitary) sense peripheral hormone levels",
+        "Peripheral glands act as effectors delivering the hormonal response",
+        "The loop consists of sensor, integrator, and effector components",
+        "Ensures stability of metabolic, growth, and stress‑related processes"
+      ],
+      "neetTips": [
+        "Remember the direction of the loop: peripheral gland → effect → central sensor → inhibition of releasing hormone",
+        "Link each endocrine disorder to a failure of negative feedback (e.g., Cushing's syndrome = loss of cortisol feedback)",
+        "Use the acronym \"SIE\" (Sensor‑Integrator‑Effector) to quickly recall the components"
+      ]
+    },
+    {
+      "topic": "Hormone coordination",
+      "heading": "Hormone Coordination",
+      "content": "Hormonal coordination is achieved through a hierarchy of hypothalamic releasing factors, pituitary tropic hormones and peripheral endocrine glands. Major endocrine disorders arise when synthesis, secretion or action of these hormones is altered. Hypothyroidism (deficient thyroid hormone) presents with fatigue, weight gain and cold intolerance, whereas hyperthyroidism (excess thyroid hormone) causes heat intolerance, weight loss and tachycardia; both are often linked to goitre, the latter frequently due to iodine deficiency. Cushing's syndrome results from chronic glucocorticoid excess—endogenous (ACTH‑secreting pituitary adenoma) or exogenous—leading to central obesity, moon face and hyperglycaemia. Addison's disease reflects adrenal cortical insufficiency, producing hyponatraemia, hyperkalaemia, hypotension and hyperpigmentation due to elevated ACTH. Diabetes mellitus (insulin deficiency or resistance) is characterised by hyperglycaemia, polyuria and ketoacidosis, while diabetes insipidus involves ADH deficiency or renal unresponsiveness, causing dilute polyuria and hypernatremia. Growth hormone disorders include gigantism (excess GH before epiphyseal closure) and dwarfism (GH deficiency). All these pathways are governed by negative feedback: elevated end‑organ hormone suppresses releasing and tropic hormone release. Neural‑endocrine coordination occurs via autonomic innervation of glands (e.g., adrenal medulla) and hypothalamic‑pituitary axes, integrating rapid neuronal signals with slower hormonal responses. A complete revision of chemical coordination links neurotransmitters, second messengers (cAMP, IP3/DAG), receptor types (GPCR, tyrosine kinase) and systemic effects, reinforcing the interconnectedness of the endocrine network.",
+      "keyPoints": [
+        "Endocrine disorders stem from altered hormone synthesis, secretion or action",
+        "Hypothyroidism vs hyperthyroidism differ in metabolic rate and clinical signs",
+        "Iodine deficiency is a common cause of goitre and hypothyroidism",
+        "Cushing's syndrome = glucocorticoid excess; Addison's disease = glucocorticoid deficiency",
+        "Diabetes mellitus involves insulin; diabetes insipidus involves ADH",
+        "Growth hormone excess before epiphyseal closure → gigantism; deficiency → dwarfism",
+        "Negative feedback maintains hormonal homeostasis",
+        "Neural inputs modulate endocrine output (e.g., sympathetic stimulation of adrenal medulla)",
+        "Second messenger systems translate hormone binding into cellular responses"
+      ],
+      "neetTips": [
+        "Memorise the contrasting clinical features of hypo‑ vs hyper‑thyroidism for quick recall",
+        "Link goitre to iodine status in the diet—a high‑yield fact",
+        "Remember the hallmark signs of Cushing's (central obesity, moon face) and Addison's (hyperpigmentation)",
+        "Differentiate diabetes mellitus and insipidus by hormone involved (insulin vs ADH) and urine concentration",
+        "Associate growth hormone disorders with age of onset (pre‑ vs post‑pubertal)",
+        "Practice feedback loop diagrams: thyroid‑TSH, cortisol‑ACTH, GH‑GHRH/SS"
+      ]
+    },
+    {
+      "topic": "Neural versus hormonal coordination",
+      "heading": "Comparison of Neural and Hormonal Communication",
+      "content": "Neural coordination uses electrical impulses (action potentials) that travel along neurons to synaptic terminals, where neurotransmitters are released into a synaptic cleft. The signal is transmitted in milliseconds and affects target cells (muscle or gland) that are directly innervated. Hormonal coordination relies on endocrine glands secreting hormones into the bloodstream. Hormones reach distant target cells that possess specific receptors, producing effects that last seconds to days. Speed: neural > hormonal. Duration: hormonal > neural. Specificity: neural signals are highly localized; hormonal signals are systemic but receptor‑limited. Examples: reflex arc (sensory neuron → spinal cord → motor neuron) versus thyroid hormone regulation of basal metabolic rate. Integration occurs when hormones modulate neuronal activity (e.g., cortisol influencing memory) and neurons regulate hormone release via hypothalamic releasing factors. Both systems employ feedback loops, predominantly negative feedback, to maintain homeostasis.",
+      "keyPoints": [
+        "Neural signals are electrical, fast (ms), and act on directly innervated cells",
+        "Hormonal signals are chemical, slower (seconds‑days), and act on distant cells with specific receptors",
+        "Neural coordination provides rapid, precise responses; hormonal coordination provides prolonged, widespread effects",
+        "Hypothalamus links the two systems by releasing hormones that control pituitary secretion",
+        "Both systems use feedback mechanisms, mainly negative feedback, to regulate their activity"
+      ],
+      "neetTips": [
+        "Remember the key differences: speed, duration, target specificity, and mode of transmission",
+        "Link examples to NEET questions: reflex arc for neural, thyroid hormones for hormonal",
+        "Focus on how the hypothalamus integrates neural inputs to regulate endocrine output"
+      ]
+    },
+    {
+      "topic": "Endocrine gland comparison",
+      "heading": "Comparative Overview of Endocrine Glands",
+      "content": "The endocrine system comprises the hypothalamus, pituitary, thyroid, parathyroid, adrenal cortex and medulla, pancreas (α and β cells), gonads, and pineal gland. Each gland secretes specific hormones that act on distant target cells via the bloodstream. The hypothalamus releases releasing and inhibiting hormones that control anterior pituitary secretion (e.g., TRH → TSH, CRH → ACTH). The pituitary, the master gland, produces TSH, ACTH, GH, prolactin, LH, FSH and MSH, each regulated by negative feedback loops. Thyroid hormones (T3, T4) increase basal metabolic rate; excess leads to hyperthyroidism, deficiency to hypothyroidism, often manifested as goitre in iodine‑deficient states. The parathyroids secrete PTH, maintaining calcium homeostasis. Adrenal cortex hormones (cortisol, aldosterone) are crucial for stress response and electrolyte balance; cortisol excess causes Cushing's syndrome, while deficiency results in Addison's disease. The adrenal medulla releases catecholamines (epinephrine, norepinephrine) for rapid neural‑endocrine coordination. Pancreatic β‑cells produce insulin (lowering blood glucose) and α‑cells secrete glucagon (raising glucose); dysregulation yields diabetes mellitus. In contrast, diabetes insipidus arises from deficient antidiuretic hormone (ADH) or renal resistance, leading to polyuria. Growth hormone (GH) from anterior pituitary stimulates somatic growth; excess causes gigantism/acromegaly, deficiency leads to dwarfism. All glands operate under negative feedback: hormone levels rise → inhibit further release, ensuring homeostasis. Neural versus endocrine coordination differs in speed and duration; neural signals are rapid and short‑lived, whereas endocrine signals are slower but prolonged, allowing systemic integration. A holistic revision of chemical coordination emphasizes the interplay of these glands, feedback mechanisms, and the clinical spectrum of endocrine disorders, which are high‑yield for NEET.",
+      "keyPoints": [
+        "Hypothalamus controls pituitary via releasing/inhibiting hormones",
+        "Anterior pituitary hormones are regulated by negative feedback loops",
+        "Thyroid disorders: hypothyroidism (low T3/T4) vs hyperthyroidism (excess) and goitre linked to iodine deficiency",
+        "Cortisol excess → Cushing's syndrome; cortisol deficiency → Addison's disease",
+        "Insulin deficiency → diabetes mellitus; ADH deficiency or resistance → diabetes insipidus",
+        "GH excess → gigantism/acromegaly; GH deficiency → dwarfism",
+        "Neural signals are fast, endocrine signals are slower but sustained",
+        "Complete chemical coordination integrates all glands through feedback and target‑organ specificity"
+      ],
+      "neetTips": [
+        "Memorise hormone‑gland‑target triads; they simplify comparison questions",
+        "Link clinical features directly to hormone excess or deficiency (e.g., weight gain → cortisol excess)",
+        "Remember iodine’s role in thyroid hormone synthesis to answer goitre‑related items",
+        "Contrast diabetes mellitus (glucose metabolism) with diabetes insipidus (water balance) for quick elimination",
+        "Use negative‑feedback loops as a cue for regulation‑type questions"
+      ]
+    },
+    {
+      "topic": "Hormone source-function comparison",
+      "heading": "Comparative Overview of Hormone Sources and Their Functions",
+      "content": "Endocrine glands synthesize and release hormones that act on distant target cells. The anterior pituitary (TSH, ACTH, GH, PRL, FSH, LH) regulates thyroid, adrenal cortex, growth, lactation and gonads; the posterior pituitary releases vasopressin and oxytocin stored from hypothalamic neurons. The thyroid gland secretes T3/T4 (metabolic rate) and calcitonin (Ca2+ homeostasis). The adrenal cortex produces glucocorticoids (cortisol), mineralocorticoids (aldosterone) and adrenal androgens; the medulla releases catecholamines (epinephrine, norepinephrine) under neural control. The pancreas has α‑cells (glucagon) and β‑cells (insulin) controlling blood glucose. Gonads produce sex steroids (estrogen, progesterone, testosterone) governing reproduction. Each hormone follows a specific receptor mechanism (steroid‑hormone intracellular receptors, peptide‑hormone membrane receptors) and is regulated by negative feedback loops. Dysregulation leads to clinical entities: hypothyroidism (low T3/T4, high TSH) vs hyperthyroidism (high T3/T4, low TSH) often present with goitre due to iodine deficiency; Cushing's syndrome (excess cortisol) and Addison's disease (cortisol deficiency) reflect adrenal cortex imbalance; diabetes mellitus (insulin deficiency or resistance) contrasts with diabetes insipidus (vasopressin deficiency). Growth hormone excess causes acromegaly, deficiency causes dwarfism. Neural‑endocrine coordination (hypothalamic releasing/inhibiting hormones) integrates with pure endocrine feedback to maintain homeostasis. A holistic revision of these pathways reinforces the concept of complete chemical coordination in the human body.",
+      "keyPoints": [
+        "Pituitary hormones control downstream endocrine glands via specific tropic actions",
+        "Thyroid hormones regulate basal metabolic rate; imbalance produces hypo‑ or hyper‑thyroidism with goitre",
+        "Cortisol excess → Cushing's; cortisol deficiency → Addison's; both illustrate adrenal feedback loops",
+        "Insulin and glucagon maintain glucose homeostasis; their disorders differentiate diabetes mellitus from diabetes insipidus",
+        "Growth hormone excess → acromegaly; deficiency → pituitary dwarfism",
+        "Negative feedback is the central regulatory principle for all endocrine axes",
+        "Neural control (hypothalamic releasing factors) bridges nervous and endocrine systems",
+        "Iodine deficiency impairs thyroid hormone synthesis, leading to goitre and hypothyroidism",
+        "Catecholamines are neuro‑endocrine hormones released from adrenal medulla under sympathetic stimulation"
+      ],
+      "neetTips": [
+        "Memorise the source‑function pair for each major gland; use a two‑column table for quick recall",
+        "Link each disorder to the specific hormone that is deficient or excess; this aids elimination in MCQs",
+        "Remember the direction of feedback: high hormone → suppress releasing hormone (negative feedback)",
+        "For thyroid disorders, focus on TSH trends (high in hypothyroidism, low in hyperthyroidism)",
+        "Cushing's vs Addison's are opposites of cortisol levels; associate clinical features (central obesity vs hyperpigmentation)",
+        "Distinguish diabetes mellitus (insulin‑related) from diabetes insipidus (vasopressin‑related) by polyuria type"
+      ]
+    },
+    {
+      "topic": "Hormone-disorder relationships",
+      "heading": "Hormone‑Disorder Relationships",
+      "content": "The endocrine system operates through precise hormone‑receptor interactions; disruption leads to characteristic disorders. Major endocrine disorders arise from excess or deficiency of key hormones. Hypothyroidism (low T4/T3) presents with fatigue, weight gain, cold intolerance, and elevated TSH, whereas hyperthyroidism (excess T4/T3) shows weight loss, heat intolerance, tachycardia, and suppressed TSH. Iodine deficiency impairs thyroid hormone synthesis, causing goitre—diffuse thyroid enlargement that may be nodular in severe cases. Cushing's syndrome results from chronic glucocorticoid excess (ACTH‑dependent or independent) and manifests as central obesity, moon face, hypertension, and hyperglycaemia. Addison's disease reflects adrenal cortex insufficiency (low cortisol and aldosterone), leading to hyperpigmentation, hypotension, hyponatraemia, and hyperkalaemia. Diabetes mellitus (type 1 or 2) is a hyperglycaemic state due to insulin deficiency or resistance, while diabetes insipidus is a water‑balance disorder caused by ADH deficiency or renal unresponsiveness, producing polyuria with dilute urine. Growth hormone (GH) excess causes gigantism (pre‑pubertal) or acromegaly (post‑pubertal); GH deficiency leads to short stature and increased adiposity. Negative feedback loops—e.g., hypothalamic‑pituitary‑thyroid axis—maintain hormonal homeostasis; loss of feedback amplifies disease severity. Neural coordination (e.g., hypothalamic releasing factors) works alongside endocrine secretion to integrate responses, exemplified by stress‑induced ACTH release. A holistic revision of chemical coordination integrates these concepts, highlighting how hormone imbalances translate into clinical pictures relevant for NEET.",
+      "keyPoints": [
+        "Thyroid hormone excess → hyperthyroidism; deficiency → hypothyroidism with reciprocal TSH changes",
+        "Iodine deficiency → reduced T3/T4 synthesis → goitre",
+        "Cushing's syndrome = chronic glucocorticoid excess; Addison's disease = adrenal insufficiency",
+        "Diabetes mellitus = insulin‑related hyperglycaemia; Diabetes insipidus = ADH‑related polyuria",
+        "GH excess → gigantism/acromegaly; GH deficiency → dwarfism/short stature",
+        "Negative feedback loops regulate hormone levels; disruption amplifies pathology",
+        "Neural signals (hypothalamic releasing hormones) initiate endocrine cascades"
+      ],
+      "neetTips": [
+        "Memorise the primary hormone, its source, and the direction of TSH/ACTH changes in each disorder",
+        "Link clinical features directly to hormone excess or deficiency for quick elimination",
+        "Remember that goitre is a structural clue to iodine deficiency, not a separate disease",
+        "Differentiate diabetes mellitus (glucose) from diabetes insipidus (water) by urine osmolality",
+        "Use feedback‑loop diagrams to visualise why cortisol rises in Cushing’s but falls in Addison’s"
+      ]
+    },
+    {
+      "topic": "NCERT diagram revision",
+      "heading": "Revision of Endocrine System Diagrams",
+      "content": "The NCERT diagram of the endocrine system displays the hypothalamus, pituitary, thyroid, parathyroids, adrenal cortex and medulla, pancreas, gonads, and pineal gland. Each gland is linked to its target organs via specific hormones. Major endocrine disorders arise from excess or deficiency of these hormones. Hypothyroidism (low T4/T3) presents with fatigue, weight gain, and cold intolerance, whereas hyperthyroidism (excess T4/T3) shows heat intolerance, weight loss, and tachycardia. Goitre results from iodine deficiency, leading to thyroid enlargement and altered hormone synthesis. Cushing's syndrome is due to chronic glucocorticoid excess, causing central obesity, moon face, and hyperglycemia. Addison's disease reflects adrenal cortex insufficiency, producing hyponatremia, hyperkalemia, and hypotension. Diabetes mellitus (insulin deficiency or resistance) leads to hyperglycemia, polyuria, and ketoacidosis, while diabetes insipidus (ADH deficiency or renal resistance) causes dilute polyuria and polydipsia. Growth hormone disorders include gigantism (excess GH before epiphyseal closure) and dwarfism (GH deficiency). All these pathways are regulated by negative feedback loops: elevated hormone levels inhibit releasing factors at hypothalamic or pituitary level. Neural coordination (rapid, via neurotransmitters) complements endocrine signaling (slower, via hormones) to maintain homeostasis. Revisiting the diagram helps visualize these feedback circuits and the integration of neural and hormonal signals across the body.",
+      "keyPoints": [
+        "Endocrine glands and their primary hormones are clearly mapped in the NCERT diagram",
+        "Hypothyroidism = ↓T3/T4; Hyperthyroidism = ↑T3/T4; clinical contrasts are exam‑high yield",
+        "Iodine deficiency → goitre → altered thyroid hormone synthesis",
+        "Cushing's syndrome = glucocorticoid excess; Addison's disease = glucocorticoid deficiency",
+        "Diabetes mellitus = insulin problem; Diabetes insipidus = ADH problem – differentiate by urine concentration",
+        "Growth hormone excess → gigantism; deficiency → dwarfism",
+        "Negative feedback controls hormone release at hypothalamic‑pituitary level",
+        "Neural signals act fast; endocrine signals act slower but sustain responses",
+        "Complete diagram revision links each disorder to its gland and feedback loop"
+      ],
+      "neetTips": [
+        "Memorize the hormone‑disorder pairings and their key clinical features",
+        "Use the diagram to trace feedback loops; ask ‘what rises when hormone is high?’",
+        "Compare diabetes mellitus vs insipidus by urine osmolality and hormone involved",
+        "Link goitre to iodine status – a common NEET factoid"
+      ]
+    },
+    {
+      "topic": "NEET application-based endocrine questions",
+      "heading": "NEET Application-based Endocrine Questions",
+      "content": "Major endocrine disorders include hypo‑ and hyper‑function states of thyroid, adrenal, pancreas and growth hormone axes. Hypothyroidism presents with fatigue, weight gain, cold intolerance and elevated TSH, whereas hyperthyroidism shows weight loss, heat intolerance, tachycardia and suppressed TSH. Goitre arises from thyroid hyperplasia; iodine deficiency is the commonest cause, leading to reduced thyroxine synthesis and compensatory TSH rise. Cushing's syndrome results from chronic glucocorticoid excess—central obesity, moon face, hypertension and hyperglycaemia—while Addison's disease reflects adrenal insufficiency with hyperpigmentation, hypotension and hyponatraemia. Diabetes mellitus (type 1, type 2) is characterised by hyperglycaemia due to insulin deficiency or resistance; diabetes insipidus involves ADH deficiency or renal unresponsiveness, causing polyuria and polydipsia without glycaemic change. Growth hormone excess (acromegaly) causes enlarged extremities, whereas deficiency leads to short stature. All these states are governed by negative feedback loops: elevated hormone levels suppress releasing factors, and low levels stimulate them. Neural‑endocrine coordination occurs via hypothalamic releasing/inhibiting hormones and autonomic innervation of endocrine glands. A complete revision of chemical coordination integrates these feedbacks, hormone‑receptor interactions, second messenger pathways and the cross‑talk between nervous and endocrine systems, essential for solving NEET‑style clinical scenarios.",
+      "keyPoints": [
+        "Hypothyroidism: ↑TSH, ↓T4/T3; Hyperthyroidism: ↓TSH, ↑T4/T3",
+        "Iodine deficiency → goitre, reduced thyroid hormone synthesis",
+        "Cushing's syndrome: glucocorticoid excess, metabolic syndrome features",
+        "Addison's disease: adrenal cortex failure, hyperpigmentation, hyponatraemia",
+        "Diabetes mellitus: hyperglycaemia, insulin deficiency/resistance; Diabetes insipidus: ADH axis defect, dilute urine",
+        "Growth hormone excess → acromegaly; deficiency → dwarfism",
+        "Negative feedback maintains hormonal homeostasis",
+        "Hypothalamus links neural signals to endocrine output via releasing hormones",
+        "Second messenger cascades (cAMP, IP3/DAG) mediate hormone actions",
+        "Integration of nervous and endocrine pathways is tested in clinical vignettes"
+      ],
+      "neetTips": [
+        "Memorise key hormone‑level changes (TSH, cortisol, ACTH, ADH) for each disorder",
+        "Link symptoms to the underlying feedback defect for quick elimination",
+        "Use the ‘high‑/low‑ hormone’ table to differentiate similar presentations",
+        "Recall that iodine deficiency is the leading cause of endemic goitre in India",
+        "Remember that Cushing’s and Addison’s are opposite ends of the cortisol spectrum"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Identify and differentiate major endocrine disorders based on hormonal excess or deficiency",
+    "Explain the role of negative feedback in regulating hormone levels",
+    "Compare neural and endocrine coordination mechanisms in maintaining homeostasis",
+    "Explain the causes and pathophysiology of primary hypothyroidism.",
+    "Identify the clinical manifestations and laboratory profile distinguishing hypothyroidism from hyperthyroidism.",
+    "Apply knowledge of feedback mechanisms to interpret thyroid function test results.",
+    "Outline the management principles for hypothyroidism, including levothyroxine dosing and iodine supplementation.",
+    "Describe the mechanism of excess thyroid hormone production and its feedback effects",
+    "Identify the clinical features that differentiate hyperthyroidism from other endocrine disorders",
+    "Interpret laboratory findings to diagnose hyperthyroidism",
+    "Outline the therapeutic options and their indications for hyperthyroidism",
+    "Define goitre and explain its pathophysiological basis",
+    "Describe how iodine deficiency leads to goitre via feedback mechanisms",
+    "Distinguish clinical and biochemical features of hypothyroid and hyperthyroid goitre",
+    "Identify diagnostic investigations for goitre evaluation",
+    "Outline management strategies for different types of goitre",
+    "Explain the autoimmune mechanism underlying exophthalmic goitre",
+    "Identify the clinical features that differentiate Graves disease from other thyroid disorders",
+    "Interpret laboratory findings characteristic of hyperthyroidism due to TSH‑receptor antibodies",
+    "Apply knowledge of negative feedback and iodine status to the pathophysiology of goitre",
+    "Select appropriate management strategies for exophthalmic goitre in NEET‑style scenarios",
+    "Define cretinism and differentiate it from acquired hypothyroidism",
+    "Identify the etiological factors and explain the negative feedback disruption in cretinism",
+    "Describe the characteristic clinical manifestations and laboratory findings",
+    "Outline the diagnostic protocol and therapeutic regimen for congenital hypothyroidism",
+    "Apply knowledge of cretinism to solve NEET‑style questions on endocrine disorders",
+    "Define Myxoedema and explain its pathophysiology",
+    "List the clinical manifestations and laboratory findings of severe hypothyroidism",
+    "Describe the role of negative feedback in Myxoedema development",
+    "Outline the management principles and precautions for treating Myxoedema",
+    "Explain the pathophysiology and classification of hyperparathyroidism.",
+    "Identify the key biochemical alterations and clinical manifestations associated with excess PTH.",
+    "Apply knowledge of feedback mechanisms and treatment options to solve NEET‑UG level questions on endocrine disorders.",
+    "Explain the role of PTH in calcium‑phosphate homeostasis and how its deficiency produces hypocalcaemia",
+    "Identify the clinical manifestations and laboratory findings characteristic of hypoparathyroidism",
+    "Outline the acute and chronic management strategies for hypoparathyroidism relevant to NEET‑UG questions",
+    "Describe the aetiology and classification of Cushing's syndrome",
+    "Explain the disruption of the HPA axis and its clinical manifestations",
+    "Interpret the diagnostic algorithm for Cushing's syndrome used in NEET questions",
+    "Differentiate ACTH‑dependent and ACTH‑independent causes for accurate answer selection",
+    "Describe the etiology and pathophysiology of Addison's disease",
+    "Identify clinical manifestations, laboratory findings and diagnostic criteria",
+    "Explain the treatment protocol and emergency management strategies",
+    "Describe the pathophysiological mechanisms underlying Type 1 and Type 2 diabetes mellitus.",
+    "Identify the clinical features, diagnostic criteria and major complications of diabetes mellitus.",
+    "Explain how diabetes mellitus illustrates disruption of negative feedback in hormonal regulation.",
+    "Distinguish diabetes mellitus from diabetes insipidus based on hormonal and renal mechanisms.",
+    "Explain the physiological role of ADH in water reabsorption",
+    "Differentiate central and nephrogenic Diabetes Insipidus based on pathophysiology and diagnostic tests",
+    "Compare clinical features of Diabetes Insipidus with Diabetes Mellitus",
+    "Apply appropriate treatment strategies for each type of Diabetes Insipidus",
+    "Interpret negative feedback mechanisms governing ADH secretion",
+    "Explain the hormonal feedback defect leading to GH excess in acromegaly",
+    "Identify the characteristic clinical features and biochemical criteria for diagnosis",
+    "Outline the surgical and pharmacological management strategies for acromegaly",
+    "Explain the hormonal basis and pathophysiology of gigantism",
+    "Identify clinical manifestations and diagnostic criteria for gigantism",
+    "Outline the management strategies for gigantism and differentiate it from acromegaly",
+    "Identify the two major categories of dwarfism and their underlying endocrine mechanisms",
+    "Interpret laboratory and radiographic findings to differentiate GH‑deficient dwarfism from skeletal dysplasias",
+    "Apply knowledge of GH‑IGF‑1 axis to select appropriate therapeutic strategies for growth disorders",
+    "Explain the concept of negative and positive hormonal feedback.",
+    "Identify key endocrine axes and their feedback loops.",
+    "Correlate feedback disruptions with major endocrine disorders listed in the NEET focus.",
+    "Distinguish neural versus endocrine coordination in rapid and prolonged responses.",
+    "Define negative feedback and describe its components in endocrine regulation",
+    "Explain how negative feedback maintains hormonal balance with examples",
+    "Identify how disruption of negative feedback leads to common endocrine disorders",
+    "Explain the hierarchical control of hormone secretion from hypothalamus to target organ",
+    "Distinguish major endocrine disorders based on hormone excess or deficiency",
+    "Interpret clinical manifestations of thyroid, adrenal, pancreatic and growth‑hormone abnormalities",
+    "Apply the concept of negative feedback to regulate endocrine pathways",
+    "Integrate neural and hormonal signals in the context of chemical coordination",
+    "Distinguish between neural and hormonal modes of coordination in terms of speed, duration, and target specificity",
+    "Explain how the nervous and endocrine systems interact and complement each other in maintaining homeostasis",
+    "Compare structure, secretions and target actions of all major endocrine glands",
+    "Identify clinical manifestations of major endocrine disorders and relate them to hormone imbalances",
+    "Explain negative feedback mechanisms governing endocrine regulation",
+    "Distinguish neural from endocrine coordination in physiological responses",
+    "Compare the origin and action of hormones from all major endocrine glands",
+    "Correlate hormone imbalances with their characteristic clinical disorders",
+    "Apply concepts of negative feedback and neural‑endocrine integration to solve NEET‑style questions",
+    "Identify the hormonal basis of major endocrine disorders",
+    "Distinguish hypothyroidism from hyperthyroidism using clinical and laboratory parameters",
+    "Explain the pathophysiology of goitre, Cushing's syndrome, Addison's disease, and diabetes types",
+    "Describe growth hormone excess and deficiency manifestations",
+    "Apply concepts of negative feedback and neural‑endocrine integration to clinical scenarios",
+    "Identify each endocrine gland and its hormone using the NCERT diagram",
+    "Differentiate major hormonal disorders based on hormone levels and clinical presentation",
+    "Integrate neural and endocrine pathways in maintaining homeostasis",
+    "Identify and differentiate major endocrine disorders relevant to NEET",
+    "Explain the physiological basis of hypothyroidism, hyperthyroidism and goitre",
+    "Describe the clinical features and feedback mechanisms of Cushing's and Addison's diseases",
+    "Contrast diabetes mellitus with diabetes insipidus at hormonal and symptom levels",
+    "Summarize growth hormone excess and deficiency manifestations"
+  ],
+  "mcqs": [
+    {
+      "question": "Cretinism, a severe form of hypothyroidism in newborns, is primarily due to deficiency of which hormone?",
+      "options": [
+        "Thyroxine (T4)",
+        "Insulin",
+        "Cortisol",
+        "Growth hormone"
+      ],
+      "answer": 0,
+      "explanation": "Cretinism results from inadequate synthesis of thyroid hormones, especially thyroxine, during fetal and early post‑natal life.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "Compared to the euthyroid state, basal metabolic rate (BMR) in hyperthyroidism is:",
+      "options": [
+        "Decreased",
+        "Unchanged",
+        "Increased",
+        "Variable without a definite trend"
+      ],
+      "answer": 2,
+      "explanation": "Excess thyroid hormones raise cellular oxygen consumption and heat production, leading to a marked increase in BMR.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "A patient with central obesity, moon‑shaped face, dorsocervical fat pad and hypertension most likely suffers from:",
+      "options": [
+        "Addison's disease",
+        "Cushing's syndrome",
+        "Hypothyroidism",
+        "Acromegaly"
+      ],
+      "answer": 1,
+      "explanation": "These features are classic manifestations of glucocorticoid excess, i.e., Cushing's syndrome.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "Which statement best differentiates diabetes mellitus from diabetes insipidus?",
+      "options": [
+        "Both conditions present with hyperglycemia",
+        "Only diabetes mellitus causes polyuria",
+        "Diabetes mellitus is associated with hyperglycemia whereas diabetes insipidus presents with large volumes of dilute urine",
+        "Both conditions lead to elevated serum calcium"
+      ],
+      "answer": 2,
+      "explanation": "Diabetes mellitus is characterized by hyperglycemia; diabetes insipidus is characterized by inability to concentrate urine, producing large volumes of dilute urine.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "Excess growth hormone secretion after epiphyseal plate closure results in:",
+      "options": [
+        "Gigantism",
+        "Acromegaly",
+        "Dwarfism",
+        "Cretinism"
+      ],
+      "answer": 1,
+      "explanation": "When GH excess occurs after skeletal maturity, bone length cannot increase; instead, soft tissue and bone thickening produce acromegaly.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "In primary hyperparathyroidism, which physiological action is most directly increased?",
+      "options": [
+        "Parathyroid hormone‑mediated bone resorption",
+        "Calcitonin secretion from thyroid C‑cells",
+        "Insulin release from pancreatic β‑cells",
+        "Thyroid hormone synthesis"
+      ],
+      "answer": 0,
+      "explanation": "Elevated PTH stimulates osteoclast activity, leading to increased bone resorption, hypercalcemia and hypophosphatemia.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "Regulation of cortisol secretion primarily involves which feedback loop?",
+      "options": [
+        "Positive feedback on the adrenal cortex",
+        "Negative feedback via ACTH from the anterior pituitary",
+        "Negative feedback via TSH from the anterior pituitary",
+        "Absence of any feedback mechanism"
+      ],
+      "answer": 1,
+      "explanation": "High cortisol levels inhibit hypothalamic CRH and pituitary ACTH release, constituting a classic negative feedback loop.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "Exophthalmic goitre is most commonly associated with which autoimmune thyroid disorder?",
+      "options": [
+        "Hashimoto's thyroiditis",
+        "Graves' disease",
+        "Addison's disease",
+        "Cushing's syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Graves' disease causes diffuse toxic goitre with ophthalmopathy (exophthalmos) due to autoimmune stimulation of the thyroid and orbital tissues.",
+      "topic": "Hormonal disorders"
+    },
+    {
+      "question": "What is the characteristic change in serum TSH level in primary hypothyroidism due to loss of negative feedback?",
+      "options": [
+        "Decreased TSH",
+        "Increased TSH",
+        "Normal TSH with low T3/T4",
+        "Decreased TSH with high T3/T4"
+      ],
+      "answer": 1,
+      "explanation": "In primary hypothyroidism the thyroid gland fails to produce adequate T3/T4, leading to reduced negative feedback on the pituitary and consequently an elevated serum TSH.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "A 5‑year‑old child from an iodine‑deficient area shows growth retardation, coarse facial features, delayed bone age and mental dullness. Which term best describes this condition?",
+      "options": [
+        "Cretinism",
+        "Myxedema",
+        "Goitre",
+        "Graves' disease"
+      ],
+      "answer": 0,
+      "explanation": "Severe, untreated hypothyroidism in early life due to iodine deficiency manifests as cretinism, characterized by growth failure and neurodevelopmental delay.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "Which autoantibody is most commonly associated with Hashimoto's thyroiditis, the common autoimmune cause of hypothyroidism?",
+      "options": [
+        "Anti‑TSH receptor antibody",
+        "Anti‑thyroglobulin antibody",
+        "Anti‑parietal cell antibody",
+        "Anti‑adrenal antibody"
+      ],
+      "answer": 1,
+      "explanation": "Hashimoto's thyroiditis is marked by antibodies against thyroid antigens, especially anti‑thyroglobulin and anti‑thyroid peroxidase; anti‑thyroglobulin is a typical finding.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "Which clinical feature is NOT typically seen in an adult patient with hypothyroidism?",
+      "options": [
+        "Cold intolerance",
+        "Weight loss",
+        "Bradycardia",
+        "Dry skin"
+      ],
+      "answer": 1,
+      "explanation": "Hypothyroidism usually causes weight gain, not loss; weight loss is more characteristic of hyperthyroidism.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "In secondary hypothyroidism, which pituitary hormone is primarily deficient?",
+      "options": [
+        "TSH",
+        "T3",
+        "T4",
+        "TRH"
+      ],
+      "answer": 0,
+      "explanation": "Secondary hypothyroidism results from pituitary failure to secrete adequate TSH, leading to low thyroid hormone levels despite an intact thyroid gland.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "Which laboratory test is most useful to differentiate primary from secondary hypothyroidism?",
+      "options": [
+        "Serum TSH measurement",
+        "Serum T3 measurement",
+        "Serum calcium level",
+        "Serum cortisol level"
+      ],
+      "answer": 0,
+      "explanation": "Serum TSH is high in primary hypothyroidism (thyroid failure) and low or normal in secondary hypothyroidism (pituitary failure), making it the key discriminating test.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "What is the drug of choice for lifelong replacement therapy in primary hypothyroidism?",
+      "options": [
+        "Propylthiouracil",
+        "Levothyroxine sodium",
+        "Methimazole",
+        "Radioactive iodine"
+      ],
+      "answer": 1,
+      "explanation": "Levothyroxine (synthetic T4) provides the deficient hormone and is the standard lifelong treatment for primary hypothyroidism.",
+      "topic": "Hypothyroidism"
+    },
+    {
+      "question": "Which autoantibody is primarily responsible for Graves disease causing hyperthyroidism?",
+      "options": [
+        "TSH‑receptor stimulating antibody",
+        "Anti‑thyroglobulin antibody",
+        "Anti‑microsomal (anti‑TPO) antibody",
+        "Anti‑TSH antibody"
+      ],
+      "answer": 0,
+      "explanation": "Graves disease is mediated by thyroid‑stimulating immunoglobulins (TSI) that bind and activate the TSH receptor, leading to excess thyroid hormone production.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "In a patient with hyperthyroidism, which laboratory pattern is most characteristic?",
+      "options": [
+        "Elevated T3 and T4 with suppressed TSH",
+        "Elevated T3 and T4 with elevated TSH",
+        "Normal T3 and T4 with suppressed TSH",
+        "Decreased T3 and T4 with elevated TSH"
+      ],
+      "answer": 0,
+      "explanation": "Excess thyroid hormone feeds back negatively on the pituitary, suppressing TSH while circulating T3 and T4 are raised.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "Which of the following is NOT a typical clinical feature of hyperthyroidism?",
+      "options": [
+        "Heat intolerance",
+        "Weight gain",
+        "Tremor",
+        "Palpitations"
+      ],
+      "answer": 1,
+      "explanation": "Hyperthyroidism usually causes weight loss despite increased appetite; weight gain is more characteristic of hypothyroidism.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "Radioactive iodine therapy for hyperthyroidism primarily works by:",
+      "options": [
+        "Inhibiting thyroid peroxidase activity",
+        "Destroying thyroid follicular cells",
+        "Blocking iodine uptake into the gland",
+        "Stimulating TSH receptors"
+      ],
+      "answer": 1,
+      "explanation": "I-131 is taken up by the thyroid and emits beta radiation that destroys follicular cells, reducing hormone synthesis.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "Exophthalmos seen in Graves disease is mainly due to:",
+      "options": [
+        "Increased sympathetic tone",
+        "Autoimmune infiltration of orbital fibroblasts",
+        "Accumulation of thyroid hormone in the orbit",
+        "Hyperplasia of extra‑ocular muscles due to TSH stimulation"
+      ],
+      "answer": 1,
+      "explanation": "Cytokines released by activated T cells stimulate fibroblasts in the orbit, leading to glycosaminoglycan deposition and tissue expansion.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "Which thioamide drug is preferred for treating hyperthyroidism during the first trimester of pregnancy?",
+      "options": [
+        "Propylthiouracil",
+        "Methimazole",
+        "Carbimazole",
+        "Levothyroxine"
+      ],
+      "answer": 0,
+      "explanation": "Propylthiouracil (PTU) is preferred in early pregnancy because methimazole is associated with congenital malformations.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "A patient develops sudden severe hyperthyroid symptoms after thyroid surgery; the most likely diagnosis is:",
+      "options": [
+        "Thyroid storm",
+        "Myxedema coma",
+        "Addisonian crisis",
+        "Cushing's syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Thyroid storm is an acute, life‑threatening exacerbation of hyperthyroidism precipitated by stress such as surgery.",
+      "topic": "Hyperthyroidism"
+    },
+    {
+      "question": "Which of the following best describes a diffuse goitre?",
+      "options": [
+        "Uniform enlargement of the thyroid gland without nodules",
+        "Enlargement with multiple discrete nodules",
+        "Enlargement confined to one lobe only",
+        "Enlargement due to malignant infiltration"
+      ],
+      "answer": 0,
+      "explanation": "A diffuse goitre is characterized by a uniform, symmetric enlargement of the thyroid gland without the presence of nodules.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "In areas of endemic iodine deficiency, the most common type of goitre observed is:",
+      "options": [
+        "Diffuse colloid (simple) goitre",
+        "Toxic multinodular goitre",
+        "Graves' disease",
+        "Subacute (de Quervain) thyroiditis"
+      ],
+      "answer": 0,
+      "explanation": "Iodine deficiency leads to reduced thyroid hormone synthesis, causing compensatory TSH‑driven uniform (colloid) enlargement of the gland.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "A patient presents with a painless, symmetrical thyroid enlargement, normal T3/T4 levels and elevated TSH. Which type of goitre is most likely?",
+      "options": [
+        "Toxic goitre",
+        "Simple (colloid) goitre",
+        "Graves' goitre",
+        "De Quervain's thyroiditis"
+      ],
+      "answer": 1,
+      "explanation": "Elevated TSH with normal hormone levels indicates a non‑toxic, simple (colloid) goitre driven by chronic TSH stimulation.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "Which clinical feature distinguishes exophthalmic goitre from simple diffuse goitre?",
+      "options": [
+        "Presence of pretibial myxedema",
+        "Elevated serum calcitonin",
+        "Hyperparathyroidism",
+        "Elevated serum cortisol"
+      ],
+      "answer": 0,
+      "explanation": "Exophthalmic (Graves') goitre is associated with autoimmune manifestations such as pretibial myxedema, which are absent in simple goitre.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "The most sensitive imaging modality for detecting a toxic multinodular goitre is:",
+      "options": [
+        "Thyroid scintigraphy with radioactive iodine",
+        "High‑resolution ultrasound",
+        "Contrast‑enhanced CT scan of the neck",
+        "Fine‑needle aspiration cytology"
+      ],
+      "answer": 0,
+      "explanation": "Radioactive iodine uptake scan highlights hyperfunctioning nodules, making it the most sensitive test for toxic multinodular goitre.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "The first‑line pharmacological treatment for a patient with Graves' disease presenting with diffuse goitre and hyperthyroidism is:",
+      "options": [
+        "Levothyroxine",
+        "Propylthiouracil",
+        "Radioactive iodine ablation",
+        "Methimazole"
+      ],
+      "answer": 3,
+      "explanation": "Methimazole is preferred as the initial antithyroid drug because of its efficacy and lower risk of hepatotoxicity compared with PTU.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "Which complication is most specifically associated with long‑standing untreated goitre due to iodine deficiency?",
+      "options": [
+        "Thyroid carcinoma",
+        "Myxedema coma",
+        "Subclinical hyperthyroidism",
+        "Tracheal compression leading to dyspnea"
+      ],
+      "answer": 3,
+      "explanation": "Large, untreated goitres can compress adjacent structures, most commonly causing tracheal narrowing and respiratory difficulty.",
+      "topic": "Goitre"
+    },
+    {
+      "question": "Which autoantibody is primarily responsible for the development of exophthalmic goitre (Graves disease)?",
+      "options": [
+        "TSH‑receptor stimulating antibody (TSI)",
+        "Anti‑thyroglobulin antibody",
+        "Anti‑thyroid peroxidase (TPO) antibody",
+        "Anti‑TSH antibody"
+      ],
+      "answer": 0,
+      "explanation": "Graves disease is mediated by stimulating antibodies directed against the TSH receptor (TSI), leading to excess thyroid hormone production and ophthalmic manifestations.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "The most common ocular manifestation in exophthalmic goitre is due to infiltration and swelling of which orbital structure?",
+      "options": [
+        "Extraocular muscles",
+        "Lacrimal gland",
+        "Orbital fat alone",
+        "Conjunctiva"
+      ],
+      "answer": 0,
+      "explanation": "Autoimmune activation of fibroblasts causes glycosaminoglycan deposition and inflammation, especially in the extraocular muscles, producing proptosis and diplopia.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "Which of the following is NOT a typical laboratory finding in a patient with exophthalmic goitre?",
+      "options": [
+        "Elevated serum T3 and T4",
+        "Low serum TSH",
+        "Elevated TSH‑receptor antibodies",
+        "Elevated serum TSH"
+      ],
+      "answer": 3,
+      "explanation": "In Graves disease, excess thyroid hormones suppress TSH, so serum TSH is low, not elevated.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "What is the drug of choice for managing hyperthyroidism in a pregnant woman with exophthalmic goitre?",
+      "options": [
+        "Propylthiouracil (PTU)",
+        "Methimazole (MMI)",
+        "Radioactive iodine therapy",
+        "Total thyroidectomy"
+      ],
+      "answer": 0,
+      "explanation": "PTU is preferred during the first trimester of pregnancy because methimazole is associated with teratogenic effects; radioactive iodine and surgery are avoided unless absolutely necessary.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "Smoking aggravates ophthalmopathy in exophthalmic goitre mainly by:",
+      "options": [
+        "Increasing TSH‑receptor antibody titres",
+        "Inducing orbital tissue hypoxia",
+        "Enhancing fibroblast activation through cytokine release",
+        "Reducing iodine uptake by the thyroid"
+      ],
+      "answer": 2,
+      "explanation": "Cigarette smoke stimulates cytokine production, which augments fibroblast activation and glycosaminoglycan deposition in the orbit, worsening eye disease.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "Which investigation provides the most specific confirmation of exophthalmic goitre?",
+      "options": [
+        "Serum T3 and T4 measurement",
+        "Radioactive iodine uptake scan",
+        "TSH‑receptor antibody assay",
+        "Thyroid ultrasonography"
+      ],
+      "answer": 2,
+      "explanation": "Detection of stimulating TSH‑receptor antibodies (TSI) is highly specific for Graves disease, whereas the other tests are less specific.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "Pretibial myxedema in exophthalmic goitre results from accumulation of which substance in the dermis?",
+      "options": [
+        "Glycosaminoglycans (e.g., hyaluronic acid)",
+        "Collagen fibers",
+        "Calcium salts",
+        "Lipid droplets"
+      ],
+      "answer": 0,
+      "explanation": "Autoimmune stimulation leads to fibroblast proliferation and excess glycosaminoglycan deposition in the skin, producing the characteristic non‑pitting edema of pretibial myxedema.",
+      "topic": "Exophthalmic goitre"
+    },
+    {
+      "question": "Which of the following is the most common cause of congenital cretinism in endemic iodine‑deficient areas?",
+      "options": [
+        "Maternal Graves disease",
+        "Maternal iodine deficiency",
+        "Fetal thyroid dysgenesis",
+        "Maternal hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "In iodine‑deficient regions, insufficient iodine intake by the mother leads to reduced fetal thyroid hormone synthesis, making maternal iodine deficiency the principal cause of congenital cretinism.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "A newborn diagnosed with cretinism is most likely to show which biochemical profile?",
+      "options": [
+        "Elevated T3, low T4, high TSH",
+        "Low T3, low T4, high TSH",
+        "Low T3, high T4, low TSH",
+        "Elevated T3, elevated T4, low TSH"
+      ],
+      "answer": 1,
+      "explanation": "Cretinism reflects primary hypothyroidism; therefore both T3 and T4 are low while the pituitary secretes excess TSH in an attempt to stimulate the thyroid.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "Which clinical feature distinguishes congenital cretinism from acquired hypothyroidism in older children?",
+      "options": [
+        "Delayed bone age",
+        "Coarse facial features",
+        "Myxedematous skin",
+        "Weight loss"
+      ],
+      "answer": 1,
+      "explanation": "Congenital cretinism characteristically presents with coarse, thickened facial features (e.g., broad nose, enlarged tongue) that are less prominent in acquired hypothyroidism of later onset.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "Early treatment of congenital cretinism with levothyroxine primarily prevents which of the following?",
+      "options": [
+        "Goitre development",
+        "Intellectual disability",
+        "Hyperthyroidism",
+        "Hyperparathyroidism"
+      ],
+      "answer": 1,
+      "explanation": "Prompt thyroid hormone replacement allows normal brain development, thereby preventing the severe intellectual disability that is the hallmark of untreated cretinism.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "In a region with endemic iodine deficiency, which preventive strategy has the greatest impact on reducing incidence of cretinism?",
+      "options": [
+        "Universal salt iodization",
+        "Neonatal thyroidectomy",
+        "Administration of antithyroid drugs to pregnant women",
+        "Vitamin A supplementation"
+      ],
+      "answer": 0,
+      "explanation": "Adding iodine to common salt ensures adequate iodine intake for the whole population, effectively preventing maternal and fetal iodine deficiency and thus reducing cretinism.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "Which of the following statements about the pathogenesis of cretinism is correct?",
+      "options": [
+        "Excess maternal thyroid hormone crosses placenta causing fetal thyroid suppression",
+        "Fetal thyroid hormone production is normal but peripheral conversion is impaired",
+        "Inadequate fetal thyroid hormone leads to impaired neurogenesis and bone growth",
+        "Autoimmune antibodies stimulate fetal thyroid leading to hyperthyroidism"
+      ],
+      "answer": 2,
+      "explanation": "Lack of thyroid hormone during fetal life hampers neuronal migration, myelination, and skeletal maturation, resulting in the characteristic growth and mental retardation of cretinism.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "A 2‑year‑old child presents with short stature, delayed dentition, and a protruding tongue. Laboratory tests show low T4 and high TSH. Which of the following is the most appropriate next step in management?",
+      "options": [
+        "Start propylthiouracil",
+        "Begin levothyroxine therapy",
+        "Give radioactive iodine",
+        "Observe without treatment"
+      ],
+      "answer": 1,
+      "explanation": "The biochemical picture indicates primary hypothyroidism; immediate levothyroxine replacement is required to support growth and neurodevelopment.",
+      "topic": "Cretinism"
+    },
+    {
+      "question": "What is the most common underlying cause of myxoedema in endemic regions?",
+      "options": [
+        "Iodine deficiency",
+        "Autoimmune thyroiditis (Hashimoto's disease)",
+        "Pituitary TSH deficiency",
+        "Excess thyroid hormone secretion"
+      ],
+      "answer": 1,
+      "explanation": "Myxoedema is severe hypothyroidism, most frequently resulting from chronic autoimmune (Hashimoto's) thyroiditis in areas where iodine intake is adequate.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "Which clinical sign is most characteristic of myxoedema?",
+      "options": [
+        "Pretibial myxedema",
+        "Delayed relaxation phase of deep tendon reflexes",
+        "Exophthalmos",
+        "Hyperreflexia"
+      ],
+      "answer": 1,
+      "explanation": "Hypothyroidism prolongs the relaxation phase of deep tendon reflexes, a hallmark finding in myxoedema.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "Which laboratory abnormality is typically seen in a patient with myxoedema?",
+      "options": [
+        "Elevated serum T3 and T4",
+        "Decreased serum TSH",
+        "Elevated serum cholesterol",
+        "Decreased serum creatine kinase"
+      ],
+      "answer": 2,
+      "explanation": "Reduced thyroid hormone activity decreases LDL receptor expression, leading to hypercholesterolemia in myxoedema.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "The most appropriate initial therapy for an adult with myxoedema is:",
+      "options": [
+        "Radioactive iodine ablation",
+        "Levothyroxine (T4) replacement therapy",
+        "Propylthiouracil administration",
+        "High‑dose glucocorticoids"
+      ],
+      "answer": 1,
+      "explanation": "Replacement of deficient thyroid hormone with levothyroxine is the first‑line treatment for myxoedema.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "Which cardiovascular manifestation is most commonly associated with myxoedema?",
+      "options": [
+        "Tachycardia",
+        "Atrial fibrillation",
+        "Bradycardia with low cardiac output",
+        "Hypertension due to increased peripheral resistance"
+      ],
+      "answer": 2,
+      "explanation": "Hypothyroidism reduces heart rate and contractility, producing bradycardia and a low‑output state.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "Which statement about myxoedema is FALSE?",
+      "options": [
+        "It may cause pericardial effusion",
+        "It is associated with increased basal metabolic rate",
+        "It can precipitate myxedema coma if untreated",
+        "It leads to cold intolerance"
+      ],
+      "answer": 1,
+      "explanation": "Myxoedema lowers the basal metabolic rate; an increase is characteristic of hyperthyroidism.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "The non‑pitting edema (myxedema) seen in myxoedema results from accumulation of:",
+      "options": [
+        "Glycosaminoglycans (mucopolysaccharides)",
+        "Collagen fibers",
+        "Lipids",
+        "Calcium deposits"
+      ],
+      "answer": 0,
+      "explanation": "Excess glycosaminoglycans in the dermis draw water, producing the characteristic non‑pitting edema of myxoedema.",
+      "topic": "Myxoedema"
+    },
+    {
+      "question": "What is the most common cause of primary hyperparathyroidism?",
+      "options": [
+        "Parathyroid adenoma",
+        "Parathyroid hyperplasia",
+        "Parathyroid carcinoma",
+        "Ectopic secretion of PTH"
+      ],
+      "answer": 0,
+      "explanation": "About 80-85% of primary hyperparathyroidism cases are due to a solitary parathyroid adenoma, making it the predominant cause.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "Which biochemical profile best characterises primary hyperparathyroidism?",
+      "options": [
+        "Elevated serum calcium, low serum phosphate, raised PTH",
+        "Elevated serum calcium, elevated phosphate, low PTH",
+        "Low serum calcium, high phosphate, raised PTH",
+        "Normal calcium with raised PTH"
+      ],
+      "answer": 0,
+      "explanation": "Excess PTH increases renal calcium reabsorption and phosphate excretion, leading to hypercalcaemia, hypophosphataemia and high PTH levels.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "Which skeletal change is most characteristic of hyperparathyroidism?",
+      "options": [
+        "Subperiosteal bone resorption on radial aspects of middle phalanges",
+        "Looser's zones (pseudofractures)",
+        "Codfish vertebrae",
+        "Osteopenia without specific resorption pattern"
+      ],
+      "answer": 0,
+      "explanation": "Subperiosteal bone resorption, especially on the radial side of middle phalanges, is a hallmark radiological feature of hyperparathyroidism.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "In secondary hyperparathyroidism due to chronic renal failure, which statement is correct?",
+      "options": [
+        "Serum calcium is low",
+        "Serum phosphate is high",
+        "1,25‑(OH)2 vitamin D level is low",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Renal failure reduces phosphate excretion (hyperphosphataemia), impairs 1‑α‑hydroxylation (low 1,25‑(OH)2 D), and consequently lowers calcium, stimulating PTH secretion.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "Which of the following is NOT a typical clinical manifestation of hyperparathyroidism?",
+      "options": [
+        "Nephrolithiasis",
+        "Muscle weakness",
+        "Hyperpigmentation of skin",
+        "Polyuria"
+      ],
+      "answer": 2,
+      "explanation": "Hyperpigmentation is associated with Addison's disease, not hyperparathyroidism; the other features are common due to hypercalcaemia.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "The primary feedback mechanism controlling parathyroid hormone secretion is:",
+      "options": [
+        "Negative feedback by serum calcium",
+        "Positive feedback by serum phosphate",
+        "Negative feedback by calcitonin",
+        "Positive feedback by vitamin D"
+      ],
+      "answer": 0,
+      "explanation": "Elevated serum calcium suppresses PTH release, constituting a classic negative feedback loop.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "Which imaging modality is most specific for pre‑operative localisation of a parathyroid adenoma?",
+      "options": [
+        "Technetium‑99m sestamibi scan",
+        "Neck ultrasonography",
+        "Contrast‑enhanced CT scan",
+        "MRI of the neck"
+      ],
+      "answer": 0,
+      "explanation": "The Tc‑99m sestamibi scan selectively accumulates in hyperfunctioning parathyroid tissue, providing high specificity for adenoma localisation.",
+      "topic": "Hyperparathyroidism"
+    },
+    {
+      "question": "What is the most common direct cause of primary hypoparathyroidism after neck surgery?",
+      "options": [
+        "Accidental removal or damage of parathyroid glands during neck surgery",
+        "Autoimmune destruction of parathyroid tissue",
+        "Excess secretion of parathyroid hormone",
+        "Vitamin D deficiency"
+      ],
+      "answer": 0,
+      "explanation": "Surgical removal or inadvertent injury to the parathyroid glands during thyroidectomy is the leading cause of primary hypoparathyroidism.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Which electrolyte disturbance is characteristically seen in hypoparathyroidism?",
+      "options": [
+        "Hypercalcemia",
+        "Hypocalcemia",
+        "Hypernatremia",
+        "Hyperkalemia"
+      ],
+      "answer": 1,
+      "explanation": "Deficient PTH reduces calcium reabsorption from bone, kidney and gut, leading to low serum calcium levels.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Which of the following is NOT a typical clinical manifestation of hypoparathyroidism?",
+      "options": [
+        "Tetany",
+        "Chvostek sign",
+        "Hyperreflexia",
+        "Hyperglycemia"
+      ],
+      "answer": 3,
+      "explanation": "Tetany, Chvostek sign and hyperreflexia result from low calcium; hyperglycemia is unrelated to hypoparathyroidism.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Serum phosphate concentration in untreated hypoparathyroidism is usually:",
+      "options": [
+        "Decreased",
+        "Normal",
+        "Increased",
+        "Variable"
+      ],
+      "answer": 2,
+      "explanation": "Lack of PTH reduces renal phosphate excretion, causing hyperphosphatemia.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Which form of vitamin D is given therapeutically to raise calcium levels in hypoparathyroidism?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin C",
+        "Active vitamin D (calcitriol)"
+      ],
+      "answer": 3,
+      "explanation": "Calcitriol (1,25‑dihydroxyvitamin D) bypasses the need for PTH to increase intestinal calcium absorption.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Which feedback mechanism is disrupted in hypoparathyroidism?",
+      "options": [
+        "Negative feedback of calcium on PTH secretion",
+        "Positive feedback of PTH on calcium reabsorption",
+        "Negative feedback of cortisol on ACTH",
+        "Positive feedback of estrogen on LH"
+      ],
+      "answer": 0,
+      "explanation": "Low calcium should stimulate PTH release, but the damaged/parathyroid glands cannot respond, breaking the normal negative feedback loop.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Which laboratory profile best distinguishes hypoparathyroidism from pseudohypoparathyroidism?",
+      "options": [
+        "Low serum calcium, low PTH, high phosphate",
+        "Low serum calcium, high PTH, high phosphate",
+        "Normal calcium, high PTH, low phosphate",
+        "High calcium, low PTH, low phosphate"
+      ],
+      "answer": 0,
+      "explanation": "In hypoparathyroidism, both calcium is low and PTH is inappropriately low, with consequent hyperphosphatemia; pseudohypoparathyroidism shows low calcium with high PTH.",
+      "topic": "Hypoparathyroidism"
+    },
+    {
+      "question": "Which test is considered the most specific for confirming a diagnosis of Cushing's syndrome?",
+      "options": [
+        "Low-dose dexamethasone suppression test",
+        "High-dose dexamethasone suppression test",
+        "CRH stimulation test",
+        "24-hour urinary free cortisol measurement"
+      ],
+      "answer": 3,
+      "explanation": "A 24-hour urinary free cortisol measurement directly quantifies excess cortisol production and is highly specific for confirming Cushing's syndrome, whereas dexamethasone suppression tests are primarily screening tools.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "In ACTH‑dependent Cushing's syndrome caused by a pituitary adenoma (Cushing disease), which test typically shows suppression of cortisol levels?",
+      "options": [
+        "Low-dose dexamethasone suppression test",
+        "High-dose dexamethasone suppression test",
+        "CRH stimulation test",
+        "None of the above"
+      ],
+      "answer": 1,
+      "explanation": "A high‑dose dexamethasone test suppresses cortisol production by >50% in pituitary Cushing disease, distinguishing it from ectopic ACTH secretion where suppression does not occur.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "Which clinical feature is least commonly associated with Cushing's syndrome?",
+      "options": [
+        "Central obesity",
+        "Proximal muscle weakness",
+        "Hyperpigmentation of skin",
+        "Thin skin with purple striae"
+      ],
+      "answer": 2,
+      "explanation": "Hyperpigmentation results from excess ACTH stimulating melanocytes and is characteristic of primary adrenal insufficiency (Addison's disease), not Cushing's syndrome.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "Among endogenous causes, the most frequent source of Cushing's syndrome is:",
+      "options": [
+        "Adrenal carcinoma",
+        "Ectopic ACTH secretion from a neuroendocrine tumor",
+        "Pituitary adenoma (Cushing disease)",
+        "Exogenous glucocorticoid therapy"
+      ],
+      "answer": 2,
+      "explanation": "Pituitary adenomas secreting ACTH (Cushing disease) account for about 70% of endogenous Cushing's syndrome cases, making them the most common internal cause.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "In ACTH‑independent adrenal Cushing's syndrome, which hormone level is characteristically low?",
+      "options": [
+        "Cortisol",
+        "ACTH",
+        "Aldosterone",
+        "DHEA‑S"
+      ],
+      "answer": 1,
+      "explanation": "Autonomous cortisol production from an adrenal adenoma suppresses pituitary ACTH via negative feedback, leading to low circulating ACTH levels.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "A patient with Cushing's syndrome shows hypertension, hyperglycemia, and hypokalemia. The hypokalemia is primarily due to:",
+      "options": [
+        "Increased renal sodium reabsorption",
+        "Mineralocorticoid activity of excess cortisol causing renal potassium loss",
+        "Decreased dietary potassium intake",
+        "Increased insulin‑mediated cellular uptake of potassium"
+      ],
+      "answer": 1,
+      "explanation": "High cortisol saturates 11β‑HSD2, allowing cortisol to activate mineralocorticoid receptors, promoting renal potassium excretion and resulting in hypokalemia.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "Which statement about the dexamethasone suppression test is correct?",
+      "options": [
+        "Low‑dose dexamethasone suppresses cortisol in normal individuals but not in Cushing's syndrome",
+        "High‑dose dexamethasone suppresses cortisol in ectopic ACTH tumors",
+        "Low‑dose dexamethasone suppresses cortisol in Cushing disease",
+        "High‑dose dexamethasone suppresses cortisol in normal individuals"
+      ],
+      "answer": 0,
+      "explanation": "In healthy subjects, a low‑dose dexamethasone suppresses cortisol production; failure to suppress indicates Cushing's syndrome, making this statement true.",
+      "topic": "Cushing's syndrome"
+    },
+    {
+      "question": "What is the most common cause of primary adrenal insufficiency (Addison's disease) in adults?",
+      "options": [
+        "Tuberculosis infection of the adrenal glands",
+        "Autoimmune adrenalitis",
+        "Metastatic carcinoma to the adrenal glands",
+        "Adrenal hemorrhage due to anticoagulant therapy"
+      ],
+      "answer": 1,
+      "explanation": "Autoimmune adrenalitis accounts for the majority of primary adrenal insufficiency cases in adults in regions where tuberculosis is uncommon.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "In Addison's disease, which electrolyte abnormality is most characteristic?",
+      "options": [
+        "Hyponatremia with hyperkalemia",
+        "Hypernatremia with hypokalemia",
+        "Hypercalcemia with hypophosphatemia",
+        "Hypocalcemia with hyperphosphatemia"
+      ],
+      "answer": 0,
+      "explanation": "Deficiency of aldosterone leads to sodium loss and potassium retention, producing hyponatremia and hyperkalemia.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "Which hormonal profile best describes a patient with untreated Addison's disease?",
+      "options": [
+        "Low cortisol, low ACTH",
+        "Low cortisol, high ACTH",
+        "High cortisol, low ACTH",
+        "High cortisol, high ACTH"
+      ],
+      "answer": 1,
+      "explanation": "Primary adrenal failure causes low cortisol production, leading to loss of negative feedback and consequently elevated ACTH levels.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "Hyperpigmentation of the skin in Addison's disease is primarily due to increased secretion of which peptide?",
+      "options": [
+        "Endorphin",
+        "Melanocyte‑stimulating hormone (MSH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)"
+      ],
+      "answer": 1,
+      "explanation": "ACTH and its precursor POMC are co‑secreted with MSH; elevated ACTH in Addison's disease raises MSH levels, causing diffuse hyperpigmentation.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "Which diagnostic test is considered the gold standard for confirming Addison's disease?",
+      "options": [
+        "Random serum cortisol measurement",
+        "Plasma ACTH level alone",
+        "Cosyntropin (synthetic ACTH) stimulation test",
+        "24‑hour urinary free cortisol"
+      ],
+      "answer": 2,
+      "explanation": "The cosyntropin stimulation test evaluates adrenal cortisol reserve; a blunted or absent rise in cortisol after synthetic ACTH confirms primary adrenal insufficiency.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "Which clinical feature helps differentiate primary (Addison's) from secondary adrenal insufficiency?",
+      "options": [
+        "Weight loss",
+        "Hypotension with hyperkalemia",
+        "Fatigue",
+        "Loss of appetite"
+      ],
+      "answer": 1,
+      "explanation": "Primary adrenal insufficiency includes aldosterone deficiency, leading to hyperkalemia, whereas secondary insufficiency (ACTH deficiency) preserves aldosterone function, so potassium remains normal.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "The immediate emergency management of an acute Addisonian crisis includes which of the following?",
+      "options": [
+        "Oral dexamethasone only",
+        "Intravenous hydrocortisone and isotonic saline",
+        "Subcutaneous insulin injection",
+        "Oral fludrocortisone alone"
+      ],
+      "answer": 1,
+      "explanation": "Acute crisis requires rapid glucocorticoid replacement (IV hydrocortisone) and volume resuscitation with isotonic saline; fludrocortisone is added later for mineralocorticoid replacement.",
+      "topic": "Addison's disease"
+    },
+    {
+      "question": "What is the primary pathogenic mechanism underlying type 1 diabetes mellitus?",
+      "options": [
+        "Autoimmune destruction of pancreatic β‑cells",
+        "Insulin resistance in peripheral tissues",
+        "Excess glucagon secretion",
+        "Deficiency of antidiuretic hormone"
+      ],
+      "answer": 0,
+      "explanation": "Type 1 diabetes results from an autoimmune attack that destroys β‑cells, leading to absolute insulin deficiency.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which test can be used to diagnose diabetes mellitus without requiring the patient to be fasting?",
+      "options": [
+        "Fasting plasma glucose ≥126 mg/dL",
+        "Random plasma glucose ≥200 mg/dL with symptoms",
+        "2‑hour oral glucose tolerance test ≥200 mg/dL",
+        "HbA1c ≥6.5%"
+      ],
+      "answer": 3,
+      "explanation": "HbA1c reflects average glycaemia over 2–3 months and can be measured irrespective of fasting status, making it suitable for diagnosis without fasting.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "The predominant defect in type 2 diabetes mellitus is:",
+      "options": [
+        "Autoimmune β‑cell destruction",
+        "Isolated decrease in insulin secretion",
+        "Insulin resistance in peripheral tissues",
+        "Excess glucagon secretion"
+      ],
+      "answer": 2,
+      "explanation": "Type 2 diabetes is mainly characterized by peripheral insulin resistance, with a relative insulin secretory defect developing later.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which diabetic complication is most directly linked to non‑enzymatic glycation of proteins?",
+      "options": [
+        "Diabetic retinopathy",
+        "Diabetic ketoacidosis",
+        "Peripheral neuropathy",
+        "Hyperosmolar hyperglycemic state"
+      ],
+      "answer": 0,
+      "explanation": "Chronic hyperglycaemia leads to advanced glycation end‑products that damage retinal microvasculature, causing diabetic retinopathy.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "A 12‑year‑old boy has polyuria, polydipsia, weight loss, fasting glucose 180 mg/dL, low serum C‑peptide and positive islet autoantibodies. Which type of diabetes is most likely?",
+      "options": [
+        "Type 1 diabetes mellitus",
+        "Type 2 diabetes mellitus",
+        "Gestational diabetes mellitus",
+        "Diabetes insipidus"
+      ],
+      "answer": 0,
+      "explanation": "The clinical picture together with low C‑peptide and autoantibodies indicates autoimmune β‑cell destruction typical of type 1 diabetes.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which oral hypoglycaemic agent primarily improves insulin sensitivity in peripheral tissues?",
+      "options": [
+        "Metformin",
+        "Sulfonylureas",
+        "α‑Glucosidase inhibitors",
+        "Meglitinides"
+      ],
+      "answer": 0,
+      "explanation": "Metformin reduces hepatic gluconeogenesis and enhances peripheral insulin sensitivity, making it the first‑line agent for type 2 diabetes.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which statement correctly differentiates diabetes mellitus from diabetes insipidus?",
+      "options": [
+        "DM is characterized by hyperglycaemia, whereas DI presents with polyuria due to ADH deficiency",
+        "Both conditions are treated with insulin therapy",
+        "Both cause ketoacidosis",
+        "DI is associated with increased serum osmolarity, while DM shows decreased osmolarity"
+      ],
+      "answer": 0,
+      "explanation": "Diabetes mellitus involves elevated blood glucose, while diabetes insipidus is a water‑balance disorder caused by deficient ADH action, leading to dilute polyuria.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "In the negative‑feedback regulation of blood glucose, which hormone raises plasma glucose levels?",
+      "options": [
+        "Insulin",
+        "Glucagon",
+        "Somatostatin",
+        "Thyroxine"
+      ],
+      "answer": 1,
+      "explanation": "Glucagon, secreted by pancreatic α‑cells, increases blood glucose by stimulating glycogenolysis and gluconeogenesis, opposing insulin action.",
+      "topic": "Diabetes mellitus"
+    },
+    {
+      "question": "Which of the following best describes the primary defect in central diabetes insipidus?",
+      "options": [
+        "Decreased synthesis of ADH by the hypothalamus",
+        "Renal resistance to ADH",
+        "Excessive aldosterone secretion",
+        "Autoimmune destruction of pancreatic beta cells"
+      ],
+      "answer": 0,
+      "explanation": "Central diabetes insipidus results from insufficient production or release of antidiuretic hormone (ADH) from the hypothalamus/posterior pituitary.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "In a water‑deprivation test, a patient with nephrogenic diabetes insipidus will show which pattern after administration of desmopressin?",
+      "options": [
+        "Marked increase in urine osmolality",
+        "No significant change in urine osmolality",
+        "Decrease in urine volume but unchanged osmolality",
+        "Immediate diuresis"
+      ],
+      "answer": 1,
+      "explanation": "Nephrogenic DI kidneys are unresponsive to ADH; therefore desmopressin does not raise urine osmolality.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which electrolyte abnormality is most commonly associated with untreated diabetes insipidus?",
+      "options": [
+        "Hyponatremia",
+        "Hypernatremia",
+        "Hypokalemia",
+        "Hypercalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Loss of free water leads to a rise in serum sodium concentration, producing hypernatremia.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which drug is used as first‑line therapy for central diabetes insipidus?",
+      "options": [
+        "Hydrochlorothiazide",
+        "Desmopressin",
+        "Spironolactone",
+        "Furosemide"
+      ],
+      "answer": 1,
+      "explanation": "Desmopressin, a synthetic analogue of ADH, replaces the deficient hormone in central DI.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "A 5‑year‑old child presents with polyuria, polydipsia, and a serum sodium of 150 mEq/L. MRI shows absence of the posterior pituitary bright spot. The most likely diagnosis is:",
+      "options": [
+        "Central diabetes insipidus",
+        "Nephrogenic diabetes insipidus",
+        "Diabetes mellitus type 1",
+        "Primary polydipsia"
+      ],
+      "answer": 0,
+      "explanation": "The clinical picture with hypernatremia and loss of the posterior pituitary bright spot indicates central DI.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which statement correctly differentiates diabetes insipidus from diabetes mellitus?",
+      "options": [
+        "Both conditions present with hyperglycemia",
+        "DI presents with hypernatremia while DM presents with hyponatremia",
+        "Urine in DI is dilute whereas urine in DM is hyperosmolar",
+        "Insulin therapy is effective in DI"
+      ],
+      "answer": 2,
+      "explanation": "DI causes excretion of large volumes of dilute urine; DM produces concentrated, glucose‑rich urine.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "Which condition can cause secondary nephrogenic diabetes insipidus?",
+      "options": [
+        "Lithium therapy",
+        "Pituitary adenoma",
+        "Excess ADH secretion",
+        "Hypothyroidism"
+      ],
+      "answer": 0,
+      "explanation": "Lithium interferes with the renal collecting‑duct response to ADH, leading to nephrogenic DI.",
+      "topic": "Diabetes insipidus"
+    },
+    {
+      "question": "What is the most common underlying cause of acromegaly?",
+      "options": [
+        "Somatotroph adenoma of the anterior pituitary",
+        "Ectopic secretion of growth hormone from a neuroendocrine tumor",
+        "Excess hypothalamic growth‑releasing hormone (GHRH) secretion",
+        "Thyroid carcinoma producing growth‑like peptides"
+      ],
+      "answer": 0,
+      "explanation": "Over 95% of acromegaly cases are due to a benign somatotroph adenoma of the anterior pituitary that secretes excess GH.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "During an oral glucose tolerance test (OGTT) in a patient suspected of acromegaly, which pattern is diagnostic?",
+      "options": [
+        "Serum GH falls by >50% within 2 h",
+        "Serum GH fails to suppress and remains elevated",
+        "Serum IGF‑1 rises sharply after glucose load",
+        "Serum cortisol decreases markedly"
+      ],
+      "answer": 1,
+      "explanation": "In acromegaly, GH secretion is autonomous and does not suppress after oral glucose; a lack of suppression confirms the diagnosis.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Which clinical feature helps differentiate acromegaly from gigantism?",
+      "options": [
+        "Marked increase in linear height",
+        "Delayed onset of puberty",
+        "Coarse facial features with no further increase in height",
+        "Premature epiphyseal closure"
+      ],
+      "answer": 2,
+      "explanation": "Acromegaly occurs after epiphyseal closure, so height does not increase further; patients develop coarse facial features, enlarged hands/feet, whereas gigantism presents with excessive linear growth.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Which biochemical parameter is most reliable for monitoring disease activity during treatment of acromegaly?",
+      "options": [
+        "Random serum GH concentration",
+        "Serum insulin‑like growth factor‑1 (IGF‑1) level",
+        "Serum cortisol level",
+        "Serum prolactin level"
+      ],
+      "answer": 1,
+      "explanation": "IGF‑1 reflects integrated GH secretion and remains stable throughout the day, making it the preferred marker for assessing treatment response.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "What is the first‑line definitive therapy for a pituitary macroadenoma causing acromegaly?",
+      "options": [
+        "Transsphenoidal surgical removal of the adenoma",
+        "Fractionated radiotherapy",
+        "Long‑acting somatostatin analogue therapy",
+        "GH‑receptor antagonist (pegvisomant)"
+      ],
+      "answer": 0,
+      "explanation": "Transsphenoidal surgery offers the highest chance of cure for accessible pituitary macroadenomas and is considered the initial definitive treatment.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "Patients with acromegaly have an increased risk of which of the following conditions?",
+      "options": [
+        "Osteoporosis",
+        "Colonic polyps and colorectal carcinoma",
+        "Hyperthyroidism",
+        "Addison's disease"
+      ],
+      "answer": 1,
+      "explanation": "Chronic excess GH/IGF‑1 promotes mucosal proliferation, raising the incidence of colonic polyps and colorectal cancer in acromegaly.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "The impaired negative feedback in acromegaly primarily involves which mechanism?",
+      "options": [
+        "Loss of somatostatin receptor expression on somatotrophs",
+        "GH resistance at the hepatic level",
+        "Excess hypothalamic GHRH secretion",
+        "Reduced IGF‑1‑mediated inhibition of GH secretion"
+      ],
+      "answer": 3,
+      "explanation": "Elevated GH leads to high IGF‑1, but the feedback inhibition of GH by IGF‑1 is blunted in adenomatous somatotrophs, allowing continued GH overproduction.",
+      "topic": "Acromegaly"
+    },
+    {
+      "question": "What is the most common underlying cause of gigantism in children?",
+      "options": [
+        "Ectopic secretion of growth hormone-releasing hormone (GHRH)",
+        "Pituitary somatotroph adenoma secreting excess growth hormone",
+        "Thyroid hormone excess leading to accelerated growth",
+        "Adrenal cortical hyperplasia"
+      ],
+      "answer": 1,
+      "explanation": "Gigantism is most frequently caused by a GH‑secreting pituitary adenoma (somatotroph adenoma) that produces excess growth hormone before epiphyseal closure.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "In a child with suspected gigantism, which laboratory finding best supports the diagnosis?",
+      "options": [
+        "Serum GH level that fails to suppress below 1 ng/mL after an oral glucose tolerance test",
+        "Elevated serum cortisol that does not suppress with dexamethasone",
+        "Low serum IGF‑1 with normal GH levels",
+        "High serum prolactin with normal GH"
+      ],
+      "answer": 0,
+      "explanation": "In GH excess, serum GH remains elevated and does not suppress below 1 ng/mL after a 75 g oral glucose load; IGF‑1 is also raised, confirming the diagnosis.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Which clinical feature distinguishes gigantism from acromegaly?",
+      "options": [
+        "Enlarged hands and feet",
+        "Coarse facial features",
+        "Excess linear growth leading to markedly increased height",
+        "Thickened skin"
+      ],
+      "answer": 2,
+      "explanation": "Gigantism occurs before epiphyseal plate closure, resulting in abnormal linear growth and extreme height, whereas acromegaly presents after closure with soft‑tissue overgrowth.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "What is the first‑line medical therapy for a GH‑secreting pituitary adenoma causing gigantism when surgery is not feasible?",
+      "options": [
+        "Octreotide (a somatostatin analog)",
+        "Levothyroxine replacement",
+        "Hydrocortisone supplementation",
+        "Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin analogues such as octreotide suppress GH secretion and are the preferred initial medical treatment when surgery cannot be performed or as adjunct therapy.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Which imaging modality is most appropriate to identify the lesion responsible for gigantism?",
+      "options": [
+        "Ultrasound of the abdomen",
+        "MRI of the sella turcica",
+        "CT scan of the thorax",
+        "X‑ray of the long bones"
+      ],
+      "answer": 1,
+      "explanation": "A pituitary macroadenoma is best visualized on magnetic resonance imaging (MRI) of the sella turcica, which delineates size and invasiveness.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "The negative feedback loop that is impaired in gigantism involves which hormone acting on the pituitary?",
+      "options": [
+        "Insulin‑like growth factor‑1 (IGF‑1)",
+        "Thyroxine (T4)",
+        "Cortisol",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "IGF‑1, produced in response to GH, normally exerts negative feedback on GH secretion; in GH‑secreting adenomas this feedback is overridden, leading to persistent GH release.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Which of the following is NOT a typical feature of gigantism?",
+      "options": [
+        "Marked increase in height due to long‑bone growth",
+        "Enlarged jaw (prognathism) developing early in childhood",
+        "Prominent frontal bossing and coarse facial features",
+        "Delayed epiphyseal closure"
+      ],
+      "answer": 2,
+      "explanation": "Coarse facial features and prognathism are characteristic of acromegaly after epiphyseal closure; in early gigantism, facial changes are minimal, making this option not typical.",
+      "topic": "Gigantism"
+    },
+    {
+      "question": "Which hormone deficiency is the most common cause of pituitary dwarfism?",
+      "options": [
+        "Growth hormone",
+        "Thyroxine",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Prolactin"
+      ],
+      "answer": 0,
+      "explanation": "Pituitary dwarfism results from insufficient secretion of growth hormone (GH) from the anterior pituitary, leading to proportionate short stature.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Achondroplasia, the most common form of disproportionate dwarfism, is caused by a mutation in which gene?",
+      "options": [
+        "FGFR3",
+        "COL1A1",
+        "Growth hormone receptor (GHR)",
+        "Parathyroid hormone (PTH)"
+      ],
+      "answer": 0,
+      "explanation": "Achondroplasia is due to activating mutations in the fibroblast growth factor receptor 3 (FGFR3) gene, which impairs endochondral bone growth.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Which clinical feature best distinguishes pituitary dwarfism from hypothyroid dwarfism?",
+      "options": [
+        "Delayed bone age",
+        "Coarse facial features",
+        "Proportionate short stature with normal thyroid function",
+        "Macroglossia"
+      ],
+      "answer": 2,
+      "explanation": "Pituitary dwarfism shows proportionate short stature and normal thyroid function, whereas hypothyroid dwarfism presents with delayed bone age and coarse facial features.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "The most appropriate treatment for a child diagnosed with growth hormone deficiency is:",
+      "options": [
+        "Levothyroxine therapy",
+        "Recombinant human growth hormone therapy",
+        "Corticosteroid replacement",
+        "Calcium and vitamin D supplementation"
+      ],
+      "answer": 1,
+      "explanation": "Recombinant human GH replaces the deficient hormone and can improve growth velocity and final adult height in GH‑deficient children.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Which diagnostic test is considered the gold standard for confirming growth hormone deficiency?",
+      "options": [
+        "Serum insulin‑like growth factor‑1 (IGF‑1) measurement",
+        "Growth hormone stimulation test (e.g., insulin tolerance test)",
+        "Magnetic resonance imaging of the pituitary",
+        "Bone age assessment by X‑ray"
+      ],
+      "answer": 1,
+      "explanation": "A GH stimulation test evaluates the capacity of the pituitary to secrete GH; a subnormal response confirms deficiency.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "In a patient with dwarfism due to GH deficiency, serum levels of which of the following are typically low?",
+      "options": [
+        "Insulin‑like growth factor‑1 (IGF‑1)",
+        "Triiodothyronine (T3)",
+        "Cortisol",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "GH stimulates hepatic production of IGF‑1; GH deficiency leads to low circulating IGF‑1 levels.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Which statement about dwarfism is FALSE?",
+      "options": [
+        "All forms of dwarfism are due to growth hormone deficiency",
+        "Achondroplasia is a form of disproportionate dwarfism",
+        "GH therapy can improve final height in GH‑deficient dwarfism",
+        "Pituitary dwarfism presents with proportionate short stature"
+      ],
+      "answer": 0,
+      "explanation": "Only some dwarfism cases (e.g., GH deficiency) are hormone‑related; many, such as achondroplasia, are genetic and not caused by GH deficiency.",
+      "topic": "Dwarfism"
+    },
+    {
+      "question": "Which of the following best describes a negative feedback loop in endocrine regulation?",
+      "options": [
+        "Hormone level rises, leading to further secretion of the same hormone",
+        "Hormone level falls, causing increased secretion of the same hormone",
+        "Hormone level rises, causing inhibition of releasing hormone and/or releasing hormone secretion",
+        "Hormone level remains unchanged, so no regulatory response occurs"
+      ],
+      "answer": 2,
+      "explanation": "In a negative feedback loop, an increase in the end‑product hormone suppresses the release of the releasing hormone (or the tropic hormone), thereby reducing its own further secretion.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "The primary feedback mechanism controlling thyroid hormone secretion involves which of the following actions?",
+      "options": [
+        "Elevated T3/T4 stimulate TRH release from the hypothalamus",
+        "Elevated T3/T4 inhibit TRH and TSH secretion",
+        "Low T3/T4 increase TSH release irrespective of TRH",
+        "T3/T4 have no effect on hypothalamic‑pituitary activity"
+      ],
+      "answer": 1,
+      "explanation": "High circulating T3/T4 exert negative feedback on both the hypothalamus (reducing TRH) and the anterior pituitary (reducing TSH), thereby lowering thyroid hormone production.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "Which physiological process is an example of a positive feedback loop in the endocrine system?",
+      "options": [
+        "Parathyroid hormone release in response to low blood calcium",
+        "Oxytocin release during uterine contractions in labor",
+        "Insulin secretion after a rise in blood glucose",
+        "Cortisol inhibition of ACTH secretion"
+      ],
+      "answer": 1,
+      "explanation": "During labor, stretch receptors in the uterus stimulate oxytocin release, which enhances uterine contractions, further stimulating oxytocin release – a classic positive feedback mechanism.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "Which statement about the hypothalamic‑pituitary‑adrenal (HPA) axis is FALSE?",
+      "options": [
+        "Cortisol exerts negative feedback on both hypothalamus and pituitary",
+        "ACTH stimulates cortisol release from the adrenal cortex",
+        "High cortisol levels stimulate CRH release from the hypothalamus",
+        "The axis exemplifies a multi‑level feedback loop"
+      ],
+      "answer": 2,
+      "explanation": "Cortisol actually suppresses CRH (and ACTH) release; it does not stimulate CRH. Hence the statement is false.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "During the menstrual cycle, the mid‑cycle surge of luteinizing hormone (LH) is triggered by a positive feedback loop involving which hormone?",
+      "options": [
+        "Progesterone",
+        "Estrogen",
+        "Follicle‑stimulating hormone (FSH)",
+        "Gonadotropin‑releasing hormone (GnRH)"
+      ],
+      "answer": 1,
+      "explanation": "A rapid rise in estradiol from the dominant follicle exerts positive feedback on the hypothalamus and pituitary, causing a surge in LH that leads to ovulation.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "In type 1 diabetes mellitus, which component of the glucose‑insulin feedback loop is primarily defective?",
+      "options": [
+        "Pancreatic β‑cell insulin secretion",
+        "Hepatic glucose uptake",
+        "Insulin receptor signaling in peripheral tissues",
+        "Glucagon secretion from α‑cells"
+      ],
+      "answer": 0,
+      "explanation": "Type 1 diabetes results from autoimmune destruction of β‑cells, abolishing insulin secretion and thus breaking the negative feedback that lowers blood glucose.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "Which of the following illustrates a negative feedback loop that operates directly at the endocrine gland, without hypothalamic involvement?",
+      "options": [
+        "Autocrine inhibition of insulin secretion by high insulin levels",
+        "Paracrine inhibition of glucagon by somatostatin from δ‑cells",
+        "Direct inhibition of parathyroid hormone (PTH) release by elevated blood calcium",
+        "Cortisol feedback on the anterior pituitary"
+      ],
+      "answer": 2,
+      "explanation": "High extracellular calcium directly suppresses PTH secretion from the parathyroid glands, providing a gland‑level negative feedback independent of hypothalamic control.",
+      "topic": "Hormonal feedback mechanisms"
+    },
+    {
+      "question": "Which of the following best describes negative feedback in endocrine regulation?",
+      "options": [
+        "Hormone secretion increases when its plasma level rises.",
+        "Hormone secretion decreases when its plasma level rises.",
+        "Hormone secretion is independent of plasma level.",
+        "Hormone secretion oscillates randomly."
+      ],
+      "answer": 1,
+      "explanation": "In negative feedback, the rise in a hormone’s plasma concentration suppresses further secretion of that hormone, restoring the level toward the set point.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "In the regulation of thyroid hormones, which gland releases the hormone that acts as the primary negative feedback signal to the hypothalamus and pituitary?",
+      "options": [
+        "Thyroid gland",
+        "Parathyroid gland",
+        "Adrenal cortex",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "Thyroid hormones (T3 and T4) produced by the thyroid gland feed back to the hypothalamus and pituitary to inhibit TRH and TSH release.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "A patient with primary hyperparathyroidism shows elevated serum calcium. Which of the following changes in parathyroid hormone (PTH) secretion is expected due to negative feedback?",
+      "options": [
+        "Increased PTH secretion",
+        "Decreased PTH secretion",
+        "No change in PTH secretion",
+        "Cyclical spikes in PTH secretion"
+      ],
+      "answer": 1,
+      "explanation": "High calcium levels suppress PTH release via negative feedback; however, in primary hyperparathyroidism the gland is autonomous and may not respond appropriately.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "Which of the following endocrine axes primarily operates via a negative feedback loop involving cortisol?",
+      "options": [
+        "Hypothalamic–pituitary–thyroid axis",
+        "Hypothalamic–pituitary–adrenal axis",
+        "Hypothalamic–pituitary–gonadal axis",
+        "Hypothalamic–pituitary–growth hormone axis"
+      ],
+      "answer": 1,
+      "explanation": "Cortisol released from the adrenal cortex inhibits CRH from the hypothalamus and ACTH from the pituitary, forming a classic negative feedback loop.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "In the regulation of blood glucose, insulin secretion is an example of negative feedback because:",
+      "options": [
+        "Insulin raises blood glucose, which then stimulates more insulin release.",
+        "Insulin lowers blood glucose, which then reduces further insulin release.",
+        "Insulin secretion is independent of blood glucose levels.",
+        "Insulin secretion is stimulated by glucagon."
+      ],
+      "answer": 1,
+      "explanation": "Elevated glucose stimulates insulin release; insulin then lowers glucose, which diminishes the stimulus for further insulin secretion.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "Which of the following statements is FALSE regarding negative feedback mechanisms?",
+      "options": [
+        "They maintain homeostasis by counteracting deviations from a set point.",
+        "They involve a stimulus that enhances the original change.",
+        "They are common in endocrine regulation.",
+        "They can involve multiple organs."
+      ],
+      "answer": 1,
+      "explanation": "Negative feedback opposes the initial change; a stimulus that enhances the original change describes positive feedback, not negative.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "A defect in the negative feedback regulation of the hypothalamic–pituitary–thyroid axis leads to which of the following clinical conditions?",
+      "options": [
+        "Cushing's disease",
+        "Addison's disease",
+        "Primary hypothyroidism",
+        "Hyperthyroidism due to thyroid adenoma"
+      ],
+      "answer": 2,
+      "explanation": "In primary hypothyroidism, low thyroid hormone fails to inhibit TRH and TSH, causing elevated TSH levels; the loss of effective negative feedback contributes to the disease picture.",
+      "topic": "Negative feedback"
+    },
+    {
+      "question": "Which pair of hormones exemplifies classic negative feedback coordination in blood glucose regulation?",
+      "options": [
+        "Insulin and Glucagon",
+        "ADH and Aldosterone",
+        "Thyroxine and TSH",
+        "Parathyroid hormone and Calcitonin"
+      ],
+      "answer": 0,
+      "explanation": "Insulin lowers blood glucose while glucagon raises it; their reciprocal actions constitute a negative feedback loop maintaining glucose homeostasis.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "During stress, the hypothalamus releases CRH which stimulates ACTH from the pituitary, leading to cortisol release from the adrenal cortex. Which statement best describes the coordination among these hormones?",
+      "options": [
+        "Cortisol inhibits CRH and ACTH secretion (negative feedback)",
+        "Cortisol stimulates CRH release from the hypothalamus",
+        "ACTH directly inhibits cortisol secretion",
+        "CRH directly stimulates cortisol release without ACTH"
+      ],
+      "answer": 0,
+      "explanation": "Elevated cortisol feeds back to suppress both CRH from the hypothalamus and ACTH from the pituitary, forming a negative‑feedback loop that limits further cortisol production.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "Which hormone acts as a counter‑regulatory hormone to parathyroid hormone (PTH) in maintaining serum calcium levels?",
+      "options": [
+        "Calcitonin",
+        "Insulin",
+        "Aldosterone",
+        "Growth hormone"
+      ],
+      "answer": 0,
+      "explanation": "PTH raises blood calcium, whereas calcitonin, secreted by thyroid C‑cells, lowers calcium, providing opposing actions for calcium homeostasis.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "The coordination between hypothalamic releasing hormones and pituitary tropic hormones is an example of:",
+      "options": [
+        "Neural‑hormonal integration",
+        "Autocrine signaling",
+        "Paracrine signaling",
+        "Endocrine feedback only"
+      ],
+      "answer": 0,
+      "explanation": "Hypothalamic neurons release releasing hormones into the portal circulation, which then act on the anterior pituitary; this links the nervous system with endocrine output, illustrating neural‑hormonal integration.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "In the regulation of thyroid hormone levels, which sequence correctly represents the hierarchical hormone coordination?",
+      "options": [
+        "TRH → TSH → T3/T4",
+        "TSH → TRH → T3/T4",
+        "T3/T4 → TRH → TSH",
+        "TSH → T3/T4 → TRH"
+      ],
+      "answer": 0,
+      "explanation": "The hypothalamus secretes TRH, stimulating the pituitary to release TSH, which in turn stimulates the thyroid gland to produce T3 and T4; this cascade reflects coordinated control.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "Which of the following best illustrates hormonal coordination between two different endocrine glands to regulate blood pressure?",
+      "options": [
+        "Aldosterone (adrenal cortex) and ADH (posterior pituitary) act together",
+        "Insulin and glucagon",
+        "Thyroxine and calcitonin",
+        "Growth hormone and IGF‑1"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone promotes sodium and water retention, while ADH enhances water reabsorption; their combined actions increase blood volume and pressure, showing inter‑gland hormonal coordination.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "Which scenario best demonstrates the difference between neural and hormonal coordination?",
+      "options": [
+        "Rapid pupil dilation via sympathetic nerves versus slower increase in plasma cortisol during stress",
+        "Release of insulin after a meal versus release of adrenaline during fight‑or‑flight",
+        "Secretion of melatonin from pineal gland versus secretion of oxytocin from posterior pituitary",
+        "Release of growth hormone during sleep versus release of glucagon during hypoglycemia"
+      ],
+      "answer": 0,
+      "explanation": "Pupil dilation is mediated by fast‑acting neural signals, whereas cortisol elevation involves a slower hormonal cascade, highlighting the temporal distinction between neural and hormonal coordination.",
+      "topic": "Hormone coordination"
+    },
+    {
+      "question": "Which statement correctly distinguishes neural from hormonal signaling in terms of speed of response?",
+      "options": [
+        "Neural signaling is slower than hormonal signaling.",
+        "Neural signaling is faster, occurring within milliseconds, whereas hormonal signaling takes seconds to minutes.",
+        "Both have similar speed of action.",
+        "Hormonal signaling is instantaneous."
+      ],
+      "answer": 1,
+      "explanation": "Neural impulses travel along axons and cause responses within milliseconds, while hormones released into the bloodstream reach target organs in seconds to minutes.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "Regarding target specificity, which statement is true?",
+      "options": [
+        "Hormones act only on cells that are directly connected via synapses.",
+        "Neurotransmitters affect all cells in the body.",
+        "Hormones can affect distant cells that possess specific receptors, while neurotransmitters act only on adjacent cells.",
+        "Both hormones and neurotransmitters act only on the cells that release them."
+      ],
+      "answer": 2,
+      "explanation": "Hormones circulate systemically and act on any cell with the appropriate receptor, whereas neurotransmitters act across a synaptic cleft on immediately adjacent postsynaptic cells.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "Which physiological response is primarily mediated by hormonal coordination rather than neural?",
+      "options": [
+        "Knee‑jerk reflex",
+        "Pupil dilation in response to bright light",
+        "Regulation of blood calcium concentration by parathyroid hormone",
+        "Immediate withdrawal from a hot surface"
+      ],
+      "answer": 2,
+      "explanation": "Parathyroid hormone is secreted into the blood and regulates calcium levels over minutes to hours, a classic hormonal control, unlike the rapid neural reflexes listed.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "What mechanism best explains why a hormone can produce a prolonged effect compared to a neurotransmitter?",
+      "options": [
+        "Hormones bind to intracellular receptors and modulate gene transcription, leading to long‑lasting protein synthesis.",
+        "Hormones are stored in vesicles and released instantly.",
+        "Hormones act on ion channels causing rapid depolarization.",
+        "Hormones are degraded within milliseconds."
+      ],
+      "answer": 0,
+      "explanation": "Many peptide and steroid hormones interact with intracellular receptors, altering gene expression and protein synthesis, which sustains their effects for a longer duration.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "Which statement correctly describes a typical difference in feedback regulation between neural and hormonal pathways?",
+      "options": [
+        "Neural pathways commonly employ negative feedback loops, whereas hormonal pathways rely exclusively on positive feedback.",
+        "Hormonal pathways often involve negative feedback loops to maintain homeostasis, while neural pathways typically use feed‑forward mechanisms.",
+        "Both pathways use only negative feedback.",
+        "Neural pathways have no feedback regulation."
+      ],
+      "answer": 1,
+      "explanation": "Hormonal systems frequently use negative feedback (e.g., thyroid axis), whereas neural circuits often operate via rapid feed‑forward signaling without the prolonged feedback loops characteristic of endocrine control.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "Which pair correctly matches the signaling molecule with its primary mode of transport in the body?",
+      "options": [
+        "Epinephrine – synaptic cleft diffusion",
+        "Acetylcholine – bloodstream",
+        "Insulin – bloodstream",
+        "Norepinephrine – intracellular vesicle transport"
+      ],
+      "answer": 2,
+      "explanation": "Insulin is a peptide hormone secreted by pancreatic β‑cells into the bloodstream, whereas acetylcholine and catecholamines act locally or are released into the synaptic cleft.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "In the integration of neural and hormonal coordination, the hypothalamus is best described as:",
+      "options": [
+        "A purely neural structure that does not secrete hormones",
+        "An endocrine gland that releases hormones directly into the bloodstream without neural input",
+        "A neuroendocrine interface that receives neural inputs and releases releasing or inhibiting hormones into the portal circulation",
+        "A muscle tissue that contracts in response to hormonal signals"
+      ],
+      "answer": 2,
+      "explanation": "The hypothalamus receives neural signals and secretes releasing or inhibiting hormones into the hypophyseal portal system, linking the nervous system with the endocrine system.",
+      "topic": "Neural versus hormonal coordination"
+    },
+    {
+      "question": "Which endocrine gland primarily regulates calcium homeostasis by secreting a hormone that increases blood calcium levels?",
+      "options": [
+        "Thyroid",
+        "Adrenal cortex",
+        "Parathyroid",
+        "Pancreas"
+      ],
+      "answer": 2,
+      "explanation": "The parathyroid glands secrete parathyroid hormone (PTH), which raises serum calcium by acting on bone, kidney, and intestine.",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Which gland releases its hormones directly into the systemic circulation without an intervening portal system?",
+      "options": [
+        "Anterior pituitary",
+        "Posterior pituitary",
+        "Thyroid",
+        "Pancreas"
+      ],
+      "answer": 1,
+      "explanation": "The posterior pituitary (neurohypophysis) stores oxytocin and vasopressin and releases them straight into the systemic blood.",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Which pair correctly matches an endocrine gland with its principal target organ?",
+      "options": [
+        "Thyroid – Bone",
+        "Adrenal medulla – Kidney",
+        "Pancreas – Liver",
+        "Parathyroid – Bone"
+      ],
+      "answer": 3,
+      "explanation": "Parathyroid hormone acts mainly on bone to stimulate osteoclast-mediated resorption, increasing calcium release.",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Which endocrine gland exhibits a dual mode of secretion, responding both to neural stimuli and releasing classic hormones?",
+      "options": [
+        "Thyroid",
+        "Adrenal medulla",
+        "Pancreas",
+        "Anterior pituitary"
+      ],
+      "answer": 1,
+      "explanation": "The adrenal medulla receives direct sympathetic innervation and releases catecholamines (epinephrine, norepinephrine) as a neuro‑endocrine response.",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Which gland secretes a hormone that raises blood glucose by stimulating glycogenolysis?",
+      "options": [
+        "Pancreas (glucagon)",
+        "Thyroid (thyroxine)",
+        "Adrenal cortex (cortisol)",
+        "Posterior pituitary (ADH)"
+      ],
+      "answer": 0,
+      "explanation": "Glucagon, produced by pancreatic α‑cells, promotes glycogen breakdown in liver, increasing blood glucose.",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Deficiency of which gland’s hormone is responsible for the clinical features of myxoedema?",
+      "options": [
+        "Thyroid",
+        "Parathyroid",
+        "Adrenal cortex",
+        "Pituitary"
+      ],
+      "answer": 0,
+      "explanation": "Myxoedema results from severe hypothyroidism, i.e., lack of thyroid hormones (T3/T4).",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Which endocrine gland stores its hormones in vesicles and releases them rapidly upon sympathetic stimulation?",
+      "options": [
+        "Adrenal cortex",
+        "Adrenal medulla",
+        "Thyroid",
+        "Pancreas"
+      ],
+      "answer": 1,
+      "explanation": "Chromaffin cells of the adrenal medulla store catecholamines in vesicles and secrete them quickly when sympathetic nerves fire.",
+      "topic": "Endocrine gland comparison"
+    },
+    {
+      "question": "Which hormone secreted by the anterior pituitary stimulates thyroid hormone synthesis?",
+      "options": [
+        "Thyroid‑stimulating hormone (TSH)",
+        "Adrenocorticotropic hormone (ACTH)",
+        "Growth hormone (GH)",
+        "Luteinizing hormone (LH)"
+      ],
+      "answer": 0,
+      "explanation": "TSH is released from the anterior pituitary and acts on the thyroid gland to promote synthesis and release of thyroxine (T4) and triiodothyronine (T3).",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "Which gland produces a hormone that directly increases renal tubular reabsorption of Na⁺?",
+      "options": [
+        "Adrenal cortex",
+        "Posterior pituitary",
+        "Thyroid gland",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "The adrenal cortex secretes aldosterone, a mineralocorticoid that enhances Na⁺ reabsorption and K⁺ excretion in the distal nephron.",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "Which hormone secreted by the pancreas lowers blood glucose by facilitating cellular uptake of glucose?",
+      "options": [
+        "Glucagon",
+        "Insulin",
+        "Somatostatin",
+        "Pancreatic polypeptide"
+      ],
+      "answer": 1,
+      "explanation": "Insulin, produced by β‑cells of the pancreatic islets, promotes glucose uptake in muscle and adipose tissue, thereby reducing blood glucose levels.",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "Which hormone from the gonads is primarily responsible for development of male secondary sexual characteristics?",
+      "options": [
+        "Estrogen",
+        "Progesterone",
+        "Testosterone",
+        "Luteinizing hormone (LH)"
+      ],
+      "answer": 2,
+      "explanation": "Testosterone, secreted by Leydig cells in the testes, drives the development of male secondary sexual traits such as facial hair, deep voice, and increased muscle mass.",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "Which hormone secreted by the pineal gland regulates circadian rhythms?",
+      "options": [
+        "Melatonin",
+        "Cortisol",
+        "Thyroxine (T4)",
+        "Parathyroid hormone (PTH)"
+      ],
+      "answer": 0,
+      "explanation": "Melatonin is produced by the pineal gland during darkness and synchronizes the body's internal clock to the light‑dark cycle.",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "Which hormone released by the posterior pituitary causes uterine contraction during labor?",
+      "options": [
+        "Oxytocin",
+        "Antidiuretic hormone (ADH)",
+        "Prolactin",
+        "Gonadotropin‑releasing hormone (GnRH)"
+      ],
+      "answer": 0,
+      "explanation": "Oxytocin is stored in the posterior pituitary and, when released, stimulates smooth muscle contraction of the uterus during parturition.",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "Which hormone secreted by the parathyroid gland raises blood calcium concentration?",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone (PTH)",
+        "Vitamin D₃ (calcitriol)",
+        "Aldosterone"
+      ],
+      "answer": 1,
+      "explanation": "Parathyroid hormone increases serum calcium by stimulating bone resorption, enhancing renal Ca²⁺ reabsorption, and activating vitamin D to improve intestinal absorption.",
+      "topic": "Hormone source-function comparison"
+    },
+    {
+      "question": "A newborn presenting with severe mental retardation, growth failure, and a protruding tongue is most likely suffering from which hormonal disorder?",
+      "options": [
+        "Cretinism due to thyroid hormone deficiency",
+        "Cushing's syndrome due to cortisol excess",
+        "Acromegaly due to growth hormone excess",
+        "Hyperparathyroidism due to PTH excess"
+      ],
+      "answer": 0,
+      "explanation": "Cretinism results from congenital hypothyroidism (deficiency of thyroid hormones) and manifests with growth failure, mental retardation, and a protruding tongue.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "Persistent elevation of which hormone is primarily responsible for the clinical features of Cushing's syndrome?",
+      "options": [
+        "Thyroxine",
+        "Cortisol",
+        "Growth hormone",
+        "Insulin"
+      ],
+      "answer": 1,
+      "explanation": "Cushing's syndrome is characterized by chronic excess of cortisol, often due to ACTH‑secreting pituitary adenoma or adrenal hyperfunction.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "In type 1 diabetes mellitus, the primary hormonal abnormality is:",
+      "options": [
+        "Excess glucagon",
+        "Deficiency of insulin",
+        "Excess cortisol",
+        "Deficiency of ADH"
+      ],
+      "answer": 1,
+      "explanation": "Type 1 diabetes mellitus is caused by autoimmune destruction of pancreatic β‑cells, leading to absolute insulin deficiency.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "A patient with enlarged hands, facial coarsening, and hypertension is most likely experiencing excess of which hormone after epiphyseal closure?",
+      "options": [
+        "Thyroxine",
+        "Growth hormone",
+        "Parathyroid hormone",
+        "Cortisol"
+      ],
+      "answer": 1,
+      "explanation": "After epiphyseal plates have fused, excess growth hormone causes acromegaly, presenting with enlarged extremities, coarse facial features, and metabolic disturbances.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "Hypercalcemia with bone pain and renal calculi is most commonly associated with over‑secretion of which hormone?",
+      "options": [
+        "Insulin",
+        "Parathyroid hormone",
+        "Thyroid‑stimulating hormone",
+        "Adrenocorticotropic hormone"
+      ],
+      "answer": 1,
+      "explanation": "Hyperparathyroidism leads to elevated PTH levels, increasing bone resorption and renal calcium reabsorption, producing hypercalcemia, bone pain, and kidney stones.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "Tetany, carpopedal spasm, and prolonged QT interval are clinical manifestations of deficiency of which hormone?",
+      "options": [
+        "Parathyroid hormone",
+        "Growth hormone",
+        "Cortisol",
+        "Thyroxine"
+      ],
+      "answer": 0,
+      "explanation": "Hypoparathyroidism causes low serum calcium, resulting in neuromuscular irritability manifested as tetany, carpopedal spasm, and ECG changes such as a prolonged QT interval.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "Central diabetes insipidus is characterized by polyuria and polydipsia due to deficiency of which hormone?",
+      "options": [
+        "Antidiuretic hormone (ADH)",
+        "Aldosterone",
+        "Insulin",
+        "Thyroxine"
+      ],
+      "answer": 0,
+      "explanation": "Central diabetes insipidus arises from insufficient secretion of ADH (vasopressin) from the posterior pituitary, leading to inability to concentrate urine.",
+      "topic": "Hormone-disorder relationships"
+    },
+    {
+      "question": "In the NCERT diagram of the thyroid gland, which hormone is secreted by the parafollicular (C) cells?",
+      "options": [
+        "Thyroxine (T4)",
+        "Triiodothyronine (T3)",
+        "Calcitonin",
+        "Thyroid‑stimulating hormone (TSH)"
+      ],
+      "answer": 2,
+      "explanation": "Parafollicular cells (C cells) of the thyroid synthesize and release calcitonin, which lowers blood calcium levels.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "The NCERT cross‑sectional diagram of the adrenal gland shows three cortical zones. Which zone is primarily responsible for cortisol secretion?",
+      "options": [
+        "Zona glomerulosa",
+        "Zona fasciculata",
+        "Zona reticularis",
+        "Adrenal medulla"
+      ],
+      "answer": 1,
+      "explanation": "Cortisol is produced mainly in the zona fasciculata, the middle layer of the adrenal cortex.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "According to the NCERT diagram of calcium homeostasis, parathyroid hormone (PTH) acts on several target organs. Which of the following actions is directly stimulated by PTH?",
+      "options": [
+        "Increased renal reabsorption of calcium",
+        "Enhanced hepatic synthesis of cholesterol",
+        "Increased insulin secretion from pancreatic β‑cells",
+        "Stimulation of thyroid follicular cells to release T3/T4"
+      ],
+      "answer": 0,
+      "explanation": "PTH increases calcium reabsorption in the distal convoluted tubule of the kidney, helping raise blood calcium levels.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "In the NCERT schematic of the hypothalamic‑pituitary axis, which hypothalamic releasing hormone specifically stimulates the secretion of ACTH from the anterior pituitary?",
+      "options": [
+        "Corticotropin‑releasing hormone (CRH)",
+        "Thyrotropin‑releasing hormone (TRH)",
+        "Gonadotropin‑releasing hormone (GnRH)",
+        "Growth‑hormone‑releasing hormone (GHRH)"
+      ],
+      "answer": 0,
+      "explanation": "CRH released from the hypothalamus travels to the anterior pituitary and triggers the release of ACTH.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "The NCERT diagram of the pancreas shows islets of Langerhans containing different cell types. Which cell type is responsible for glucagon secretion?",
+      "options": [
+        "β‑cells",
+        "α‑cells",
+        "δ‑cells",
+        "PP cells"
+      ],
+      "answer": 1,
+      "explanation": "α‑cells located in the islets of Langerhans secrete glucagon, which raises blood glucose levels.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "In the NCERT feedback loop diagram for thyroid hormones, what happens to TSH secretion when circulating levels of T3 and T4 are elevated?",
+      "options": [
+        "TSH secretion increases",
+        "TSH secretion decreases",
+        "TSH secretion remains unchanged",
+        "TSH secretion fluctuates randomly"
+      ],
+      "answer": 1,
+      "explanation": "High plasma T3/T4 exert negative feedback on the anterior pituitary, suppressing TSH release.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "The NCERT comparison chart of neural versus hormonal coordination highlights differences in response time. Which statement correctly describes hormonal coordination?",
+      "options": [
+        "It elicits a faster response than neural coordination",
+        "It produces a slower but longer‑lasting response",
+        "Its response time is identical to neural signaling",
+        "Hormonal coordination does not involve specific receptors"
+      ],
+      "answer": 1,
+      "explanation": "Hormonal signals travel through the bloodstream, resulting in slower onset but prolonged effects compared to rapid neural transmission.",
+      "topic": "NCERT diagram revision"
+    },
+    {
+      "question": "A 45-year-old woman presents with weight gain, central obesity, facial rounding, and purple striae. Which endocrine disorder is most likely?",
+      "options": [
+        "Cushing's syndrome",
+        "Addison's disease",
+        "Hyperthyroidism",
+        "Diabetes mellitus"
+      ],
+      "answer": 0,
+      "explanation": "Weight gain, central obesity, moon face, and purple abdominal striae are classic clinical features of Cushing's syndrome due to excess cortisol.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "A 30-year-old man complains of heat intolerance, weight loss despite increased appetite, and tremors. Laboratory tests show low TSH and elevated T3/T4 levels. Which condition does this picture represent?",
+      "options": [
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Cretinism",
+        "Myxoedema"
+      ],
+      "answer": 1,
+      "explanation": "Low TSH with high thyroid hormones indicates primary hyperthyroidism, which presents with heat intolerance, weight loss, increased appetite, and tremors.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "A 10-year-old child from an iodine‑deficient region presents with a diffuse, smooth enlargement of the thyroid without nodules. Which statement best explains the pathogenesis of this goitre?",
+      "options": [
+        "Autoimmune destruction of thyroid follicles",
+        "Excess dietary iodine leading to hyperplasia",
+        "Compensatory hypertrophy due to decreased thyroid hormone synthesis",
+        "Neoplastic transformation of follicular cells"
+      ],
+      "answer": 2,
+      "explanation": "Iodine deficiency reduces thyroid hormone synthesis, prompting the thyroid gland to hypertrophy and hyperplasia to maintain hormone output, producing a diffuse goitre.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "A patient with chronic adrenal insufficiency shows hyperpigmentation, hypotension, and hyponatremia. Which hormone elevation is primarily responsible for the skin hyperpigmentation?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "ACTH",
+        "Epinephrine"
+      ],
+      "answer": 2,
+      "explanation": "In primary adrenal insufficiency, low cortisol leads to increased ACTH secretion; ACTH shares a precursor with melanocyte‑stimulating hormone, causing hyperpigmentation.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "A 55-year-old man with long‑standing diabetes mellitus presents with polyuria, polydipsia, and blurred vision. Urine analysis reveals glucosuria. Which mechanism distinguishes diabetes mellitus from diabetes insipidus?",
+      "options": [
+        "Deficiency of ADH",
+        "Deficiency of insulin",
+        "Excess of glucagon",
+        "Increased renal threshold for glucose"
+      ],
+      "answer": 1,
+      "explanation": "Diabetes mellitus is characterized by insulin deficiency or resistance leading to hyperglycemia and glucosuria, whereas diabetes insipidus involves ADH deficiency without glucose in urine.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "A 25-year-old woman has enlarged hands and feet, coarse facial features, and a pituitary adenoma on MRI. Which hormone is most likely overproduced?",
+      "options": [
+        "Prolactin",
+        "Growth hormone",
+        "ACTH",
+        "Thyroid‑stimulating hormone"
+      ],
+      "answer": 1,
+      "explanation": "Enlargement of extremities and coarse facial features in an adult indicate acromegaly, caused by excess growth hormone secretion from a pituitary adenoma.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "In the hypothalamic‑pituitary‑thyroid axis, an increase in circulating T3/T4 levels will most directly cause which feedback action?",
+      "options": [
+        "Increased TRH release from the hypothalamus",
+        "Increased TSH release from the pituitary",
+        "Decreased TSH release from the pituitary",
+        "Increased thyroid hormone synthesis"
+      ],
+      "answer": 2,
+      "explanation": "Elevated T3/T4 exert negative feedback on the pituitary, suppressing TSH secretion to maintain hormonal homeostasis.",
+      "topic": "NEET application-based endocrine questions"
+    },
+    {
+      "question": "Which of the following best illustrates the difference between neural and hormonal coordination?",
+      "options": [
+        "Reflex arc causing rapid muscle contraction versus cortisol release during stress",
+        "Action potential propagation versus diffusion of neurotransmitters",
+        "Synaptic transmission versus paracrine signaling",
+        "Autonomic nervous system versus endocrine pancreas"
+      ],
+      "answer": 0,
+      "explanation": "Neural coordination (reflex arc) produces an immediate response, while hormonal coordination (cortisol release) is slower but longer‑lasting, highlighting the key distinction.",
+      "topic": "NEET application-based endocrine questions"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 25,
+    "mcqCount": 178
+  }
+}
