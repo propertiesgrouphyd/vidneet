@@ -1,0 +1,2986 @@
+{
+  "day": 92,
+  "courseDate": "2026-12-15",
+  "publishAt": "2026-12-15T06:00:00+05:30",
+  "title": "Day 92 – Limitations of Simple Mendelian Inheritance",
+  "introduction": "This lesson examines why Mendel’s monohybrid and dihybrid ratios cannot explain several inheritance patterns observed in humans and plants, introducing concepts essential for NEET‑UG.",
+  "sections": [
+    {
+      "topic": "Limitations of simple Mendelian inheritance",
+      "heading": "Why Mendelian Laws Are Not Sufficient",
+      "content": "Mendel’s laws assume two alleles per locus, complete dominance and independent assortment. Many traits violate these assumptions. Incomplete dominance (e.g., snapdragon flower colour) shows heterozygotes with an intermediate phenotype, indicating that neither allele is fully dominant. Codominance (e.g., ABO blood groups) produces phenotypes where both alleles are expressed simultaneously, as seen in AB blood type. Multiple‑allele systems such as the ABO blood group involve more than two alleles at a single locus, generating three phenotypes (A, B, O) from six possible genotypes. Pleiotropy occurs when a single gene influences multiple, seemingly unrelated traits; phenylketonuria (PKU) exemplifies this, where a mutation in the PAH gene affects amino‑acid metabolism and leads to intellectual disability if untreated. Polygenic inheritance and continuous variation arise when several genes contribute additively to a trait, producing a bell‑shaped distribution as illustrated by human skin colour and height. NCERT examples (e.g., coat colour in mice, human eye colour) further demonstrate deviations from simple ratios, reinforcing the need to study non‑Mendelian patterns for accurate NEET preparation.",
+      "keyPoints": [
+        "Incomplete dominance gives intermediate phenotypes – snapdragon (red × white → pink).",
+        "Codominance shows simultaneous expression – ABO blood group AB phenotype.",
+        "Multiple alleles at one locus generate more than three genotypes – ABO blood groups (IA, IB, i).",
+        "Pleiotropy: one gene affects multiple traits – PKU affects metabolism and cognition.",
+        "Polygenic inheritance produces continuous variation – height, skin colour.",
+        "NCERT examples illustrate deviations from 3:1 or 9:3:3:1 ratios."
+      ],
+      "neetTips": [
+        "Memorise snapdragon and ABO examples; they are classic NEET questions.",
+        "Link genotype to phenotype for blood groups: IAIB = AB, IAi = A, ii = O.",
+        "Remember PKU as a pleiotropic disorder; treatment relevance may appear.",
+        "Practice drawing polygenic curves; recognise normal distribution patterns.",
+        "Use NCERT inheritance tables for quick revision of non‑Mendelian cases."
+      ]
+    },
+    {
+      "topic": "Incomplete dominance",
+      "heading": "Incomplete Dominance and Associated Non‑Mendelian Patterns",
+      "content": "Incomplete dominance occurs when the heterozygote expresses an intermediate phenotype between the two homozygotes, indicating that neither allele is completely dominant. The textbook example is the snapdragon (Antirrhinum majus) where crossing red‑flowered (RR) with white‑flowered (rr) plants yields pink‑flowered (Rr) offspring. This pattern differs from codominance, where both alleles are fully expressed, as seen in the AB blood group where IA and IB alleles produce a phenotype with both A and B antigens. The ABO system also illustrates multiple alleles (IA, IB, i) at a single locus, generating four phenotypes (A, B, AB, O) from three genotypes. Understanding genotype‑phenotype relationships is crucial: IAIA or IAi → type A, IBIB or IBi → type B, IAIB → type AB, ii → type O. Pleiotropy, where one gene influences multiple traits, is exemplified by phenylketonuria (PKU); a single mutant PAH gene leads to elevated phenylalanine, intellectual disability, and skin lesions. Polygenic inheritance involves several genes contributing additively to a trait, producing continuous variation such as human height or skin colour. NCERT provides examples like seed colour in peas (multiple genes) and flower colour in morning glories, reinforcing the quantitative nature of polygenic traits. Together, these concepts expand the Mendelian framework and are high‑yield for NEET.",
+      "keyPoints": [
+        "Incomplete dominance yields an intermediate phenotype (e.g., pink snapdragon).",
+        "Codominance shows simultaneous expression of both alleles (e.g., AB blood group).",
+        "ABO blood group is a classic multiple‑allele system with three alleles producing four phenotypes.",
+        "Pleiotropy: one gene affecting multiple traits (PKU as a clinical example).",
+        "Polygenic inheritance results in continuous variation (height, skin colour).",
+        "NCERT examples illustrate quantitative traits and multiple‑allele inheritance."
+      ],
+      "neetTips": [
+        "Memorise the snapdragon cross (RR×rr→Rr pink) to quickly identify incomplete dominance questions.",
+        "Link genotype to phenotype for ABO groups; remember IA and IB are co‑dominant, i is recessive.",
+        "For pleiotropy, associate PKU with a single‑gene defect causing multiple systemic effects.",
+        "When faced with quantitative traits, recall polygenic additive effect and normal distribution.",
+        "Use NCERT examples as model diagrams for drawing inheritance patterns in answer sheets."
+      ]
+    },
+    {
+      "topic": "Intermediate phenotype",
+      "heading": "Intermediate Phenotype and Related Non‑Mendelian Patterns",
+      "content": "An intermediate phenotype arises when heterozygotes display a trait value between the two homozygotes, a hallmark of incomplete dominance. In snapdragons (Antirrhinum majus) the red (RR) × white (rr) cross yields pink (Rr) flowers, illustrating that neither allele is completely dominant. Codominance differs: both alleles are fully expressed in the heterozygote, as seen in the ABO blood group where IA and IB alleles produce the AB phenotype with both A and B antigens on red cells. Multiple alleles extend this concept; the ABO system involves three alleles (IA, IB, i) at a single locus, generating four phenotypes (A, B, AB, O) with distinct genotype‑phenotype relationships. Pleiotropy occurs when one gene influences multiple phenotypic traits; phenylketonuria (PKU) exemplifies this, where a single mutation in the PAH gene leads to elevated phenylalanine, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves several genes contributing additively to a trait, producing continuous variation such as human height or skin colour. NCERT examples include flower colour in petunias (incomplete dominance) and coat colour in cattle (multiple alleles). Understanding these patterns clarifies why some traits deviate from classic Mendelian ratios and equips students to tackle NEET questions on inheritance complexities.",
+      "keyPoints": [
+        "Intermediate phenotype = heterozygote shows a blend of parental traits (incomplete dominance)",
+        "Snapdragon pink flower (Rr) is the classic incomplete dominance example",
+        "Codominance: both alleles expressed (ABO blood group IA + IB = AB)",
+        "Multiple alleles at one locus generate more than three phenotypes (e.g., IA, IB, i)",
+        "Genotype‑phenotype mapping in ABO: IAIA/IAi → A, IBIB/IBi → B, IAIB → AB, ii → O",
+        "Pleiotropy: one gene → multiple traits (PKU affects cognition, skin, and metabolism)",
+        "Polygenic traits show continuous variation and are governed by additive gene effects",
+        "NCERT inheritance examples illustrate incomplete dominance (petunia) and multiple alleles (cattle coat colour)"
+      ],
+      "neetTips": [
+        "Memorise the snapdragon and ABO examples; they are frequently asked directly",
+        "When a question mentions ‘both antigens present’, think codominance",
+        "Link genotype to phenotype tables for ABO to avoid confusion between IA/IB and i alleles",
+        "Recall PKU as a classic pleiotropic disorder for clinical‑genetics questions",
+        "For polygenic traits, focus on the concept of additive effects and normal distribution"
+      ]
+    },
+    {
+      "topic": "Snapdragon flower inheritance",
+      "heading": "Incomplete Dominance, Codominance and Multiple Alleles Illustrated by Snapdragon and ABO Blood Groups",
+      "content": "In snapdragon (Antirrhinum majus) the flower colour allele for red (R) is incompletely dominant over the white allele (r). Heterozygotes (Rr) display pink flowers, a phenotype intermediate between the two homozygotes (RR – red, rr – white). This classic case exemplifies incomplete dominance, where the heterozygous phenotype is a blend rather than a dominant expression. The same principle underlies many NCERT examples of quantitative traits. Codominance differs: both alleles are fully expressed in the heterozygote. The human ABO blood group system is the textbook codominant example; alleles IA and IB are co‑expressed, producing blood type AB, while the recessive i allele yields type O when homozygous (ii). The ABO system also illustrates multiple‑allele inheritance, where more than two alleles (IA, IB, i) segregate at a single locus, generating three phenotypes (A, B, AB, O) from six possible genotypes (IAIA, IAi, IBIB, IBi, IAIB, ii). Genotype‑phenotype relationships in blood groups are straightforward: IA and IB encode distinct glycosyltransferases, i encodes a non‑functional enzyme. Pleiotropy is seen when a single gene influences multiple traits; phenylketonuria (PKU) is a classic metabolic disorder where mutations in the PAH gene affect phenylalanine metabolism, leading to intellectual disability, skin pigmentation changes and eczema. Polygenic inheritance involves many genes each contributing a small effect, producing continuous variation as observed in human height, skin colour and quantitative traits in plants. Such traits follow a normal distribution and are described by the additive model. NCERT examples include seed colour in peas (multiple alleles) and flower colour in morning glory (incomplete dominance). Understanding these mechanisms is essential for interpreting genotype‑phenotype maps, predicting inheritance patterns, and solving NEET‑style problems.",
+      "keyPoints": [
+        "Incomplete dominance: heterozygote phenotype is intermediate (snapdragon pink)",
+        "Codominance: both alleles expressed equally (ABO blood type AB)",
+        "Multiple alleles at one locus generate >2 phenotypes (IA, IB, i)",
+        "Genotype‑phenotype mapping in ABO: IAIA/IAi → A, IBIB/IBi → B, IAIB → AB, ii → O",
+        "Pleiotropy: one gene affecting several traits (PKU)",
+        "Polygenic inheritance produces continuous variation (height, skin colour)",
+        "NCERT examples reinforce these concepts"
+      ],
+      "neetTips": [
+        "Memorise the snapdragon genotype‑phenotype table (RR‑red, Rr‑pink, rr‑white) for quick recall",
+        "Link codominance and multiple‑allele concepts through the ABO system – a high‑yield NEET topic",
+        "Remember that PKU is a pleiotropic disorder; focus on the single‑gene‑multiple‑effects idea",
+        "For polygenic traits, think of additive gene effects and normal distribution curves"
+      ]
+    },
+    {
+      "topic": "Monohybrid cross in incomplete dominance",
+      "heading": "Monohybrid Cross in Incomplete Dominance",
+      "content": "Incomplete dominance occurs when the heterozygote shows a phenotype intermediate between the two homozygotes. In a classic snapdragon (Antirrhinum majus) cross, red‑flowered (RR) × white‑flowered (rr) plants produce F1 hybrids (Rr) with pink flowers, demonstrating the intermediate phenotype. The F2 generation from self‑pollinating the pink plants yields a phenotypic ratio of 1 red : 2 pink : 1 white, reflecting the genotypic ratio 1 RR : 2 Rr : 1 rr. Unlike complete dominance, no allele completely masks the other; both contribute to the phenotype. Codominance, another non‑Mendelian pattern, differs as both alleles are fully expressed in the heterozygote (e.g., ABO blood group where IA and IB produce AB phenotype). The ABO system exemplifies multiple alleles: three alleles (IA, IB, i) segregate at a single locus, generating six possible genotypes but only four phenotypes (A, B, AB, O). Understanding genotype‑phenotype relationships is crucial; for instance, IAIA or IAi give type A, IBIB or IBi give type B, IAIB gives AB, and ii gives O. Pleiotropy occurs when a single gene influences multiple traits; phenylketonuria (PKU) is a classic example where a mutation in the PAH gene leads to elevated phenylalanine levels, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves several genes contributing additively to a trait, producing continuous variation such as human height or skin colour. NCERT provides examples like seed colour in peas (multiple alleles) and flower colour in morning glories (incomplete dominance) to illustrate these concepts. Mastery of these patterns enables accurate prediction of phenotypic ratios and interpretation of clinical genetics questions in NEET.",
+      "keyPoints": [
+        "Incomplete dominance yields an intermediate phenotype (e.g., pink snapdragon from RR × rr).",
+        "F2 ratio for incomplete dominance is 1:2:1 phenotypically and genotypically.",
+        "Codominance shows simultaneous expression of both alleles (e.g., AB blood type).",
+        "ABO blood group is a classic multiple‑allele system with three alleles at one locus.",
+        "Pleiotropy: one gene affecting multiple traits (PKU as example).",
+        "Polygenic inheritance produces continuous variation (height, skin colour).",
+        "NCERT examples reinforce incomplete dominance, codominance and multiple alleles."
+      ],
+      "neetTips": [
+        "Remember the 1:2:1 phenotypic ratio for incomplete dominance when solving monohybrid cross questions.",
+        "Link genotype to phenotype clearly for ABO groups; IA and IB are co‑dominant over i.",
+        "For pleiotropy, focus on single‑gene disorders that affect several systems (e.g., PKU).",
+        "Identify polygenic traits by their bell‑shaped distribution rather than discrete ratios."
+      ]
+    },
+    {
+      "topic": "Phenotypic ratio in incomplete dominance",
+      "heading": "Understanding Phenotypic Ratios in Incomplete Dominance",
+      "content": "Incomplete dominance occurs when the heterozygote expresses a phenotype intermediate between the two homozygotes. In a monohybrid cross Hh × Hh (where H = dominant allele, h = recessive allele) the genotypic ratio is 1 HH : 2 Hh : 1 hh. Because HH and hh give distinct phenotypes and Hh gives an intermediate phenotype, the phenotypic ratio becomes 1 : 2 : 1. The classic Snapdragon (Antirrhinum majus) cross illustrates this: red‑flowered (RR) × white‑flowered (rr) → all pink (Rr) in F1; self‑pollination of F1 yields red : pink : white in a 1 : 2 : 1 ratio. Comparing with codominance (e.g., ABO blood groups) and multiple‑allele systems helps avoid confusion: in codominance both alleles are fully expressed (AB blood type), while in incomplete dominance the heterozygote phenotype is blended. Understanding these ratios aids interpretation of NCERT inheritance examples and NEET‑style questions on genotype‑phenotype relationships.",
+      "keyPoints": [
+        "Incomplete dominance yields an intermediate phenotype in heterozygotes",
+        "Monohybrid cross Hh × Hh gives a 1:2:1 phenotypic ratio (dominant : intermediate : recessive)",
+        "Snapdragon (red × white → pink) is the textbook example",
+        "Contrast with codominance where both alleles are expressed (e.g., AB blood group)",
+        "Multiple‑allele systems can produce more than three phenotypes but follow similar ratio principles"
+      ],
+      "neetTips": [
+        "Remember the 1:2:1 phenotypic ratio for Hh × Hh in incomplete dominance; it is a high‑frequency NEET fact",
+        "Link the snapdragon example to the term ‘blended phenotype’ to avoid mixing with codominance",
+        "When faced with genotype‑phenotype tables, first identify if the heterozygote is intermediate (incomplete) or shows both traits (codominant)"
+      ]
+    },
+    {
+      "topic": "Genotypic ratio in incomplete dominance",
+      "heading": "Understanding Genotypic Ratios in Incomplete Dominance",
+      "content": "Incomplete dominance occurs when the heterozygous phenotype is intermediate between the two homozygous phenotypes. In a monohybrid cross (Aa × Aa) the genotypic ratio remains the Mendelian 1 AA : 2 Aa : 1 aa, but the phenotypic expression differs: AA shows the dominant phenotype, aa the recessive phenotype, and Aa an intermediate phenotype. The snapdragon (Antirrhinum majus) flower colour illustrates this: red (RR), white (rr) and pink (Rr). Because the heterozygote expresses a blend, the phenotypic ratio becomes 1 red : 2 pink : 1 white, while the underlying genotypic ratio stays 1:2:1. Understanding this distinction is crucial for interpreting inheritance patterns such as codominance, multiple alleles (e.g., ABO blood groups), and polygenic traits that also rely on accurate genotype counting.",
+      "keyPoints": [
+        "Incomplete dominance yields an intermediate heterozygous phenotype.",
+        "Genotypic ratio in a monohybrid cross remains 1:2:1 (AA:Aa:aa).",
+        "Phenotypic ratio changes to 1:2:1 when heterozygote is distinct (e.g., pink snapdragon).",
+        "Genotype counting is essential for analysing codominance and multiple‑allele systems."
+      ],
+      "neetTips": [
+        "Remember: genotype ratio is always 1:2:1 for a single gene with two alleles, regardless of dominance type.",
+        "Link the snapdragon example to ABO blood group calculations where three alleles produce six genotypes.",
+        "When solving NEET questions, first write down all possible genotypes before converting to phenotypes.",
+        "Practice converting genotypic ratios to phenotypic ratios for incomplete dominance, codominance and multiple‑allele cases."
+      ]
+    },
+    {
+      "topic": "Codominance",
+      "heading": "Codominance and Multiple‑Allele Systems",
+      "content": "Codominance occurs when two different alleles at a locus are both fully expressed in the heterozygote, producing a phenotype that shows both parental traits simultaneously. Unlike incomplete dominance, where the heterozygote displays an intermediate phenotype, codominance retains the distinct characteristics of each allele. The classic human example is the ABO blood group system: the I^A and I^B alleles are codominant, so genotype I^A I^B results in blood type AB, expressing both A and B antigens on red cells. The O allele (i) is recessive to both A and B. This system illustrates multiple alleles (more than two) at a single locus, a concept frequently tested in NEET. Understanding genotype‑phenotype relationships in codominant traits is essential for solving inheritance problems, especially those involving blood group compatibility, paternity testing, and disease association studies such as the link between certain blood groups and susceptibility to infections. The same principle applies to other codominant traits like the Roan coat colour in cattle and the MN blood group system. Mastery of Punnett squares for codominant crosses and the ability to interpret phenotypic ratios are critical skills for the exam.",
+      "keyPoints": [
+        "Codominance: both alleles expressed equally in heterozygote",
+        "Difference from incomplete dominance: no intermediate phenotype",
+        "ABO blood group: I^A and I^B are codominant, I^O is recessive",
+        "Multiple alleles can exist at a single locus (e.g., A, B, O)",
+        "Genotype‑phenotype mapping in codominant systems is direct",
+        "Punnett squares for codominant crosses yield distinct phenotypic classes"
+      ],
+      "neetTips": [
+        "Memorise the ABO genotype‑phenotype table (AA, AO → A; BB, BO → B; AB → AB; OO → O)",
+        "Remember that codominance shows both traits, not a blend—use this to eliminate answer choices",
+        "When solving blood‑group problems, treat each allele as independently expressed",
+        "Draw clear Punnett squares; label alleles to avoid confusion between codominant and recessive",
+        "Link codominance to multiple‑allele concepts; many NEET questions combine both ideas"
+      ]
+    },
+    {
+      "topic": "Both alleles expressed simultaneously",
+      "heading": "Simultaneous Allele Expression: Incomplete Dominance, Codominance & Multiple Alleles",
+      "content": "Incomplete dominance occurs when heterozygotes display an intermediate phenotype between the two homozygotes. The classic snapdragon (Antirrhinum majus) example shows red (RR) × white (rr) producing pink (Rr) flowers, illustrating a 1:2:1 phenotypic ratio. Codominance is distinct; both alleles are fully expressed in the heterozygote. Human ABO blood groups exemplify this: IA and IB alleles are co‑dominant, giving type AB phenotype where both A and B antigens appear on red cells. Multiple alleles refer to more than two allelic forms at a single locus, as seen in the ABO system (IA, IB, i). Genotype‑phenotype relationships in blood groups follow IAIA/IAi = type A, IBIB/IBi = type B, IAIB = type AB, ii = type O. Pleiotropy describes a single gene affecting multiple traits; phenylketonuria (PKU) is a classic case where a mutation in the PAH gene leads to elevated phenylalanine, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves many genes each contributing a small effect, producing continuous variation such as human height or skin colour. NCERT examples include flower colour in petunias (incomplete dominance) and coat colour in cattle (multiple alleles). Understanding these patterns clarifies why some traits do not follow simple 3:1 Mendelian segregation and prepares students for complex NEET questions.",
+      "keyPoints": [
+        "Incomplete dominance yields an intermediate phenotype (e.g., pink snapdragon) with a 1:2:1 ratio",
+        "Codominance shows both alleles equally in the phenotype (e.g., AB blood group)",
+        "Multiple alleles at one locus generate more than three phenotypes (e.g., IA, IB, i)",
+        "ABO genotype‑phenotype mapping: IAIA/IAi = A, IBIB/IBi = B, IAIB = AB, ii = O",
+        "Pleiotropy: one gene influences several traits (PKU as a model)",
+        "Polygenic traits produce continuous variation and follow normal distribution",
+        "NCERT provides classic examples of incomplete dominance (petunia) and multiple alleles (cattle coat colour)"
+      ],
+      "neetTips": [
+        "Memorise the snapdragon cross (R × r → Rr pink) for quick recall of incomplete dominance",
+        "Link ABO phenotypes to their genotypes; draw a Punnett square for AB cross‑questions",
+        "Remember PKU as a pleiotropic disorder; associate elevated phenylalanine with neurological symptoms",
+        "For polygenic traits, focus on additive gene effects and environmental modulation",
+        "Practice NCERT examples; they often appear verbatim in NEET papers"
+      ]
+    },
+    {
+      "topic": "AB blood group",
+      "heading": "ABO Blood Group System – A Model of Codominance and Multiple Alleles",
+      "content": "The ABO system is controlled by a single gene (I) with three alleles: I^A, I^B and i (O). I^A and I^B are codominant, each producing distinct A and B antigens on red‑cell membranes; the i allele is recessive and yields no antigen. Consequently, four phenotypes arise: A (I^A I^A or I^A i), B (I^B I^B or I^B i), AB (I^A I^B) and O (ii). This illustrates multiple‑allele inheritance and a clear genotype‑phenotype correlation. Codominance is also seen in the snapdragon flower where red (R) and white (W) alleles produce pink (RW) heterozygotes, a classic incomplete dominance example. Incomplete dominance, where heterozygotes display an intermediate phenotype, contrasts with codominance where both alleles are fully expressed. The ABO locus also demonstrates pleiotropy: the same gene influences antigen expression on red cells and secretor status in saliva. Single‑gene disorders such as phenylketonuria (PKU) highlight how a mutation in the PAH gene (multiple alleles possible) leads to a metabolic defect, reinforcing the importance of genotype‑phenotype links. Polygenic inheritance and continuous variation are illustrated by traits like skin colour, where many genes each contribute small effects, producing a spectrum rather than discrete categories. NCERT examples (e.g., flower colour in Mirabilis jalapa) reinforce these concepts, showing that inheritance patterns extend beyond simple Mendelian ratios.",
+      "keyPoints": [
+        "Three alleles (I^A, I^B, i) at a single locus produce four blood groups",
+        "I^A and I^B are codominant; i is recessive",
+        "AB phenotype results from heterozygous codominance (I^A I^B)",
+        "Multiple‑allele systems expand Mendelian ratios",
+        "Incomplete dominance yields intermediate phenotypes (e.g., snapdragon)",
+        "Pleiotropy: one gene affecting multiple traits (ABO antigens and secretor status)",
+        "PKU exemplifies a single‑gene disorder with multiple mutant alleles",
+        "Polygenic traits generate continuous variation (e.g., skin colour)",
+        "NCERT inheritance examples illustrate non‑Mendelian patterns"
+      ],
+      "neetTips": [
+        "Memorise the genotype‑phenotype table for ABO groups – it is a frequent MCQ source",
+        "Link codominance (AB) with multiple alleles to avoid confusion with incomplete dominance",
+        "Remember that i is recessive to both I^A and I^B",
+        "Use the snapdragon example to differentiate incomplete dominance from codominance",
+        "Recall PKU as a clinical illustration of a single‑gene disorder with multiple alleles"
+      ]
+    },
+    {
+      "topic": "ABO blood group system",
+      "heading": "ABO Blood Group System: Codominance, Multiple Alleles and Clinical Relevance",
+      "content": "The ABO locus has three alleles: I^A, I^B and i (O). I^A and I^B are codominant to each other, while i is recessive to both. Genotype‑phenotype mapping: I^A I^A or I^A i → blood type A; I^B I^B or I^B i → type B; I^A I^B → type AB (both antigens expressed); i i → type O (no antigen). This pattern exemplifies codominance because both A and B antigens are simultaneously expressed on the surface of red cells in the heterozygote. The system also illustrates multiple‑allele inheritance, as three alleles segregate in a single locus. Inheritance follows Mendelian segregation of alleles but phenotypic ratios deviate from simple monohybrid expectations because of the extra allele. Clinical importance: anti‑A and anti‑B antibodies are naturally occurring IgM; transfusion compatibility depends on antigen‑antibody matching. The ABO system is used in paternity testing and forensic identification. Connections to other non‑Mendelian concepts: Incomplete dominance (e.g., snapdragon flower colour) shows blended phenotype when heterozygous; codominance (ABO) shows full expression of both alleles. Pleiotropy is illustrated by phenylketonuria (PKU), where a single mutant PAH gene affects multiple systems (neurological, skin pigmentation). Polygenic inheritance and continuous variation are seen in traits like skin colour, height, and eye colour, where many genes contribute additive effects, unlike the discrete ABO phenotypes. NCERT examples such as human blood groups and coat colour in mice reinforce these principles.",
+      "keyPoints": [
+        "Three alleles (I^A, I^B, i) at a single locus produce four phenotypes",
+        "I^A and I^B are codominant; i is recessive to both",
+        "Genotype‑phenotype mapping: AA/ AO → A, BB/ BO → B, AB → AB, OO → O",
+        "ABO exemplifies multiple‑allele inheritance and codominance",
+        "Transfusion compatibility hinges on antigen‑antibody specificity",
+        "Incomplete dominance (snapdragon) and codominance (ABO) are distinct non‑Mendelian patterns",
+        "Pleiotropy: single gene (PAH) causing PKU affects multiple traits",
+        "Polygenic traits show continuous variation, unlike discrete blood groups"
+      ],
+      "neetTips": [
+        "Memorise the genotype‑phenotype table for quick recall in MCQs",
+        "Remember that codominance means both alleles are fully expressed (AB blood type)",
+        "Link ABO inheritance to the concept of multiple alleles when solving pedigree problems",
+        "Distinguish incomplete dominance (blended phenotype) from codominance (both phenotypes visible)",
+        "Use the clinical relevance of ABO (transfusion reactions) as a hook for high‑yield questions"
+      ]
+    },
+    {
+      "topic": "Multiple alleles",
+      "heading": "Multiple Alleles in Human and Plant Genetics",
+      "content": "Multiple alleles refer to the presence of more than two allelic forms for a single gene in a population. The classic human example is the ABO blood group system, where the I gene has three alleles: I^A, I^B and i. Genotype‑phenotype relationships are: I^A I^A or I^A i → type A; I^B I^B or I^B i → type B; I^A I^B → type AB (codominance of A and B antigens); i i → type O (recessive). This illustrates codominance and multiple alleles together. Incomplete dominance is exemplified by the snapdragon (Antirrhinum) flower colour: homozygous red (RR) × homozygous white (WW) yields heterozygous pink (RW) where neither allele is completely dominant. Pleiotropy occurs when a single gene influences multiple phenotypic traits; phenylketonuria (PKU) is a metabolic disorder caused by mutations in the PAH gene, leading to elevated phenylalanine, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves several genes each contributing a small effect, producing continuous variation such as human height or skin colour. NCERT provides examples like seed colour in peas (multiple alleles) and skin colour in humans (polygenic). Understanding these mechanisms is essential for interpreting genotype‑phenotype correlations in NEET questions.",
+      "keyPoints": [
+        "Multiple alleles involve >2 allelic forms; ABO blood group is the prime human example.",
+        "Codominance: both alleles expressed (AB blood type).",
+        "Incomplete dominance: heterozygote phenotype intermediate (snapdragon pink).",
+        "Pleiotropy: one gene → multiple traits (PKU).",
+        "Polygenic inheritance produces continuous traits (height, skin colour).",
+        "Genotype‑phenotype mapping in ABO: I^A I^B = AB, I^A i = A, I^B i = B, i i = O."
+      ],
+      "neetTips": [
+        "Memorise the ABO genotype‑phenotype table; it recurs in many NEET questions.",
+        "Link snapdragon pink flowers to incomplete dominance; remember the R × W cross.",
+        "Treat codominance and multiple alleles together when the question mentions simultaneous expression of two antigens.",
+        "Recall PKU as a classic pleiotropic disorder for clinical genetics questions.",
+        "For polygenic traits, focus on additive effect and normal distribution patterns."
+      ]
+    },
+    {
+      "topic": "IA allele",
+      "heading": "IA allele – a key example of codominance and multiple‑allele inheritance",
+      "content": "The IA allele encodes the A antigen on red‑blood‑cell membranes. In the ABO blood‑group system three alleles (IA, IB, i) segregate at a single locus, a classic case of multiple‑allele inheritance. IA and IB are codominant: heterozygotes IAIB express both A and B antigens, giving blood type AB. The i allele is recessive; ii genotype yields type O with no antigen. This codominant relationship contrasts with incomplete dominance, where heterozygotes display an intermediate phenotype, exemplified by the snapdragon flower (R‑red, r‑white, Rr‑pink). Multiple alleles extend beyond ABO; other loci may have >2 functional variants, influencing phenotype diversity. Pleiotropy occurs when a single allele, such as the mutant PAH gene causing phenylketonuria (PKU), affects multiple traits (neurological deficits and metabolic abnormalities). Polygenic inheritance involves many genes each contributing small effects, producing continuous variation as seen in human height or skin colour; NCERT cites examples like grain colour in wheat. Understanding genotype‑phenotype relationships, especially in blood groups, aids in clinical genetics and transfusion medicine. The IA allele thus illustrates how a single gene can participate in codominance, multiple‑allele systems, and broader non‑Mendelian patterns.",
+      "keyPoints": [
+        "IA and IB are codominant; both antigens appear in IAIB genotype",
+        "i allele is recessive, producing type O when homozygous",
+        "ABO system exemplifies multiple‑allele inheritance at one locus",
+        "Incomplete dominance (snapdragon) yields intermediate phenotype, unlike codominance",
+        "Pleiotropy: single gene mutation (PAH) can cause PKU affecting metabolism and neurodevelopment",
+        "Polygenic traits generate continuous variation; many genes with additive effects",
+        "NCERT examples: grain colour, human skin colour illustrate polygenic inheritance"
+      ],
+      "neetTips": [
+        "Remember IA ⊥ IB (codominant) vs. IA > i (dominant) for quick blood‑group questions",
+        "Link snapdragon pink phenotype to incomplete dominance to avoid confusion with codominance",
+        "For ABO genotype‑phenotype mapping, memorize IA + IB = AB, IA + i = A, IB + i = B, i + i = O",
+        "Pleiotropy often appears in NEET questions; associate PKU with PAH gene defect",
+        "When faced with continuous variation, identify polygenic inheritance rather than single‑gene effects"
+      ]
+    },
+    {
+      "topic": "IB allele",
+      "heading": "IB allele – Incomplete Dominance, Codominance & Multiple Alleles",
+      "content": "The IB allele is a classic example of incomplete dominance where heterozygotes (IBi) display an intermediate phenotype between the two homozygotes (IBIB – red flower, ii – white flower). In snapdragon (Antirrhinum majus) the crossing of red (RR) and white (WW) yields pink (RW) offspring, illustrating that neither allele is completely dominant. Codominance occurs when both alleles are fully expressed in the heterozygote, as seen in the ABO blood group system: IA and IB are codominant, producing blood type AB, while i is recessive. Multiple alleles refer to more than two allelic forms at a locus, exemplified by the three alleles (IA, IB, i) governing blood groups. The genotype‑phenotype relationship in blood groups follows: IAIA or IAi → type A; IBIB or IBi → type B; IAIB → type AB; ii → type O. Pleiotropy describes a single gene influencing multiple phenotypic traits; phenylketonuria (PKU) is a pleiotropic disorder where a mutation in the PAH gene leads to elevated phenylalanine, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves several genes contributing additively to a trait, producing continuous variation such as human height or skin colour. NCERT examples include flower colour in petunias (incomplete dominance) and coat colour in rabbits (multiple alleles). Understanding these mechanisms is essential for interpreting inheritance patterns in NEET questions.",
+      "keyPoints": [
+        "Incomplete dominance: heterozygote phenotype intermediate (e.g., snapdragon pink)",
+        "Codominance: both alleles expressed equally (e.g., ABO blood type AB)",
+        "Multiple alleles: more than two alleles at a locus (IA, IB, i)",
+        "Blood group genotype‑phenotype mapping is a high‑yield NEET topic",
+        "Pleiotropy: one gene → multiple traits (PKU)",
+        "Polygenic traits produce continuous variation (height, skin colour)",
+        "NCERT examples reinforce concepts of non‑Mendelian inheritance"
+      ],
+      "neetTips": [
+        "Memorise the snapdragon cross (R × W → RW pink) for incomplete dominance questions",
+        "Recall IA + IB = AB; i is recessive to both IA and IB for blood group problems",
+        "Link PKU to pleiotropy: single gene defect causing metabolic and phenotypic effects",
+        "For polygenic traits, focus on additive gene action and normal distribution patterns",
+        "Use NCERT examples as quick recall for exam‑style diagrams"
+      ]
+    },
+    {
+      "topic": "i allele",
+      "heading": "i allele – significance in ABO blood group inheritance",
+      "content": "The i allele is the recessive allele at the I locus that encodes the absence of A or B antigens on red‑cell membranes, giving the O blood group (genotype ii). The I locus is a classic example of multiple‑allele inheritance: three alleles (IA, IB, i) segregate in a single population. IA and IB are codominant; heterozygotes IAIB express both A and B antigens (AB blood group). The i allele is recessive to both IA and IB, so only ii individuals lack antigens. This system illustrates codominance (IA and IB), multiple alleles (three functional alleles) and genotype‑phenotype relationships used in NEET questions. Incomplete dominance, though not directly involved in ABO, is exemplified by the snapdragon flower where heterozygotes show an intermediate phenotype. Pleiotropy is seen when a single gene influences multiple traits, e.g., the gene causing phenylketonuria (PKU) affects amino‑acid metabolism and neurodevelopment. PKU is an autosomal recessive disorder; the mutant allele behaves like a recessive allele similar to i in blood groups. Polygenic inheritance and continuous variation are illustrated by traits such as skin colour, height and eye colour, where many genes contribute additive effects, a concept reinforced by NCERT examples of quantitative traits. Understanding these non‑Mendelian patterns helps link genotype to phenotype across diverse biological contexts.",
+      "keyPoints": [
+        "i allele (ii) produces O blood group due to lack of A/B antigens",
+        "IA and IB are codominant; IAIB = AB phenotype",
+        "Three alleles at a single locus constitute multiple‑allele inheritance",
+        "Incomplete dominance produces intermediate phenotypes (snapdragon example)",
+        "Pleiotropy: one gene affecting multiple traits (e.g., PKU)",
+        "Polygenic traits show continuous variation (height, skin colour)",
+        "NCERT provides quantitative trait examples for polygenic inheritance"
+      ],
+      "neetTips": [
+        "Memorise the IA, IB, i hierarchy: IA > i, IB > i, IA = IB (codominant)",
+        "Link the snapdragon example to incomplete dominance for quick recall",
+        "Remember PKU as a pleiotropic recessive disorder when answering genotype‑phenotype questions",
+        "For blood groups, always write genotype‑phenotype pairs (IAIA/IAi = A, IBIB/IBi = B, IAIB = AB, ii = O)",
+        "Use NCERT polygenic examples to identify continuous variation patterns"
+      ]
+    },
+    {
+      "topic": "Blood group genotypes",
+      "heading": "Blood Group Genotypes – Codominance, Multiple Alleles and Related Concepts",
+      "content": "The ABO blood group system is a classic example of codominance and multiple‑allele inheritance. Three alleles (IA, IB, i) reside at a single locus; IA and IB are codominant to each other and both are dominant over i. Consequently, genotype IAIB yields phenotype AB (both A and B antigens expressed), IAi gives type A, IBi gives type B, and ii results in type O. This illustrates how a single locus can produce four phenotypes, a hallmark of multiple‑allele systems. Incomplete dominance, exemplified by the snapdragon flower (R = red, r = white, Rr = pink), contrasts with codominance because heterozygotes display an intermediate phenotype rather than both parental traits. Pleiotropy occurs when one gene influences multiple phenotypic traits; phenylketonuria (PKU) is a classic case where a single defective PAH gene leads to elevated phenylalanine, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves many genes each contributing a small effect, producing continuous variation such as human skin colour or height. NCERT provides examples like seed colour in peas (multiple genes) and human blood group inheritance to illustrate these principles. Understanding genotype‑phenotype relationships, especially in the ABO system, is essential for solving NEET questions on blood compatibility, transfusion reactions, and genetic counselling.",
+      "keyPoints": [
+        "Three alleles (IA, IB, i) at one locus generate four blood group phenotypes",
+        "IA and IB are codominant; both dominate over i",
+        "ABO system exemplifies multiple‑allele inheritance",
+        "Incomplete dominance (snapdragon) shows intermediate phenotype, unlike codominance",
+        "Pleiotropy: one gene (PAH) affects several traits, e.g., PKU",
+        "Polygenic traits produce continuous variation (e.g., skin colour)",
+        "NCERT examples link blood groups, seed colour, and polygenic traits"
+      ],
+      "neetTips": [
+        "Memorise the IA > i, IB > i dominance hierarchy for quick phenotype prediction",
+        "Remember AB phenotype arises only from IAIB genotype – a key codominance clue",
+        "Link PKU to pleiotropy when a question asks for a single‑gene‑multiple‑effect scenario",
+        "For polygenic questions, focus on additive effects and normal distribution patterns",
+        "Use the ABO chart to eliminate impossible genotypes in pedigree analysis"
+      ]
+    },
+    {
+      "topic": "Blood group phenotypes",
+      "heading": "Blood Group Phenotypes – Codominance, Multiple Alleles and Related Non‑Mendelian Concepts",
+      "content": "The ABO blood group is controlled by a single locus (I) with three alleles: I^A, I^B and i. I^A and I^B are codominant to each other and both are dominant over i, which is recessive. Consequently, six phenotypes arise: A (I^A I^A or I^A i), B (I^B I^B or I^B i), AB (I^A I^B) and O (ii). This illustrates codominance (both A and B antigens expressed on AB cells) and the multiple‑allele concept (more than two alleles in the population). Incomplete dominance, exemplified by the snapdragon flower (red × white → pink), differs because heterozygotes show an intermediate phenotype, not a simultaneous expression. Pleiotropy is highlighted by phenylketonuria (PKU), where a single mutant PAH gene affects amino‑acid metabolism, leading to mental retardation, skin pigmentation changes and eczema. Polygenic inheritance and continuous variation are seen in traits such as skin colour and height, where many genes contribute additive effects, producing a bell‑shaped distribution rather than discrete classes. NCERT examples (e.g., coat colour in mice, human eye colour) reinforce the idea that real‑world inheritance often deviates from simple Mendelian ratios, requiring consideration of gene interactions, multiple alleles, and environmental modulation.",
+      "keyPoints": [
+        "ABO locus has three alleles (I^A, I^B, i) showing codominance and multiple‑allele inheritance",
+        "Genotype‑phenotype mapping: I^A I^A/I^A i → type A, I^B I^B/I^B i → type B, I^A I^B → type AB, ii → type O",
+        "Incomplete dominance produces intermediate phenotypes (snapdragon pink) unlike codominance",
+        "Pleiotropy: one gene (PAH) can affect multiple traits, exemplified by PKU",
+        "Polygenic traits generate continuous variation; many loci with additive effects",
+        "NCERT inheritance examples illustrate deviations from simple Mendelian ratios"
+      ],
+      "neetTips": [
+        "Memorise the I^A, I^B, i allele hierarchy for quick phenotype prediction",
+        "Remember that AB phenotype is the only case of true codominance in humans",
+        "Link PKU to pleiotropy to answer mechanism‑based questions",
+        "For polygenic traits, focus on the concept of additive gene action and normal distribution"
+      ]
+    },
+    {
+      "topic": "Universal donor concept",
+      "heading": "Understanding the Universal Donor in ABO Blood Groups",
+      "content": "The ABO blood group system is controlled by a single locus with three alleles: I^A, I^B and i. I^A and I^B are codominant, while i is recessive to both. Genotypes I^AI^A or I^Ai produce phenotype A; I^BI^B or I^Bi produce phenotype B; I^AI^B produces AB (codominance); and ii produces O. The O phenotype lacks A and B antigens on red cells, making it immunologically neutral and capable of being transfused into any recipient – the \"universal donor\". Inheritance follows Mendelian segregation of multiple alleles: each parent contributes one allele, and the offspring genotype is the combination of the two. The universal donor concept is clinically important because O‑negative blood lacks A, B, and Rh antigens, reducing the risk of allo‑immune reactions. Understanding this example reinforces the role of multiple alleles and codominance in human genetics, and provides a model for interpreting other NEET‑focused inheritance patterns such as the snapdragon flower colour (incomplete dominance) and phenylketonuria (recessive disorder).",
+      "keyPoints": [
+        "ABO locus has three alleles: I^A, I^B, i",
+        "I^A and I^B are codominant; i is recessive to both",
+        "Genotype ii gives phenotype O – the universal donor",
+        "O‑negative blood lacks A, B and Rh antigens, minimizing transfusion reactions",
+        "Multiple‑allele inheritance follows Mendelian segregation"
+      ],
+      "neetTips": [
+        "Memorise the genotype‑phenotype table for ABO groups; it is a frequent NEET diagram question",
+        "Remember that O is recessive (ii) – any presence of I^A or I^B masks the i allele",
+        "Link the universal donor concept to clinical scenarios (blood transfusion) to earn extra marks",
+        "Practice Punnett squares with three alleles to avoid confusion with simple two‑allele crosses"
+      ]
+    },
+    {
+      "topic": "Universal recipient concept",
+      "heading": "Understanding the Universal Recipient in the ABO Blood Group System",
+      "content": "The ABO blood group is determined by a single gene with three alleles: I^A, I^B (co‑dominant) and i (recessive). Genotypes I^AI^A or I^Ai produce phenotype A; I^BI^B or I^Bi produce phenotype B; I^AI^B produces phenotype AB; ii produces phenotype O. Because both A and B antigens are expressed on the surface of red cells in the AB genotype, individuals with blood group AB possess no anti‑A or anti‑B antibodies in plasma, making them universal recipients for red‑cell transfusion. Conversely, group O lacks A and B antigens and carries anti‑A and anti‑B antibodies, serving as the universal donor. Understanding Mendelian segregation of these alleles (I^A, I^B, i) and the co‑dominant relationship explains why AB individuals can receive any ABO type, a fact frequently tested in NEET through clinical scenarios and inheritance problems. The concept also connects to broader topics such as multiple‑allele inheritance, genotype‑phenotype mapping, and the importance of Rh factor in complete compatibility.",
+      "keyPoints": [
+        "ABO blood group is controlled by three alleles (I^A, I^B, i) with co‑dominance of I^A and I^B",
+        "Genotype I^AI^B yields phenotype AB, the universal recipient",
+        "AB individuals lack anti‑A and anti‑B antibodies, allowing transfusion of any ABO red cells",
+        "Group O (ii) is the universal donor because it lacks A/B antigens but has anti‑A and anti‑B antibodies",
+        "Multiple‑allele inheritance leads to six possible genotypes but only four phenotypes",
+        "Transfusion compatibility depends on both ABO and Rh (D) status"
+      ],
+      "neetTips": [
+        "Memorize the genotype‑phenotype table for ABO; it speeds up inheritance calculations",
+        "Remember: universal recipient = AB, universal donor = O – a classic NEET quick‑recall pair",
+        "When solving pedigree problems, treat I^A and I^B as co‑dominant alleles and i as recessive",
+        "Link the concept to clinical questions on blood transfusion emergencies"
+      ]
+    },
+    {
+      "topic": "Blood transfusion compatibility",
+      "heading": "Genetic Basis of Blood Transfusion Compatibility",
+      "content": "Blood group antigens are classic examples of codominance and multiple‑allele inheritance. The ABO system is controlled by the I gene with three alleles (I^A, I^B, i). I^A and I^B are codominant, producing A and B antigens respectively, while i is recessive, giving the O phenotype. The resulting genotype‑phenotype map (I^A I^A, I^A i → type A; I^B I^B, I^B i → type B; I^A I^B → type AB; i i → type O) determines which red cells can be transfused without hemolysis. The Rh factor (D antigen) follows simple dominance (D dominant over d). Incomplete dominance, illustrated by snapdragon flower colour (red × white → pink), is not directly involved in ABO but helps understand intermediate phenotypes that can arise in other blood group systems. Multiple alleles also appear in the MNS, Kell and Duffy systems, expanding compatibility considerations. Pleiotropy is exemplified by the HBB gene, where a single mutation causes sickle‑cell disease and confers malaria resistance, influencing transfusion decisions in endemic regions. Phenylketonuria, a single‑gene disorder, underscores the importance of metabolic screening before transfusion in newborns. Polygenic inheritance and continuous variation, such as serum protein levels, affect minor antigen expression and can modify transfusion reactions. NCERT examples of inheritance (e.g., coat colour in mice) reinforce the principles of allele interaction that underlie blood group genetics.",
+      "keyPoints": [
+        "ABO blood group is a codominant, multiple‑allele system (I^A, I^B, i).",
+        "Rh(D) antigen follows simple dominance (D > d).",
+        "Genotype‑phenotype mapping is crucial for safe donor‑recipient matching.",
+        "Incomplete dominance (snapdragon) illustrates intermediate phenotypes, useful for understanding other blood group systems.",
+        "Multiple alleles exist in several minor blood group systems, expanding compatibility checks.",
+        "Pleiotropy (e.g., HBB) can affect transfusion outcomes in specific populations.",
+        "Polygenic traits cause quantitative variation in minor antigens, influencing reaction severity.",
+        "NCERT inheritance examples reinforce allele interaction concepts."
+      ],
+      "neetTips": [
+        "Memorise the ABO genotype‑phenotype table; it is a frequent NEET diagram question.",
+        "Remember that AB individuals are universal recipients and O individuals are universal donors for the ABO system.",
+        "Link codominance (ABO) with snapdragon incomplete dominance to avoid confusion in exams.",
+        "Highlight Rh compatibility separately; Rh‑negative patients need Rh‑negative blood.",
+        "Practice drawing Punnett squares for multiple‑allele crosses to predict blood group ratios."
+      ]
+    },
+    {
+      "topic": "Pleiotropy",
+      "heading": "Definition, Mechanism and Classical Examples",
+      "content": "A pleiotropic gene encodes a product that participates in more than one biochemical pathway or structural component, thereby producing multiple phenotypic effects. The same mutant allele can alter enzyme activity, hormone synthesis, or structural proteins, leading to seemingly unrelated traits. Classic NEET‑relevant examples include: • Phenylketonuria (PAH gene mutation) – elevated phenylalanine, intellectual disability, fair skin, and eczema. • Sickle‑cell disease (β‑globin gene) – abnormal hemoglobin, hemolytic anemia, and resistance to malaria. • Albinism (TYR gene) – lack of melanin in skin, hair, and eyes, plus visual defects. Pleiotropy is distinguished from polygenic inheritance (many genes affect one trait) and from multiple alleles (different alleles at a locus). In clinical genetics, recognizing pleiotropic patterns aids in diagnosis and genetic counseling.",
+      "keyPoints": [
+        "One gene can affect multiple, seemingly unrelated phenotypic traits.",
+        "Pleiotropic effects arise when a gene product participates in several biochemical pathways.",
+        "Phenylketonuria and sickle‑cell disease are prototypical NEET examples of pleiotropy.",
+        "Pleiotropy differs from polygenic inheritance and multiple‑allele systems."
+      ],
+      "neetTips": [
+        "Remember the PAH gene example – it links metabolic, dermatological and neurological signs; a typical NEET clue.",
+        "When a question lists diverse symptoms from a single disorder, consider pleiotropy before assuming multiple genes.",
+        "Link the term ‘pleiotropy’ to ‘one gene – many effects’; contrast with ‘polygenic’ (many genes – one effect)."
+      ]
+    },
+    {
+      "topic": "One gene multiple effects",
+      "heading": "Concepts of One Gene Multiple Effects",
+      "content": "Incomplete dominance occurs when heterozygotes display an intermediate phenotype; the classic snapdragon (Antirrhinum majus) flower colour shows red (RR) × white (rr) producing pink (Rr). Codominance is manifested when both alleles are fully expressed in the heterozygote, exemplified by the AB blood group where IAIB genotype yields the AB phenotype. Multiple alleles refer to more than two allelic forms at a locus, as seen in the ABO blood group system (IA, IB, i) producing four phenotypes (A, B, AB, O) with genotype‑phenotype relationships governed by co‑dominance of IA and IB over i. Pleiotropy describes a single gene influencing multiple, seemingly unrelated traits; phenylketonuria (PKU) caused by mutations in the PAH gene leads to elevated phenylalanine, intellectual disability, and skin pigmentation changes. Polygenic inheritance involves several genes each contributing a small effect, generating continuous variation such as human height or skin colour; NCERT examples include grain colour in wheat and seed shape in peas. These mechanisms expand the classical Mendelian view and are frequently tested in NEET questions.",
+      "keyPoints": [
+        "Incomplete dominance gives an intermediate phenotype (e.g., pink snapdragon)",
+        "Codominance shows simultaneous expression of both alleles (e.g., AB blood group)",
+        "Multiple alleles at one locus produce more than three phenotypes (e.g., ABO system)",
+        "Pleiotropy: one gene affects multiple traits (e.g., PKU)",
+        "Polygenic inheritance results in continuous variation (e.g., height)",
+        "Genotype‑phenotype mapping in blood groups follows IA>i, IB>i, IA and IB co‑dominant",
+        "NCERT examples illustrate polygenic traits and multiple‑allele systems"
+      ],
+      "neetTips": [
+        "Remember the snapdragon example for incomplete dominance; colour is additive R + r = pink",
+        "ABO blood group is a classic codominance + multiple‑allele case; memorize IA, IB dominance over i",
+        "Link PKU to pleiotropy: single gene defect → metabolic, neurological, dermatological signs",
+        "For polygenic traits, focus on additive gene action and environmental modulation",
+        "NEET often asks genotype‑phenotype tables; practice converting IAIB genotypes to phenotypes"
+      ]
+    },
+    {
+      "topic": "Phenylketonuria",
+      "heading": "Genetic Basis, Clinical Manifestations and NEET Relevance",
+      "content": "PKU results from loss‑of‑function mutations in the PAH gene located on chromosome 12q23.2, inherited in an autosomal recessive manner. Homozygous or compound heterozygous individuals lack functional phenylalanine hydroxylase, causing phenylalanine accumulation and reduced tyrosine synthesis. Elevated phenylalanine is neurotoxic, leading to intellectual disability, microcephaly, seizures, fair skin, and eczema if untreated. Newborn screening (Guthrie test) detects elevated phenylalanine levels; early dietary restriction of phenylalanine prevents neurocognitive damage. PKU illustrates pleiotropy: a single gene defect produces multiple phenotypic effects (neurological, dermatological, pigmentation). The disorder follows Mendelian recessive segregation, but its phenotypic spectrum and management are high‑yield for NEET questions that integrate genetics, metabolism, and clinical biochemistry.",
+      "keyPoints": [
+        "PKU is an autosomal recessive disorder caused by PAH gene mutations.",
+        "Deficient phenylalanine hydroxylase leads to phenylalanine buildup and tyrosine deficiency.",
+        "Clinical features include intellectual disability, eczema, fair skin, and seizures.",
+        "Newborn screening (Guthrie test) enables early detection and dietary intervention.",
+        "PKU is a classic example of pleiotropy – one gene affecting multiple systems."
+      ],
+      "neetTips": [
+        "Remember PKU follows a 1:2:1 genotype ratio (AA, Aa, aa) with only aa showing disease.",
+        "Link the enzyme defect to the metabolic pathway: phenylalanine → tyrosine via PAH (requires BH4).",
+        "High‑yield fact: dietary phenylalanine restriction prevents neurodamage – a common NEET clinical scenario.",
+        "Recall that PKU demonstrates pleiotropy; NEET often asks for multiple phenotypic outcomes of a single gene defect."
+      ]
+    },
+    {
+      "topic": "Polygenic inheritance",
+      "heading": "Polygenic Inheritance and Continuous Variation",
+      "content": "In polygenic inheritance, two or more loci, each with additive effects, contribute to a quantitative trait such as skin colour, eye colour, height or weight. Each allele typically has a small effect; the total phenotype is the sum of all allele contributions. Because many gene combinations are possible, the phenotypic distribution approximates a normal (bell‑shaped) curve when environmental influence is minimal. The NCERT textbook illustrates this with examples like human skin colour, where multiple alleles at several loci (e.g., S1, S2, S3) interact to give a continuous range of shades. Unlike Mendelian traits, polygenic traits do not follow simple dominant‑recessive ratios, and they are highly susceptible to environmental modulation, leading to phenotypic plasticity. The concept of \"multiple alleles\" at a single locus (e.g., ABO blood group) differs from polygenic inheritance, which requires several loci acting together. Understanding polygenic inheritance is essential for interpreting quantitative trait loci (QTL) studies and for solving NEET problems involving continuous variation and population genetics.",
+      "keyPoints": [
+        "Multiple genes, each with additive effect, determine a quantitative trait",
+        "Phenotypic distribution of polygenic traits is normally distributed",
+        "Environmental factors modify the expressed phenotype",
+        "NCERT example: skin colour involves several loci (S1, S2, S3)",
+        "Polygenic traits differ from single‑locus multiple‑allele systems like ABO"
+      ],
+      "neetTips": [
+        "Remember that polygenic traits produce a continuous range, not discrete categories",
+        "Link the bell‑shaped curve to the additive action of many alleles",
+        "Use NCERT examples (skin colour, eye colour) to visualize gene‑dose effects",
+        "In NEET questions, identify keywords such as \"multiple genes\" or \"continuous variation\" to select polygenic inheritance"
+      ]
+    },
+    {
+      "topic": "Quantitative inheritance",
+      "heading": "Quantitative Inheritance: Polygenes, Multiple Alleles and Related Phenomena",
+      "content": "Quantitative inheritance refers to traits governed by several genes (polygenes) each contributing a small effect, producing a continuous distribution of phenotypes such as height or skin colour. Polygenic inheritance often follows additive gene action; the sum of allelic effects yields the phenotype, leading to normal distribution in populations. Incomplete dominance is a form of partial dominance where heterozygotes display an intermediate phenotype, exemplified by the snapdragon (Antirrhinum majus) flower colour: RR = red, Rr = pink, rr = white. Codominance occurs when both alleles are fully expressed in the heterozygote, as seen in the ABO blood group system: IA and IB alleles are co‑dominant, producing AB phenotype, while i is recessive. Multiple alleles refer to more than two allelic forms at a locus, illustrated by the three ABO alleles (IA, IB, i) and the four blood group phenotypes (A, B, AB, O). The genotype‑phenotype relationship in blood groups follows simple dominance (IA > i, IB > i) and codominance (IA + IB = AB). Pleiotropy describes a single gene influencing multiple phenotypic traits; phenylketonuria (PKU) is a classic example where a mutation in the PAH gene leads to elevated phenylalanine, intellectual disability, and skin lesions. Polygenic traits often show continuous variation, modified by environmental factors, and are exemplified by NCERT examples such as plant height in peas and human skin colour. These concepts collectively explain why many NEET‑tested traits deviate from classic Mendelian ratios.",
+      "keyPoints": [
+        "Quantitative traits are controlled by many genes with additive effects",
+        "Incomplete dominance yields intermediate phenotypes (snapdragon pink)",
+        "Codominance shows simultaneous expression of both alleles (ABO blood group)",
+        "Multiple alleles generate more than two phenotypes from a single locus",
+        "Pleiotropy: one gene affecting several traits (PKU)",
+        "Polygenic inheritance produces continuous variation and normal distribution",
+        "Blood group genotype‑phenotype mapping follows dominance and codominance rules"
+      ],
+      "neetTips": [
+        "Remember snapdragon colour as the textbook example of incomplete dominance",
+        "ABO system combines multiple alleles, dominance (IA, IB) and codominance (AB) – a frequent NEET question",
+        "Link PKU to pleiotropy: single gene → multiple clinical features",
+        "For polygenic traits, focus on additive gene action and environmental modulation"
+      ]
+    },
+    {
+      "topic": "Multiple genes controlling one character",
+      "heading": "Polygenic Inheritance, Multiple Alleles and Related Non‑Mendelian Patterns",
+      "content": "Non‑Mendelian inheritance includes incomplete dominance, codominance and multiple‑allele systems where a single locus has more than two alleles. In incomplete dominance (e.g., Snapdragon flower colour), heterozygotes display an intermediate phenotype because neither allele is completely dominant. The classic snapdragon example (RR = red, Rr = pink, rr = white) illustrates dosage effect. Codominance occurs when both alleles are fully expressed in the heterozygote, as seen in the ABO blood group system: IA and IB alleles produce A and B antigens simultaneously, giving the AB phenotype. The ABO system also exemplifies multiple alleles at one locus (IA, IB, i) and the genotype‑phenotype relationship (IAIA or IAi = type A, IBIB or IBi = type B, IAIB = AB, ii = O). Pleiotropy describes a single gene affecting multiple traits; phenylketonuria (PKU) is a classic case where a mutation in the PAH gene leads to elevated phenylalanine, intellectual disability and skin pigmentation changes. Polygenic inheritance involves several genes, each contributing a small effect, producing continuous variation such as human skin colour, height and eye colour. These traits follow a normal distribution and are influenced by gene‑gene interactions and environment, as illustrated in NCERT examples of quantitative traits. Understanding how multiple alleles, incomplete dominance, codominance and polygenic effects combine helps decode complex inheritance patterns observed in clinical genetics and population studies.",
+      "keyPoints": [
+        "Incomplete dominance yields intermediate phenotypes (e.g., snapdragon pink)",
+        "Codominance shows simultaneous expression of both alleles (ABO blood groups)",
+        "Multiple alleles at a single locus generate more than two phenotypes (IA, IB, i)",
+        "Pleiotropy links one gene to several phenotypic effects (PKU)",
+        "Polygenic inheritance produces continuous variation and normal distribution",
+        "Genotype‑phenotype mapping in ABO system clarifies blood group inheritance"
+      ],
+      "neetTips": [
+        "Remember snapdragon colour as the textbook example of incomplete dominance",
+        "ABO blood group is the prime codominance and multiple‑allele model for NEET",
+        "Link PKU to pleiotropy when a single gene causes multiple clinical features",
+        "For quantitative traits, focus on additive gene effects and environmental modulation"
+      ]
+    },
+    {
+      "topic": "Human skin colour",
+      "heading": "Genetic Basis of Human Skin Colour",
+      "content": "Skin colour is determined primarily by the type and amount of melanin produced by melanocytes. The major genes involved (e.g., MC1R, SLC24A5, OCA2) exhibit multiple alleles that contribute additively (polygenic inheritance) to a continuous spectrum of phenotypes. Incomplete dominance is observed when heterozygotes display an intermediate shade between the two homozygotes, as seen in certain MC1R variants. Codominance is exemplified by the ABO blood group system, but analogous codominant expression occurs when two different functional alleles are expressed simultaneously, producing a distinct pigment pattern. Multiple alleles at a single locus generate several possible phenotypes; for skin colour, more than two alleles at each locus create a wide range of shades. Pleiotropy is illustrated by the TYR gene, where a single mutation can affect both skin colour and eye colour. Phenylketonuria (PKU) demonstrates how a metabolic defect can lead to hypopigmentation, linking a single gene to multiple phenotypic outcomes. The overall pattern is continuous variation, not discrete categories, because many genes each contribute a small effect, and environmental factors (UV exposure) modify the phenotype. NCERT examples such as the inheritance of skin colour in families and the snapdragon flower colour analogy are used to explain these concepts in the Indian curriculum.",
+      "keyPoints": [
+        "Skin colour is a polygenic trait involving several genes with additive effects",
+        "Incomplete dominance yields intermediate pigmentation in heterozygotes",
+        "Codominant alleles can be expressed together, producing a distinct phenotype",
+        "Multiple alleles at a locus increase phenotypic diversity",
+        "Pleiotropy links a single gene to skin colour, eye colour and other traits",
+        "PKU illustrates metabolic influence on melanin synthesis and hypopigmentation",
+        "Continuous variation arises from combined genetic and environmental factors"
+      ],
+      "neetTips": [
+        "Remember that skin colour is not Mendelian; focus on polygenic and multiple‑allele concepts",
+        "Link snapdragon colour examples to human pigment inheritance for quick recall",
+        "ABO blood group is a classic codominance model – apply the same logic to pigment genes",
+        "Pleiotropy questions often involve TYR or PKU – note the dual effect on colour and metabolism",
+        "For NCERT‑style questions, identify whether the pattern described is incomplete dominance, codominance or polygenic"
+      ]
+    },
+    {
+      "topic": "Continuous variation",
+      "heading": "Understanding Continuous Variation and Related Non‑Mendelian Patterns",
+      "content": "Continuous variation refers to quantitative traits that show a range of phenotypes rather than discrete categories, arising from the additive effect of multiple genes (polygenes) and environmental influence. Incomplete dominance (e.g., Snapdragon flower colour) and codominance (e.g., ABO blood groups) illustrate intermediate or simultaneous expression of alleles, while multiple‑allele systems expand the genotype pool, as seen in the ABO system where IA, IB and i alleles combine to give four phenotypes. Pleiotropy occurs when a single gene influences several unrelated traits; phenylketonuria (PKU) exemplifies a metabolic disorder caused by mutations in the PAH gene, affecting both enzyme activity and neurological development. Polygenic inheritance underlies traits such as skin colour, height and eye colour, producing a bell‑shaped distribution characteristic of continuous variation. NCERT examples, including flower colour in Mirabilis jalapa and human blood group inheritance, reinforce the connection between discrete allele interactions and the quantitative spectrum of phenotypic outcomes.",
+      "keyPoints": [
+        "Continuous variation results from additive effects of many genes (polygenes) and environment",
+        "Incomplete dominance shows intermediate phenotype; classic snapdragon example (red × white → pink)",
+        "Codominance yields simultaneous expression; ABO blood groups illustrate IA and IB co‑dominance",
+        "Multiple‑allele systems increase genotype combinations; ABO has three alleles producing four phenotypes",
+        "Pleiotropy: one gene affecting multiple traits; PKU demonstrates metabolic and neurological effects",
+        "Polygenic inheritance produces a normal distribution of quantitative traits such as skin colour and height",
+        "NCERT inheritance examples integrate discrete and quantitative concepts"
+      ],
+      "neetTips": [
+        "Remember snapdragon (R + r → Rr pink) for incomplete dominance questions",
+        "ABO blood group genotype‑phenotype mapping (IAIA/IAi = A, IBIB/IBi = B, IAIB = AB, ii = O) is high‑yield",
+        "Link pleiotropy to single‑gene disorders like PKU when asked about multiple symptoms from one mutation",
+        "For continuous variation, identify polygenic traits and consider environmental modulation",
+        "Use NCERT examples (Mirabilis, blood groups) to illustrate concepts quickly in answer writing"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Explain why Mendelian ratios fail for certain traits.",
+    "Describe incomplete dominance, codominance and multiple‑allele systems with examples.",
+    "Interpret genotype‑phenotype relationships in ABO blood groups.",
+    "Define pleiotropy and illustrate with phenylketonuria.",
+    "Understand polygenic inheritance and continuous variation.",
+    "Apply NCERT examples to solve NEET‑style inheritance problems.",
+    "Define incomplete dominance and differentiate it from codominance.",
+    "Explain the snapdragon example and predict offspring phenotypes.",
+    "Describe multiple‑allele inheritance using the ABO blood group system.",
+    "Interpret genotype‑phenotype relationships for blood groups.",
+    "Understand pleiotropy with phenylketonuria as a clinical illustration.",
+    "Explain polygenic inheritance and continuous variation in quantitative traits.",
+    "Apply NCERT inheritance examples to solve NEET‑style questions.",
+    "Define intermediate phenotype and differentiate it from complete dominance",
+    "Explain incomplete dominance using the snapdragon example",
+    "Describe codominance and apply it to the ABO blood group system",
+    "Interpret genotype‑phenotype relationships for multiple‑allele loci such as ABO",
+    "Identify pleiotropy and cite phenylketonuria as a key example",
+    "Understand polygenic inheritance and its role in continuous variation",
+    "Apply NCERT examples to solve NEET‑style inheritance problems",
+    "Explain the mechanism of incomplete dominance using the snapdragon example",
+    "Distinguish between incomplete dominance, codominance and multiple‑allele inheritance with reference to ABO blood groups",
+    "Interpret genotype‑phenotype relationships in pleiotropic and polygenic traits relevant to NEET",
+    "Explain the mechanism of incomplete dominance and predict monohybrid cross outcomes.",
+    "Differentiate incomplete dominance from codominance and multiple‑allele inheritance.",
+    "Interpret genotype‑phenotype relationships in the ABO blood group system.",
+    "Describe pleiotropy with phenylketonuria as an example.",
+    "Recognize polygenic inheritance and its role in continuous variation.",
+    "Derive the 1:2:1 phenotypic ratio for incomplete dominance monohybrid crosses",
+    "Explain the snapdragon example and differentiate it from codominance and multiple‑allele inheritance",
+    "Apply the concept to NEET‑style genotype‑phenotype relationship questions",
+    "Identify the pattern of incomplete dominance and differentiate between genotypic and phenotypic ratios.",
+    "Calculate the 1:2:1 genotypic ratio for a monohybrid cross exhibiting incomplete dominance.",
+    "Apply the concept to classic examples such as snapdragon flower colour and relate it to NEET‑style inheritance problems.",
+    "Define codominance and differentiate it from incomplete dominance",
+    "Explain the ABO blood group inheritance pattern using codominance",
+    "Interpret genotype‑phenotype relationships in multiple‑allele systems",
+    "Apply codominant inheritance concepts to solve NEET‑style genetics problems",
+    "Explain the mechanisms of incomplete dominance, codominance and multiple alleles",
+    "Interpret genotype‑phenotype relationships in the ABO blood group system",
+    "Describe pleiotropy using phenylketonuria as an example",
+    "Analyse polygenic inheritance and its role in continuous variation",
+    "Apply NCERT inheritance examples to solve NEET‑style questions",
+    "Explain the codominant relationship between I^A and I^B alleles in the ABO system",
+    "Interpret genotype‑phenotype correlations for blood groups and apply them to problem‑solving",
+    "Distinguish incomplete dominance from codominance using classic examples",
+    "Describe pleiotropic effects of the ABO gene and relate them to clinical relevance",
+    "Identify polygenic inheritance and continuous variation as distinct from single‑gene patterns",
+    "Interpret genotype‑phenotype correlations for all four ABO blood groups",
+    "Differentiate incomplete dominance, codominance and multiple‑allele inheritance with appropriate examples",
+    "Apply knowledge of ABO inheritance to solve pedigree and transfusion‑compatibility problems",
+    "Recognise the broader context of non‑Mendelian patterns such as pleiotropy, polygenic inheritance and continuous variation",
+    "Explain the concept of multiple alleles and illustrate it with the ABO blood group system.",
+    "Distinguish incomplete dominance, codominance and pleiotropy with appropriate examples.",
+    "Interpret genotype‑phenotype relationships for codominant and multiple‑allele traits.",
+    "Describe polygenic inheritance and its role in continuous variation.",
+    "Apply these concepts to solve NEET‑style genetics problems.",
+    "Explain the codominant relationship between IA and IB alleles in the ABO blood group",
+    "Distinguish incomplete dominance from codominance using the snapdragon example",
+    "Describe multiple‑allele inheritance and genotype‑phenotype correlations in blood groups",
+    "Define pleiotropy and illustrate with phenylketonuria as a clinical example",
+    "Interpret polygenic inheritance and continuous variation through NCERT examples",
+    "Explain the principle of incomplete dominance using the snapdragon example",
+    "Distinguish codominance from incomplete dominance with ABO blood group illustration",
+    "Interpret genotype‑phenotype relationships for multiple‑allele systems",
+    "Describe pleiotropy and give phenylketonuria as a clinical example",
+    "Analyse polygenic inheritance and continuous variation in quantitative traits",
+    "Explain the role of the i allele in ABO blood group inheritance",
+    "Distinguish between incomplete dominance, codominance and multiple‑allele systems",
+    "Interpret genotype‑phenotype relationships for codominant and recessive alleles",
+    "Identify examples of pleiotropy and polygenic inheritance relevant to NEET",
+    "Explain the codominant and multiple‑allele nature of the ABO blood group system",
+    "Differentiate incomplete dominance from codominance using the snapdragon example",
+    "Describe pleiotropy with phenylketonuria as a model",
+    "Interpret polygenic inheritance and continuous variation in human traits",
+    "Apply genotype‑phenotype relationships to solve NEET‑style inheritance problems",
+    "Distinguish between codominance, incomplete dominance and other non‑Mendelian patterns",
+    "Interpret genotype‑phenotype relationships for blood groups and related traits",
+    "Summarise polygenic inheritance and continuous variation as presented in NCERT examples",
+    "Explain the genetic basis of the ABO blood group system and the universal donor phenotype",
+    "Apply codominance and multiple‑allele concepts to predict blood group inheritance",
+    "Interpret clinical implications of the universal donor in NEET‑style questions",
+    "Define the universal recipient and explain why blood group AB has this status",
+    "Interpret ABO genotype‑phenotype relationships using co‑dominant and recessive allele concepts",
+    "Apply the universal recipient concept to NEET‑style transfusion and inheritance problems",
+    "Explain the codominant and multiple‑allele inheritance patterns governing ABO and Rh blood groups.",
+    "Interpret genotype‑phenotype relationships to determine compatible donor‑recipient pairs.",
+    "Apply concepts of incomplete dominance, pleiotropy and polygenic variation to blood group related questions.",
+    "Define pleiotropy and explain how a single gene can produce multiple phenotypic effects.",
+    "Identify classic pleiotropic disorders such as phenylketonuria and sickle‑cell disease.",
+    "Differentiate pleiotropy from polygenic inheritance and multiple‑allele inheritance.",
+    "Apply the concept of pleiotropy to interpret NEET‑style clinical scenarios.",
+    "Define incomplete dominance, codominance, multiple alleles and pleiotropy",
+    "Explain genotype‑phenotype relationships in the ABO blood group system",
+    "Interpret the snapdragon and PKU examples as illustrations of non‑Mendelian inheritance",
+    "Describe polygenic inheritance and its role in continuous variation",
+    "Apply these concepts to solve NEET‑style inheritance problems",
+    "Describe the genetic inheritance pattern of Phenylketonuria.",
+    "Explain the biochemical consequence of PAH deficiency and its clinical manifestations.",
+    "Identify PKU as an example of pleiotropy and relate it to NEET‑style questions.",
+    "Explain the principle of additive gene action in polygenic inheritance",
+    "Describe how multiple loci generate continuous variation and a normal distribution",
+    "Identify NCERT examples that illustrate polygenic traits",
+    "Distinguish polygenic inheritance from single‑locus multiple‑allele inheritance",
+    "Explain the genetic basis of quantitative (polygenic) inheritance",
+    "Distinguish incomplete dominance, codominance and multiple‑allele systems with examples",
+    "Interpret genotype‑phenotype relationships in the ABO blood group",
+    "Describe pleiotropy using phenylketonuria as a model",
+    "Apply concepts of continuous variation to NCERT examples",
+    "Explain incomplete dominance, codominance and multiple‑allele inheritance with appropriate examples",
+    "Explain how multiple alleles and polygenic inheritance produce the continuous variation of human skin colour",
+    "Distinguish between incomplete dominance, codominance and pleiotropy using skin colour examples",
+    "Apply NCERT inheritance models to solve NEET‑level questions on pigment genetics",
+    "Define continuous variation and differentiate it from discrete traits",
+    "Explain incomplete dominance, codominance and multiple‑allele inheritance with NCERT examples",
+    "Describe pleiotropy and illustrate with phenylketonuria",
+    "Analyse polygenic inheritance and its role in quantitative traits"
+  ],
+  "mcqs": [
+    {
+      "question": "A monohybrid cross between two heterozygous individuals (Aa × Aa) yields a phenotypic ratio of 1:2:1 instead of the expected 3:1. Which phenomenon best explains this deviation?",
+      "options": [
+        "Incomplete dominance",
+        "Multiple alleles",
+        "Polygenic inheritance",
+        "Epistasis"
+      ],
+      "answer": 0,
+      "explanation": "In incomplete dominance the heterozygote shows an intermediate phenotype, giving a 1:2:1 phenotypic ratio rather than the Mendelian 3:1 ratio.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "The inheritance pattern of the ABO blood group system cannot be explained by a simple Mendelian monohybrid cross because:",
+      "options": [
+        "Presence of multiple alleles",
+        "Presence of codominance",
+        "Presence of incomplete dominance",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "ABO blood groups involve three alleles (IA, IB, i) and the IA and IB alleles are codominant, both of which lie beyond the simple two‑allele Mendelian model.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "A single gene that influences several distinct phenotypic traits exemplifies which limitation of simple Mendelian inheritance?",
+      "options": [
+        "Polygenic inheritance",
+        "Pleiotropy",
+        "Epistasis",
+        "Gene linkage"
+      ],
+      "answer": 1,
+      "explanation": "Pleiotropy refers to one gene affecting multiple traits, a situation not accounted for in the basic Mendelian framework.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "A cross between two heterozygous individuals for two interacting genes results in a 9:7 phenotypic ratio. This deviation from the expected 3:1 ratio is best explained by:",
+      "options": [
+        "Epistasis",
+        "Incomplete dominance",
+        "Codominance",
+        "Multiple alleles"
+      ],
+      "answer": 0,
+      "explanation": "Epistasis, where one gene masks the effect of another, can produce a 9:7 ratio, deviating from the simple 3:1 Mendelian expectation.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "If a homozygous recessive genotype (aa) is lethal, a cross between two heterozygotes (Aa × Aa) will produce among the surviving offspring a phenotypic ratio of:",
+      "options": [
+        "3:1",
+        "2:1",
+        "1:2",
+        "1:1"
+      ],
+      "answer": 1,
+      "explanation": "Only AA and Aa survive; the ratio of dominant to recessive phenotypes among viable offspring is therefore 2:1.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "Which statement about sex‑linked inheritance highlights a limitation of simple Mendelian inheritance?",
+      "options": [
+        "Traits are determined by genes on autosomes",
+        "Genes on the X chromosome show different expression in males and females",
+        "All alleles segregate equally",
+        "Recombination does not occur in sex chromosomes"
+      ],
+      "answer": 1,
+      "explanation": "X‑linked genes are expressed differently in males (XY) and females (XX), leading to inheritance patterns that differ from the classic autosomal Mendelian ratios.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "Temperature‑dependent sex determination in some reptiles demonstrates that:",
+      "options": [
+        "Mendelian inheritance is invalid",
+        "Gene expression can be modulated after fertilization",
+        "Alleles are not transmitted from parents",
+        "Phenotype is solely determined by genotype"
+      ],
+      "answer": 1,
+      "explanation": "Environmental factors such as temperature can influence gene expression after fertilization, showing that phenotype is not always a direct, unaltered outcome of genotype alone.",
+      "topic": "Limitations of simple Mendelian inheritance"
+    },
+    {
+      "question": "Which statement best describes incomplete dominance?",
+      "options": [
+        "The heterozygote phenotype is identical to the dominant homozygote.",
+        "The heterozygote phenotype is intermediate between the two homozygotes.",
+        "Both alleles are expressed equally in the heterozygote.",
+        "Multiple alleles are present at the locus."
+      ],
+      "answer": 1,
+      "explanation": "In incomplete dominance the heterozygote shows a phenotype that is a blend of the two homozygous phenotypes, i.e., intermediate.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "In snapdragon flowers, a red‑flowered plant (RR) is crossed with a white‑flowered plant (rr). All F1 plants are pink (Rr). When the F1 plants are self‑pollinated, what phenotypic ratio is expected in the F2 generation?",
+      "options": [
+        "3 red : 1 white",
+        "1 red : 2 pink : 1 white",
+        "9 red : 3 pink : 4 white",
+        "1 red : 1 pink"
+      ],
+      "answer": 1,
+      "explanation": "Selfing Rr × Rr gives genotypes RR, Rr, Rr, rr. Phenotypically this corresponds to 1 red, 2 pink, 1 white, i.e., a 1:2:1 ratio.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "For the same snapdragon cross (RR × rr, F1 Rr selfed), what is the expected genotypic ratio in the F2 generation?",
+      "options": [
+        "1 RR : 2 Rr : 1 rr",
+        "3 RR : 1 rr",
+        "9 RR : 3 Rr : 4 rr",
+        "1 RR : 1 rr"
+      ],
+      "answer": 0,
+      "explanation": "The Punnett square of Rr × Rr yields one RR, two Rr, and one rr, giving a 1:2:1 genotypic ratio.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "A pink‑flowered snapdragon (Rr) is crossed with a white‑flowered plant (rr). What proportion of the progeny will be red‑flowered?",
+      "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "The cross Rr × rr produces genotypes Rr (pink) and rr (white) only; the dominant red phenotype (RR) cannot appear, so the proportion is 0.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "Which of the following is a key difference between incomplete dominance and codominance?",
+      "options": [
+        "In incomplete dominance the heterozygote shows an intermediate phenotype, whereas in codominance both alleles are fully expressed.",
+        "In codominance the heterozygote shows an intermediate phenotype, whereas in incomplete dominance both alleles are fully expressed.",
+        "Both inheritance patterns produce identical phenotypes in heterozygotes.",
+        "Incomplete dominance always involves more than two alleles at a locus."
+      ],
+      "answer": 0,
+      "explanation": "Incomplete dominance yields a blended phenotype, while codominance results in the simultaneous expression of both parental phenotypes.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "In a plant species, allele T produces tall plants and allele t produces dwarf plants. Heterozygotes (Tt) are of intermediate height. If two heterozygotes are crossed, what fraction of the offspring will display the extreme dwarf phenotype?",
+      "options": [
+        "1/4",
+        "1/3",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "The cross Tt × Tt gives genotypes TT, Tt, Tt, tt. Only the tt genotype is dwarf, representing 1 out of 4 offspring, i.e., 1/4.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "Which scenario best illustrates incomplete dominance?",
+      "options": [
+        "ABO blood group where A and B alleles are co‑dominant",
+        "Snapdragon flower cross red × white giving pink offspring",
+        "Pea plant flower colour where purple is dominant over white",
+        "Human blood type O being recessive"
+      ],
+      "answer": 1,
+      "explanation": "The snapdragon example shows the heterozygote (Rr) expressing an intermediate pink colour, a classic case of incomplete dominance.",
+      "topic": "Incomplete dominance"
+    },
+    {
+      "question": "Which statement best describes an intermediate phenotype in genetics?",
+      "options": [
+        "The heterozygote shows a phenotype identical to one of the homozygotes (complete dominance).",
+        "The heterozygote shows a phenotype that is intermediate between the two homozygotes.",
+        "Both alleles are expressed equally in the heterozygote (codominance).",
+        "Multiple alleles give rise to several distinct phenotypes."
+      ],
+      "answer": 1,
+      "explanation": "In an intermediate phenotype (incomplete dominance) the heterozygous genotype produces a phenotype that lies between the two homozygous phenotypes.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "In snapdragon flowers, the red allele (R) is incompletely dominant over the white allele (r). What colour will a heterozygous Rr plant display?",
+      "options": [
+        "Red",
+        "White",
+        "Pink",
+        "No flower formation"
+      ],
+      "answer": 2,
+      "explanation": "The heterozygote Rr exhibits a blend of red and white, giving pink flowers, which is characteristic of incomplete dominance.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "Two heterozygous snapdragon plants (Rr × Rr) are crossed. What phenotypic ratio is expected in the F2 generation?",
+      "options": [
+        "3:1",
+        "1:2:1",
+        "9:3:4",
+        "1:1"
+      ],
+      "answer": 1,
+      "explanation": "The genotypic ratio is 1 RR : 2 Rr : 1 rr, which translates to a phenotypic ratio of 1 red : 2 pink : 1 white, i.e., 1:2:1.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "Which genotype‑phenotype relationship correctly represents incomplete dominance in snapdragons?",
+      "options": [
+        "RR – red, Rr – red, rr – white",
+        "RR – red, Rr – pink, rr – white",
+        "RR – red, Rr – white, rr – pink",
+        "RR – pink, Rr – red, rr – white"
+      ],
+      "answer": 1,
+      "explanation": "In incomplete dominance, RR gives red, Rr gives the intermediate pink, and rr gives white.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "How does an intermediate phenotype differ from codominance?",
+      "options": [
+        "In an intermediate phenotype the heterozygote shows a blended trait, whereas in codominance both alleles are expressed distinctly.",
+        "In an intermediate phenotype both alleles are silent.",
+        "In codominance one allele completely masks the other.",
+        "There is no difference; they are the same phenomenon."
+      ],
+      "answer": 0,
+      "explanation": "Incomplete dominance (intermediate phenotype) results in a blended appearance, while codominance shows both parental traits simultaneously, such as in AB blood type.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "Which human genetic condition is a classic example of incomplete dominance leading to an intermediate phenotype?",
+      "options": [
+        "ABO blood group",
+        "Sickle cell trait (heterozygous HbAS)",
+        "Albinism",
+        "Hemophilia"
+      ],
+      "answer": 1,
+      "explanation": "Individuals heterozygous for the sickle‑cell allele (HbAS) exhibit partial resistance to malaria and milder clinical features, representing an intermediate phenotype.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "A homozygous dominant snapdragon (RR) is crossed with a homozygous recessive (rr). What proportion of the F1 progeny will display the intermediate phenotype?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 3,
+      "explanation": "All F1 offspring are heterozygous (Rr) and therefore show the intermediate pink phenotype, giving 100% occurrence.",
+      "topic": "Intermediate phenotype"
+    },
+    {
+      "question": "In snapdragon flowers, the allele for red colour (R) is incompletely dominant over the allele for white colour (r). What is the phenotype of the heterozygous genotype Rr?",
+      "options": [
+        "Red",
+        "White",
+        "Pink",
+        "No flower"
+      ],
+      "answer": 2,
+      "explanation": "In incomplete dominance the heterozygote shows an intermediate phenotype; Rr plants produce pink flowers.",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "When homozygous red (RR) snapdragons are crossed with homozygous white (rr) snapdragons, the F1 generation is self‑fertilized. What phenotypic ratio is expected in the F2 generation?",
+      "options": [
+        "1 red : 2 pink : 1 white",
+        "3 red : 1 white",
+        "1 red : 1 pink",
+        "2 red : 2 pink"
+      ],
+      "answer": 0,
+      "explanation": "F1 are all Rr (pink). Selfing gives genotypes RR, Rr, rr in 1:2:1, giving phenotypes red, pink, white in the same ratio.",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "What is the genotypic ratio among the F2 progeny from the cross described in the previous question?",
+      "options": [
+        "1 RR : 2 Rr : 1 rr",
+        "3 RR : 1 rr",
+        "1 RR : 1 Rr : 2 rr",
+        "2 RR : 2 Rr"
+      ],
+      "answer": 0,
+      "explanation": "Mendelian segregation of two alleles gives a 1:2:1 genotype ratio (RR, Rr, rr).",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "A pink snapdragon (Rr) is crossed with a red snapdragon (RR). What phenotypic ratio will appear in the offspring?",
+      "options": [
+        "1 red : 1 pink",
+        "3 red : 1 pink",
+        "1 red : 2 pink : 1 white",
+        "2 red : 2 pink"
+      ],
+      "answer": 0,
+      "explanation": "Cross Rr × RR yields genotypes RR and Rr in equal numbers, giving red and pink phenotypes in a 1:1 ratio.",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "Which statement correctly differentiates incomplete dominance (as in snapdragon) from codominance (as in ABO blood group)?",
+      "options": [
+        "In incomplete dominance the heterozygote shows an intermediate phenotype, whereas in codominance both alleles are expressed fully",
+        "In incomplete dominance both alleles are expressed fully, whereas in codominance the heterozygote shows an intermediate phenotype",
+        "Incomplete dominance involves multiple alleles, codominance involves a single allele",
+        "Both mechanisms produce the same phenotypic ratios"
+      ],
+      "answer": 0,
+      "explanation": "Incomplete dominance gives a blended (intermediate) phenotype, while codominance results in simultaneous expression of both parental phenotypes.",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "A pink snapdragon (Rr) is test crossed with a white snapdragon (rr). What percentage of the progeny are expected to be pink?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "A test cross of a heterozygote with a recessive homozygote yields 50% heterozygous (pink) and 50% homozygous recessive (white) offspring.",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "If a mutation creates a hyperactive red allele (R*) that produces more pigment than the normal red allele (R) but still shows incomplete dominance over white (r), what phenotype would a plant with genotype R*R most likely display compared with a normal RR plant?",
+      "options": [
+        "Same shade of red as RR",
+        "Deeper/intense red than RR",
+        "Pink",
+        "White"
+      ],
+      "answer": 1,
+      "explanation": "Both alleles are red, but the hyperactive R* allele increases pigment production, resulting in a deeper red shade than the standard RR genotype.",
+      "topic": "Snapdragon flower inheritance"
+    },
+    {
+      "question": "In snapdragon flowers, the allele for red (R) is incompletely dominant over the allele for white (r). If two heterozygous pink‑flowered plants (Rr) are crossed, what phenotypic ratio is expected in the F2 generation?",
+      "options": [
+        "1 red : 2 pink : 1 white",
+        "3 red : 1 white",
+        "1 red : 1 pink : 1 white",
+        "2 red : 2 white"
+      ],
+      "answer": 0,
+      "explanation": "A monohybrid cross Rr × Rr gives genotypes RR, Rr, Rr, rr. RR shows red, Rr shows pink (intermediate), and rr shows white, giving a 1:2:1 phenotypic ratio.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "When two heterozygotes are crossed in a trait showing incomplete dominance, what is the expected genotypic ratio among the offspring?",
+      "options": [
+        "1 : 2 : 1",
+        "3 : 1",
+        "1 : 1",
+        "2 : 2"
+      ],
+      "answer": 0,
+      "explanation": "The Punnett square for Aa × Aa (where A and a are incompletely dominant alleles) yields AA, Aa, Aa, aa – a 1:2:1 genotypic ratio.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "In a plant species that exhibits incomplete dominance, a homozygous dominant (AA) individual is crossed with a homozygous recessive (aa) individual. What proportion of the progeny will display the intermediate phenotype?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "All offspring are heterozygous (Aa) and show the intermediate phenotype; therefore none display the intermediate phenotype as a separate class – the proportion is 0%.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "A pink‑flowered snapdragon (Rr) is crossed with a red‑flowered snapdragon (RR). What is the phenotypic ratio of the resulting progeny?",
+      "options": [
+        "1 red : 1 pink",
+        "3 red : 1 pink",
+        "1 red : 2 pink : 1 white",
+        "100% red"
+      ],
+      "answer": 0,
+      "explanation": "The cross Rr × RR yields genotypes RR and Rr in a 1:1 ratio. RR plants are red, Rr plants are pink, giving a 1 red : 1 pink phenotypic ratio.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "Which observation best illustrates the allele‑dosage effect characteristic of incomplete dominance?",
+      "options": [
+        "Heterozygote shows same phenotype as homozygous dominant",
+        "Heterozygote shows intermediate phenotype",
+        "Both alleles are expressed equally",
+        "Phenotype depends on environment"
+      ],
+      "answer": 1,
+      "explanation": "In incomplete dominance the heterozygote displays a phenotype intermediate between the two homozygotes, reflecting the dosage of each allele.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "All individuals in the F1 generation of a monohybrid cross show an intermediate phenotype. Which parental genotype combination could have produced this result?",
+      "options": [
+        "Both parents homozygous dominant",
+        "Both parents homozygous recessive",
+        "One parent homozygous dominant, other homozygous recessive",
+        "Both parents heterozygous"
+      ],
+      "answer": 2,
+      "explanation": "Crossing a homozygous dominant (AA) with a homozygous recessive (aa) yields only heterozygous (Aa) offspring, all of which display the intermediate phenotype characteristic of incomplete dominance.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "In the F2 generation of a monohybrid cross showing incomplete dominance, what is the probability of obtaining a homozygous recessive individual?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "From a heterozygote × heterozygote cross (Aa × Aa), the genotype aa appears in 1 out of 4 offspring, i.e., a 25% probability.",
+      "topic": "Monohybrid cross in incomplete dominance"
+    },
+    {
+      "question": "In snapdragon plants, a cross between a homozygous red (RR) and a homozygous white (rr) individual produces an F1 generation. What phenotypic ratio is observed in the F1?",
+      "options": [
+        "All pink (100%)",
+        "1 red : 1 white",
+        "1 red : 2 pink : 1 white",
+        "3 red : 1 white"
+      ],
+      "answer": 0,
+      "explanation": "RR × rr gives genotype Rr for all offspring. In incomplete dominance Rr shows the intermediate pink phenotype, so 100% of the F1 are pink.",
+      "topic": "Phenotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "When two heterozygous pink snapdragons (Rr) are crossed, what is the phenotypic ratio among the F2 offspring?",
+      "options": [
+        "1 red : 2 pink : 1 white",
+        "3 red : 1 white",
+        "1 red : 1 pink",
+        "2 red : 2 white"
+      ],
+      "answer": 0,
+      "explanation": "The genotypic ratio from Rr × Rr is 1 RR : 2 Rr : 1 rr. Because RR = red, Rr = pink, rr = white, the phenotypic ratio is 1:2:1.",
+      "topic": "Phenotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "A heterozygous pink snapdragon (Rr) is crossed with a homozygous red plant (RR). What phenotypic ratio is expected in the progeny?",
+      "options": [
+        "1 red : 1 pink",
+        "3 red : 1 pink",
+        "1 red : 2 pink",
+        "2 red : 2 pink"
+      ],
+      "answer": 0,
+      "explanation": "The cross RR × Rr yields genotypes 1 RR (red) and 1 Rr (pink), giving a 1:1 phenotypic ratio of red to pink.",
+      "topic": "Phenotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "A test cross is performed by mating a heterozygous pink snapdragon (Rr) with a homozygous white plant (rr). What phenotypic ratio will appear in the offspring?",
+      "options": [
+        "1 pink : 1 white",
+        "3 pink : 1 white",
+        "1 red : 1 white",
+        "2 pink : 2 white"
+      ],
+      "answer": 0,
+      "explanation": "Rr × rr produces genotypes 1 Rr (pink) and 1 rr (white), resulting in a 1:1 phenotypic ratio of pink to white.",
+      "topic": "Phenotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "If two heterozygous pink snapdragons (Rr) are crossed and 800 F2 plants are obtained, how many are expected to display the intermediate pink phenotype?",
+      "options": [
+        "200",
+        "400",
+        "600",
+        "800"
+      ],
+      "answer": 1,
+      "explanation": "The phenotypic ratio is 1 red : 2 pink : 1 white. Thus 2/4 = 1/2 of the offspring are pink. Half of 800 = 400 plants.",
+      "topic": "Phenotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "In an incomplete dominance cross, what proportion of the F2 progeny will exhibit the intermediate phenotype when two heterozygous individuals are crossed?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "From Rr × Rr, the genotype frequencies are 1 RR, 2 Rr, 1 rr. The two Rr genotypes correspond to the intermediate phenotype, giving 2/4 = 1/2 of the F2.",
+      "topic": "Phenotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "When true‑breeding red snapdragon (RR) is crossed with true‑breeding white snapdragon (rr), the F1 are all pink (Rr). If the F1 plants self‑pollinate, what is the expected genotypic ratio among the F2 seedlings?",
+      "options": [
+        "1:2:1",
+        "3:1",
+        "1:1",
+        "9:3:4"
+      ],
+      "answer": 0,
+      "explanation": "Selfing heterozygotes yields Mendelian segregation: 1 RR, 2 Rr, and 1 rr, giving a 1:2:1 genotypic ratio.",
+      "topic": "Genotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "When two heterozygous pink snapdragons (Rr) are crossed, the expected genotypic ratio of the offspring is:",
+      "options": [
+        "1:2:1",
+        "1:1",
+        "3:1",
+        "2:1"
+      ],
+      "answer": 0,
+      "explanation": "A cross between two Rr individuals produces 1 RR, 2 Rr, and 1 rr, which corresponds to a 1:2:1 ratio.",
+      "topic": "Genotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "A heterozygous pink snapdragon (Rr) is test‑crossed with a white snapdragon (rr). What is the expected genotypic ratio of the progeny?",
+      "options": [
+        "1:1 (Rr:rr)",
+        "1:2:1",
+        "3:1",
+        "1:3"
+      ],
+      "answer": 0,
+      "explanation": "In a test cross, the heterozygote contributes R or r equally, while the recessive parent contributes r, giving 50% Rr and 50% rr.",
+      "topic": "Genotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "A pink snapdragon (Rr) is backcrossed with a red snapdragon (RR). What is the expected genotypic ratio among the offspring?",
+      "options": [
+        "1:1 (RR:Rr)",
+        "1:2:1",
+        "3:1",
+        "1:3"
+      ],
+      "answer": 0,
+      "explanation": "Crossing RR with Rr produces half RR and half Rr, resulting in a 1:1 genotypic ratio.",
+      "topic": "Genotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "In an incomplete dominance trait, a plant with genotype RR is crossed with a plant of genotype Rr. What is the genotypic ratio of the progeny?",
+      "options": [
+        "1:1 (RR:Rr)",
+        "1:2:1",
+        "3:1",
+        "1:3"
+      ],
+      "answer": 0,
+      "explanation": "The cross yields 50% RR (RR × R) and 50% Rr (RR × r), giving a 1:1 ratio.",
+      "topic": "Genotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "When a true‑breeding red snapdragon (RR) is crossed with a true‑breeding white snapdragon (rr), what is the genotypic composition of the F1 generation?",
+      "options": [
+        "All heterozygous (Rr)",
+        "1:2:1 (RR:Rr:rr)",
+        "3:1 (RR:rr)",
+        "1:1 (RR:rr)"
+      ],
+      "answer": 0,
+      "explanation": "All offspring receive one R allele from the red parent and one r allele from the white parent, so every F1 individual is heterozygous (Rr).",
+      "topic": "Genotypic ratio in incomplete dominance"
+    },
+    {
+      "question": "What best describes codominance in genetics?",
+      "options": [
+        "Both alleles are fully expressed in the heterozygote phenotype",
+        "One allele masks the effect of the other",
+        "The heterozygote shows an intermediate phenotype",
+        "Alleles are expressed only in certain tissues"
+      ],
+      "answer": 0,
+      "explanation": "In codominance each allele produces a functional product that is expressed equally, so the heterozygote shows traits of both alleles.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "In the ABO blood group system, which phenotype corresponds to the genotype I^A I^B?",
+      "options": [
+        "Type A",
+        "Type B",
+        "Type AB",
+        "Type O"
+      ],
+      "answer": 2,
+      "explanation": "Both I^A and I^B alleles are codominant, so the presence of both produces the AB phenotype.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "Which of the following is NOT an example of codominance?",
+      "options": [
+        "AB blood group",
+        "Roan coat colour in cattle",
+        "Snapdragon flower colour",
+        "Human blood type AB"
+      ],
+      "answer": 2,
+      "explanation": "Snapdragon flower colour shows incomplete dominance, where heterozygotes have an intermediate phenotype, not simultaneous expression of both alleles.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "A cross is made between a person with genotype I^A I^B and another with genotype I^A i. What proportion of their children are expected to have the AB blood group?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Gametes: I^A or I^B from first parent; I^A or i from second. Only the combination I^B (from first) with I^A (from second) gives I^A I^B genotype, which is 1 out of 4 possibilities = 25%.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "Why can the heterozygote phenotype in codominance be distinguished from both homozygotes?",
+      "options": [
+        "Both alleles produce functional proteins that are independently detectable",
+        "One allele is expressed only during embryonic development",
+        "The dominant allele suppresses the other at the transcriptional level",
+        "Alleles are located on different chromosomes"
+      ],
+      "answer": 0,
+      "explanation": "In codominance each allele encodes a functional product; both are produced and can be observed simultaneously, allowing the heterozygote to be phenotypically distinct.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "Which blood group genotype is considered the universal donor for red blood cell transfusion?",
+      "options": [
+        "I^A I^B",
+        "I^A i",
+        "I^B i",
+        "i i"
+      ],
+      "answer": 3,
+      "explanation": "Type O (genotype ii) lacks A and B antigens on red cells, so it can be donated to any recipient without causing an immune reaction.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "If the allele frequencies in a population are p(I^A)=0.20, q(I^B)=0.10 and r(i)=0.70, what is the expected frequency of the AB phenotype under Hardy‑Weinberg equilibrium?",
+      "options": [
+        "2%",
+        "4%",
+        "6%",
+        "8%"
+      ],
+      "answer": 1,
+      "explanation": "AB phenotype corresponds to genotype I^A I^B, whose frequency is 2pq = 2×0.20×0.10 = 0.04 or 4%.",
+      "topic": "Codominance"
+    },
+    {
+      "question": "In the ABO blood group system, individuals with genotype AB display both A and B antigens on the surface of red blood cells. This pattern of inheritance is best described as",
+      "options": [
+        "Incomplete dominance",
+        "Codominance",
+        "Multiple alleles with recessive expression",
+        "Polygenic inheritance"
+      ],
+      "answer": 1,
+      "explanation": "Both A and B alleles are expressed simultaneously in the heterozygote, which is the definition of codominance.",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "The roan coat colour in cattle, where red and white hairs appear together in heterozygotes (Rr), exemplifies which inheritance pattern?",
+      "options": [
+        "Incomplete dominance",
+        "Codominance",
+        "Pleiotropy",
+        "Epistasis"
+      ],
+      "answer": 1,
+      "explanation": "In roan cattle each allele (R and r) produces a distinct pigment that is both visible, a classic case of codominance.",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "Which blood‑group phenotype directly demonstrates that both alleles are expressed simultaneously?",
+      "options": [
+        "Type O",
+        "Type AB",
+        "Type A",
+        "Type B"
+      ],
+      "answer": 1,
+      "explanation": "Type AB individuals possess both IA and IB alleles, and both A and B antigens are present on the red cells, showing codominance.",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "In the MN blood‑group system, the M and N antigens are co‑dominant. An individual with genotype MN will exhibit which phenotype?",
+      "options": [
+        "Only M antigen",
+        "Only N antigen",
+        "Both M and N antigens",
+        "No antigen"
+      ],
+      "answer": 2,
+      "explanation": "Both M and N antigens are expressed on the red cells of MN heterozygotes, a codominant relationship.",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "A cross is made between a homozygous type A individual (IAIA) and a homozygous type B individual (IBIB). What percentage of the offspring will show the phenotype where both A and B antigens are present?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 3,
+      "explanation": "All offspring will be IAIB heterozygotes, and codominance ensures that 100% display both antigens (type AB).",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "Which statement is FALSE regarding codominance?",
+      "options": [
+        "Both alleles produce functional products",
+        "Heterozygote phenotype is intermediate between homozygotes",
+        "Each allele's trait is fully expressed",
+        "Codominance can involve multiple alleles"
+      ],
+      "answer": 1,
+      "explanation": "In codominance the heterozygote does NOT show an intermediate phenotype; each allele’s trait is fully expressed.",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "In a certain flower species, allele CR produces red pigment and allele CW produces white pigment. Heterozygotes (CRCW) bear flowers with distinct red and white patches, not a blended colour. This inheritance is best described as",
+      "options": [
+        "Incomplete dominance",
+        "Codominance",
+        "Multiple alleles",
+        "Epistasis"
+      ],
+      "answer": 1,
+      "explanation": "The simultaneous expression of red and white pigments in heterozygotes is characteristic of codominance.",
+      "topic": "Both alleles expressed simultaneously"
+    },
+    {
+      "question": "Which genotype corresponds to the AB blood group phenotype?",
+      "options": [
+        "IAIB",
+        "IAIA",
+        "IBIB",
+        "ii"
+      ],
+      "answer": 0,
+      "explanation": "The AB phenotype results when both A (IA) and B (IB) antigens are expressed, which occurs in the heterozygous genotype IAIB.",
+      "topic": "AB blood group"
+    },
+    {
+      "question": "A person with blood group AB (IAIB) marries a person with blood group O (ii). Which blood groups can appear in their offspring?",
+      "options": [
+        "Only type A",
+        "Only type B",
+        "Both type A and type B",
+        "Both type A and type AB"
+      ],
+      "answer": 2,
+      "explanation": "Cross IAIB × ii yields genotypes IAi (type A) and IBi (type B) in equal proportions; therefore children can be either type A or type B.",
+      "topic": "AB blood group"
+    },
+    {
+      "question": "Which blood group can safely receive blood from an AB donor?",
+      "options": [
+        "AB only",
+        "A only",
+        "B only",
+        "O only"
+      ],
+      "answer": 0,
+      "explanation": "AB blood contains both A and B antigens; only another AB individual lacks antibodies against either antigen, making AB the only compatible recipient.",
+      "topic": "AB blood group"
+    },
+    {
+      "question": "Why is blood group O considered the universal donor?",
+      "options": [
+        "It lacks A and B antigens on red cells",
+        "It has both A and B antigens",
+        "It has only A antigen",
+        "It has only B antigen"
+      ],
+      "answer": 0,
+      "explanation": "Group O red cells do not express A or B antigens, so they do not provoke anti‑A or anti‑B antibodies in recipients of any blood type.",
+      "topic": "AB blood group"
+    },
+    {
+      "question": "In the ABO system, the IA and IB alleles exhibit codominance. Which statement best describes this relationship?",
+      "options": [
+        "Both alleles are expressed equally in the phenotype",
+        "One allele masks the other in heterozygotes",
+        "An allele is expressed only when homozygous",
+        "An allele is expressed only in the presence of a mutation"
+      ],
+      "answer": 0,
+      "explanation": "Codominance means that in a heterozygote both alleles contribute to the phenotype; IA and IB are both expressed, giving the AB blood group.",
+      "topic": "AB blood group"
+    },
+    {
+      "question": "If the allele frequencies in a population are p(IA)=0.2, q(IB)=0.2 and r(i)=0.6, what proportion of individuals are expected to have the AB blood group?",
+      "options": [
+        "0.04",
+        "0.08",
+        "0.12",
+        "0.16"
+      ],
+      "answer": 1,
+      "explanation": "The genotype frequency for AB is 2pq = 2×0.2×0.2 = 0.08, so 8% of the population are expected to be AB.",
+      "topic": "AB blood group"
+    },
+    {
+      "question": "Which genotype corresponds to the blood group O phenotype?",
+      "options": [
+        "IAIA",
+        "IAi",
+        "IBIB",
+        "ii"
+      ],
+      "answer": 3,
+      "explanation": "The O phenotype lacks A and B antigens and is produced only by the homozygous recessive genotype ii.",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "A person with blood group AB can donate red cells to which of the following blood groups?",
+      "options": [
+        "O",
+        "A",
+        "B",
+        "AB"
+      ],
+      "answer": 3,
+      "explanation": "AB individuals possess both A and B antigens on their red cells, so their cells are recognized as foreign by recipients of groups O, A, or B; they can safely donate only to another AB recipient.",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "Which antibody is present in the serum of an individual with blood group A?",
+      "options": [
+        "anti‑A",
+        "anti‑B",
+        "anti‑AB",
+        "no antibodies"
+      ],
+      "answer": 1,
+      "explanation": "Group A individuals have A antigens on their red cells and naturally produce anti‑B antibodies in the plasma.",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "If one parent is type A (genotype IAi) and the other is type B (genotype IBi), what is the probability that their child will have blood group O?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Each parent can pass the i allele with a probability of 0.5. The child will be O only if it receives i from both parents: 0.5 × 0.5 = 0.25 or 25%.",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "Which statement about the ABO blood group system is FALSE?",
+      "options": [
+        "ABO inheritance follows simple Mendelian ratios",
+        "IA and IB alleles are co‑dominant over i",
+        "The i allele is recessive to both IA and IB",
+        "AB phenotype results from the IAIB genotype"
+      ],
+      "answer": 0,
+      "explanation": "Because three alleles (IA, IB, i) are involved, the segregation ratios do not follow the classic 3:1 Mendelian pattern; therefore the first statement is false.",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "Which genotype represents the universal donor for red cell transfusion?",
+      "options": [
+        "IAIA",
+        "IAi",
+        "IBIB",
+        "ii"
+      ],
+      "answer": 3,
+      "explanation": "The universal donor is blood group O, which lacks A and B antigens and corresponds to the homozygous recessive genotype ii.",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "In a population where the frequency of IA is 0.30 and IB is 0.20, what is the expected frequency of the AB blood group under Hardy‑Weinberg equilibrium?",
+      "options": [
+        "0.06",
+        "0.12",
+        "0.18",
+        "0.24"
+      ],
+      "answer": 1,
+      "explanation": "Frequency of AB phenotype = 2 × p × q = 2 × 0.30 × 0.20 = 0.12 (12%).",
+      "topic": "ABO blood group system"
+    },
+    {
+      "question": "In the ABO blood group system, which phenotype is produced by the genotype OO?",
+      "options": [
+        "O",
+        "A",
+        "B",
+        "AB"
+      ],
+      "answer": 0,
+      "explanation": "Genotype OO contains two i alleles, which encode the H antigen without A or B modifications, giving the O phenotype.",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "Which genotype corresponds to the universal blood donor?",
+      "options": [
+        "AA",
+        "AO",
+        "BB",
+        "OO"
+      ],
+      "answer": 3,
+      "explanation": "Only the OO genotype lacks A and B antigens on red cells, so its blood can be given to any recipient without causing an immune reaction.",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "A person with genotype IAIB can donate blood to individuals having which blood group?",
+      "options": [
+        "O",
+        "A",
+        "AB",
+        "B"
+      ],
+      "answer": 2,
+      "explanation": "IAIB expresses both A and B antigens, so the donor’s red cells are recognized as compatible only by recipients who also have both antigens (AB group).",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "Which parental genotype combination cannot produce a child with blood group AB?",
+      "options": [
+        "IAIA × IBi",
+        "IAi × IBi",
+        "IAIB × ii",
+        "IAi × IAi"
+      ],
+      "answer": 3,
+      "explanation": "Both parents in IAi × IAi lack the IB allele, so an AB offspring (requiring IA and IB) is impossible.",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "If allele frequencies of IA, IB, and i are p, q, and r respectively (p+q+r=1), the expected phenotypic frequency of blood group O is?",
+      "options": [
+        "r^2",
+        "2pr",
+        "2qr",
+        "p^2+q^2"
+      ],
+      "answer": 0,
+      "explanation": "Blood group O phenotype occurs only with genotype ii, whose frequency under Hardy‑Weinberg equilibrium is r².",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "Which statement correctly describes the concept of multiple alleles?",
+      "options": [
+        "An individual can possess more than two alleles at a locus",
+        "More than two allelic forms exist in the population for a given gene",
+        "All alleles are co‑dominant to each other",
+        "They always follow a 9:3:3:1 phenotypic ratio"
+      ],
+      "answer": 1,
+      "explanation": "Multiple alleles mean that a gene has more than two allelic variants in the population, though each individual still carries only two copies.",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "Which of the following is NOT an example of a trait governed by multiple alleles?",
+      "options": [
+        "ABO blood group",
+        "Human eye colour",
+        "Sickle‑cell trait",
+        "Snapdragon flower colour"
+      ],
+      "answer": 3,
+      "explanation": "Snapdragon flower colour is an example of incomplete dominance involving two alleles, not a multiple‑allele system.",
+      "topic": "Multiple alleles"
+    },
+    {
+      "question": "What blood group phenotype is expressed by an individual with genotype IAi?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answer": 0,
+      "explanation": "The IA allele is dominant over i and encodes the A antigen, so IAi individuals show blood group A.",
+      "topic": "IA allele"
+    },
+    {
+      "question": "In the ABO blood group system, the IA allele shows codominance with which other allele?",
+      "options": [
+        "i",
+        "IB",
+        "Both i and IB",
+        "None of the above"
+      ],
+      "answer": 1,
+      "explanation": "IA and IB are codominant; both are expressed when present together, giving the AB phenotype.",
+      "topic": "IA allele"
+    },
+    {
+      "question": "Which molecular function is associated with the IA allele?",
+      "options": [
+        "Encodes a glycosyltransferase that adds N‑acetylgalactosamine to the H antigen",
+        "Encodes a glycosyltransferase that adds galactose to the H antigen",
+        "Is recessive to the i allele and does not produce any enzyme",
+        "Causes a lethal phenotype when homozygous"
+      ],
+      "answer": 0,
+      "explanation": "The IA allele codes for an enzyme that transfers N‑acetylgalactosamine to the H antigen, forming the A antigen on red cells.",
+      "topic": "IA allele"
+    },
+    {
+      "question": "A child with blood group AB must have inherited which combination of alleles from the parents?",
+      "options": [
+        "IA from one parent and IB from the other",
+        "IA from both parents",
+        "IB from both parents",
+        "i from one parent and IA from the other"
+      ],
+      "answer": 0,
+      "explanation": "AB phenotype arises only when both IA and IB alleles are present; each parent contributes one of these codominant alleles.",
+      "topic": "IA allele"
+    },
+    {
+      "question": "In a population where only IA and i alleles exist with frequencies p=0.3 (IA) and q=0.7 (i), what is the expected proportion of individuals with blood group A?",
+      "options": [
+        "0.09",
+        "0.30",
+        "0.51",
+        "0.70"
+      ],
+      "answer": 2,
+      "explanation": "Phenotype A includes IAIA (p²=0.09) and IAi (2pq=0.42). Total =0.09+0.42=0.51.",
+      "topic": "IA allele"
+    },
+    {
+      "question": "Which genotype will definitely contain the IB allele?",
+      "options": [
+        "IAIA",
+        "IAi",
+        "IBi",
+        "ii"
+      ],
+      "answer": 2,
+      "explanation": "The genotype IBi includes one copy of the IB allele, whereas the other options lack the IB allele.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "In a cross between a person with blood type AB (IAIB) and a person with blood type O (ii), what proportion of offspring will carry the IB allele?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "The AB parent can pass either IA or IB. Half of the children will receive the IB allele, giving a 50% probability.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "An individual with genotype IBIB will have which antibodies in their plasma?",
+      "options": [
+        "anti‑A",
+        "anti‑B",
+        "anti‑A and anti‑B",
+        "none"
+      ],
+      "answer": 0,
+      "explanation": "IBIB individuals express only the B antigen on red cells and therefore develop anti‑A antibodies; they do not produce anti‑B.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "Which of the following statements about the IB allele is true?",
+      "options": [
+        "It is recessive to IA",
+        "It is codominant with IA",
+        "It is located on chromosome 7",
+        "It encodes the A antigen"
+      ],
+      "answer": 1,
+      "explanation": "In the ABO system, IA and IB are codominant; both are expressed when present together, while each is dominant over the i allele.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "A mother with blood type B (genotype IBi) and a father with blood type A (genotype IAi) have a child with blood type AB. Which allele did the child inherit from each parent?",
+      "options": [
+        "IB from mother and IA from father",
+        "IA from mother and IB from father",
+        "i from mother and IA from father",
+        "IB from mother and i from father"
+      ],
+      "answer": 0,
+      "explanation": "The AB phenotype requires one IA allele and one IB allele; the IB must come from the B‑type mother and the IA from the A‑type father.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "Which blood‑group phenotype can be produced only by the presence of the IB allele and not by IA?",
+      "options": [
+        "Blood group A",
+        "Blood group B",
+        "Blood group AB",
+        "Blood group O"
+      ],
+      "answer": 1,
+      "explanation": "Blood group B arises when the IB allele is present (IBIB or IBi) without IA; IA does not produce the B antigen.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "A person with genotype IAi receives a transfusion of type B blood. Which antigen‑antibody reaction will occur because of the IB allele?",
+      "options": [
+        "No reaction",
+        "Agglutination due to anti‑B antibodies",
+        "Agglutination due to anti‑A antibodies",
+        "Hemolysis due to both antibodies"
+      ],
+      "answer": 1,
+      "explanation": "The IAi individual has anti‑B antibodies in plasma; transfusing B‑type blood (which carries the B antigen) will trigger agglutination mediated by those anti‑B antibodies.",
+      "topic": "IB allele"
+    },
+    {
+      "question": "What genotype corresponds to the blood group O phenotype in the ABO system?",
+      "options": [
+        "IAIA",
+        "IAi",
+        "IBi",
+        "ii"
+      ],
+      "answer": 3,
+      "explanation": "The O blood group is produced only when both alleles are the recessive i allele, giving the genotype ii.",
+      "topic": "i allele"
+    },
+    {
+      "question": "When a person with genotype IAi is crossed with a person having genotype IBi, what proportion of their offspring are expected to have blood group O?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "The possible gametes are IA or i from the first parent and IB or i from the second. Only the ii combination gives O, which occurs in 1 out of 4 possibilities (25%).",
+      "topic": "i allele"
+    },
+    {
+      "question": "The i allele is described as a \"null\" allele because it:",
+      "options": [
+        "encodes a non‑functional enzyme",
+        "produces both A and B antigens",
+        "is dominant over IA and IB",
+        "is located on the Y chromosome"
+      ],
+      "answer": 0,
+      "explanation": "The i allele does not produce a functional glycosyltransferase, so no A or B antigens are synthesized; hence it is termed a null allele.",
+      "topic": "i allele"
+    },
+    {
+      "question": "Which statement about the i allele is FALSE?",
+      "options": [
+        "It is recessive to IA and IB",
+        "Homozygous ii individuals have no A or B antigens on red cells",
+        "The i allele can be detected by the presence of A antigen",
+        "Individuals with ii genotype can donate blood to any recipient"
+      ],
+      "answer": 2,
+      "explanation": "The i allele cannot be detected by the presence of A antigen; it produces no A antigen. All other statements are true.",
+      "topic": "i allele"
+    },
+    {
+      "question": "If the frequency of the i allele in a population is 0.6, what is the expected frequency of the O blood group (ii) under Hardy‑Weinberg equilibrium?",
+      "options": [
+        "0.36",
+        "0.48",
+        "0.60",
+        "0.72"
+      ],
+      "answer": 0,
+      "explanation": "The frequency of the ii genotype is q² where q = 0.6, so q² = 0.36.",
+      "topic": "i allele"
+    },
+    {
+      "question": "Which blood group phenotype results from the combination of one IA allele and one i allele?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answer": 0,
+      "explanation": "IA is dominant over i, so the phenotype expressed is blood group A.",
+      "topic": "i allele"
+    },
+    {
+      "question": "An individual with blood group O (ii) marries a person with blood group AB (IAIB). What blood group phenotypes can appear in their children?",
+      "options": [
+        "A, B, AB, O",
+        "A and B only",
+        "AB only",
+        "O only"
+      ],
+      "answer": 1,
+      "explanation": "The O parent can only contribute i alleles, while the AB parent can contribute IA or IB. The possible genotypes are IAi (type A) or IBi (type B); therefore children can be either A or B.",
+      "topic": "i allele"
+    },
+    {
+      "question": "Which genotype corresponds to the blood group AB?",
+      "options": [
+        "IAIB",
+        "IAIA",
+        "IBIB",
+        "ii"
+      ],
+      "answer": 0,
+      "explanation": "The AB phenotype arises when both A (IA) and B (IB) antigens are expressed, which requires the genotype IAIB.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "A person with genotype IAi can donate red cells to which of the following recipients?",
+      "options": [
+        "AB",
+        "B",
+        "O",
+        "A"
+      ],
+      "answer": 0,
+      "explanation": "An individual with blood group A (IAi) has A antigens on red cells and no anti‑A antibodies, so their red cells can be transfused to recipients who lack anti‑A antibodies, i.e., groups A and AB. Among the given single options, AB is the correct choice.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "Which blood group is considered the universal donor for red cell transfusion?",
+      "options": [
+        "O negative",
+        "AB positive",
+        "A positive",
+        "B negative"
+      ],
+      "answer": 0,
+      "explanation": "O negative red cells lack A and B antigens and the Rh D antigen, so they can be given to any recipient, making it the universal donor.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "In the ABO system, which genotype gives the phenotype O?",
+      "options": [
+        "ii",
+        "IAi",
+        "IBi",
+        "IAIB"
+      ],
+      "answer": 0,
+      "explanation": "The O phenotype appears only when no A or B antigens are produced, which occurs with the homozygous recessive genotype ii.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "A mother with blood group B (IBi) and a father with blood group A (IAi) have a child with blood group O. What is the probability of this outcome?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Each parent can pass the i allele with 50% probability. The child will be O only if it receives i from both parents: 0.5 × 0.5 = 0.25, i.e., 25%.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "Which statement about codominance in the ABO blood group is correct?",
+      "options": [
+        "IA and IB alleles are expressed simultaneously in phenotype AB",
+        "IA allele masks IB allele",
+        "i allele is dominant over IA",
+        "AB phenotype results from IAi genotype"
+      ],
+      "answer": 0,
+      "explanation": "In codominance, both IA and IB alleles are fully expressed, producing the AB phenotype when both are present.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "Which blood group is considered the universal plasma donor?",
+      "options": [
+        "O",
+        "A",
+        "B",
+        "AB"
+      ],
+      "answer": 3,
+      "explanation": "Plasma from AB individuals contains no anti‑A or anti‑B antibodies, so it can be transfused to recipients of any blood group, making AB the universal plasma donor.",
+      "topic": "Blood group genotypes"
+    },
+    {
+      "question": "Which blood group phenotype corresponds to the genotype ii?",
+      "options": [
+        "O",
+        "A",
+        "B",
+        "AB"
+      ],
+      "answer": 0,
+      "explanation": "The genotype ii lacks both A and B antigens, resulting in the O blood group phenotype.",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "In the ABO blood group system, which genotype gives the AB phenotype?",
+      "options": [
+        "IAIB",
+        "IAi",
+        "IBi",
+        "ii"
+      ],
+      "answer": 0,
+      "explanation": "Both IA and IB alleles are expressed (codominant), so the IAIB genotype produces the AB phenotype.",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "A person with blood group B can safely receive blood from donors having which phenotypes?",
+      "options": [
+        "B and O",
+        "A and O",
+        "AB only",
+        "A only"
+      ],
+      "answer": 0,
+      "explanation": "Blood group B individuals have B antigens; they can receive B blood (same antigen) and O blood (no antigens) without agglutination.",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "Which statement about the universal donor is correct?",
+      "options": [
+        "Individuals with O negative blood can donate to all recipients",
+        "Individuals with AB positive blood can donate to all recipients",
+        "Individuals with O positive blood can donate to all recipients",
+        "Individuals with A negative blood can donate to all recipients"
+      ],
+      "answer": 0,
+      "explanation": "O negative red cells lack A, B, and Rh antigens, making them compatible with any recipient, thus they are the universal donor.",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "In the ABO system, which pair of alleles exhibits codominance?",
+      "options": [
+        "IA and IB",
+        "IA and i",
+        "IB and i",
+        "i alone"
+      ],
+      "answer": 0,
+      "explanation": "IA and IB are codominant; both are expressed simultaneously, producing the AB phenotype when present together.",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "If a child has blood group AB, which combination of parental phenotypes is possible?",
+      "options": [
+        "One parent type A and the other type B",
+        "Both parents type AB",
+        "One parent type O and the other type AB",
+        "Both parents type O"
+      ],
+      "answer": 0,
+      "explanation": "To obtain both IA and IB alleles, the child must receive IA from an A‑type parent (IAi or IAIA) and IB from a B‑type parent (IBi or IBIB).",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "The genotype IAi corresponds to which blood group phenotype?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answer": 0,
+      "explanation": "The presence of the IA allele determines the A antigen on red cells; the recessive i allele does not affect the phenotype, giving blood group A.",
+      "topic": "Blood group phenotypes"
+    },
+    {
+      "question": "Which blood group is considered the universal donor for red cell transfusion?",
+      "options": [
+        "O positive",
+        "O negative",
+        "AB positive",
+        "A negative"
+      ],
+      "answer": 1,
+      "explanation": "O negative red cells lack A, B and Rh antigens, so they can be transfused to any recipient regardless of ABO and Rh type.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "In the ABO blood group system, the genotype OO corresponds to which phenotype?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answer": 3,
+      "explanation": "Both alleles are the i (O) allele, which does not produce A or B antigens, resulting in the O blood group phenotype.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "Which of the following donors can safely donate red cells to a patient with blood group AB+?",
+      "options": [
+        "O−",
+        "A+",
+        "B−",
+        "AB+"
+      ],
+      "answer": 0,
+      "explanation": "O− red cells lack A, B and Rh antigens, making them compatible with all ABO and Rh groups, including AB+ recipients.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "Which Rh factor makes a donor universal for Rh‑positive recipients?",
+      "options": [
+        "Rh positive",
+        "Rh negative",
+        "Both Rh positive and negative",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Rh‑negative donors lack the D antigen, so their red cells can be given to both Rh‑negative and Rh‑positive individuals, making them universal for Rh‑positive recipients.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "A person with genotype IAi will have which blood group phenotype?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answer": 0,
+      "explanation": "The IA allele encodes the A antigen, which is dominant over the i allele; therefore the phenotype expressed is blood group A.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "In blood transfusion, plasma from which blood group is considered the universal donor?",
+      "options": [
+        "AB",
+        "O",
+        "A",
+        "B"
+      ],
+      "answer": 0,
+      "explanation": "AB plasma lacks anti‑A and anti‑B antibodies, so it can be transfused to recipients of any ABO group without causing hemolysis.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "Which of the following statements about the universal donor concept is FALSE?",
+      "options": [
+        "O− red cells can be given to any recipient",
+        "AB plasma can be given to any recipient",
+        "O blood has anti‑A and anti‑B antibodies",
+        "Rh negative donors can give to Rh positive recipients"
+      ],
+      "answer": 2,
+      "explanation": "Red cells of O blood do not contain anti‑A or anti‑B antibodies; those antibodies are present in the plasma of O individuals, not on the red cells.",
+      "topic": "Universal donor concept"
+    },
+    {
+      "question": "Which blood group is considered the universal recipient for red blood cell transfusion?",
+      "options": [
+        "O negative",
+        "AB positive",
+        "A positive",
+        "B negative"
+      ],
+      "answer": 1,
+      "explanation": "AB positive individuals possess both A and B antigens on their red cells and lack anti‑A and anti‑B antibodies, allowing them to receive red cells from any ABO group.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "A person with AB+ blood type can receive red blood cells from donors of which blood groups?",
+      "options": [
+        "Only O negative",
+        "Only A positive",
+        "Only AB positive",
+        "All blood groups (A, B, AB, O, both Rh positive and negative)"
+      ],
+      "answer": 3,
+      "explanation": "Because AB+ has both A and B antigens and is Rh positive, it can accept red cells from any ABO group irrespective of the Rh factor.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "What antibodies are present in the plasma of a universal recipient (AB+)?",
+      "options": [
+        "Anti‑A and anti‑B",
+        "Anti‑A only",
+        "Anti‑B only",
+        "None"
+      ],
+      "answer": 3,
+      "explanation": "AB+ plasma lacks anti‑A and anti‑B antibodies; therefore, it contains no ABO antibodies.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "Regarding the Rh (D) antigen, which genotype(s) correspond to the universal recipient phenotype?",
+      "options": [
+        "dd (Rh negative)",
+        "DD (Rh positive homozygous)",
+        "Dd (Rh positive heterozygous)",
+        "Both DD and Dd (Rh positive)"
+      ],
+      "answer": 3,
+      "explanation": "The universal recipient must be Rh positive, which can be either homozygous DD or heterozygous Dd.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "For an AB+ patient requiring plasma transfusion, which plasma donor type is safest?",
+      "options": [
+        "AB",
+        "O",
+        "A",
+        "B"
+      ],
+      "answer": 0,
+      "explanation": "Plasma from AB donors contains no anti‑A or anti‑B antibodies, making it compatible with any recipient, including AB+.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "If an AB+ individual mistakenly receives O negative red cells, what is the most likely clinical outcome?",
+      "options": [
+        "Immediate hemolytic transfusion reaction",
+        "No adverse reaction",
+        "Delayed hemolytic reaction after several days",
+        "Development of new antibodies later"
+      ],
+      "answer": 1,
+      "explanation": "O negative red cells lack A and B antigens, so they are fully compatible with AB+ recipients; no reaction is expected.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "Which statement correctly describes the universal recipient concept?",
+      "options": [
+        "AB+ individuals lack A and B antigens on their red cells",
+        "AB+ individuals have both A and B antigens and no anti‑A/anti‑B antibodies in plasma",
+        "O‑ individuals possess both A and B antigens",
+        "AB‑ individuals can receive Rh positive blood without complications"
+      ],
+      "answer": 1,
+      "explanation": "AB+ individuals possess both A and B antigens on red cells and their plasma contains no anti‑A or anti‑B antibodies, allowing them to receive red cells from any donor.",
+      "topic": "Universal recipient concept"
+    },
+    {
+      "question": "Which blood group is considered the universal recipient, capable of receiving red cells from all other blood groups?",
+      "options": [
+        "O-",
+        "AB+",
+        "A-",
+        "B-"
+      ],
+      "answer": 1,
+      "explanation": "AB+ individuals possess both A and B antigens on their red cells and lack anti‑A or anti‑B antibodies, and being Rh positive they can receive blood from any ABO and Rh type.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "Which blood group has both anti‑A and anti‑B antibodies present in its plasma?",
+      "options": [
+        "O+",
+        "AB+",
+        "A-",
+        "B-"
+      ],
+      "answer": 0,
+      "explanation": "Group O individuals possess neither A nor B antigens on their red cells, so their plasma contains both anti‑A and anti‑B antibodies.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "A patient with blood group A‑ requires a transfusion. Which donor blood type is compatible?",
+      "options": [
+        "A+",
+        "O-",
+        "B-",
+        "AB+"
+      ],
+      "answer": 1,
+      "explanation": "An A‑ recipient can receive red cells that lack A antigens (O) and are also Rh‑; therefore O‑ blood is compatible, while A+ would introduce the D antigen.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "In the ABO system, which antigen is expressed on the surface of red cells of a person with blood group B?",
+      "options": [
+        "A antigen",
+        "B antigen",
+        "H antigen",
+        "Both A and B antigens"
+      ],
+      "answer": 1,
+      "explanation": "Blood group B expresses the B antigen on the erythrocyte membrane; the A antigen is absent.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "Which antibody is produced by an Rh‑negative individual after exposure to Rh‑positive blood?",
+      "options": [
+        "Anti‑D",
+        "Anti‑C",
+        "Anti‑E",
+        "Anti‑K"
+      ],
+      "answer": 0,
+      "explanation": "The Rh‑D antigen is the most immunogenic Rh antigen; sensitised Rh‑negative persons develop anti‑D antibodies.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "A mother is O‑ and her newborn is A+. Which condition is most likely to develop in the infant?",
+      "options": [
+        "Hemolytic disease of the newborn",
+        "Sickle cell disease",
+        "G6PD deficiency",
+        "Thalassemia major"
+      ],
+      "answer": 0,
+      "explanation": "Maternal anti‑D antibodies can cross the placenta and destroy fetal A+ (Rh‑positive) red cells, causing hemolytic disease of the newborn.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "Which transfusion reaction is most characteristically associated with ABO incompatibility?",
+      "options": [
+        "Febrile non‑hemolytic reaction",
+        "Acute hemolytic transfusion reaction",
+        "Allergic urticaria",
+        "Transfusion‑related acute lung injury"
+      ],
+      "answer": 1,
+      "explanation": "ABO incompatibility leads to rapid complement‑mediated lysis of donor red cells, producing an acute hemolytic transfusion reaction.",
+      "topic": "Blood transfusion compatibility"
+    },
+    {
+      "question": "Which statement best defines pleiotropy?",
+      "options": [
+        "One gene influences multiple phenotypic traits",
+        "Multiple genes influence a single trait",
+        "Two alleles produce an intermediate phenotype",
+        "Two different genes produce the same phenotype"
+      ],
+      "answer": 0,
+      "explanation": "Pleiotropy refers to the situation where a single gene affects several seemingly unrelated phenotypic characteristics.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "Which of the following is a classic example of pleiotropy in humans?",
+      "options": [
+        "ABO blood group system",
+        "Phenylketonuria",
+        "Sickle cell trait (heterozygote advantage)",
+        "Eye colour"
+      ],
+      "answer": 1,
+      "explanation": "A mutation in the PAH gene causing phenylketonuria leads to neurological deficits, skin abnormalities and growth retardation, illustrating a single gene producing multiple effects.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "The antagonistic pleiotropy theory of ageing suggests that some genes have beneficial effects early in life but harmful effects later. Which allele is often cited as an example?",
+      "options": [
+        "p53 tumor‑suppressor gene",
+        "APOE ε4 allele",
+        "β‑globin (HBB) gene",
+        "MC1R gene"
+      ],
+      "answer": 1,
+      "explanation": "The APOE ε4 allele is associated with higher cholesterol levels and reproductive advantage in youth, yet increases risk of Alzheimer’s disease in older age, exemplifying antagonistic pleiotropy.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "Which statement correctly differentiates pleiotropy from polygenic inheritance?",
+      "options": [
+        "Pleiotropy involves one gene affecting many traits; polygenic involves many genes affecting one trait",
+        "Pleiotropy involves many genes affecting one trait; polygenic involves one gene affecting many traits",
+        "Both involve many genes affecting many traits",
+        "Both involve a single gene affecting a single trait"
+      ],
+      "answer": 0,
+      "explanation": "Pleiotropy = one gene → multiple phenotypes; polygenic inheritance = many genes → single quantitative phenotype.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "In Drosophila, the \"white\" gene mutation leads to white eyes and altered courtship behaviour. Which explanation best accounts for this pleiotropic effect?",
+      "options": [
+        "The gene product is a transcription factor regulating several downstream pathways",
+        "The gene encodes a structural protein confined to the eye",
+        "The mutation causes a chromosomal translocation",
+        "The gene is located on the sex chromosome"
+      ],
+      "answer": 0,
+      "explanation": "The white gene encodes a transporter that influences pigment deposition and also affects neural pathways, so its loss impacts both eye colour and behaviour.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "A mutation in a gene encoding an enzyme that participates in several metabolic pathways can cause pleiotropic clinical manifestations. Which of the following metabolic disorders illustrates this principle?",
+      "options": [
+        "Galactosemia due to GALT deficiency",
+        "Phenylketonuria due to PAH deficiency",
+        "Tay‑Sachs disease due to HEXA deficiency",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Each disorder results from deficiency of a single enzyme but leads to multiple systemic symptoms, demonstrating pleiotropy of metabolic genes.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "Which of the following statements about pleiotropic genes is FALSE?",
+      "options": [
+        "A pleiotropic gene can influence traits that appear unrelated",
+        "Pleiotropy can complicate genotype‑phenotype correlation in genetic counselling",
+        "Pleiotropy always results in a single observable phenotype",
+        "Antagonistic pleiotropy can help maintain deleterious alleles in a population"
+      ],
+      "answer": 2,
+      "explanation": "Pleiotropy does not always produce a single phenotype; it often yields several distinct phenotypic effects, making statement C false.",
+      "topic": "Pleiotropy"
+    },
+    {
+      "question": "Which of the following is a classic example of pleiotropy in humans?",
+      "options": [
+        "Phenylketonuria (PKU)",
+        "Sickle cell trait",
+        "Hemophilia A",
+        "Cystic fibrosis"
+      ],
+      "answer": 0,
+      "explanation": "PKU results from a single gene defect (PAH) and manifests as intellectual disability, fair skin, hair depigmentation and eczema, illustrating one gene affecting multiple traits.",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "Why can a single gene mutation produce effects in several organ systems in pleiotropy?",
+      "options": [
+        "The gene product is a transcription factor regulating many downstream genes",
+        "The gene encodes a structural protein present in many tissues",
+        "The mutation leads to accumulation of toxic metabolites that act on various pathways",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "All listed mechanisms can cause a single mutant gene to influence diverse phenotypes, which is why pleiotropic effects are observed.",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "Which statement correctly distinguishes pleiotropy from polygenic inheritance?",
+      "options": [
+        "Pleiotropy: one gene affects many traits; polygenic: many genes affect one trait",
+        "Pleiotropy: many genes affect one trait; polygenic: one gene affects many traits",
+        "Both involve many genes affecting many traits",
+        "Both involve one gene affecting one trait"
+      ],
+      "answer": 0,
+      "explanation": "Pleiotropy refers to one gene influencing multiple phenotypic traits, whereas polygenic inheritance involves several genes contributing to a single quantitative trait.",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "Albinism, a pleiotropic condition, includes which of the following phenotypic features?",
+      "options": [
+        "Reduced melanin in skin and hair",
+        "Visual defects such as nystagmus",
+        "Increased susceptibility to sunburn",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Loss of melanin production affects pigmentation, eye development, and skin protection, so all listed features are part of albinism’s pleiotropic manifestations.",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "A mutation in phenylalanine hydroxylase causes phenylketonuria. Which metabolic consequence best illustrates pleiotropy?",
+      "options": [
+        "Accumulation of phenylalanine causing neurotoxicity",
+        "Decreased synthesis of melanin leading to fair skin",
+        "Both A and B",
+        "None of the above"
+      ],
+      "answer": 2,
+      "explanation": "Both the neurotoxic buildup of phenylalanine and the reduced melanin synthesis arise from the same enzymatic defect, showing one gene affecting multiple systems.",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "Which of the following statements about the pleiotropic effects of the HBB gene mutation causing sickle cell disease is FALSE?",
+      "options": [
+        "It leads to abnormal hemoglobin shape",
+        "It causes chronic hemolytic anemia",
+        "It confers resistance to malaria",
+        "It results in increased bone density"
+      ],
+      "answer": 3,
+      "explanation": "Sickle cell disease does not increase bone density; instead, it may cause bone infarcts and osteoporosis, making the statement false.",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "In a pedigree where a trait shows pleiotropy, the inheritance pattern of the different phenotypic manifestations is expected to be:",
+      "options": [
+        "The same mode of inheritance across all affected traits",
+        "Different modes of inheritance for each trait",
+        "No discernible inheritance pattern",
+        "Only autosomal recessive"
+      ],
+      "answer": 0,
+      "explanation": "Since the same mutant allele is responsible for all traits, each manifestation follows the same Mendelian inheritance pattern (e.g., autosomal dominant or recessive).",
+      "topic": "One gene multiple effects"
+    },
+    {
+      "question": "Phenylketonuria is caused by a deficiency of which enzyme?",
+      "options": [
+        "Phenylalanine hydroxylase",
+        "Tyrosine hydroxylase",
+        "Dihydropteridine reductase",
+        "Phenylalanine transaminase"
+      ],
+      "answer": 0,
+      "explanation": "PKU results from a lack of phenylalanine hydroxylase, the enzyme that converts phenylalanine to tyrosine.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "The inheritance pattern of phenylketonuria is best described as:",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "Mitochondrial inheritance"
+      ],
+      "answer": 0,
+      "explanation": "PKU follows an autosomal recessive pattern; both parents must carry a mutant allele for the child to be affected.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "Elevated phenylalanine levels in PKU interfere with the synthesis of which pigment, leading to hypopigmented skin and hair?",
+      "options": [
+        "Melanin",
+        "Hemoglobin",
+        "Carotene",
+        "Bilirubin"
+      ],
+      "answer": 0,
+      "explanation": "Phenylalanine competes with tyrosine, the precursor of melanin, reducing melanin production and causing lighter skin and hair.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "Which screening test is routinely used in newborns to detect phenylketonuria?",
+      "options": [
+        "Guthrie bacterial inhibition assay",
+        "Magnetic resonance imaging of the brain",
+        "Serum cholesterol measurement",
+        "Urine dipstick for reducing sugars"
+      ],
+      "answer": 0,
+      "explanation": "The Guthrie test detects phenylalanine levels in blood spots and is the standard newborn screening for PKU.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "The primary dietary restriction for a child with PKU involves limiting intake of which amino acid?",
+      "options": [
+        "Phenylalanine",
+        "Lysine",
+        "Leucine",
+        "Tryptophan"
+      ],
+      "answer": 0,
+      "explanation": "PKU management requires a diet low in phenylalanine to prevent its toxic accumulation.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "Supplementation with which cofactor can improve residual enzyme activity in some PKU patients?",
+      "options": [
+        "Tetrahydrobiopterin (BH4)",
+        "Vitamin B12",
+        "Folic acid",
+        "Niacin"
+      ],
+      "answer": 0,
+      "explanation": "BH4 is a cofactor for phenylalanine hydroxylase; its supplementation can enhance enzyme function in BH4-responsive PKU.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "If left untreated, phenylketonuria most commonly leads to which neurological outcome?",
+      "options": [
+        "Intellectual disability",
+        "Hyperthyroidism",
+        "Muscular dystrophy",
+        "Hemophilia"
+      ],
+      "answer": 0,
+      "explanation": "Untreated PKU causes accumulation of phenylalanine in the brain, resulting in severe intellectual disability and developmental delays.",
+      "topic": "Phenylketonuria"
+    },
+    {
+      "question": "Which statement best describes polygenic inheritance?",
+      "options": [
+        "A single gene with multiple alleles determines the trait",
+        "Several genes each contribute additively to the phenotype",
+        "A single gene shows incomplete dominance",
+        "Only heterozygotes express the trait"
+      ],
+      "answer": 1,
+      "explanation": "Polygenic inheritance involves many genes, each adding a small effect, resulting in an overall phenotype.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "Human skin colour is a classic example of polygenic inheritance. Which of the following is true about its inheritance pattern?",
+      "options": [
+        "It shows discrete phenotypic classes like Mendelian traits",
+        "It follows a 3:1 phenotypic ratio in the F2 generation",
+        "It exhibits continuous variation due to many genes and environmental influence",
+        "It is determined solely by a single gene locus"
+      ],
+      "answer": 2,
+      "explanation": "Skin colour results from the combined effect of several genes and environmental factors, producing a continuous range of shades.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "In a large population, the phenotypic distribution of a polygenic trait most closely approximates which statistical curve?",
+      "options": [
+        "Uniform distribution",
+        "Skewed distribution",
+        "Normal (bell‑shaped) distribution",
+        "Bimodal distribution"
+      ],
+      "answer": 2,
+      "explanation": "The additive effect of many genes leads to a normal distribution of phenotypes in the population.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "Which of the following is NOT a characteristic of polygenic inheritance?",
+      "options": [
+        "Multiple loci contribute to the phenotype",
+        "Each allele shows complete dominance over the others",
+        "Phenotypic variation is continuous",
+        "Environmental factors can modify the phenotype"
+      ],
+      "answer": 1,
+      "explanation": "In polygenic traits, alleles usually show additive or partial effects, not complete dominance.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "Height is a quantitative trait controlled by many genes. Two average‑height parents each carry several tallness alleles. What is the most likely outcome for their children?",
+      "options": [
+        "All children will be short",
+        "All children will be tall",
+        "Children will display a range of heights around the parental mean",
+        "All children will have exactly the same height as the parents"
+      ],
+      "answer": 2,
+      "explanation": "Because many genes contribute, offspring will show a spectrum of heights centered around the parental average.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "In a population, the frequency of a particular allele that contributes to a polygenic trait is 0.2. Assuming Hardy‑Weinberg equilibrium, what proportion of individuals are expected to be homozygous recessive for that allele?",
+      "options": [
+        "0.04",
+        "0.16",
+        "0.64",
+        "0.80"
+      ],
+      "answer": 2,
+      "explanation": "If p=0.2, then q=0.8; the homozygous recessive frequency is q² = 0.8² = 0.64.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "Which statement correctly distinguishes polygenic inheritance from single‑gene inheritance?",
+      "options": [
+        "Polygenic traits show Mendelian ratios in the F2 generation",
+        "Polygenic traits are usually qualitative rather than quantitative",
+        "Polygenic traits may exhibit threshold effects where the phenotype appears only after cumulative gene action exceeds a limit",
+        "Polygenic traits are not influenced by environmental factors"
+      ],
+      "answer": 2,
+      "explanation": "Many polygenic traits display threshold phenomena; the trait becomes observable only when the combined effect of several genes crosses a certain level.",
+      "topic": "Polygenic inheritance"
+    },
+    {
+      "question": "Which statement best describes quantitative inheritance?",
+      "options": [
+        "Inheritance controlled by a single gene with two alleles",
+        "Inheritance involving multiple genes each contributing additively to the phenotype",
+        "Inheritance showing incomplete dominance in a monohybrid cross",
+        "Inheritance where both alleles are expressed simultaneously"
+      ],
+      "answer": 1,
+      "explanation": "Quantitative inheritance is governed by several genes, each adding a small effect, resulting in a continuous range of phenotypes.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "Human skin colour is an example of a quantitative trait because its phenotype is determined by",
+      "options": [
+        "A single allele of the IA gene",
+        "Two codominant alleles",
+        "The additive effect of multiple alleles at several loci",
+        "Mitochondrial DNA inheritance"
+      ],
+      "answer": 2,
+      "explanation": "Skin colour is controlled by several genes (polygenes) whose alleles add together, producing a spectrum of shades.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "In a large population, the phenotypic distribution of a polygenic trait most closely follows which curve?",
+      "options": [
+        "Uniform distribution",
+        "Skewed distribution",
+        "Normal (bell‑shaped) distribution",
+        "Bimodal distribution"
+      ],
+      "answer": 2,
+      "explanation": "Because many genes contribute small, independent effects, the combined phenotype approximates a normal distribution.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "A homozygous dominant individual for all genes controlling a polygenic trait is crossed with a homozygous recessive individual for the same genes. The F1 progeny will most likely exhibit",
+      "options": [
+        "The recessive phenotype",
+        "An intermediate phenotype exactly midway between parents",
+        "A phenotype similar to the dominant parent due to additive heterozygosity",
+        "A segregating mixture of both parental phenotypes"
+      ],
+      "answer": 2,
+      "explanation": "Each F1 individual is heterozygous at all loci; the additive effect of dominant alleles makes the phenotype resemble the dominant parent more than the recessive one.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "Broad‑sense heritability (H²) of a trait is defined as",
+      "options": [
+        "The proportion of phenotypic variance that is genetic",
+        "The ratio of environmental variance to phenotypic variance",
+        "The probability that a specific allele will be transmitted to offspring",
+        "The number of genes influencing the trait"
+      ],
+      "answer": 0,
+      "explanation": "Broad‑sense heritability equals genetic variance divided by total phenotypic variance, indicating the genetic contribution to observed variation.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "Which of the following is FALSE about quantitative traits?",
+      "options": [
+        "They display continuous variation",
+        "They are often modified by environmental factors",
+        "They follow a Mendelian 3:1 phenotypic ratio in monohybrid crosses",
+        "Multiple genes contribute additively to the phenotype"
+      ],
+      "answer": 2,
+      "explanation": "Quantitative traits do not segregate in a simple 3:1 ratio; that ratio applies to single‑gene Mendelian traits.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "In a population the mean height is 150 cm with a standard deviation of 10 cm. Assuming a normal distribution, approximately what percentage of individuals have height between 130 cm and 170 cm?",
+      "options": [
+        "68%",
+        "95%",
+        "99.7%",
+        "50%"
+      ],
+      "answer": 1,
+      "explanation": "The range 130–170 cm is ±2 standard deviations from the mean; about 95% of values lie within ±2 SD in a normal distribution.",
+      "topic": "Quantitative inheritance"
+    },
+    {
+      "question": "The inheritance pattern in which several genes collectively influence a single phenotypic trait, producing a continuous range of phenotypes, is called:",
+      "options": [
+        "Polygenic inheritance",
+        "Incomplete dominance",
+        "Codominance",
+        "Multiple alleles"
+      ],
+      "answer": 0,
+      "explanation": "Polygenic inheritance involves the additive effect of multiple genes, resulting in quantitative, continuously varying phenotypes.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "Which of the following human traits is a classic example of polygenic inheritance?",
+      "options": [
+        "ABO blood group",
+        "Cystic fibrosis",
+        "Skin colour",
+        "Hemophilia"
+      ],
+      "answer": 2,
+      "explanation": "Human skin colour is determined by the combined action of several genes, each contributing to the overall pigment intensity.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "In polygenic inheritance, the phenotypic effect of each allele is generally:",
+      "options": [
+        "Dominant over all others",
+        "Recessive to all others",
+        "Additive and cumulative",
+        "Epistatic"
+      ],
+      "answer": 2,
+      "explanation": "Alleles at different loci add their effects together; the total phenotype reflects the sum of these additive contributions.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "The phenotypic distribution of a polygenic trait in a large population is most likely to follow which statistical pattern?",
+      "options": [
+        "Bimodal distribution",
+        "Uniform distribution",
+        "Normal (bell‑shaped) distribution",
+        "Poisson distribution"
+      ],
+      "answer": 2,
+      "explanation": "Because many genes contribute small effects, the central limit theorem predicts a normal distribution of phenotypes in a large population.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "Which statement best describes the role of environment in polygenic traits?",
+      "options": [
+        "Environment has no effect; phenotype is solely genetic",
+        "Environment can modify the expression, shifting the mean of the distribution",
+        "Environment determines the genotype",
+        "Environment only affects traits controlled by a single gene"
+      ],
+      "answer": 1,
+      "explanation": "Environmental factors can influence the expression of polygenic traits, causing the population mean to shift while the genetic variance remains.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "A trait that is polygenic but expressed only when the cumulative effect exceeds a certain threshold (e.g., susceptibility to diabetes) is known as:",
+      "options": [
+        "Incomplete dominance",
+        "Codominance",
+        "Threshold trait",
+        "Pleiotropy"
+      ],
+      "answer": 2,
+      "explanation": "Threshold traits require the combined effect of several genes to surpass a critical value before the phenotype becomes observable.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "How does polygenic inheritance differ from inheritance involving multiple alleles at a single locus?",
+      "options": [
+        "Polygenic involves many loci each with two alleles, whereas multiple alleles involve many forms of one gene at one locus",
+        "Both are the same concept",
+        "Polygenic traits are always recessive",
+        "Multiple alleles always produce discrete phenotypes"
+      ],
+      "answer": 0,
+      "explanation": "Polygenic inheritance concerns several genes (loci) each contributing to a trait, while multiple alleles refer to several variant forms of a single gene at one locus.",
+      "topic": "Multiple genes controlling one character"
+    },
+    {
+      "question": "Which pigment is primarily responsible for brown/black skin colour in humans?",
+      "options": [
+        "Eumelanin",
+        "Pheomelanin",
+        "Carotene",
+        "Hemoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Eumelanin is the dark pigment that gives brown to black coloration to the skin, while pheomelanin imparts reddish‑yellow hues.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "The inheritance pattern of human skin colour is best described as:",
+      "options": [
+        "Simple Mendelian recessive",
+        "Simple Mendelian dominant",
+        "Incomplete dominance",
+        "Polygenic inheritance (continuous variation)"
+      ],
+      "answer": 3,
+      "explanation": "Skin colour is controlled by many genes each contributing a small effect, resulting in a continuous distribution rather than discrete Mendelian ratios.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "A mutation in which gene is most strongly associated with lighter skin colour in European populations?",
+      "options": [
+        "MC1R",
+        "SLC24A5",
+        "OCA2",
+        "TYR"
+      ],
+      "answer": 1,
+      "explanation": "The SLC24A5 gene (A111T variant) has a major effect on reducing melanin production and is prevalent in lighter‑skinned Europeans.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "Which of the following statements about melanin synthesis is correct?",
+      "options": [
+        "Tyrosinase converts tyrosine to DOPA",
+        "DOPA is the final pigment in melanin synthesis",
+        "Melanocytes are derived from mesoderm",
+        "All of the above"
+      ],
+      "answer": 0,
+      "explanation": "Tyrosinase catalyzes the first step, converting tyrosine to DOPA; DOPA is further processed to melanin, and melanocytes originate from the neural‑crest (ectodermal) lineage, not mesoderm.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "In the context of skin colour adaptation, increased melanin provides protection primarily against:",
+      "options": [
+        "UV‑induced DNA damage",
+        "Vitamin D deficiency",
+        "Heat loss",
+        "Parasite infection"
+      ],
+      "answer": 0,
+      "explanation": "Melanin absorbs ultraviolet radiation, reducing DNA damage and the risk of skin cancers, which is the main selective advantage of darker skin in high‑UV environments.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "Why does skin colour show a continuous distribution rather than discrete categories?",
+      "options": [
+        "Single gene with multiple alleles",
+        "Polygenic inheritance with additive effects",
+        "Codominance of two alleles",
+        "Epigenetic regulation only"
+      ],
+      "answer": 1,
+      "explanation": "Multiple genes each additively influence melanin production, producing a spectrum of phenotypes that appear as continuous variation.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "Which statistical measure best describes the variation in skin colour within a population?",
+      "options": [
+        "Mean",
+        "Mode",
+        "Standard deviation",
+        "Median"
+      ],
+      "answer": 2,
+      "explanation": "Standard deviation quantifies how widely individual skin colour values deviate from the population mean, reflecting the degree of continuous variation.",
+      "topic": "Human skin colour"
+    },
+    {
+      "question": "Which of the following best describes continuous variation in a population?",
+      "options": [
+        "Traits showing a range of phenotypes with no distinct categories",
+        "Traits controlled by a single gene with complete dominance",
+        "Traits that appear only in heterozygous condition",
+        "Traits that follow a Mendelian 3:1 phenotypic ratio"
+      ],
+      "answer": 0,
+      "explanation": "Continuous variation refers to traits that exhibit a spectrum of phenotypes (e.g., height, skin colour) without clear-cut categories, usually due to polygenic inheritance and environmental influence.",
+      "topic": "Continuous variation"
+    },
+    {
+      "question": "Human skin colour is an example of continuous variation because:",
+      "options": [
+        "It is determined by a single allele with codominance",
+        "It is influenced by multiple genes and environmental factors",
+        "It follows a simple recessive inheritance pattern",
+        "It shows a 9:3:3:1 phenotypic ratio in dihybrid crosses"
+      ],
+      "answer": 1,
+      "explanation": "Skin colour is controlled by several genes (polygenes) and can be modified by factors such as sunlight exposure, leading to a continuous range of shades.",
+      "topic": "Continuous variation"
+    },
+    {
+      "question": "In a population, the distribution of a quantitative trait such as plant height most commonly follows which statistical pattern?",
+      "options": [
+        "Uniform distribution",
+        "Bimodal distribution",
+        "Normal (bell‑shaped) distribution",
+        "Poisson distribution"
+      ],
+      "answer": 2,
+      "explanation": "Quantitative traits governed by many genes and environmental effects typically show a normal distribution, with most individuals near the mean and fewer at extremes.",
+      "topic": "Continuous variation"
+    },
+    {
+      "question": "Which statement distinguishes polygenic inheritance from single‑gene inheritance?",
+      "options": [
+        "Each allele contributes equally to the phenotype",
+        "Only one allele determines the phenotype",
+        "Phenotypic ratios are always 3:1",
+        "Traits are expressed only in heterozygotes"
+      ],
+      "answer": 0,
+      "explanation": "In polygenic inheritance, many genes each add a small effect, and their combined action produces the phenotype, unlike single‑gene traits where one gene dictates the outcome.",
+      "topic": "Continuous variation"
+    },
+    {
+      "question": "A continuous trait shows a broad phenotypic range. Which factor most likely narrows this range in a controlled breeding experiment?",
+      "options": [
+        "Increasing environmental variation",
+        "Selecting individuals with extreme phenotypes",
+        "Reducing the number of contributing loci",
+        "Crossing genetically diverse parents"
+      ],
+      "answer": 2,
+      "explanation": "Limiting the number of loci (e.g., using near‑isogenic lines) reduces genetic variability, thereby narrowing the phenotypic range of a continuous trait.",
+      "topic": "Continuous variation"
+    },
+    {
+      "question": "Which of the following is NOT a characteristic of continuous variation?",
+      "options": [
+        "Phenotypic values can be measured on a scale",
+        "Traits often show overlapping phenotypes among genotypes",
+        "Phenotypes segregate in simple Mendelian ratios",
+        "Environmental influence modifies the trait"
+      ],
+      "answer": 2,
+      "explanation": "Continuous traits do not segregate in simple Mendelian ratios; instead, they display a range of values influenced by multiple genes and the environment.",
+      "topic": "Continuous variation"
+    },
+    {
+      "question": "In a study of seed weight in a plant species, the trait is found to be normally distributed. Which genetic model best explains this observation?",
+      "options": [
+        "Single gene with incomplete dominance",
+        "Two genes with epistatic interaction",
+        "Multiple additive genes (polygenic inheritance)",
+        "Single gene with codominance"
+      ],
+      "answer": 2,
+      "explanation": "A normal distribution of seed weight suggests many genes each contribute additively, typical of polygenic inheritance underlying continuous variation.",
+      "topic": "Continuous variation"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 28,
+    "mcqCount": 191
+  }
+}
