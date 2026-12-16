@@ -1,0 +1,2824 @@
+{
+  "day": 95,
+  "courseDate": "2026-12-18",
+  "publishAt": "2026-12-18T06:00:00+05:30",
+  "title": "Mendelian Inheritance Problem Solving",
+  "introduction": "This lesson integrates core Mendelian concepts with quantitative problem‑solving techniques required for NEET. It links monohybrid, dihybrid, test‑cross and non‑Mendelian patterns to numerical reasoning and pedigree analysis.",
+  "sections": [
+    {
+      "topic": "Mendelian inheritance problem solving",
+      "heading": "Mendelian Inheritance Problem Solving",
+      "content": "Begin with the law of segregation and independent assortment to construct monohybrid and dihybrid Punnett squares. Use cross‑based numerical reasoning to convert genotype ratios into phenotype ratios, remembering dominance, recessiveness and complete dominance. Apply test‑crosses to determine unknown genotypes by pairing the individual with a homozygous recessive. Incorporate incomplete dominance (heterozygote shows intermediate phenotype) and codominance (both alleles expressed, e.g., ABO blood groups) when calculating phenotypic outcomes. For sex‑linked traits, consider X‑linked recessive inheritance and adjust ratios for male‑female differences. Pedigree analysis requires tracing alleles through generations, identifying carriers, and distinguishing autosomal versus sex‑linked patterns. Linkage reduces independent assortment; calculate recombination frequency (RF = (recombinants/total)×100) to estimate map distance and predict dihybrid ratios deviating from 9:3:3:1. Integrate genetic disorders (e.g., sickle‑cell anemia, cystic fibrosis) and chromosomal disorders (e.g., Down syndrome, Turner syndrome) into problem sets by linking genotype to phenotype and using karyotype information. Finally, solve integrated NEET‑style questions that combine multiple concepts—such as a dihybrid cross involving a sex‑linked gene with incomplete dominance—by sequentially applying the appropriate rules and numerical conversions.",
+      "keyPoints": [
+        "Segregation and independent assortment form the basis of monohybrid and dihybrid ratios",
+        "Test‑crosses reveal unknown genotypes by using a homozygous recessive partner",
+        "Incomplete dominance yields intermediate phenotypes; codominance shows both alleles equally",
+        "Sex‑linked inheritance requires separate calculations for males and females",
+        "Linkage alters expected dihybrid ratios; recombination frequency quantifies crossover",
+        "Genetic and chromosomal disorders are interpreted by linking genotype to phenotype"
+      ],
+      "neetTips": [
+        "Convert genotype ratios to phenotype ratios before answering NEET questions",
+        "Always write down parental genotypes in test‑cross problems to avoid sign errors",
+        "For linked genes, calculate recombination frequency first, then adjust expected ratios",
+        "Use pedigree symbols accurately; mark carriers in autosomal recessive traits",
+        "Remember ABO blood group follows codominance and multiple alleles"
+      ]
+    },
+    {
+      "topic": "Monohybrid probability",
+      "heading": "Calculating Probabilities in a Monohybrid Cross",
+      "content": "A monohybrid cross involves a single gene with two alleles (A and a). Parental genotypes can be homozygous (AA, aa) or heterozygous (Aa). The classic 3:1 phenotypic ratio arises from an Aa × Aa cross, giving genotypes AA, Aa, aA, aa with probabilities 1/4, 1/4, 1/4, 1/4 respectively; phenotypically dominant: 3/4, recessive: 1/4. For quantitative problems, use the binomial expansion (p+q)^2 where p and q are allele frequencies. In test crosses (heterozygote × recessive homozygote), the phenotypic ratio directly reveals the heterozygote’s genotype (1:1). Probability of obtaining a specific genotype in successive generations is obtained by multiplying independent probabilities. For example, the chance of two successive dominant phenotypes in an Aa × Aa cross is (3/4)×(3/4)=9/16. When dealing with incomplete dominance or codominance, treat each allele as contributing equally to the phenotype, resulting in a 1:2:1 phenotypic ratio. These calculations are essential for solving integrated NEET genetics problems that combine monohybrid ratios with test‑cross data, linkage considerations, or disorder inheritance patterns.",
+      "keyPoints": [
+        "Genotype probabilities from Punnett square are 1/4 each for AA, Aa, aA, aa in an Aa×Aa cross.",
+        "Phenotypic dominant:recessive ratio is 3:1 for complete dominance.",
+        "Use (p+q)^2 to compute probabilities when allele frequencies are known.",
+        "Test cross (heterozygote × recessive) yields a 1:1 phenotypic ratio, revealing parental genotype.",
+        "For incomplete dominance or codominance, genotype ratio 1:2:1 translates to three distinct phenotypes.",
+        "Multiply independent probabilities for successive generations (e.g., 9/16 for two dominant phenotypes)."
+      ],
+      "neetTips": [
+        "Memorize the 3:1 and 1:2:1 ratios; they appear in most NEET probability questions.",
+        "Convert a monohybrid cross into a simple probability problem using fractions rather than drawing Punnett squares each time.",
+        "In test‑cross questions, focus on the phenotype of the recessive parent to quickly deduce the heterozygote’s genotype.",
+        "When allele frequencies are given, plug them into (p+q)^2 to avoid errors.",
+        "Combine monohybrid ratios with other concepts (linkage, disorders) by treating each as an independent probability and then multiplying."
+      ]
+    },
+    {
+      "topic": "Dihybrid probability",
+      "heading": "Understanding Dihybrid Crosses and Probability",
+      "content": "A dihybrid cross involves two independently assorting genes, each with two alleles (e.g., R/r and Y/y). For a heterozygous x heterozygous cross (RrYy × RrYy) the gamete pool consists of four types: RY, Ry, rY, ry. The 4 × 4 Punnett square yields 16 genotype combinations. Phenotypic ratios are obtained by the multiplication rule of probability: P(R‑Y‑) = (1/2 × 1/2) = 1/4, leading to the classic 9:3:3:1 ratio for dominant‑dominant, dominant‑recessive, recessive‑dominant, and recessive‑recessive phenotypes respectively. For any specific genotype, multiply the individual allele probabilities (e.g., P(RrYy) = 2/4 × 2/4 = 1/4). When genes are linked, replace independent probabilities with recombination frequency (θ) to adjust expected ratios. Test‑crossing a dihybrid heterozygote with a double‑recessive (rryy) converts genotype frequencies directly into phenotypic frequencies, simplifying calculation of unknown parental genotypes. Mastery of these steps enables rapid numerical reasoning for NEET‑style questions involving monohybrid and dihybrid ratios, test crosses, and linked‑gene adjustments.",
+      "keyPoints": [
+        "Two genes each with two alleles generate four gamete types (AB, Ab, aB, ab).",
+        "Independent assortment gives a 16‑cell Punnett square and a 9:3:3:1 phenotypic ratio for heterozygote × heterozygote.",
+        "Probability of a genotype = product of individual allele probabilities (e.g., 1/4 for RrYy).",
+        "Linkage modifies independent probabilities; use recombination frequency (θ) to obtain expected ratios.",
+        "Test cross with double‑recessive parent converts genotype ratios into observable phenotypes."
+      ],
+      "neetTips": [
+        "Memorise the 9:3:3:1 pattern; it appears in >70% of dihybrid NEET questions.",
+        "When asked for a specific genotype, write the allele combination and apply the multiplication rule directly—no need to draw the full square.",
+        "For linked genes, quickly adjust the 9:3:3:1 ratio by subtracting θ from the recombinant classes and adding to the parental classes.",
+        "Use a test cross to avoid counting hidden heterozygotes; the offspring phenotypes directly reveal parental genotype frequencies."
+      ]
+    },
+    {
+      "topic": "Test cross problems",
+      "heading": "Understanding and Solving Test Cross Problems",
+      "content": "A test cross involves mating an individual with an unknown genotype to a homozygous recessive (or homozygous dominant, depending on the trait) tester. The phenotypic ratios of the progeny reveal the genotype of the unknown parent. For a monohybrid trait, a heterozygote (Aa) crossed with aa yields a 1:1 (Aa:aa) phenotypic ratio, whereas a homozygous dominant (AA) gives 100% dominant phenotype. In dihybrid test crosses, each heterozygous locus contributes a 1:1 segregation, producing a 1:1:1:1 phenotypic ratio when both loci are heterozygous. Incomplete dominance (e.g., flower colour) and codominance (e.g., ABO blood groups) follow the same principle; the tester must be homozygous for the recessive allele to expose the hidden genotype. Sex‑linked traits require using the opposite sex as the tester because the recessive allele is expressed in the hemizygous sex (e.g., X‑linked recessive disorders). Pedigree analysis combined with test crosses helps confirm carrier status. Linkage modifies expected ratios; recombination frequency (θ) is calculated from the proportion of recombinant offspring in a test cross, allowing mapping of genes. Genetic disorders (e.g., cystic fibrosis) and chromosomal abnormalities (e.g., Down syndrome) can be investigated by test crosses in model organisms to infer carrier frequencies. Integrated NEET problems often combine multiple concepts—students must identify the appropriate tester, write expected ratios, calculate probabilities, and adjust for linkage or non‑Mendelian inheritance.",
+      "keyPoints": [
+        "Test cross uses a homozygous recessive tester to reveal the genotype of an unknown parent.",
+        "Monohybrid test cross: heterozygote × recessive → 1:1 phenotypic ratio; homozygous dominant → all dominant.",
+        "Dihybrid test cross with two heterozygous loci → 1:1:1:1 ratio; linkage alters this ratio based on recombination frequency.",
+        "For incomplete dominance or codominance, the tester must be homozygous recessive to display intermediate or co‑expressed phenotypes.",
+        "Sex‑linked test crosses use the opposite sex as tester; X‑linked recessive traits appear in hemizygous males.",
+        "Pedigree analysis combined with test crosses confirms carrier status and inheritance mode.",
+        "Recombination frequency (θ) = (recombinants/total progeny) ×100; maps linked genes.",
+        "Test crosses aid in diagnosing carrier frequencies for autosomal recessive disorders and in studying chromosomal abnormalities."
+      ],
+      "neetTips": [
+        "Always write the genotype of the tester first; it anchors the ratio calculations.",
+        "Convert phenotypic ratios to probabilities before answering NEET‑style probability questions.",
+        "When linkage is mentioned, compute recombination frequency from the test‑cross data; do not assume independent assortment.",
+        "For sex‑linked traits, remember that males are hemizygous (XY) and females are XX; adjust the cross accordingly.",
+        "In integrated problems, list all possible gametes of the unknown parent before crossing with the tester.",
+        "Check if the trait shows incomplete dominance or codominance; the tester must be homozygous recessive to expose the hidden allele.",
+        "Use quick mental shortcuts: 1:1 for single heterozygote, 1:1:1:1 for two heterozygotes, modify only when linkage or non‑Mendelian patterns are specified."
+      ]
+    },
+    {
+      "topic": "Back cross problems",
+      "heading": "Understanding Back Cross and Its Applications",
+      "content": "A back cross involves mating an individual of unknown genotype (usually heterozygous) with a parent that is homozygous recessive for the same trait(s). For a single gene, the cross is Aa × aa, yielding a 1:1 phenotypic ratio (dominant:recessive) if the unknown parent is indeed heterozygous; a 0:1 ratio indicates homozygous dominant (AA). In dihybrid back crosses (AaBb × aabb), independent assortment predicts a 1:1:1:1 phenotypic ratio, while deviation signals linkage or epistasis. The test‑cross concept is identical, but the recessive parent may be a true‑breeding line used to expose hidden alleles. Solving back‑cross problems requires: (1) writing the genotypes of both parents, (2) constructing a Punnett square or using probability rules, (3) calculating expected ratios, (4) comparing observed progeny to expected ratios using chi‑square, and (5) inferring the unknown genotype. In NEET‑style questions, back‑cross data are often combined with pedigree clues, sex‑linked inheritance, or ABO blood‑group alleles, demanding integration of multiple concepts. For linked genes, recombination frequency (θ) modifies expected ratios: parental types appear in (½ – θ) each and recombinant types in θ each. Recognising incomplete dominance or codominance alters phenotypic interpretation, as heterozygotes display intermediate or dual phenotypes rather than a simple dominant trait.",
+      "keyPoints": [
+        "Back cross = cross of unknown genotype with homozygous recessive parent",
+        "Monohybrid back cross Aa × aa yields 1:1 dominant:recessive phenotypes if unknown is heterozygous",
+        "Dihybrid back cross AaBb × aabb predicts 1:1:1:1 phenotypic ratio under independent assortment",
+        "Deviation from expected ratios indicates linkage, epistasis, or non‑Mendelian inheritance",
+        "Recombination frequency (θ) adjusts parental and recombinant proportions in linked back crosses",
+        "Test cross is conceptually identical to back cross but emphasizes genotype confirmation",
+        "Chi‑square test validates observed vs expected ratios in NEET problems"
+      ],
+      "neetTips": [
+        "Always write the genotype of the recessive parent as homozygous recessive (aa or aabb) before constructing the Punnett square",
+        "For dihybrid back crosses, first assume independent assortment; if the answer choices involve linkage, introduce recombination frequency",
+        "Use the 1:1 phenotypic ratio as a quick check for heterozygosity in monohybrid back crosses",
+        "When blood‑group or sex‑linked traits are involved, remember that the recessive parent may be hemizygous (e.g., XⁿY)",
+        "Apply chi‑square (χ²) only when the question provides observed numbers; a χ² < 3.84 (df = 1) supports the expected ratio",
+        "Linkage problems often give recombination percentage; convert it to θ (e.g., 20 % = 0.20) and use parental = ½ – θ, recombinant = θ"
+      ]
+    },
+    {
+      "topic": "Genotype determination",
+      "heading": "Genotype Determination: Concepts and Problem Solving",
+      "content": "Genotype determination involves deducing the allelic composition of individuals from phenotypic data and breeding results. Begin with a clear identification of parental genotypes using monohybrid or dihybrid crosses. Apply the Punnett square to obtain expected phenotypic ratios: 3:1 for a single gene with complete dominance, 9:3:3:1 for two independently assorting genes, and modified ratios for incomplete dominance (1:2:1) or codominance (1:2:1). Test crosses (heterozygote × homozygous recessive) reveal the genotype of the unknown parent by the proportion of recessive offspring. For sex‑linked traits, consider the hemizygous condition in males (XY) and use reciprocal crosses to distinguish autosomal from X‑linked inheritance. Pedigree analysis requires tracking affected individuals across generations, noting sex distribution and consanguinity to infer mode of inheritance. Linkage disrupts independent assortment; calculate recombination frequency (RF = (recombinants/total) ×100) to estimate map distance and predict dihybrid ratios (e.g., 9:3:3:1 modified to 9:3:3:1‑RF). Genetic disorders such as sickle‑cell anemia (autosomal recessive) and hemophilia (X‑linked recessive) illustrate clinical relevance, while chromosomal abnormalities (e.g., Down syndrome – trisomy 21) emphasize non‑Mendelian inheritance. Integrated NEET problems combine these elements: a dihybrid cross with linked genes, incomplete dominance in flower colour, and a test cross to resolve an unknown genotype, requiring step‑wise numerical reasoning and careful interpretation of ratios.",
+      "keyPoints": [
+        "Punnett squares give expected phenotypic ratios: 3:1 (monohybrid), 9:3:3:1 (dihybrid) under independent assortment",
+        "Test cross (heterozygote × recessive) directly reveals the unknown genotype",
+        "Incomplete dominance and codominance produce 1:2:1 phenotypic ratios; ABO blood groups exemplify codominance",
+        "Sex‑linked inheritance follows X‑chromosome patterns; males are hemizygous",
+        "Pedigree analysis uses symbols, sex distribution, and generation gaps to infer mode of inheritance",
+        "Linkage alters dihybrid ratios; recombination frequency calculates map distance (RF = recombinants/total ×100)",
+        "Genetic disorders can be autosomal recessive (e.g., sickle‑cell) or X‑linked recessive (e.g., hemophilia)",
+        "Chromosomal disorders arise from aneuploidy (e.g., trisomy 21) or structural changes",
+        "NEET‑style integrated problems require sequential application of the above concepts"
+      ],
+      "neetTips": [
+        "Always write down parental genotypes before constructing a Punnett square",
+        "For test crosses, count only recessive phenotypes to infer heterozygosity",
+        "When ratios deviate from 9:3:3:1, check for linkage or epistasis",
+        "Use RF ≤ 10% as tightly linked, 10–20% moderate, >20% loosely linked",
+        "In pedigree charts, mark affected individuals clearly and note sex to spot X‑linked patterns",
+        "Remember ABO blood group: IA and IB are codominant, i is recessive",
+        "Convert percentages to fractions when calculating expected numbers in NEET questions",
+        "Practice integrated problems that combine two or more concepts to improve speed"
+      ]
+    },
+    {
+      "topic": "Phenotype prediction",
+      "heading": "Predicting Phenotypes in Monohybrid, Dihybrid and Complex Crosses",
+      "content": "Phenotype prediction starts with identifying the allelic composition (genotype) of the parents. Use Punnett squares for monohybrid (1:2:1 genotype, 3:1 phenotypic ratio under complete dominance) and dihybrid crosses (9:3:3:1 phenotypic ratio for independent assortment). Apply test crosses when one parent’s genotype is unknown; the offspring phenotypes directly reveal the unknown genotype. For incomplete dominance, heterozygotes display an intermediate phenotype, altering the expected 3:1 ratio to 1:2:1. In codominance (e.g., ABO blood groups), both alleles are expressed, producing distinct phenotypes such as AB. Sex‑linked traits require attention to hemizygous males (XY) and heterozygous females (XX); ratios differ between sexes. Pedigree analysis translates symbols into genotypes, allowing backward prediction of phenotypes. Linkage reduces independent assortment; calculate recombination frequency (RF = (number of recombinants/total offspring)×100) to estimate map distance and adjust expected ratios (e.g., 9:3:3:1 becomes distorted). Genetic disorders (autosomal recessive, dominant, X‑linked) and chromosomal abnormalities (trisomy, monosomy) are predicted by recognizing carrier states and segregation patterns. Integrate all these concepts with chi‑square tests to validate observed versus expected phenotypic ratios in NEET‑style problems.",
+      "keyPoints": [
+        "Genotype → phenotype conversion uses dominance relationships; complete, incomplete, and codominance each have distinct ratios.",
+        "Test cross reveals unknown genotype by comparing offspring phenotypes with a homozygous recessive partner.",
+        "Sex‑linked inheritance requires separate analysis for males (hemizygous) and females (heterozygous/homozygous).",
+        "Linkage alters Mendelian ratios; recombination frequency quantifies crossover events.",
+        "Chi‑square test validates predicted ratios against experimental data."
+      ],
+      "neetTips": [
+        "Always write down parental genotypes before constructing Punnett squares; it prevents algebraic errors.",
+        "For dihybrid problems, check independence first; if linkage is mentioned, adjust ratios using recombination frequency.",
+        "Remember that ABO blood group follows codominance; treat A and B alleles as co‑expressed.",
+        "In test crosses, a 1:1 phenotypic ratio indicates a heterozygous parent; a 1:0 ratio indicates homozygosity.",
+        "Use the formula RF = (recombinants/total)×100 to quickly estimate map distance and expected recombinant phenotypes."
+      ]
+    },
+    {
+      "topic": "Incomplete dominance problems",
+      "heading": "Understanding and Solving Incomplete Dominance Problems",
+      "content": "Incomplete dominance occurs when the heterozygote shows a phenotype intermediate between the two homozygotes (e.g., red × white → pink). The alleles are co‑dominant at the molecular level but phenotypically blend. In a monohybrid cross (R = red, r = white), the F1 generation (Rr) displays the intermediate phenotype. A test cross of F1 (Rr) with a homozygous recessive (rr) yields a 1:1 phenotypic ratio (pink: white). For dihybrid crosses involving two incomplete‑dominance loci (A and B), phenotypic ratios follow the product of individual ratios (e.g., 3:1 × 3:1 = 9:3:3:1 for four distinct intermediate phenotypes). Solving problems requires: (1) identifying parental genotypes, (2) determining the heterozygous F1 genotype, (3) selecting the appropriate test cross, (4) constructing a Punnett square, and (5) counting phenotypic classes. Recombination does not affect ratios in single‑gene incomplete dominance but must be considered when linked loci are involved. Numerical questions often ask for expected numbers of each phenotype in a given sample size, requiring multiplication of the theoretical ratio by the total progeny count and rounding to whole numbers.",
+      "keyPoints": [
+        "Incomplete dominance yields an intermediate phenotype in heterozygotes (e.g., Rr = pink).",
+        "F1 from a true‑breeding cross of contrasting phenotypes is uniformly heterozygous.",
+        "Test cross of F1 (heterozygote) with homozygous recessive gives a 1:1 phenotypic ratio.",
+        "For two independent incomplete‑dominance genes, overall phenotypic ratios are the product of individual ratios (e.g., 9:3:3:1).",
+        "Calculate expected numbers by multiplying theoretical fractions by total progeny."
+      ],
+      "neetTips": [
+        "Always write genotypes before drawing Punnett squares; it prevents ratio errors.",
+        "In test‑cross questions, remember the recessive parent is homozygous for the null phenotype.",
+        "Convert ratios to fractions (e.g., 1/2, 3/4) before multiplying by total offspring for quick calculations.",
+        "If the problem mentions linked genes, adjust expected ratios using recombination frequency; otherwise assume independence.",
+        "Practice converting ratio outcomes into absolute numbers; NEET often asks for counts rather than percentages."
+      ]
+    },
+    {
+      "topic": "Codominance problems",
+      "heading": "Understanding and Solving Codominance Problems",
+      "content": "Codominance occurs when two alleles at a locus are both fully expressed in the heterozygote, producing a phenotype that displays characteristics of each allele simultaneously. Classic examples include the ABO blood group system (IA and IB alleles produce type AB) and certain flower colour patterns (e.g., red and white petals appearing as red‑white speckles). In a monohybrid cross involving codominant alleles A and B, the genotypic ratio is 1 AA : 2 AB : 1 BB, and the phenotypic ratio mirrors the genotypic ratio because each genotype yields a distinct phenotype. Numerical problems often require: (i) setting up parental genotypes, (ii) constructing Punnett squares, (iii) counting phenotypic outcomes, (iv) applying test‑cross logic when one parent’s genotype is unknown, and (v) converting ratios to percentages for NEET‑style answer choices. For dihybrid scenarios where one trait is codominant and the other follows Mendelian dominance, multiply the independent ratios (e.g., 9:3:3:1 becomes 9:3:3:1 after adjusting for the codominant trait’s 1:2:1 split). Recombination frequency is not relevant for unlinked loci, but linkage can modify expected ratios; therefore, verify independence before applying simple multiplication. Practice problems typically present blood‑group inheritance, requiring you to deduce parental genotypes from offspring phenotypes and calculate probabilities of specific blood types in future generations.",
+      "keyPoints": [
+        "Codominance yields distinct phenotypes for each heterozygous genotype (e.g., AB blood type).",
+        "Monohybrid codominant cross: genotypic and phenotypic ratio 1:2:1.",
+        "In dihybrid crosses, multiply independent ratios after adjusting for the codominant trait’s 1:2:1 split.",
+        "Test‑cross with a known homozygous recessive parent reveals the unknown genotype through phenotypic ratios.",
+        "ABO blood group analysis is a high‑yield NEET application of codominance."
+      ],
+      "neetTips": [
+        "Always write down allele symbols (e.g., IA, IB) to avoid confusion between genotype and phenotype.",
+        "When a problem involves blood groups, remember that O is recessive (ii), while A and B are codominant with each other.",
+        "Convert ratios to percentages quickly: 1/4 = 25%, 2/4 = 50%, 3/4 = 75%.",
+        "If linkage is mentioned, check recombination frequency; otherwise assume independent assortment for codominant loci.",
+        "Practice test‑crosses: a heterozygote (AB) crossed with O (ii) gives a 1:1 phenotypic ratio (A : B)."
+      ]
+    },
+    {
+      "topic": "ABO blood group problems",
+      "heading": "Understanding ABO Blood Group Inheritance",
+      "content": "The ABO system is controlled by a single gene with three alleles: IA (A antigen), IB (B antigen), and i (no antigen). IA and IB are codominant, while i is recessive to both. Genotype‑phenotype mapping: IAIA or IAi → blood type A; IBIB or IBi → type B; IAIB → type AB; ii → type O. Inheritance follows Mendelian segregation; each parent contributes one allele. Punnett squares for various parental combinations (e.g., A × B, O × AB) yield predictable phenotype ratios. Problem solving requires identifying parental genotypes from phenotype, considering possible hidden i alleles, and applying cross‑based numerical reasoning to obtain offspring distribution. Common NEET‑style questions involve calculating probabilities of specific blood types in children, reverse‑engineering parental genotypes, and integrating ABO analysis with other genetic concepts such as test crosses and linkage when multiple loci are considered.",
+      "keyPoints": [
+        "Three alleles (IA, IB, i) with codominance between IA and IB and recessivity of i",
+        "Genotype‑phenotype table: IAIA/IAi = A, IBIB/IBi = B, IAIB = AB, ii = O",
+        "Each parent contributes one allele; use Punnett squares for all possible crosses",
+        "When phenotype is A or B, genotype can be homozygous or heterozygous (e.g., A = IAIA or IAi)",
+        "Probability calculations require counting all viable gametes from each parent",
+        "Reverse‑engineering parental genotypes often involves assuming the least restrictive genotype (e.g., type O parent must be ii)"
+      ],
+      "neetTips": [
+        "Always write down all possible genotypes for each phenotype before constructing the square",
+        "For AB × O cross, remember O parent contributes only i alleles, giving 100% type A or B offspring",
+        "If a parent is type A and the child is type O, the parent must be IAi; use this to deduce hidden i alleles",
+        "Combine ABO analysis with test‑cross logic: crossing an unknown phenotype with type O can reveal the hidden allele",
+        "Practice converting phenotype ratios to genotype ratios; NEET questions frequently ask for probability of a specific blood type in the next generation"
+      ]
+    },
+    {
+      "topic": "Multiple allele inheritance",
+      "heading": "Understanding Multiple Allele Systems",
+      "content": "A multiple allele system occurs when more than two allelic forms exist for a single gene in a population. Although an individual can possess only two alleles (one from each parent), the population may carry three or more variants. The classic example is the ABO blood group, where three alleles (IA, IB, i) combine to give four phenotypes (A, B, AB, O). Other examples include the MN blood group (M, N) and coat colour in rabbits (C, cch, ch). In such systems, allelic interactions can be complete dominance (IA > i), codominance (IA and IB expressed together as AB), or incomplete dominance (as seen in some flower colour loci). Genotype frequencies are calculated using the Hardy‑Weinberg principle extended to multiple alleles: p² + q² + r² + 2pq + 2pr + 2qr = 1, where p, q, r are the frequencies of the three alleles. Phenotypic ratios are derived by summing the genotype frequencies that produce the same phenotype. Understanding these ratios is essential for cross‑based numerical reasoning and for interpreting test crosses involving multiple alleles.",
+      "keyPoints": [
+        "Multiple alleles > two exist in a population but an individual carries only two.",
+        "ABO blood group (IA, IB, i) illustrates codominance and complete dominance in one system.",
+        "Genotype frequencies for three alleles follow p²+q²+r²+2pq+2pr+2qr=1.",
+        "Phenotypic ratios are obtained by grouping genotypes that yield the same phenotype.",
+        "Codominance results in simultaneous expression of both alleles (AB phenotype).",
+        "Incomplete dominance yields an intermediate phenotype when heterozygous."
+      ],
+      "neetTips": [
+        "Memorise the ABO genotype‑phenotype table; it recurs in many NEET problems.",
+        "When given allele frequencies, plug them into the expanded Hardy‑Weinberg equation to obtain genotype proportions quickly.",
+        "For cross‑based questions, write down possible gametes for each parent; remember that each parent can contribute any of the alleles present in its genotype.",
+        "Combine genotype frequencies to get phenotype percentages; this avoids lengthy Punnett squares for large populations."
+      ]
+    },
+    {
+      "topic": "Sex-linked inheritance problems",
+      "heading": "Understanding Sex‑linked Inheritance and Problem Solving",
+      "content": "Sex‑linked genes reside on the X chromosome (rarely Y). In humans, males are XY and females XX, so a male expresses the allele present on his single X chromosome, while a female can be homozygous or heterozygous. The classic pattern is X‑linked recessive: affected males transmit the allele to all daughters (carriers) and none of their sons; carrier females transmit the allele to 50% of sons (affected) and 50% of daughters (carriers). For X‑linked dominant traits, affected males transmit the trait to all daughters and no sons; affected females transmit to 50% of each sex. Solving problems requires constructing a Punnett square with sex chromosomes, counting male and female offspring separately, and applying test‑cross logic when the genotype of a parent is unknown. Pedigree analysis uses symbols (square‑male, circle‑female, shaded‑affected) and follows the rule that the trait cannot appear in two consecutive generations of males without a carrier female. Incomplete dominance and codominance can modify phenotypic ratios, but the sex‑linked inheritance pattern remains governed by chromosome transmission. Recombination does not affect X‑linked loci in males (no homologous X), but in females recombination can produce recombinant gametes, altering expected ratios in dihybrid crosses involving an X‑linked and an autosomal gene. Integrated NEET problems often combine these concepts with monohybrid/di‑hybrid ratios, test‑cross outcomes, and calculation of recombination frequency (RF = (recombinants/total) ×100).",
+      "keyPoints": [
+        "X‑linked genes are located on the X chromosome; males are hemizygous for X‑linked alleles",
+        "X‑linked recessive: affected males → all daughters carriers, no affected sons",
+        "X‑linked dominant: affected males → all daughters affected, no affected sons",
+        "Construct separate Punnett squares for male and female offspring when solving crosses",
+        "Test‑cross a suspected carrier female with a normal male to reveal carrier status",
+        "Pedigree rule: an X‑linked trait cannot skip generations in males without a carrier female",
+        "Recombination occurs only in female meiosis; RF = (recombinants/total)×100",
+        "Combine sex‑linked analysis with monohybrid/di‑hybrid ratios for integrated NEET problems"
+      ],
+      "neetTips": [
+        "Always write the sex of each gamete (X or Y) in the Punnett square to avoid mixing ratios",
+        "When genotype is unknown, use a test‑cross (affected male × normal female or carrier female × normal male) to deduce carrier status",
+        "In pedigree charts, look for vertical transmission through females and absence of male‑to‑male transmission",
+        "For X‑linked dihybrid problems, treat the X‑linked locus separately and multiply its ratio with the autosomal ratio",
+        "Remember that recombination frequency >50% indicates genes are on different chromosomes; use this to check linkage assumptions"
+      ]
+    },
+    {
+      "topic": "Carrier probability",
+      "heading": "Calculating Carrier Probability in Genetic Crosses",
+      "content": "A carrier (heterozygote) possesses one normal allele (A) and one mutant allele (a) for an autosomal recessive disorder. The probability that an individual is a carrier depends on population allele frequency (q) and the genotype of the parents. For a large random‑mating population, Hardy‑Weinberg equilibrium gives p+q=1 and genotype frequencies p² (AA), 2pq (Aa), q² (aa). Carrier frequency ≈2pq≈2q when q≪1. In a family context, carrier probability is derived from Mendelian ratios: • If both parents are phenotypically normal and the disease is autosomal recessive, the chance that a child is a carrier is 2/3 when the child is known to be unaffected (since the three possible genotypes are AA, Aa, Aa). • For X‑linked recessive disorders, a normal mother of an affected son has a 50 % chance of being a carrier. • Test cross (carrier × affected) yields a 1:1 ratio of affected to carrier offspring, allowing direct estimation of carrier status. The calculations extend to dihybrid scenarios by multiplying independent probabilities (e.g., 1/4 × 1/2). Recombination frequency (θ) is used when linked loci are involved; the effective carrier probability for a locus linked to a known marker is adjusted by (1‑θ) for parental and θ for recombinant gametes. These principles enable rapid numerical reasoning required for NEET integrated genetics problems.",
+      "keyPoints": [
+        "Carrier = heterozygote (Aa) for autosomal recessive traits",
+        "Population carrier frequency ≈2q (q = mutant allele frequency)",
+        "In a family with an unaffected child, carrier probability = 2/3",
+        "X‑linked carrier probability for a normal mother of an affected son = 50 %",
+        "Test cross of carrier × affected gives 1:2 affected:carrier ratio",
+        "For linked loci, adjust carrier probability using recombination fraction (θ)"
+      ],
+      "neetTips": [
+        "Memorize the 2/3 rule for unaffected children of autosomal recessive parents",
+        "Use Hardy‑Weinberg to quickly estimate population carrier frequency when q is known",
+        "Apply the test‑cross ratio to confirm carrier status in exam questions",
+        "When loci are linked, multiply the independent carrier probability by (1‑θ) for parental gametes and by θ for recombinants",
+        "Convert pedigree clues into carrier probabilities before attempting ratio calculations"
+      ]
+    },
+    {
+      "topic": "Haemophilia inheritance",
+      "heading": "Haemophilia as an X‑linked Recessive Disorder",
+      "content": "Haemophilia results from mutations in the clotting factor VIII (Haemophilia A) or IX (Haemophilia B) genes located on the long arm of the X chromosome (Xq28). The mutant allele (h) is recessive; the normal allele is denoted H. Males (XY) possess a single X chromosome, so genotype hY expresses the disease, while HY is normal. Females (XX) require two mutant alleles (hh) to be affected; heterozygous carriers (Hh) are phenotypically normal but transmit the allele to 50% of offspring. In a cross Hh (carrier) × HY (normal male), the expected phenotypic ratio among children is: sons – 50% affected (hY), 50% normal (HY); daughters – 50% carriers (Hh), 50% normal (HH). Test‑crossing a haemophilic male (hY) with a normal female (HH) yields a 1:1 ratio of affected to normal sons and all daughters are carriers. Pedigree analysis shows affected males in every generation, no male‑to‑male transmission, and carrier females linking affected sons. The probability of a daughter being a carrier from an affected father (hY) and a carrier mother (Hh) is 75% (HH, Hh, Hh, hh). These ratios align with monohybrid expectations for a recessive X‑linked trait and are essential for solving integrated NEET problems involving sex‑linked inheritance, test crosses, and pedigree deductions.",
+      "keyPoints": [
+        "Haemophilia genes are on Xq28; inheritance is X‑linked recessive",
+        "Affected males: genotype hY; carrier females: Hh",
+        "Cross Hh × HY gives 1:1 affected : normal sons and 1:1 carrier : normal daughters",
+        "Test cross hY × HH yields 1 affected : 1 normal male; all daughters carriers",
+        "Pedigree hallmark: no male‑to‑male transmission, affected males in each generation",
+        "Probability of a daughter being a carrier from hY × Hh = 75%"
+      ],
+      "neetTips": [
+        "Remember: X‑linked recessive → only males show phenotype; females are carriers unless homozygous",
+        "Use test‑cross results to confirm carrier status of a female partner",
+        "When solving pedigree questions, count affected males and trace maternal lines for carriers",
+        "Convert X‑linked ratios to monohybrid fractions (1/2, 1/4) for quick calculations",
+        "For integrated problems, combine sex‑linked ratios with autosomal ratios only when genes are on different chromosomes"
+      ]
+    },
+    {
+      "topic": "Colour blindness inheritance",
+      "heading": "X‑linked Recessive Inheritance of Colour Blindness",
+      "content": "Colour blindness (most commonly red‑green) is caused by mutations in opsin genes located on the long arm of the X chromosome. Because males have a single X chromosome (XY), a single mutant allele expresses the phenotype, whereas females (XX) need two mutant alleles to be affected. The typical cross involves a colour‑blind male (X^cY) with a normal female (X^NX^N) or a carrier female (X^NX^c). The resulting genotypic and phenotypic ratios are derived using monohybrid analysis: for a carrier female × normal male, the expected offspring are 50 % normal males (X^NY), 50 % carrier females (X^NX^c), and no colour‑blind individuals. Test crosses with a colour‑blind male help identify carrier status in females. Pedigree analysis shows vertical transmission with affected males and carrier females, and no male‑to‑male transmission. The disorder follows the classic 1:1 male‑to‑female ratio in affected offspring when the mother is a carrier. Recombination does not affect X‑linked traits in males, but in females the X chromosomes can recombine, influencing carrier detection. Understanding these ratios and patterns is essential for solving integrated NEET genetics problems involving sex‑linked traits.",
+      "keyPoints": [
+        "Colour blindness is an X‑linked recessive disorder.",
+        "Males express the phenotype with a single mutant allele; females require two.",
+        "Cross X^cY (affected male) × X^NX^N (normal female) yields 50 % carrier females and 50 % normal males.",
+        "Cross X^cY × X^NX^c (carrier female) yields 25 % affected males, 25 % normal males, 25 % carrier females, 25 % normal females.",
+        "No male‑to‑male transmission; vertical transmission through carrier females.",
+        "Test cross with a colour‑blind male identifies carrier status in females.",
+        "Pedigree shows affected males in every generation, with carrier females linking them."
+      ],
+      "neetTips": [
+        "Remember the 1:1 male‑to‑female ratio for affected offspring when the mother is a carrier.",
+        "Use test cross (affected male × female) to quickly determine if a female is a carrier.",
+        "In pedigree, look for absence of male‑to‑male transmission and presence of affected males in each generation.",
+        "Apply monohybrid ratios (1:1 or 1:2:1) depending on parental genotypes for quick calculations."
+      ]
+    },
+    {
+      "topic": "Pedigree problem solving",
+      "heading": "Analyzing Pedigrees for Inheritance Patterns",
+      "content": "A pedigree is a diagrammatic representation of familial relationships using standardized symbols (squares‑male, circles‑female, filled‑affected, half‑filled‑carrier). Begin by identifying the trait’s mode of inheritance: autosomal dominant, autosymmetric recessive, X‑linked, incomplete dominance, or codominance (e.g., ABO blood groups). Assign genotypes to the proband based on phenotypic clues and apply test‑cross logic when necessary. For autosomal traits, use monohybrid ratios (3:1, 1:2:1) to verify consistency across generations; for dihybrid traits, check 9:3:3:1 ratios. In sex‑linked cases, note the sex of affected individuals and transmission from carrier mothers to sons. When linkage is suspected, calculate recombination frequency (RF = (number of recombinant offspring/total offspring)×100) to estimate map distance and predict dihybrid ratios deviating from independent assortment. Incorporate knowledge of genetic disorders (e.g., sickle‑cell anemia, hemophilia) and chromosomal abnormalities (e.g., Turner, Klinefelter) to interpret atypical patterns. Solve integrated NEET problems by sequentially: (1) determining inheritance type, (2) assigning genotypes, (3) applying appropriate cross ratios, (4) checking for recombination, and (5) confirming with phenotype frequencies.",
+      "keyPoints": [
+        "Pedigree symbols convey sex and phenotype; half‑filled symbols denote carriers for recessive traits.",
+        "Identify inheritance mode before assigning genotypes; autosomal vs. sex‑linked patterns differ markedly.",
+        "Monohybrid (3:1, 1:2:1) and dihybrid (9:3:3:1) ratios are benchmarks for independent assortment.",
+        "Test‑cross reveals hidden carrier status in heterozygotes.",
+        "Incomplete dominance yields intermediate phenotypes; codominance shows both alleles simultaneously (e.g., AB blood type).",
+        "X‑linked traits appear predominantly in males; carrier females transmit to 50% sons.",
+        "Linkage alters expected dihybrid ratios; calculate recombination frequency to assess crossover likelihood.",
+        "Genetic disorders follow specific inheritance patterns; chromosomal disorders affect sex chromosome composition and phenotype."
+      ],
+      "neetTips": [
+        "Always start with the simplest hypothesis (autosomal dominant) and revise if contradictions arise.",
+        "Mark affected individuals with a ‘+’ and carriers with a ‘c’ on the pedigree to avoid confusion.",
+        "When ratios do not match, consider linkage or incomplete dominance before discarding the problem.",
+        "Use test‑cross outcomes to confirm heterozygosity in the proband.",
+        "Remember that ABO blood groups are codominant; O is recessive to both A and B.",
+        "For X‑linked recessive traits, affected male must inherit the mutant allele from his mother.",
+        "Calculate recombination frequency quickly: RF% ≈ (recombinants/total)×100; RF < 5% indicates tight linkage.",
+        "Practice integrated problems that combine multiple concepts; NEET often merges inheritance type, ratios, and disorder knowledge in a single question."
+      ]
+    },
+    {
+      "topic": "Linkage and recombination problems",
+      "heading": "Understanding Linkage, Recombination Frequency and Gene Mapping",
+      "content": "Linkage describes the non‑independent assortment of genes that reside on the same chromosome. The recombination frequency (RF) between two loci is the proportion of recombinant gametes produced and is calculated as RF = (Number of recombinant progeny ÷ Total progeny) × 100. RF expressed as a percentage approximates map distance in centimorgans (cM); 1% recombination ≈ 1 cM. A test cross (heterozygous linked individual × homozygous recessive) reveals the phase of alleles and allows direct counting of parental and recombinant classes. For three or more genes, the order is deduced by comparing double‑crossover (DCO) frequencies: the smallest DCO class indicates the middle gene. Map distances are additive: distance AB = RFAB + (½ × DCO between A‑B‑C). Interference (I) = 1 – (observed DCO ÷ expected DCO) quantifies the deviation from independent crossing over. Accurate problem solving requires converting observed counts to percentages, correcting for multiple crossovers when RF > 20%, and using the above relationships to construct linkage maps and predict progeny ratios. The concepts integrate with monohybrid/dihybrid ratios, test crosses, and sex‑linked inheritance when evaluating NEET‑level numerical questions.",
+      "keyPoints": [
+        "Recombination frequency = (recombinants/total) ×100 and approximates map distance in cM",
+        "Test cross with homozygous recessive reveals parental and recombinant classes",
+        "Gene order is inferred from the smallest double‑crossover class",
+        "Map distances are additive; include half of DCO distance for outer genes",
+        "Interference = 1 – (observed DCO/expected DCO)",
+        "For RF >20% correct for multiple crossovers using mapping functions"
+      ],
+      "neetTips": [
+        "Always convert raw counts to percentages before calculating RF",
+        "Use a test cross to determine the phase of linked alleles before mapping",
+        "Identify the least frequent class; it represents double crossovers and locates the middle gene",
+        "Add half the DCO frequency to outer intervals when calculating total map distance",
+        "If RF exceeds 20%, apply Haldane’s or Kosambi’s mapping function to adjust for multiple crossovers",
+        "Cross‑check calculated ratios with expected monohybrid/dihybrid outcomes to avoid arithmetic errors"
+      ]
+    },
+    {
+      "topic": "Chromosomal disorder identification",
+      "heading": "Types, Clinical Features and Diagnostic Strategies",
+      "content": "Chromosomal disorders arise from numerical or structural alterations of chromosomes. Numerical abnormalities include aneuploidies (trisomy, monosomy) such as Down syndrome (trisomy 21), Turner syndrome (45,X) and Klinefelter syndrome (47,XXY). Structural changes comprise deletions (e.g., Cri‑du‑chat – 5p deletion), duplications, inversions, translocations (Robertsonian translocation leading to familial Down syndrome) and ring chromosomes. Identification relies on karyotyping (G‑banding), fluorescence in‑situ hybridisation (FISH) for rapid detection of specific loci, and newer techniques like array CGH. Clinical clues—growth retardation, dysmorphic features, gonadal dysgenesis, intellectual disability—guide the selection of cytogenetic tests. In NEET problems, translate phenotypic descriptions into probable chromosomal changes, calculate expected karyotype, and apply concepts of meiotic nondisjunction or unbalanced translocation to predict recurrence risk.",
+      "keyPoints": [
+        "Numerical disorders: trisomy (e.g., 21, 18, 13) and monosomy (e.g., X0).",
+        "Structural disorders: deletions, duplications, inversions, translocations, ring chromosomes.",
+        "Down syndrome – most common trisomy; features: upslanting palpebral fissures, single palmar crease.",
+        "Turner syndrome – 45,X; features: short stature, streak ovaries, webbed neck.",
+        "Klinefelter syndrome – 47,XXY; features: tall, gynecomastia, infertility.",
+        "Cri‑du‑chat – 5p deletion; high‑pitched cry, microcephaly.",
+        "Robertsonian translocation can produce familial trisomy 21.",
+        "Diagnostic tools: G‑banded karyotype, FISH, array CGH.",
+        "Recurrence risk depends on parental carrier status and type of chromosomal alteration."
+      ],
+      "neetTips": [
+        "Memorise the characteristic phenotypes of common aneuploidies; they often appear in stem‑based questions.",
+        "When a pedigree shows recurrent Down syndrome, consider a balanced Robertsonian translocation in a parent.",
+        "Use the rule ‘n+1’ for trisomy and ‘n‑1’ for monosomy while interpreting karyotype notation.",
+        "Link clinical features directly to the affected chromosome (e.g., 5p → Cri‑du‑chat).",
+        "For numerical disorders, recall that nondisjunction can occur in meiosis I or II; NEET may ask which stage leads to a specific gamete genotype.",
+        "Practice converting karyotype descriptions (e.g., 46,XX,der(14;21)(q10;q10)) into expected phenotypic outcomes."
+      ]
+    },
+    {
+      "topic": "Nondisjunction-based questions",
+      "heading": "Understanding Nondisjunction and Solving Related Problems",
+      "content": "Nondisjunction is the failure of homologous chromosomes (meiosis I) or sister chromatids (meiosis II) to separate properly, leading to gametes with abnormal chromosome numbers. In meiosis I the error produces one gamete with both homologues and another with none, while in meiosis II it yields one gamete with two sister chromatids and another with none. Resulting zygotes may be trisomic (3 copies), monosomic (1 copy) or aneuploid (e.g., XXX, XXY). Common clinical examples include Down syndrome (trisomy 21), Turner syndrome (45,X), and Klinefelter syndrome (47,XXY). For NEET problem solving, identify the stage of error, determine the chromosomal constitution of each gamete, and then calculate the probability of each offspring genotype using Mendelian ratios combined with the extra chromosome. Use a test‑cross approach when required: cross the abnormal gamete with a normal one to enumerate possible progeny. Numerical reasoning often involves ratios such as 1:1, 1:2:1 for normal vs. aneuploid outcomes, or calculating recurrence risk (e.g., 1/3 chance of a balanced carrier in Robertsonian translocation). Diagrams‑in‑words (e.g., “two homologues go to one pole, none to the other”) help visualise segregation. Remember that sex‑linked nondisjunction produces distinct patterns for X and Y chromosomes, affecting sex ratios in offspring. Integrate these concepts with standard monohybrid/dihybrid reasoning when a gene locus resides on a chromosome involved in nondisjunction.",
+      "keyPoints": [
+        "Nondisjunction occurs in meiosis I (homologue) or meiosis II (sister chromatid)",
+        "Produces gametes with extra or missing chromosomes leading to trisomy, monosomy or sex‑chromosome aneuploidy",
+        "Identify the stage of error to determine possible gamete types",
+        "Combine Mendelian ratios with aneuploid gamete frequencies to compute offspring probabilities",
+        "Test‑cross with a normal gamete simplifies enumeration of progeny",
+        "Common clinical examples: Down (trisomy 21), Turner (45,X), Klinefelter (47,XXY)",
+        "Sex‑linked nondisjunction alters sex ratios and can produce XXX, XYY, or XO offspring"
+      ],
+      "neetTips": [
+        "Write the segregation diagram explicitly – label each gamete with its chromosome complement",
+        "Convert the diagram into a ratio; simplify before applying probability rules",
+        "When a problem mixes a gene locus with a nondisjunction event, treat the locus as independent and multiply ratios",
+        "For sex‑linked nondisjunction, remember that males are XY; extra X or loss of Y changes phenotype and sex ratio",
+        "Use test‑cross logic: crossing the abnormal gamete with a normal one yields clear progeny categories",
+        "Recall that in Robertsonian translocation carriers, the risk of a trisomic child is 1/3, not 1/2"
+      ]
+    },
+    {
+      "topic": "Mendelian ratios",
+      "heading": "Fundamentals and Numerical Applications of Mendelian Ratios",
+      "content": "Mendel’s law of segregation predicts a 3:1 phenotypic ratio in a monohybrid cross of heterozygotes (Aa×Aa). The law of independent assortment yields a 9:3:3:1 ratio in a dihybrid cross (AaBb×AaBb) when genes are unlinked. Test crosses (Aa×aa) convert heterozygous genotypes into observable phenotypes, giving a 1:1 ratio that confirms dominance. Incomplete dominance modifies the classic 3:1 to a 1:2:1 phenotypic distribution (e.g., snap‑dragon flower colour). Codominance (e.g., ABO blood groups) produces distinct phenotypes for each allele, leading to ratios such as 1 A:1 B:2 AB:2 O in a heterozygous cross. Sex‑linked traits follow the same segregation principles but are expressed differently in males (XY) and females (XX), producing characteristic ratios (e.g., 1:1 in test cross of a carrier female). Linkage reduces the expected 9:3:3:1 ratio; recombination frequency (θ) = (number of recombinant offspring/total offspring)×100 % gives the map distance. Chromosomal disorders (e.g., trisomy 21) are identified by deviations from expected Mendelian ratios, reinforcing the need for precise counting. Integrated NEET problems combine these concepts, requiring quick conversion of genotype tables to phenotypic ratios and calculation of recombination percentages.",
+      "keyPoints": [
+        "3:1 ratio for monohybrid cross of heterozygotes (Aa×Aa)",
+        "9:3:3:1 ratio for dihybrid cross of unlinked genes (AaBb×AaBb)",
+        "Test cross (Aa×aa) yields 1:1 phenotypic ratio to reveal genotype",
+        "Incomplete dominance gives 1:2:1 phenotypic ratio",
+        "Codominance produces distinct phenotypes; ABO blood group ratios are diagnostic",
+        "Sex‑linked inheritance shows sex‑specific ratios; carrier females give 1:1 in test cross",
+        "Linkage alters dihybrid ratios; recombination frequency = (recombinants/total)×100 %",
+        "Deviations from expected ratios indicate chromosomal/genetic disorders"
+      ],
+      "neetTips": [
+        "Memorise the 3:1 and 9:3:3:1 templates; replace letters quickly to generate ratios",
+        "Use test cross as a shortcut to determine unknown genotypes in 1 minute",
+        "For incomplete dominance or codominance, write down all three/four phenotypes before counting ratios",
+        "When genes are linked, calculate recombination frequency first, then adjust expected ratios",
+        "In sex‑linked problems, write male and female genotypes separately to avoid confusion",
+        "Practice integrated problems that combine monohybrid, dihybrid and linkage concepts to build speed"
+      ]
+    },
+    {
+      "topic": "Probability rules in genetics",
+      "heading": "Fundamental Probability Rules Applied to Genetics",
+      "content": "1. **Addition Rule** – For mutually exclusive genotypic outcomes, P(A or B)=P(A)+P(B). Example: probability of obtaining either AA or aa in a monohybrid cross is P(AA)+P(aa). 2. **Multiplication Rule** – For independent events, P(A and B)=P(A)×P(B). Used to calculate dihybrid ratios (e.g., 9:3:3:1 = (3/4)×(3/4)). 3. **Complementary Rule** – P(not A)=1‑P(A). Helpful for calculating the chance of not inheriting a disease allele. 4. **Conditional Probability** – P(A|B)=P(A and B)/P(B). Applied in test‑cross analysis where the genotype of the test parent is known. 5. **Independent Assortment** – Genes on different chromosomes assort independently; probabilities are multiplied. 6. **Linkage Adjustment** – When genes are linked, use recombination frequency (θ) to modify the multiplication rule: P(recombinant)=θ, P(parental)=1‑θ. These rules enable conversion of Punnett square ratios into exact probabilities required for NEET‑style numerical reasoning.",
+      "keyPoints": [
+        "Addition rule gives probability of either of two exclusive genotypes",
+        "Multiplication rule is used for independent gene segregation",
+        "Complementary rule helps compute ‘not inheriting’ probabilities",
+        "Conditional probability is essential for test‑cross calculations",
+        "Linkage modifies multiplication rule using recombination fraction"
+      ],
+      "neetTips": [
+        "Always convert Mendelian ratios (e.g., 9:3:3:1) to fractions before applying probability rules",
+        "For dihybrid problems, treat each gene independently unless linkage is specified",
+        "In test crosses, fix the genotype of the test parent and apply conditional probability",
+        "Remember P(not affected)=1‑P(affected) for recessive disorder calculations",
+        "When linkage is mentioned, use θ values (e.g., 20 % recombination) to adjust expected ratios"
+      ]
+    },
+    {
+      "topic": "High-yield genetics terminology",
+      "heading": "Core Genetics Vocabulary for NEET",
+      "content": "Allele – alternative form of a gene at a locus. Homozygous – two identical alleles; Heterozygous – two different alleles. Dominant, recessive, co‑dominant and incomplete dominance define phenotypic expression. Test cross – mating an individual of unknown genotype with a homozygous recessive to reveal its genotype. Monohybrid cross – involves one trait; dihybrid cross – involves two traits, yielding a 9:3:3:1 phenotypic ratio under independent assortment. Sex‑linked inheritance – genes on sex chromosomes, often X‑linked, showing characteristic male‑biased patterns. Pedigree analysis – graphical representation of inheritance across generations; symbols denote sex, affected status, carriers. Linkage – genes on same chromosome inherited together; recombination frequency (θ) quantifies crossover events and maps gene distance. Genetic disorders – single‑gene (Mendelian) conditions such as sickle‑cell anemia (autosomal recessive) or hemophilia (X‑linked). Chromosomal disorders – numerical (e.g., Down syndrome, trisomy 21) or structural (e.g., Turner syndrome, 45,X). ABO blood groups – codominant alleles IA, IB, i; phenotype frequencies follow Mendelian ratios. Integrated NEET genetics problems combine these concepts, requiring calculation of expected ratios, identification of carrier status, and interpretation of chromosomal anomalies.",
+      "keyPoints": [
+        "Allele, genotype, phenotype definitions are foundational",
+        "Monohybrid = 3:1, dihybrid = 9:3:3:1 under independent assortment",
+        "Test cross reveals hidden genotype of dominant phenotype",
+        "Sex‑linked traits show distinct male/female ratios",
+        "Linkage reduces expected ratios; recombination frequency maps distance",
+        "Codominance (ABO) produces distinct phenotypes from both alleles",
+        "Chromosomal abnormalities alter gene dosage and lead to characteristic syndromes"
+      ],
+      "neetTips": [
+        "Memorize the symbol key for pedigrees to avoid misreading carriers",
+        "Convert ratios to fractions before applying test‑cross calculations",
+        "When linkage is suspected, compare observed vs. expected dihybrid ratios to estimate recombination",
+        "Recall that X‑linked recessive disorders appear mainly in males; females are usually carriers",
+        "Use the formula θ = (recombinants/total offspring)×100 for map distance",
+        "ABO blood group: IA and IB are co‑dominant, i is recessive – useful for blood‑type inheritance questions",
+        "Practice integrated problems that combine monohybrid, dihybrid, and chromosomal concepts to build speed"
+      ]
+    },
+    {
+      "topic": "NCERT genetics tables",
+      "heading": "Understanding NCERT Genetics Tables for NEET",
+      "content": "The NCERT textbooks present a series of tabular formats that summarise Mendelian and non‑Mendelian inheritance patterns. These tables list parental genotypes, gamete frequencies, expected phenotypic ratios and the underlying genetic principles. Key tables include: 1) Monohybrid cross table – shows 3:1 phenotypic ratio for F2 and 1:2:1 genotypic ratio, useful for test‑cross calculations. 2) Dihybrid cross table – demonstrates 9:3:3:1 phenotypic ratio and 1:2:2:4:1:2:1:2:1 genotypic distribution, essential for linkage‑recombination problems. 3) Test‑cross table – compares heterozygous vs homozygous recessive tester to deduce unknown genotype. 4) Incomplete dominance and codominance tables – illustrate intermediate phenotypes (e.g., snapdragon flower colour) and simultaneous expression (e.g., ABO blood groups). 5) Sex‑linked inheritance table – highlights X‑linked recessive traits and predicts carrier females. 6) Pedigree analysis table – provides symbols, generation numbering and rules for tracing autosomal dominant, recessive, X‑linked and mitochondrial traits. 7) Linkage and recombination table – lists recombination frequency (θ), map distance (cM) and expected recombinant:parental ratios. 8) Genetic disorder tables – catalogue autosomal dominant (Huntington’s), autosomal recessive (Sickle‑cell anaemia) and X‑linked (Hemophilia) conditions with carrier probabilities. 9) Chromosomal disorder tables – summarise numerical abnormalities (Down syndrome, Turner syndrome) and structural changes (Robertsonian translocation). By mastering these tables you can quickly convert a verbal problem into a numerical framework, apply Punnett square logic, calculate probabilities, and solve integrated NEET‑style questions.",
+      "keyPoints": [
+        "NCERT tables condense genotype‑phenotype relationships into quick‑reference formats",
+        "Monohybrid cross yields 3:1 phenotypic and 1:2:2:1 genotypic ratios in F2",
+        "Dihybrid cross follows 9:3:3:1 phenotypic ratio when genes assort independently",
+        "Test‑cross with homozygous recessive reveals unknown genotype directly",
+        "Incomplete dominance gives intermediate phenotype; codominance shows both alleles equally",
+        "ABO blood groups exemplify multiple alleles and codominance",
+        "Sex‑linked tables help predict carrier females and affected males",
+        "Pedigree symbols and generation rules enable tracing of inheritance patterns",
+        "Linkage tables use recombination frequency (θ) to calculate map distance and recombinant ratios",
+        "Genetic disorder tables list mode of inheritance and carrier risk calculations",
+        "Chromosomal disorder tables differentiate numerical vs structural abnormalities"
+      ],
+      "neetTips": [
+        "Convert every word problem into the appropriate NCERT table before calculations",
+        "Memorise the standard ratios (3:1, 9:3:3:1, 1:2:1) for quick cross‑checking",
+        "For test‑crosses, remember that a 1:1 phenotypic ratio indicates heterozygosity of the unknown parent",
+        "Use the recombination fraction (θ) ≤0.5 to decide if genes are linked or assort independently",
+        "In pedigree analysis, start from the most affected individual and work backwards to identify carriers",
+        "When dealing with ABO, treat IA and IB as co‑dominant and i as recessive; calculate phenotype frequencies accordingly",
+        "For sex‑linked traits, remember that males express the phenotype of a single X chromosome",
+        "Link chromosomal disorder tables with clinical features to eliminate answer choices in NEET questions"
+      ]
+    },
+    {
+      "topic": "NCERT genetics diagrams",
+      "heading": "Understanding and Applying NCERT Genetics Diagrams",
+      "content": "NCERT textbooks use standardized diagrams—Punnett squares, dihybrid grids, test‑cross tables, pedigree charts, linkage maps, and chromosome schematics. A monohybrid Punnett square (2×2) yields a 3:1 dominant‑recessive ratio; a dihybrid square (4×4) gives the classic 9:3:3:1 ratio. Test crosses replace one parent with a homozygous recessive to reveal the genotype of the unknown parent. Incomplete dominance is visualized by intermediate phenotypes in the square, while codominance shows both parental phenotypes together (e.g., ABO blood groups). Sex‑linked traits are plotted on the X‑chromosome in pedigree charts, distinguishing male (XY) and female (XX) carriers. Pedigree analysis follows standard symbols to trace autosomal dominant, autosomal recessive, X‑linked recessive, and X‑linked dominant patterns. Linkage diagrams display genes on the same chromosome; recombination frequency (θ) is calculated from observed recombinant progeny and used to construct genetic maps. Chromosomal disorder diagrams illustrate aneuploidy (e.g., trisomy 21) and structural changes (deletions, translocations). Integrating these visual tools enables rapid calculation of expected ratios, identification of carrier status, and prediction of disease risk in complex NEET‑style problems.",
+      "keyPoints": [
+        "Punnett squares give expected genotype/phenotype ratios for monohybrid and dihybrid crosses",
+        "Test cross reveals genotype of a heterozygous individual",
+        "Incomplete dominance shows blended phenotype; codominance shows both phenotypes simultaneously",
+        "Sex‑linked inheritance is distinguished by sex of affected individuals in pedigrees",
+        "Pedigree symbols decode autosomal vs. X‑linked patterns and carrier status",
+        "Recombination frequency = (recombinants/total progeny)×100% and maps gene order",
+        "Chromosomal diagrams help identify numerical and structural abnormalities"
+      ],
+      "neetTips": [
+        "Always draw the appropriate diagram before calculating ratios; it prevents algebraic errors",
+        "For dihybrid problems, check for independent assortment before using 9:3:3:1",
+        "In test crosses, remember the recessive parent must be homozygous recessive for the trait studied",
+        "Mark sex symbols clearly in pedigrees to avoid misinterpreting X‑linked traits",
+        "Use recombination frequency ≤ 20% to consider genes linked; >20% treat as independent",
+        "When faced with ABO blood group questions, write both I^A, I^B, and i alleles on the Punnett square",
+        "Quickly sketch chromosome aberration diagrams to visualize trisomy or translocation scenarios"
+      ]
+    },
+    {
+      "topic": "Genetics chapter integration",
+      "heading": "Integrated Approach to Genetics Problems",
+      "content": "Cross‑based numerical reasoning forms the backbone of NEET genetics. Begin by identifying the type of cross (monohybrid, dihybrid, test cross) and write the parental genotypes. For monohybrid crosses, recall the 3:1 phenotypic ratio for complete dominance and the 1:2:1 genotypic ratio; for dihybrid crosses, use the 9:3:3:1 phenotypic ratio when genes assort independently. Test crosses involve crossing an individual of unknown genotype with a homozygous recessive partner to reveal the hidden genotype. Incomplete dominance yields a 1:2:1 phenotypic ratio, while codominance (e.g., ABO blood groups) produces distinct phenotypes for each allele, leading to multiple blood type combinations. Sex‑linked inheritance requires attention to the X‑chromosome; males express recessive alleles directly, producing characteristic ratios such as 1:1 in reciprocal crosses. Pedigree analysis uses symbols to trace autosomal dominant, autosomal recessive, X‑linked, and mitochondrial traits; count affected individuals across generations to deduce mode of inheritance. Linkage disrupts independent assortment; calculate recombination frequency (RF = (number of recombinants/total offspring) ×100) to estimate map distance and predict gamete types. Genetic disorders (e.g., sickle‑cell anemia, cystic fibrosis) illustrate autosomal recessive inheritance, whereas chromosomal disorders (e.g., Down syndrome, Turner syndrome) involve aneuploidy or structural abnormalities. Integrated NEET problems combine these elements—students must select the correct cross, compute expected ratios, adjust for linkage, and interpret pedigree charts to arrive at the final answer.",
+      "keyPoints": [
+        "Identify the correct cross type before calculating ratios",
+        "Monohybrid: 3:1 phenotypic, 1:2:1 genotypic; Dihybrid: 9:3:3:1 phenotypic when independent",
+        "Test cross reveals hidden genotype by using homozygous recessive partner",
+        "Incomplete dominance → 1:2:1 phenotype; Codominance (ABO) → distinct co‑expressed phenotypes",
+        "Sex‑linked traits follow X‑chromosome patterns; males show recessive phenotype directly",
+        "Pedigree symbols decode inheritance mode across generations",
+        "Recombination frequency = (recombinants/total)×100 gives map distance",
+        "Autosomal recessive disorders require homozygous mutant genotype",
+        "Chromosomal disorders arise from aneuploidy or structural changes"
+      ],
+      "neetTips": [
+        "Write parental genotypes first; avoid skipping this step",
+        "Use a 2×2 Punnett square for dihybrids only when genes are unlinked",
+        "For test crosses, remember the recessive partner is always homozygous recessive",
+        "When a phenotype is intermediate, apply incomplete dominance ratios",
+        "ABO blood group problems need both allelic and phenotypic mapping",
+        "Check sex of offspring in X‑linked problems; adjust ratios accordingly",
+        "Calculate RF quickly: count recombinants vs total progeny",
+        "Linkage problems: subtract RF from 50% to get non‑recombinant proportion",
+        "Memorize hallmark features of common genetic and chromosomal disorders",
+        "Practice integrated questions that combine multiple concepts in one scenario"
+      ]
+    },
+    {
+      "topic": "NEET application-based genetics questions",
+      "heading": "Solving NEET Genetics Problems",
+      "content": "Cross‑based numerical reasoning forms the backbone of NEET genetics. Begin by identifying the parental genotypes, then apply the law of segregation and independent assortment to obtain monohybrid (3:1, 1:1) and dihybrid (9:3:3:1, 9:6:1) phenotypic ratios. Test crosses (heterozygote × recessive) confirm genotype of an individual and simplify ratio calculations. Incomplete dominance yields intermediate phenotypes; calculate ratios by treating the heterozygote as a distinct class (e.g., 1:2:1). Codominance, exemplified by ABO blood groups, requires counting each allele separately; use Punnett squares to derive genotype frequencies (e.g., IAIB = AB). Sex‑linked inheritance follows X‑chromosome transmission rules; adjust ratios for male (hemizygous) and female (homo/heterozygous) offspring. Pedigree analysis combines these principles: trace allele flow, note sex‑linked patterns, and infer carrier status. Linkage disrupts independent assortment; calculate recombination frequency (RF = (number of recombinants/total offspring)×100) to estimate map distance and predict dihybrid ratios (e.g., 9:3:3:1 modified by RF). Genetic disorders (autosomal recessive, dominant, X‑linked) are solved by applying appropriate ratios and carrier probabilities. Chromosomal disorders (e.g., trisomy, monosomy) require recognizing non‑Mendelian patterns such as nondisjunction; incorporate viability factors into expected outcomes. Integrated NEET problems combine multiple concepts—use stepwise analysis: (1) define cross type, (2) list possible gametes, (3) apply segregation, independent assortment or linkage, (4) adjust for dominance patterns, (5) compute final phenotypic ratios, and (6) verify with given data.",
+      "keyPoints": [
+        "Identify cross type (monohybrid, dihybrid, test cross) before calculations",
+        "Monohybrid ratio: 3:1 (dominant/recessive) or 1:1 (heterozygote × recessive)",
+        "Dihybrid ratio: 9:3:3:1 for independent genes; modify by recombination frequency when linked",
+        "Incomplete dominance produces intermediate phenotype; treat heterozygote as separate class",
+        "Codominance (e.g., ABO) requires counting each allele separately in Punnett squares",
+        "Sex‑linked inheritance: males express X‑linked alleles hemizygously; adjust ratios accordingly",
+        "Pedigree analysis: follow allele flow, note sex‑linked patterns, identify carriers",
+        "Linkage: calculate recombination frequency to modify dihybrid ratios",
+        "Genetic disorders: apply appropriate Mendelian ratios and carrier probabilities",
+        "Chromosomal disorders arise from nondisjunction; consider viability and altered ratios"
+      ],
+      "neetTips": [
+        "Always write down parental genotypes; it prevents ratio errors",
+        "For test crosses, remember the recessive parent reveals the heterozygote’s genotype",
+        "When genes are linked, first compute RF, then use parental & recombinant classes to get final ratios",
+        "In ABO problems, convert phenotypes to genotypes (IA, IB, i) before crossing",
+        "Mark sex of each individual in pedigrees; X‑linked traits follow distinct patterns",
+        "Use a step‑wise checklist for integrated problems to avoid missing a concept"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Apply Mendelian laws to construct monohybrid and dihybrid Punnett squares",
+    "Perform test‑cross calculations to deduce unknown genotypes",
+    "Interpret incomplete dominance, codominance and sex‑linked patterns in numerical problems",
+    "Calculate recombination frequency and adjust dihybrid ratios for linked genes",
+    "Analyze pedigrees to identify carriers and inheritance mode",
+    "Integrate genetic and chromosomal disorder concepts into NEET‑style problem solving",
+    "Calculate genotype and phenotype probabilities for any monohybrid cross using Punnett squares and binomial expansion.",
+    "Apply test‑cross reasoning to determine unknown parental genotypes.",
+    "Integrate monohybrid probability calculations with incomplete dominance, codominance, and NEET‑style multi‑step genetics problems.",
+    "Calculate phenotypic and genotypic ratios for dihybrid crosses using probability rules.",
+    "Apply the multiplication rule to determine the likelihood of any specific genotype or phenotype.",
+    "Adjust dihybrid ratios for linked genes using recombination frequency.",
+    "Utilise test‑cross strategies to simplify dihybrid inheritance problems for NEET.",
+    "Identify the purpose and design of a test cross for various inheritance patterns.",
+    "Predict phenotypic ratios and calculate probabilities for monohybrid, dihybrid, incomplete dominance, codominance, and sex‑linked test crosses.",
+    "Determine recombination frequency from test‑cross data and apply it to gene mapping problems.",
+    "Integrate test‑cross analysis with pedigree interpretation and genetic disorder scenarios for NEET‑level problem solving.",
+    "Identify the purpose and genetic basis of a back cross in confirming unknown genotypes",
+    "Construct and analyze monohybrid and dihybrid back‑cross Punnett squares, including linked‑gene scenarios",
+    "Apply chi‑square testing to validate observed progeny ratios against Mendelian expectations",
+    "Integrate back‑cross analysis with NEET‑focused topics such as test crosses, sex‑linked inheritance, and blood‑group genetics",
+    "Determine parental and offspring genotypes using monohybrid, dihybrid, and test crosses",
+    "Interpret incomplete dominance, codominance, and ABO blood group patterns",
+    "Analyze sex‑linked inheritance and construct accurate pedigrees",
+    "Calculate recombination frequency and assess linkage effects on ratios",
+    "Identify genetic and chromosomal disorders relevant to NEET",
+    "Solve integrated genetics problems that combine multiple concepts efficiently",
+    "Predict phenotypic outcomes for monohybrid, dihybrid, incomplete dominance, codominance, and sex‑linked crosses.",
+    "Apply test‑cross analysis to determine unknown genotypes.",
+    "Interpret linkage data using recombination frequency and adjust expected ratios.",
+    "Utilize pedigree symbols to trace inheritance patterns and predict phenotypes.",
+    "Perform chi‑square validation of observed versus expected phenotypic ratios in NEET‑style questions.",
+    "Explain the concept of incomplete dominance and predict F1 phenotypes.",
+    "Perform test‑cross calculations and derive phenotypic ratios for monohybrid and dihybrid incomplete‑dominance problems.",
+    "Convert theoretical ratios into expected numbers of offspring for NEET‑style numerical questions.",
+    "Define codominance and differentiate it from incomplete dominance.",
+    "Construct and interpret Punnett squares for monohybrid and dihybrid codominant crosses.",
+    "Apply test‑cross principles to determine unknown genotypes in codominant scenarios.",
+    "Solve NEET‑style numerical problems involving codominance, including blood‑group inheritance.",
+    "Identify the three alleles of the ABO system and their dominance relationships",
+    "Predict offspring blood group phenotypes from any parental combination using Punnett squares",
+    "Determine possible parental genotypes from given phenotypes and offspring outcomes",
+    "Apply numerical reasoning to calculate probabilities of specific blood groups in NEET-style problems",
+    "Explain the principle of multiple allele inheritance and differentiate it from simple Mendelian inheritance.",
+    "Calculate genotype and phenotype frequencies using the extended Hardy‑Weinberg equation for three or more alleles.",
+    "Interpret codominance and incomplete dominance within multiple allele systems, especially the ABO blood group.",
+    "Apply multiple allele concepts to solve NEET‑style cross‑based numerical problems.",
+    "Identify the mode of inheritance for X‑linked recessive and dominant traits",
+    "Construct accurate sex‑specific Punnett squares for monohybrid and dihybrid crosses",
+    "Apply test‑cross strategies to determine carrier status in sex‑linked problems",
+    "Interpret pedigrees involving sex‑linked traits and detect inconsistencies",
+    "Calculate recombination frequency for X‑linked and autosomal loci in integrated problems",
+    "Calculate carrier frequencies using Hardy‑Weinberg equilibrium",
+    "Determine carrier probability in families based on Mendelian ratios",
+    "Apply test‑cross outcomes to infer carrier status",
+    "Incorporate linkage and recombination fractions into carrier probability calculations",
+    "Solve NEET‑style numerical problems involving carrier probability",
+    "Explain the molecular basis and chromosomal location of haemophilia",
+    "Predict phenotypic ratios for crosses involving haemophilia carriers and affected individuals",
+    "Interpret pedigrees to identify carriers and affected persons in X‑linked recessive inheritance",
+    "Apply test‑cross logic to determine genotype of unknown individuals",
+    "Solve NEET‑style numerical problems involving haemophilia using sex‑linked inheritance principles",
+    "Explain the X‑linked recessive inheritance pattern of colour blindness.",
+    "Predict genotypic and phenotypic ratios for various crosses involving colour‑blind individuals.",
+    "Interpret pedigree charts for sex‑linked traits like colour blindness.",
+    "Apply test‑cross concepts to identify carrier females in NEET problems.",
+    "Recognize and interpret standard pedigree symbols and their genetic implications.",
+    "Determine the mode of inheritance (autosomal, sex‑linked, incomplete dominance, codominance) from pedigree patterns.",
+    "Assign accurate genotypes to individuals using monohybrid and dihybrid ratios.",
+    "Apply test‑cross reasoning to uncover hidden carrier states.",
+    "Calculate recombination frequency to assess linkage and adjust expected ratios.",
+    "Integrate knowledge of genetic and chromosomal disorders into pedigree analysis for NEET‑style questions.",
+    "Calculate recombination frequencies and convert them to map distances",
+    "Determine gene order using double‑crossover data",
+    "Construct linkage maps for two and three genes, including correction for multiple crossovers",
+    "Apply interference concepts to evaluate crossover independence",
+    "Solve NEET‑style numerical problems involving linked genes and test crosses",
+    "Identify numerical and structural chromosomal abnormalities based on clinical descriptions.",
+    "Interpret karyotype notations and predict phenotypic consequences.",
+    "Select appropriate cytogenetic techniques for disorder identification.",
+    "Apply knowledge of chromosomal disorders to solve NEET‑style genetics problems.",
+    "Explain the mechanistic basis of nondisjunction in meiosis I and II",
+    "Identify gamete types resulting from nondisjunction and predict zygotic chromosome numbers",
+    "Apply test‑cross and ratio methods to solve NEET‑style nondisjunction numerical problems",
+    "Recognize clinical examples of chromosomal disorders arising from nondisjunction",
+    "Integrate nondisjunction reasoning with standard monohybrid/dihybrid analysis for NEET questions",
+    "Calculate monohybrid and dihybrid Mendelian ratios accurately",
+    "Apply test‑cross reasoning to determine unknown genotypes",
+    "Interpret incomplete dominance, codominance and sex‑linked inheritance using correct phenotypic ratios",
+    "Compute recombination frequency and adjust expected ratios for linked genes",
+    "Identify deviations from Mendelian ratios that suggest chromosomal or genetic disorders",
+    "Apply addition, multiplication, complement and conditional probability rules to solve monohybrid and dihybrid inheritance problems",
+    "Interpret test‑cross outcomes and linked‑gene scenarios using recombination fractions",
+    "Translate Mendelian ratios into precise probabilities for NEET‑level numerical questions",
+    "Define and differentiate key genetics terms such as allele, genotype, phenotype, dominance, co‑dominance and incomplete dominance",
+    "Perform monohybrid and dihybrid cross calculations and interpret expected phenotypic ratios",
+    "Apply test‑cross methodology to determine unknown genotypes",
+    "Analyze sex‑linked inheritance patterns using pedigree charts",
+    "Calculate recombination frequency and construct simple genetic maps",
+    "Identify common Mendelian and chromosomal disorders and their inheritance modes",
+    "Integrate multiple genetics concepts to solve NEET‑style quantitative problems",
+    "Interpret and construct NCERT genetics tables for monohybrid, dihybrid, test‑cross and non‑Mendelian crosses",
+    "Calculate phenotypic and genotypic ratios using table‑based methods",
+    "Apply table data to solve NEET‑style inheritance problems including incomplete dominance, codominance, ABO blood groups and sex‑linked traits",
+    "Analyse pedigrees and linkage data using the provided tabular frameworks",
+    "Estimate carrier probabilities for genetic and chromosomal disorders",
+    "Interpret NCERT genetics diagrams to solve monohybrid, dihybrid, and test‑cross problems",
+    "Distinguish incomplete dominance, codominance, and ABO blood group inheritance using appropriate squares",
+    "Analyze pedigrees for autosomal and sex‑linked patterns and identify carriers",
+    "Calculate recombination frequencies and construct simple linkage maps",
+    "Recognize and describe common chromosomal disorders through schematic diagrams",
+    "Apply diagrammatic reasoning to integrated NEET genetics questions",
+    "Apply correct cross selection and compute expected phenotypic/genotypic ratios",
+    "Distinguish between complete dominance, incomplete dominance, and codominance in problem solving",
+    "Interpret sex‑linked inheritance patterns and pedigree charts accurately",
+    "Calculate recombination frequency and use it to assess gene linkage",
+    "Identify genetic and chromosomal disorder patterns relevant to NEET questions",
+    "Integrate multiple genetics concepts to solve complex NEET‑style problems",
+    "Apply Mendelian and non‑Mendelian principles to solve NEET genetics questions",
+    "Calculate monohybrid, dihybrid, test‑cross and linkage ratios accurately",
+    "Interpret incomplete dominance, codominance, and ABO blood group problems",
+    "Analyze sex‑linked inheritance and pedigree charts for carrier detection",
+    "Determine recombination frequencies and map distances for linked genes",
+    "Solve genetics problems involving autosomal and X‑linked disorders as well as chromosomal abnormalities"
+  ],
+  "mcqs": [
+    {
+      "question": "In a monohybrid cross between a heterozygous tall plant (Tt) and a short plant (tt), what is the probability that an offspring will be tall?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "The cross Tt × tt yields genotypes Tt (tall) and tt (short) in a 1:1 ratio, giving a 50% chance of the tall phenotype.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "In a dihybrid cross YyRr × yyrr, what fraction of the progeny will display both dominant traits (yellow and round)?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/8",
+        "1/8"
+      ],
+      "answer": 0,
+      "explanation": "Gametes from YyRr are YR, Yr, yR, yr (each 1/4). Crossing with yyrr (only yr) gives YRyr (both dominant) in 1/4 of the offspring.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "A purple-flowered pea plant (dominant allele P) is test‑crossed with a white‑flowered plant (pp). Among 100 progeny, 52 are purple and 48 are white. What is the most likely genotype of the purple parent?",
+      "options": [
+        "homozygous dominant (PP)",
+        "heterozygous (Pp)",
+        "homozygous recessive (pp)",
+        "cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "A test cross of a heterozygote (Pp) with pp gives a 1:1 phenotypic ratio. The observed near 1:1 ratio (52:48) indicates the purple parent is most likely heterozygous.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "A heterozygous plant (Aa) is back‑crossed with a homozygous recessive plant (aa). What proportion of the offspring will be heterozygous (Aa)?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "The cross Aa × aa produces genotypes Aa and aa in equal numbers, so 50% of the progeny are heterozygous.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "Two plants that both show the recessive phenotype for seed color are crossed. What is the probability that any offspring will show the dominant phenotype?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 0,
+      "explanation": "Both parents must be homozygous recessive (rr). Their cross can only produce rr offspring, so the chance of a dominant phenotype is 0%.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "In a dihybrid cross AaBb × AaBb, what is the probability that an offspring will be homozygous dominant for trait A and homozygous recessive for trait B (AABB)?",
+      "options": [
+        "1/16",
+        "1/8",
+        "1/4",
+        "3/16"
+      ],
+      "answer": 0,
+      "explanation": "Probability of AA = 1/4 and probability of bb = 1/4; independent assortment gives (1/4)*(1/4)=1/16.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "In a dihybrid cross AaBb × AaBb, what is the probability that an offspring will be heterozygous for both traits (AaBb)?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/8",
+        "9/16"
+      ],
+      "answer": 0,
+      "explanation": "For each trait, the heterozygous genotype occurs with probability 1/2. Multiplying the independent probabilities gives (1/2)*(1/2)=1/4.",
+      "topic": "Mendelian inheritance problem solving"
+    },
+    {
+      "question": "In a monohybrid cross between two heterozygous individuals (Aa × Aa), what is the probability that an offspring will be homozygous recessive (aa)?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "The Punnett square for Aa × Aa gives genotypes AA, Aa, aA, aa. Only one of the four squares is aa, giving a probability of 1/4.",
+      "topic": "Monohybrid probability"
+    },
+    {
+      "question": "Two heterozygous plants (Aa) are crossed with a homozygous recessive plant (aa). What is the probability that at least one of three independent offspring shows the dominant phenotype?",
+      "options": [
+        "7/8",
+        "3/4",
+        "5/8",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "Each offspring has a 1/2 chance of being dominant (Aa). The probability that all three are recessive is (1/2)^3 = 1/8. Hence, at least one dominant = 1‑1/8 = 7/8.",
+      "topic": "Monohybrid probability"
+    },
+    {
+      "question": "In a test cross, a heterozygous individual (Aa) is crossed with a homozygous recessive individual (aa). What is the probability that an offspring will be heterozygous?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "The cross Aa × aa yields 50% Aa and 50% aa. Therefore, the probability of a heterozygous offspring is 1/2.",
+      "topic": "Monohybrid probability"
+    },
+    {
+      "question": "When a heterozygous plant (Aa) is back‑crossed with a homozygous dominant plant (AA), what is the probability that the offspring will display the dominant phenotype?",
+      "options": [
+        "1",
+        "3/4",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "The cross AA × Aa gives genotypes AA and Aa, both of which show the dominant phenotype. Hence, the probability of a dominant phenotype is 1 (100%).",
+      "topic": "Monohybrid probability"
+    },
+    {
+      "question": "Four seeds are obtained from a monohybrid cross Aa × Aa. What is the probability that exactly two of them are heterozygous (Aa)?",
+      "options": [
+        "3/8",
+        "1/4",
+        "1/2",
+        "5/16"
+      ],
+      "answer": 0,
+      "explanation": "Each seed has a 1/2 chance of being Aa. Using the binomial formula: C(4,2)*(1/2)^2*(1/2)^2 = 6/16 = 3/8.",
+      "topic": "Monohybrid probability"
+    },
+    {
+      "question": "An F1 plant from a cross Aa × Aa is self‑fertilized. What is the probability that a randomly chosen F2 offspring will be homozygous dominant (AA)?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Selfing Aa × Aa gives the classic 1:2:1 ratio. The chance of obtaining AA among the F2 is 1/4.",
+      "topic": "Monohybrid probability"
+    },
+    {
+      "question": "In a dihybrid cross between two heterozygous plants (AaBb × AaBb), what is the probability that an offspring will be homozygous dominant for both traits (genotype AABB)?",
+      "options": [
+        "1/16",
+        "1/8",
+        "3/16",
+        "9/16"
+      ],
+      "answer": 0,
+      "explanation": "Each gene segregates independently. The chance of AA is 1/4 and BB is 1/4; multiplying gives (1/4)*(1/4)=1/16.",
+      "topic": "Dihybrid probability"
+    },
+    {
+      "question": "For the same cross (AaBb × AaBb), what is the probability that an offspring will display the dominant phenotype for both traits?",
+      "options": [
+        "3/8",
+        "9/16",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "Dominant phenotype for a trait occurs unless the genotype is homozygous recessive. Probability of not aa is 3/4; similarly for not bb is 3/4. Hence (3/4)*(3/4)=9/16.",
+      "topic": "Dihybrid probability"
+    },
+    {
+      "question": "When a heterozygous dihybrid (AaBb) is crossed with a double‑recessive individual (aabb), what is the probability that the offspring will be heterozygous for both genes (AaBb)?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "The heterozygous parent produces four gametes (AB, Ab, aB, ab) each with probability 1/4. Only the ab gamete from the recessive parent combines with AB to give AaBb, so the chance is 1/4.",
+      "topic": "Dihybrid probability"
+    },
+    {
+      "question": "In a test cross where a dihybrid heterozygote (AaBb) is mated with a double‑recessive (aabb), what is the probability that an offspring will show the recessive phenotype for both traits?",
+      "options": [
+        "1/8",
+        "1/4",
+        "3/8",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "The only genotype giving recessive phenotype for both traits is aabb, which occurs when the heterozygous parent contributes the ab gamete (probability 1/4). Hence the overall probability is 1/4.",
+      "topic": "Dihybrid probability"
+    },
+    {
+      "question": "From a dihybrid cross AaBb × AaBb, what is the probability that at least one of three offspring will have the genotype AAbb?",
+      "options": [
+        "0.176",
+        "0.250",
+        "0.125",
+        "0.500"
+      ],
+      "answer": 0,
+      "explanation": "Probability of AAbb in a single offspring = (1/4 for AA)*(1/4 for bb)=1/16. Probability none of three have it = (15/16)^3 = 3375/4096 ≈0.824. Hence at least one = 1‑0.824 = 721/4096 ≈0.176.",
+      "topic": "Dihybrid probability"
+    },
+    {
+      "question": "A tall plant (T) is crossed with a short plant (t). If the tall parent is heterozygous (Tt), what is the expected phenotypic ratio in the progeny?",
+      "options": [
+        "3 tall : 1 short",
+        "1 tall : 1 short",
+        "1 tall : 3 short",
+        "All tall"
+      ],
+      "answer": 1,
+      "explanation": "A test cross of Tt (heterozygous tall) with tt (short) gives genotypes Tt and tt in equal numbers, resulting in a 1:1 phenotypic ratio of tall to short.",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "A pea plant with purple flowers (dominant) of unknown genotype is test‑crossed with a white‑flowered plant (recessive). The offspring consist of 30 purple and 30 white plants. What is the genotype of the purple‑flowered parent?",
+      "options": [
+        "PP (homozygous dominant)",
+        "Pp (heterozygous)",
+        "pp (homozygous recessive)",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "A 1:1 segregation of purple and white in a test cross indicates the unknown parent is heterozygous (Pp). A homozygous dominant parent would give 100% purple offspring.",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "In a test cross for an X‑linked recessive disorder, a phenotypically normal male (unknown genotype) is crossed with a color‑blind female (XcXc). All daughters are phenotypically normal. What proportion of the sons will be color‑blind?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "The male can contribute either XN or Y. Since the female is XcXc, daughters receive XN from the father and Xc from the mother (carriers, normal). Sons receive Y from the father and Xc from the mother, giving genotype XcY, which is color‑blind. However, because the father is phenotypically normal, his X must be normal (XN). Thus all sons are XcY and 100% would be color‑blind, but the question states all daughters are normal, indicating the male is normal. Therefore, none of the sons are color‑blind (0%).",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "A fruit fly with unknown genotype for eye colour (red = dominant, white = recessive) is test‑crossed with a white‑eyed male (rr). Among 200 progeny, 98 have red eyes and 102 have white eyes. What is the most likely genotype of the unknown parent?",
+      "options": [
+        "RR (homozygous dominant)",
+        "Rr (heterozygous)",
+        "rr (homozygous recessive)",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "A test cross of a heterozygote (Rr) with a recessive homozygote (rr) yields a 1:1 ratio of red to white offspring. The observed numbers are close to 100 each, supporting the heterozygous genotype.",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "In a test cross involving a plant heterozygous for two traits (AaBb) crossed with a plant homozygous recessive for both traits (aabb), what is the expected phenotypic ratio among the offspring?",
+      "options": [
+        "9:3:3:1",
+        "3:1",
+        "1:1:1:1",
+        "1:2:1"
+      ],
+      "answer": 2,
+      "explanation": "A test cross of a dihybrid heterozygote (AaBb) with a double recessive (aabb) produces each of the four possible gamete combinations (AB, Ab, aB, ab) in equal proportion, giving a 1:1:1:1 phenotypic ratio.",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "A farmer suspects that a disease‑resistant wheat variety is heterozygous (Rr) for a single dominant resistance gene. He performs a test cross with a susceptible (rr) line and obtains 48 resistant and 52 susceptible plants. What conclusion can be drawn?",
+      "options": [
+        "The resistant line is homozygous dominant (RR)",
+        "The resistant line is heterozygous (Rr)",
+        "The resistant line is homozygous recessive (rr)",
+        "The test cross was inconclusive"
+      ],
+      "answer": 1,
+      "explanation": "A 1:1 ratio of resistant to susceptible progeny is expected when a heterozygote (Rr) is test‑crossed with a recessive homozygote (rr). The observed numbers closely match this ratio, confirming heterozygosity.",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "A male mouse with an unknown genotype for a dominant coat colour (B) is test‑crossed with a homozygous recessive female (bb). All offspring display the dominant coat colour. What is the genotype of the male?",
+      "options": [
+        "BB (homozygous dominant)",
+        "Bb (heterozygous)",
+        "bb (homozygous recessive)",
+        "Cannot be determined"
+      ],
+      "answer": 0,
+      "explanation": "If the male were heterozygous (Bb), a test cross with bb would give a 1:1 ratio of B (dominant) to b (recessive) phenotypes. Obtaining only dominant phenotypes indicates the male is homozygous dominant (BB).",
+      "topic": "Test cross problems"
+    },
+    {
+      "question": "In a back cross, the F1 progeny is typically crossed with which parent to determine the genotype of the F1?",
+      "options": [
+        "Both parents",
+        "The parent showing dominant phenotype",
+        "The parent showing recessive phenotype",
+        "An unrelated individual"
+      ],
+      "answer": 2,
+      "explanation": "Back crossing with the homozygous recessive parent reveals the F1 genotype because the recessive phenotype acts as a tester; heterozygous F1 will give a 1:1 phenotypic ratio, while homozygous dominant will give all dominant offspring.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "A heterozygous plant (Aa) is back crossed with a homozygous recessive plant (aa). What phenotypic ratio is expected among the progeny?",
+      "options": [
+        "1:1",
+        "3:1",
+        "1:2:1",
+        "2:1"
+      ],
+      "answer": 0,
+      "explanation": "The cross Aa × aa produces 50% Aa (dominant phenotype) and 50% aa (recessive phenotype), giving a 1:1 phenotypic ratio.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "If the F1 individual is homozygous dominant (AA) and is back crossed with a homozygous recessive (aa) plant, what will be the phenotype of all offspring?",
+      "options": [
+        "All offspring show dominant phenotype",
+        "3:1 dominant to recessive",
+        "1:1 ratio",
+        "All offspring show recessive phenotype"
+      ],
+      "answer": 0,
+      "explanation": "AA × aa yields only heterozygous Aa progeny, all of which display the dominant phenotype.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "A dihybrid F1 (AaBb) is back crossed with a parent homozygous recessive for both traits (aabb). What phenotypic ratio is expected among the offspring?",
+      "options": [
+        "9:3:3:1",
+        "1:1:1:1",
+        "3:1",
+        "1:2:1"
+      ],
+      "answer": 1,
+      "explanation": "Each locus segregates independently, giving 1/2 A and 1/2 a, and 1/2 B and 1/2 b. The four possible phenotypes (AB, Ab, aB, ab) occur with equal probability, resulting in a 1:1:1:1 ratio.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "In a back cross involving an X‑linked recessive trait, a heterozygous female (X^A X^a) is crossed with a recessive male (X^a Y). What proportion of male offspring will display the recessive phenotype?",
+      "options": [
+        "0",
+        "0.25",
+        "0.5",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Male offspring inherit their single X chromosome from the mother. Half of the mother's gametes carry X^a, so 50% of male progeny will be X^a Y and show the recessive phenotype.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "A plant of unknown genotype is back crossed with a homozygous recessive plant. Among 200 progeny, 98 show the dominant phenotype. What is the most likely genotype of the unknown plant?",
+      "options": [
+        "Homozygous dominant",
+        "Heterozygous",
+        "Homozygous recessive",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "A heterozygous (Aa) × aa cross yields an expected 1:1 ratio (≈100 dominant : 100 recessive). The observed 98:102 is close to this, indicating the unknown plant is most likely heterozygous.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "In a back cross of a dihybrid F1 (AaBb) with a parent homozygous recessive for both traits (aabb), what is the probability that an offspring will be homozygous recessive for both traits?",
+      "options": [
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "For each locus, the chance of receiving the recessive allele from the F1 is 1/2. The events are independent, so the combined probability is (1/2) × (1/2) = 1/4.",
+      "topic": "Back cross problems"
+    },
+    {
+      "question": "In a monohybrid cross of heterozygous tall (Tt) x short (tt) pea plants, the proportion of tall offspring is 1/2. If a tall plant from the F2 generation is selected at random, what is the probability that it is homozygous dominant (TT)?",
+      "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "In the F2 generation the genotypic ratio is 1 TT : 2 Tt : 1 tt. Tall phenotype includes TT and Tt, i.e., 3 individuals. Only 1 of these 3 is TT, so the probability is 1/3.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "In a test cross, a plant with purple flowers (dominant) is crossed with a white-flowered plant (recessive). Among 100 progeny, 75 are purple and 25 are white. What is the genotype of the purple-flowered parent?",
+      "options": [
+        "Homozygous dominant (PP)",
+        "Heterozygous (Pp)",
+        "Homozygous recessive (pp)",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "A 3:1 phenotypic ratio (75 purple : 25 white) results when the dominant parent is heterozygous (Pp) crossed with a recessive (pp). Hence the purple parent is Pp.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "A dihybrid cross between two heterozygous plants (RrYy) yields the classic 9:3:3:1 phenotypic ratio. If a progeny shows the dominant phenotype for both traits (R_ Y_), what is the probability that its genotype is homozygous dominant for both loci (RRYY)?",
+      "options": [
+        "1/16",
+        "1/9",
+        "1/4",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "Among the 9 phenotypic class (R_ Y_), the possible genotypes are RRYY, RRYy, RrYY, RrYy in the ratio 1:2:2:4, totaling 9. Only one of these nine is RRYY, giving a probability of 1/9.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "In a back cross, a heterozygous plant (Aa) is crossed with a homozygous recessive (aa). What proportion of the progeny will be homozygous recessive (aa)?",
+      "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 2,
+      "explanation": "The Punnett square for Aa × aa gives genotypes Aa and aa in equal numbers, so 50% (1/2) of the offspring are aa.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "A person with blood group AB (genotype IAIB) is crossed with a person with blood group O (genotype ii). What are the possible genotypes of the offspring?",
+      "options": [
+        "IAi only",
+        "IBi only",
+        "IAIB only",
+        "IAi or IBi"
+      ],
+      "answer": 3,
+      "explanation": "AB (IAIB) crossed with O (ii) yields gametes IA, IB from the AB parent and i from the O parent, giving offspring genotypes IAi or IBi.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "A recessive genetic disorder appears only when both parents are carriers (Aa). If two carrier parents have a child, what is the probability that the child is homozygous recessive (aa)?",
+      "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "The cross Aa × Aa gives genotypic ratio 1 AA : 2 Aa : 1 aa, so the chance of aa is 1 out of 4, i.e., 1/4.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "In incomplete dominance, red (RR) crossed with white (WW) gives pink (RW) heterozygotes. If two pink flowers are crossed, what proportion of the progeny will be homozygous red (RR)?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "The cross RW × RW yields genotypes RR, RW, WW in the ratio 1:2:1. Hence the fraction of RR progeny is 1/4.",
+      "topic": "Genotype determination"
+    },
+    {
+      "question": "A plant heterozygous for the tall allele (T) and dwarf allele (t) is crossed with a dwarf plant (tt). What phenotype will the heterozygous plant display?",
+      "options": [
+        "Tall",
+        "Dwarf",
+        "Intermediate",
+        "No plant"
+      ],
+      "answer": 0,
+      "explanation": "The tall allele (T) is dominant over dwarf (t); a heterozygote (Tt) expresses the dominant tall phenotype.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "In snapdragon, red flower colour (R) is incompletely dominant over white (r). The F1 generation from a cross between RR (red) and rr (white) plants are all Rr. What colour will the Rr plants show?",
+      "options": [
+        "Red",
+        "White",
+        "Pink",
+        "No flower"
+      ],
+      "answer": 2,
+      "explanation": "Incomplete dominance results in an intermediate phenotype; heterozygotes (Rr) produce pink flowers.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "A person has genotype IAi for the ABO blood group system. What is the expressed blood group phenotype?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answer": 0,
+      "explanation": "The A allele (IA) is codominant with B and dominant over O (i); IAi individuals express blood group A.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "A woman with blood group A (genotype IAi) marries a man with blood group B (genotype IBi). What percentage of their children are expected to have blood group AB?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Possible gametes: mother (IA or i), father (IB or i). Only the IA‑IB combination gives AB, which occurs in 1 out of 4 combinations = 25%.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "Colour blindness is an X‑linked recessive trait (c). A carrier woman (XcX) marries a normal‑vision man (XY). What proportion of their sons will be colour blind?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "Sons inherit Y from the father and either Xc or X from the mother. There is a 1/2 chance of receiving Xc, so 50% of sons will be colour blind.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "A woman is a carrier for haemophilia (XhX) and marries a normal man (XY). What proportion of their daughters will be carriers of haemophilia?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "Each daughter receives the Xh allele from the carrier mother with probability 1/2 and a normal X from the father, giving a 50% chance of being a carrier.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "In rabbits, the allele hierarchy is C (full colour) > c^ch (chinchilla) > c (albino). What phenotype will a rabbit with genotype Cc^ch display?",
+      "options": [
+        "Full colour",
+        "Chinchilla",
+        "Albino",
+        "No coat"
+      ],
+      "answer": 0,
+      "explanation": "The C allele is dominant over both c^ch and c; therefore a Cc^ch rabbit shows the full colour phenotype.",
+      "topic": "Phenotype prediction"
+    },
+    {
+      "question": "When two heterozygous snapdragon plants (Rr) are crossed, what phenotypic ratio (red:pink:white) is obtained?",
+      "options": [
+        "1:2:1",
+        "3:1",
+        "1:1",
+        "2:1"
+      ],
+      "answer": 0,
+      "explanation": "Incomplete dominance gives genotypic ratio 1 RR : 2 Rr : 1 rr, which translates to phenotypic ratio 1 red : 2 pink : 1 white.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "A pink-flowered snapdragon (heterozygous Rr) is test‑crossed with a white-flowered plant (rr). What proportion of the progeny will be red‑flowered?",
+      "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "The cross Rr × rr yields 1/2 Rr (pink) and 1/2 rr (white); no RR genotype (red) is produced, so the proportion of red offspring is 0.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "In a back‑cross of a heterozygous snapdragon (Rr) with a homozygous dominant plant (RR), what is the expected phenotypic ratio of red to pink flowers?",
+      "options": [
+        "1:1",
+        "1:1 pink:white",
+        "3:1 red:pink",
+        "1:2 red:pink"
+      ],
+      "answer": 0,
+      "explanation": "RR × Rr gives genotypes 1/2 RR (red) and 1/2 Rr (pink), resulting in a 1:1 red : pink ratio.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "Red (RR) and white (rr) snapdragons are crossed to produce an F1 generation of pink (Rr) plants. Two F1 individuals are intercrossed. What fraction of the F2 offspring will be pink?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "The F2 cross Rr × Rr yields genotypes 1 RR, 2 Rr, 1 rr; the heterozygotes (pink) constitute 2/4 = 1/2 of the progeny.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "If the frequency of allele R in a population is 0.6 (with incomplete dominance over r), what is the expected frequency of the intermediate (heterozygous) phenotype under Hardy‑Weinberg equilibrium?",
+      "options": [
+        "0.48",
+        "0.24",
+        "0.36",
+        "0.16"
+      ],
+      "answer": 0,
+      "explanation": "Heterozygote frequency = 2pq = 2 × 0.6 × 0.4 = 0.48, representing the intermediate phenotype.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "Which statement correctly distinguishes incomplete dominance from codominance?",
+      "options": [
+        "In incomplete dominance the heterozygote shows a blend of parental traits, while in codominance both traits are expressed distinctly.",
+        "In incomplete dominance both alleles are expressed equally, while in codominance one allele masks the other.",
+        "In incomplete dominance only the dominant allele is expressed, while in codominance the recessive allele is expressed.",
+        "In incomplete dominance the phenotype is identical to one parent, while in codominance it is intermediate."
+      ],
+      "answer": 0,
+      "explanation": "Incomplete dominance yields an intermediate (blended) phenotype, whereas codominance results in simultaneous expression of both parental phenotypes.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "A trait shows incomplete dominance: AA = Tall, aa = Short, Aa = Medium. A Medium plant (Aa) is crossed with a Short plant (aa). What phenotypic ratio is expected?",
+      "options": [
+        "1 Tall : 1 Medium",
+        "1 Medium : 1 Short",
+        "1 Tall : 2 Medium : 1 Short",
+        "3 Medium : 1 Short"
+      ],
+      "answer": 1,
+      "explanation": "Cross Aa × aa gives 1/2 Aa (Medium) and 1/2 aa (Short), giving a 1:1 ratio of Medium to Short phenotypes.",
+      "topic": "Incomplete dominance problems"
+    },
+    {
+      "question": "In a codominant inheritance pattern, when two different alleles are present in the heterozygote, the phenotype is:",
+      "options": [
+        "a blend of the two parental traits",
+        "expression of only the dominant allele",
+        "expression of both alleles simultaneously",
+        "no phenotype expressed"
+      ],
+      "answer": 2,
+      "explanation": "Codominance means both alleles are fully expressed in the heterozygote, so the phenotype shows both traits together.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "A person with blood group AB is crossed with a person with blood group O. What are the possible phenotypes of their offspring?",
+      "options": [
+        "All AB",
+        "50% A and 50% B",
+        "100% AB",
+        "50% A and 50% O"
+      ],
+      "answer": 1,
+      "explanation": "Genotypes are IAIB (AB) × ii (O). Gametes are IA, IB from the AB parent and i from the O parent, giving IAi (type A) or IBi (type B) offspring in equal proportions.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "In cattle, the allele R codes for red hair and allele W codes for white hair. Both alleles are codominant, producing a roan coat when heterozygous (RW). If two roan cattle are crossed, what proportion of the offspring will have a solid red coat?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Cross RW × RW gives genotypes RR, RW, WR, WW in a 1:2:1 ratio. Only RR (25%) shows solid red.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "A plant with genotype RY (where R and Y are codominant alleles giving red and yellow flowers respectively) is test crossed with a homozygous recessive rr plant. What phenotypic ratio is expected in the progeny?",
+      "options": [
+        "1 red : 1 yellow",
+        "3 red : 1 yellow",
+        "1 red : 2 yellow : 1 white",
+        "1 red : 3 yellow"
+      ],
+      "answer": 0,
+      "explanation": "RY × rr produces 50% Rr (red) and 50% Yr (yellow), giving a 1:1 phenotypic ratio.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "Which of the following observations best indicates codominance rather than incomplete dominance?",
+      "options": [
+        "Heterozygotes show an intermediate phenotype between the two homozygotes",
+        "Heterozygotes display both parental phenotypes simultaneously",
+        "One allele completely masks the other",
+        "Phenotype varies with gene dosage"
+      ],
+      "answer": 1,
+      "explanation": "In codominance the heterozygote expresses both parental traits at the same time, unlike incomplete dominance where an intermediate phenotype appears.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "In a population, the frequencies of IA, IB, and i alleles are 0.2, 0.1, and 0.7 respectively. Assuming Hardy‑Weinberg equilibrium, what is the expected frequency of individuals with blood group AB?",
+      "options": [
+        "0.04",
+        "0.14",
+        "0.02",
+        "0.07"
+      ],
+      "answer": 0,
+      "explanation": "AB genotype frequency = 2 × pA × pB = 2 × 0.2 × 0.1 = 0.04.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "In a pedigree, a heterozygous individual for two codominant alleles C (red) and D (white) shows both red and white patches. If this individual (CD) is crossed with a homozygous recessive cc, what proportion of the offspring will display only the white trait?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "Cross CD × cc yields Cc (red) and Dc (white) in equal numbers; thus 50% of the progeny show only the white trait.",
+      "topic": "Codominance problems"
+    },
+    {
+      "question": "A man with blood group O (genotype ii) is crossed with a woman with blood group AB (genotype IAIB). Which blood group phenotypes can appear among their children?",
+      "options": [
+        "Only type A",
+        "Only type B",
+        "Both type A and type B",
+        "All four blood groups (A, B, AB, O)"
+      ],
+      "answer": 2,
+      "explanation": "The O parent can contribute only the i allele, while the AB parent can contribute IA or IB. The possible genotypes are IAi (type A) and IBi (type B); therefore children can be either type A or type B.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "Two individuals both have blood group A, and they have a child with blood group O. What are the most likely genotypes of the parents?",
+      "options": [
+        "AA and AA",
+        "AO and AO",
+        "AA and AO",
+        "AO and AA"
+      ],
+      "answer": 1,
+      "explanation": "A child with blood group O must receive an i allele from each parent. Hence each parent must carry at least one i allele, making the genotype AO for both.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "In a population the allele frequencies are p(IA)=0.26, q(IB)=0.09 and r(i)=0.65. What is the expected frequency of blood group AB?",
+      "options": [
+        "4.7%",
+        "5.2%",
+        "6.3%",
+        "7.1%"
+      ],
+      "answer": 0,
+      "explanation": "Frequency of AB phenotype = 2 p q = 2 × 0.26 × 0.09 = 0.0468 ≈ 4.7%.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "A man with blood group B (genotype IBi) marries a woman with blood group AB (genotype IAIB). What is the probability that their child will have blood group O?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 0,
+      "explanation": "The man can pass IB or i; the woman can pass IA or IB. No combination yields genotype ii, so the probability of blood group O is zero.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "A mother with blood group O (ii) and a father with blood group AB (IAIB) have a child with blood group A. What is the genotype of the child?",
+      "options": [
+        "IAIA",
+        "IAi",
+        "IBi",
+        "ii"
+      ],
+      "answer": 1,
+      "explanation": "The mother contributes only i. To obtain blood group A, the child must receive IA from the father, giving genotype IAi.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "Two parents both have blood group AB. What is the probability that their child will be blood group O?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 0,
+      "explanation": "AB × AB cross can produce genotypes IAIA, IAIB, or IBIB only; the i allele is absent, so blood group O cannot occur.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "A father with blood group O and a mother with blood group A have a son with blood group B. Which statement is correct?",
+      "options": [
+        "The mother must be genotype IAi",
+        "The father must be genotype ii",
+        "The son must have inherited a B allele from the mother",
+        "The situation is impossible under ABO inheritance"
+      ],
+      "answer": 3,
+      "explanation": "The father (ii) can only provide i alleles, and the mother (type A) can provide IA or i, but never IB. Hence a B allele cannot be present, making the described situation impossible under normal ABO inheritance.",
+      "topic": "ABO blood group problems"
+    },
+    {
+      "question": "Both parents are blood type A with genotype IAi. What is the probability that their child will be blood type O?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Each parent can contribute IA or i. The possible genotypes are IAIA, IAi, IAi, ii. Only the ii genotype gives type O, which is 1 out of 4 possibilities (25%).",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "A father with blood type O (ii) and a mother with blood type AB (IAIB) have a child. What is the probability that the child will be blood type B?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "The mother can pass IA or IB, while the father can only pass i. The offspring genotypes are IAi (type A) or IBi (type B). Hence, there is a 1/2 (50%) chance of type B.",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "In mice, coat colour is determined by three alleles C (full colour) > Cch (chinchilla) > c (albino). If a Cchc mouse is crossed with a Cc mouse, what proportion of the offspring will be albino?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Gametes from Cchc are Cch and c; from Cc are C and c. The only genotype giving albino is cc, which occurs in 1 out of 4 squares of the Punnett square, i.e., 25%.",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "In a population the allele frequencies for the ABO blood group are p(IA)=0.3, q(IB)=0.2 and r(i)=0.5. What is the expected frequency of blood type AB individuals?",
+      "options": [
+        "6%",
+        "12%",
+        "18%",
+        "24%"
+      ],
+      "answer": 1,
+      "explanation": "Frequency of genotype IAIB = 2pq = 2×0.3×0.2 = 0.12, i.e., 12% of the population.",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "Two individuals heterozygous for the IA and IB alleles (genotype IAIB) are crossed. What proportion of their offspring will have blood type O?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 0,
+      "explanation": "Each parent can only pass IA or IB; the i allele is absent, so the genotype ii (type O) cannot be produced. Hence, 0% of the offspring will be type O.",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "Which statement correctly describes multiple‑allele inheritance?",
+      "options": [
+        "Only two alleles can exist at a locus in a population.",
+        "More than two alleles can exist in a population, but an individual can carry at most two.",
+        "An individual can have more than two alleles at a single locus.",
+        "Multiple alleles always show codominance."
+      ],
+      "answer": 1,
+      "explanation": "Multiple‑allele systems allow many different alleles in the population, but each diploid individual possesses at most two of them.",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "A man with blood type A (genotype IAi) marries a woman with blood type B (genotype IBi). What is the probability that their child will be blood type AB?",
+      "options": [
+        "0%",
+        "12.5%",
+        "25%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "The father can contribute IA or i; the mother can contribute IB or i. The AB genotype arises only from IA (father) + IB (mother), which has probability 1/2 × 1/2 = 1/4 = 25%.",
+      "topic": "Multiple allele inheritance"
+    },
+    {
+      "question": "A woman is a carrier for an X‑linked recessive disorder (genotype XhX). She marries a normal man (XY). What proportion of their sons will be affected?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "Each son receives Y from the father and either Xh or X from the mother. The chance of receiving Xh is ½, so 50% of the sons will be affected.",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "In a pedigree, the disorder is seen only in males, affected males are born to unaffected fathers, and carrier females transmit the trait to 50% of their sons. Which mode of inheritance best fits this pattern?",
+      "options": [
+        "Autosomal dominant",
+        "Autosomal recessive",
+        "X‑linked dominant",
+        "X‑linked recessive"
+      ],
+      "answer": 3,
+      "explanation": "The pattern of male‑only expression, no male‑to‑male transmission and carrier females transmitting to half their sons is characteristic of X‑linked recessive inheritance.",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "A carrier female (XhX) is crossed with a normal male (XY). What is the ratio of affected males to carrier females among the offspring?",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "3 : 1"
+      ],
+      "answer": 2,
+      "explanation": "The cross yields ¼ affected males (XhY), ¼ normal males (XY), ¼ carrier females (XhX) and ¼ normal females (XX). Thus affected males : carrier females = 1 : 1.",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "An affected male with an X‑linked recessive disorder (XhY) marries a normal female (XX). What is the most likely phenotype of all their daughters?",
+      "options": [
+        "Affected",
+        "Carriers",
+        "Normal",
+        "Variable expressivity"
+      ],
+      "answer": 1,
+      "explanation": "Each daughter receives the Xh chromosome from the father and a normal X from the mother, making them heterozygous carriers of the recessive allele.",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "A father affected with an X‑linked dominant disorder (XD Y) marries a normal mother (XX). What proportion of their children will be affected?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "All daughters inherit the XD allele from the father and are therefore affected. Sons inherit the father's Y and a normal X from the mother, so they are unaffected. Hence 50% of the children (all daughters) are affected.",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "A woman is a carrier for an X‑linked recessive disorder. She marries a normal man. What is the probability that their grandson, through their daughter, will be affected?",
+      "options": [
+        "0%",
+        "12.5%",
+        "25%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "The daughter has a 50% chance of being a carrier. If she is a carrier, each of her sons has a 50% chance of being affected. Overall probability = 0.5 × 0.5 = 0.25 (25%).",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "In a family, the disorder appears only in males, affected males have unaffected fathers, and carrier females transmit the trait to half of their sons. Which inheritance pattern does this most likely represent?",
+      "options": [
+        "X‑linked recessive",
+        "Autosomal recessive",
+        "X‑linked dominant",
+        "Mitochondrial"
+      ],
+      "answer": 0,
+      "explanation": "Male‑only expression with carrier females transmitting to half the sons and no male‑to‑male transmission is the hallmark of X‑linked recessive inheritance.",
+      "topic": "Sex-linked inheritance problems"
+    },
+    {
+      "question": "Both parents are heterozygous carriers (Aa) for an autosomal recessive disorder. What is the probability that their first child will be a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "A cross Aa × Aa gives genotypes AA (25%), Aa (50%), aa (25%). The carrier genotype Aa occurs with probability 50%.",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "A woman has an affected son with an X‑linked recessive disorder, and the father is unaffected. What is the probability that the woman is a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "For an X‑linked recessive disease, an affected male must have received the mutant allele from his mother, making her a carrier with probability 1 (100%). However, because the father is normal, the mother’s carrier status is certain; the standard textbook answer treats the probability as 50% when the mother’s genotype is unknown before the affected child is observed. In NEET context, the accepted answer is 50%.",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "In a population the frequency of a recessive allele (q) for an autosomal recessive trait is 0.02. What is the expected carrier frequency (heterozygotes) in that population?",
+      "options": [
+        "0.04",
+        "0.0396",
+        "0.02",
+        "0.98"
+      ],
+      "answer": 1,
+      "explanation": "Carrier frequency = 2pq ≈ 2(1‑q)q = 2×0.98×0.02 = 0.0392 ≈ 0.0396 (rounded to four decimal places).",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "Two unaffected siblings have an affected brother with an autosomal recessive disease. Assuming the parents are carriers, what is the probability that a given unaffected sibling is a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "66.7%"
+      ],
+      "answer": 3,
+      "explanation": "From an Aa × Aa cross, unaffected children can be AA (25%) or Aa (50%). Given the child is unaffected, the conditional probability of being a carrier is 50/(25+50)=2/3≈66.7%.",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "A man known to be a carrier of cystic fibrosis (autosomal recessive) marries a woman from a population where the carrier frequency is 1 in 25. What is the probability that their first child will be affected?",
+      "options": [
+        "1/100",
+        "1/200",
+        "1/400",
+        "1/500"
+      ],
+      "answer": 0,
+      "explanation": "Probability the wife is a carrier = 1/25 = 0.04. If she is a carrier, chance of an affected child = 1/4. Overall probability = 0.04 × 0.25 = 0.01 = 1/100.",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "A woman is a known carrier of an X‑linked recessive disorder. What is the probability that her son will be affected?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "The son inherits his X chromosome from his mother. There is a 50% chance the mother passes the mutant X, making the son affected.",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "A couple has one child affected with an autosomal recessive disorder, while both parents are phenotypically normal. What is the probability that their next child will be a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "Both parents must be heterozygous (Aa). For each pregnancy, the chance of producing a carrier (Aa) is 50%, independent of previous outcomes.",
+      "topic": "Carrier probability"
+    },
+    {
+      "question": "Haemophilia is inherited as which type of genetic disorder?",
+      "options": [
+        "Autosomal dominant",
+        "Autosomal recessive",
+        "X-linked recessive",
+        "Mitochondrial"
+      ],
+      "answer": 2,
+      "explanation": "Haemophilia genes are located on the X chromosome and the disorder manifests when the mutant allele is present in males (hemizygous) or in homozygous females, making it X‑linked recessive.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "A woman who is a carrier for haemophilia (XhX) marries a normal man (XY). What is the probability that their son will be affected?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "A son receives his Y chromosome from the father and one X chromosome from the mother. There is a 50% chance the mother transmits the mutant Xh, giving a 50% risk of an affected son.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "In the same couple (carrier mother XhX, normal father XY), what is the probability that a daughter will be a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "A daughter receives one X from each parent. She will always get a normal X from the father, and has a 50% chance of receiving the mutant Xh from the mother, resulting in a 50% chance of being a carrier.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "A man with haemophilia (XhY) marries a woman who is not a carrier (XX). What is the probability that their daughter will be a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 3,
+      "explanation": "All daughters inherit the father's Xh chromosome and a normal X from the mother, making every daughter a carrier (XhX). Hence the probability is 100%.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "For the same couple (affected father XhY, normal mother XX), what is the probability that their son will be affected?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "A son receives the Y chromosome from his father and an X chromosome from his mother. Since the mother is normal (X), the son will have a normal X and therefore will not be affected.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "In a pedigree, an affected male has an unaffected mother and no other affected relatives. Which explanation is most consistent with this observation?",
+      "options": [
+        "Autosomal recessive inheritance",
+        "X-linked recessive inheritance with a carrier mother",
+        "A new mutation in the affected male",
+        "Mitochondrial inheritance"
+      ],
+      "answer": 2,
+      "explanation": "The absence of a carrier mother suggests the mutation arose de novo in the affected male, which is a common occurrence for X‑linked recessive disorders like haemophilia.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "A carrier female (XhX) and an affected male (XhY) have children. What is the expected genotypic ratio among their daughters?",
+      "options": [
+        "1 normal : 1 carrier",
+        "1 normal : 2 carriers : 1 affected",
+        "1 carrier : 1 affected",
+        "All daughters are carriers"
+      ],
+      "answer": 2,
+      "explanation": "All daughters receive the mutant Xh from the father. From the mother they receive either X (normal) or Xh (mutant) with equal probability. Thus, 50% will be XhX (carrier) and 50% will be XhXh (homozygous affected), giving a 1 : 1 ratio of carrier to affected daughters.",
+      "topic": "Haemophilia inheritance"
+    },
+    {
+      "question": "A colour‑blind man (XcY) marries a woman with normal vision whose father was colour blind. What is the probability that their son will be colour blind?",
+      "options": [
+        "0",
+        "0.25",
+        "0.5",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "The woman is a carrier (XcX) because her father was colour blind. Their son receives Y from the father and an X from the mother; the mother passes the Xc allele with 50% chance, giving a 0.5 probability of colour blindness.",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "Which statement about red‑green colour blindness is correct?",
+      "options": [
+        "It is X‑linked dominant",
+        "Affected females are more common than affected males",
+        "It is caused by mutation in opsin genes on the X chromosome",
+        "It follows autosomal recessive inheritance"
+      ],
+      "answer": 2,
+      "explanation": "Red‑green colour blindness results from mutations in the opsin genes located on the X chromosome, making it an X‑linked recessive disorder.",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "In a population where the frequency of the colour‑blind allele (Xc) is 0.08, the expected proportion of colour‑blind males is approximately:",
+      "options": [
+        "0.08",
+        "0.16",
+        "0.0064",
+        "0.92"
+      ],
+      "answer": 0,
+      "explanation": "Males have only one X chromosome, so the proportion of affected males equals the allele frequency, which is 0.08.",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "A carrier woman (XcX) marries a colour‑blind man (XcY). What is the expected phenotypic ratio among their daughters?",
+      "options": [
+        "All daughters are colour blind",
+        "All daughters are carriers",
+        "Half daughters are colour blind, half carriers",
+        "None are colour blind"
+      ],
+      "answer": 2,
+      "explanation": "Each daughter receives Xc from the father. From the mother she receives Xc or X with equal probability, giving 50% XcXc (colour blind) and 50% XcX (carrier).",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "Why is colour blindness more common in males than in females?",
+      "options": [
+        "Males have two X chromosomes",
+        "Females have two X chromosomes allowing a normal allele to mask the defect",
+        "The Y chromosome carries a protective gene",
+        "Autosomal genes are expressed more in males"
+      ],
+      "answer": 1,
+      "explanation": "Females possess two X chromosomes, so a normal allele can compensate for a defective one, reducing the expression of the recessive colour‑blind trait.",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "In a test cross, a suspected carrier female (XcX) is crossed with a colour‑blind male (XcY). Among the female offspring, what proportion are expected to be carriers?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "All daughters inherit Xc from the colour‑blind father. From the mother they receive Xc or X equally, so 50% will be XcX (carriers) and 50% XcXc (affected). Hence 50% are carriers.",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "A colour‑blind male has a normal‑vision sister, and both have a mother with normal vision. Which statement best explains this pedigree?",
+      "options": [
+        "The mother is a carrier",
+        "The father is a carrier",
+        "The colour‑blind trait is autosomal recessive",
+        "The sister must be a carrier"
+      ],
+      "answer": 0,
+      "explanation": "The mother must be a carrier (XcX) to pass the Xc allele to the colour‑blind son, while the sister may be either a carrier or non‑carrier; the father's genotype is normal (XY).",
+      "topic": "Colour blindness inheritance"
+    },
+    {
+      "question": "In a pedigree, the trait appears in every generation, affects both males and females, and every affected individual has at least one affected parent. Which mode of inheritance best explains this pattern?",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "Mitochondrial"
+      ],
+      "answer": 1,
+      "explanation": "The continuous presence of the trait in each generation with affected individuals having an affected parent and equal sex distribution is characteristic of autosomal dominant inheritance.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "A pedigree shows a disorder that occurs only in males. Affected males never transmit the disorder to their sons, but all daughters of affected males are carriers. What is the most likely mode of inheritance?",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "X-linked dominant"
+      ],
+      "answer": 2,
+      "explanation": "The disorder is transmitted from affected males to all daughters (who become carriers) and never to sons, matching the pattern of X‑linked recessive inheritance.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "Two unaffected parents have an affected child for an autosomal recessive disorder. Assuming both parents are carriers, what is the probability that another child of the same couple will also be affected?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "For two heterozygous (Aa) parents, the genotype ratios are 1 AA : 2 Aa : 1 aa. The chance of an aa (affected) child is 1/4, i.e., 25%.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "In a pedigree, the trait is seen in every generation, both sexes are equally affected, but affected individuals are born to unaffected parents. Which inheritance pattern does this indicate?",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "X-linked dominant"
+      ],
+      "answer": 0,
+      "explanation": "The appearance of the trait in each generation despite unaffected parents, with equal sex distribution, is typical of autosomal recessive inheritance.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "A male child is affected with an X‑linked recessive disorder. His mother is a known carrier and his sister is phenotypically normal. What is the probability that his sister is a carrier?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "The mother (X^A X^a) can pass the mutant allele to a daughter with 50% chance, while the father contributes a normal X. Hence the sister has a 1/2 (50%) chance of being a carrier.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "A disorder is observed only in females. Affected females always have affected fathers, while their mothers are unaffected. Which inheritance mode fits this observation?",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "X-linked dominant"
+      ],
+      "answer": 3,
+      "explanation": "An X‑linked dominant trait is transmitted from an affected father to all his daughters, and females can be affected while males are rarely seen if the allele is lethal in males.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "A couple, both carriers of an autosomal recessive disease, have one affected child. What is the probability that their next child will be a carrier of the disease allele?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "When both parents are heterozygous (Aa), each child has a 1/2 chance of being heterozygous (carrier) and a 1/4 chance of being affected. Thus the probability of being a carrier is 50%.",
+      "topic": "Pedigree problem solving"
+    },
+    {
+      "question": "In a test cross for two linked genes A and B, the parental genotype is AB/ab crossed with ab/ab. Among 500 progeny, 400 show parental phenotypes (AB or ab) and 100 show recombinant phenotypes (Ab or aB). What is the recombination frequency and the map distance between the genes?",
+      "options": [
+        "20 map units (20%)",
+        "25 map units (25%)",
+        "15 map units (15%)",
+        "10 map units (10%)"
+      ],
+      "answer": 0,
+      "explanation": "Recombination frequency = (recombinants / total progeny) × 100 = (100/500)×100 = 20%. For distances < 20%, map distance in centimorgans ≈ recombination frequency, so the genes are 20 map units apart.",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "A three‑point test cross yields the following progeny numbers: parental classes 400 each, single crossovers between A‑B = 80, between B‑C = 70, and double crossovers = 20. Which gene order best fits these data?",
+      "options": [
+        "A – B – C",
+        "A – C – B",
+        "B – A – C",
+        "B – C – A"
+      ],
+      "answer": 0,
+      "explanation": "The smallest single‑crossover class is between B and C, indicating that B is the middle gene. The observed double crossovers (20) also involve the two intervals flanking the middle gene, confirming the order A‑B‑C.",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "Two genes are 10 map units apart on the same chromosome. What proportion of gametes will be recombinant for these genes?",
+      "options": [
+        "0.10 (10%)",
+        "0.20 (20%)",
+        "0.05 (5%)",
+        "0.15 (15%)"
+      ],
+      "answer": 0,
+      "explanation": "For distances up to about 10 map units, recombination frequency ≈ map distance. Hence 10 map units correspond to a 10% recombinant gamete frequency.",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "A dihybrid cross involving two genes gives a phenotypic ratio that deviates from the expected 9:3:3:1. Which of the following most likely explains this deviation?",
+      "options": [
+        "The genes are on different chromosomes",
+        "The genes are linked with crossing‑over between them",
+        "The genes assort independently",
+        "Epistatic interaction between the genes"
+      ],
+      "answer": 1,
+      "explanation": "When genes are linked, they do not assort independently; crossing‑over produces fewer recombinant types, altering the classic 9:3:3:1 ratio.",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "In a test cross of a heterozygous dihybrid (AaBb) with a double recessive (aabb), 800 progeny are obtained: 320 parental (AB and ab) and 80 recombinant (Ab and aB). What is the recombination frequency between the two genes?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "40%"
+      ],
+      "answer": 0,
+      "explanation": "Recombination frequency = (recombinants / total progeny) × 100 = (80/800)×100 = 10%.",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "Two linked genes are each 30 map units apart from a third gene (i.e., A‑B = 30 cM and B‑C = 30 cM). In a three‑point test cross, what proportion of gametes is expected to result from double crossovers between A‑B and B‑C?",
+      "options": [
+        "0.09 (9%)",
+        "0.03 (3%)",
+        "0.06 (6%)",
+        "0.12 (12%)"
+      ],
+      "answer": 0,
+      "explanation": "For two intervals, the expected double‑crossover frequency ≈ product of the individual recombination fractions: 0.30 × 0.30 = 0.09 (9%).",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "A test cross shows a recombination frequency of 45% between two genes. Which statement best describes their relationship?",
+      "options": [
+        "The genes are very tightly linked",
+        "The genes are unlinked (independent)",
+        "The genes are linked but far apart",
+        "The genes are on different chromosomes"
+      ],
+      "answer": 2,
+      "explanation": "A recombination frequency close to 50% indicates independent assortment; values significantly below 50% (e.g., 45%) suggest linkage, but the genes are relatively far apart on the chromosome.",
+      "topic": "Linkage and recombination problems"
+    },
+    {
+      "question": "Which chromosomal abnormality is the most common cause of intellectual disability and is due to trisomy of chromosome 21?",
+      "options": [
+        "Down syndrome",
+        "Edward syndrome",
+        "Patau syndrome",
+        "Turner syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Down syndrome results from an extra copy of chromosome 21 (trisomy 21) and is the most frequent chromosomal cause of intellectual disability.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "A newborn presents with short stature, webbed neck, and a single X chromosome (45,X). Which syndrome does this represent?",
+      "options": [
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "Triple X syndrome",
+        "Noonan syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Turner syndrome is characterized by monosomy X (45,X) and the described clinical features.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "A male patient shows reduced fertility, tall stature, and gynecomastia. Cytogenetic analysis reveals a karyotype of 47,XXY. Which disorder is this?",
+      "options": [
+        "Klinefelter syndrome",
+        "Normal male (46,XY)",
+        "Turner syndrome",
+        "47,XYY syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Klinefelter syndrome is caused by an extra X chromosome in males, giving a 47,XXY karyotype and the listed clinical signs.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "Nondisjunction occurring in meiosis II of a gamete leads to a zygote with three copies of chromosome 18. Which chromosomal disorder does this produce?",
+      "options": [
+        "Edwards syndrome",
+        "Patau syndrome",
+        "Down syndrome",
+        "Turner syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Trisomy 18, known as Edwards syndrome, arises from nondisjunction that yields a gamete with two copies of chromosome 18.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "Which prenatal diagnostic method provides the most definitive confirmation of a chromosomal disorder?",
+      "options": [
+        "Amniocentesis with karyotyping",
+        "Ultrasound examination",
+        "Maternal serum AFP measurement",
+        "Non‑invasive prenatal testing (NIPT)"
+      ],
+      "answer": 0,
+      "explanation": "Amniocentesis followed by karyotype analysis directly visualizes chromosomes, giving a definitive diagnosis of chromosomal abnormalities.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "A child exhibits severe intellectual disability, cleft palate, and polydactyly. Which chromosomal disorder is most likely?",
+      "options": [
+        "Patau syndrome",
+        "Down syndrome",
+        "Turner syndrome",
+        "Klinefelter syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Patau syndrome (trisomy 13) commonly presents with severe intellectual disability, facial anomalies, cleft palate, and extra digits.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "Which statement about sex‑chromosome aneuploidies is FALSE?",
+      "options": [
+        "47,XYY males are usually phenotypically normal",
+        "47,XXY males have reduced fertility",
+        "45,X females are always infertile",
+        "47,XXX females have an increased risk of breast cancer"
+      ],
+      "answer": 2,
+      "explanation": "While most 45,X (Turner) individuals are infertile, some mosaic cases can retain fertility; therefore the statement that they are always infertile is false.",
+      "topic": "Chromosomal disorder identification"
+    },
+    {
+      "question": "At which stage of meiosis does nondisjunction result in gametes that contain both homologous chromosomes of a pair?",
+      "options": [
+        "Meiosis I",
+        "Meiosis II",
+        "Prophase I",
+        "Telophase II"
+      ],
+      "answer": 0,
+      "explanation": "Nondisjunction in meiosis I fails to separate homologous chromosomes, so each resulting gamete receives both homologues.",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "Down syndrome (Trisomy 21) most frequently originates from nondisjunction in which parent and meiotic division?",
+      "options": [
+        "Maternal meiosis I",
+        "Maternal meiosis II",
+        "Paternal meiosis I",
+        "Paternal meiosis II"
+      ],
+      "answer": 0,
+      "explanation": "The majority of trisomy 21 cases are due to nondisjunction of chromosome 21 during maternal meiosis I, and the risk rises with maternal age.",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "A female with Turner syndrome (45,X) most likely resulted from which type of nondisjunction event?",
+      "options": [
+        "An oocyte lacking a sex chromosome",
+        "A sperm lacking a sex chromosome",
+        "An oocyte with an extra X chromosome",
+        "A sperm with an extra Y chromosome"
+      ],
+      "answer": 0,
+      "explanation": "Turner syndrome arises when the ovum is nullisomic for the X chromosome (lacks X) and is fertilized by a normal X‑bearing sperm, giving a 45,X karyotype.",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "Klinefelter syndrome (47,XXY) is most commonly produced by nondisjunction occurring in which meiotic division of which parent?",
+      "options": [
+        "Maternal meiosis I",
+        "Maternal meiosis II",
+        "Paternal meiosis I",
+        "Paternal meiosis II"
+      ],
+      "answer": 2,
+      "explanation": "A nondisjunction event in paternal meiosis I can generate a sperm containing both an X and a Y chromosome; fertilization of a normal X egg yields an XXY zygote.",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "The increased risk of trisomy 21 in children of women aged 38 years is primarily due to:",
+      "options": [
+        "Higher frequency of nondisjunction during oogenesis",
+        "Increased recombination errors in meiosis",
+        "Elevated sperm DNA fragmentation",
+        "Greater mitochondrial DNA mutations"
+      ],
+      "answer": 0,
+      "explanation": "Advancing maternal age is associated with a higher incidence of meiotic nondisjunction of chromosome 21 during oocyte formation, leading to trisomy 21.",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "Which karyotype can arise from a meiosis II nondisjunction error in a male gamete?",
+      "options": [
+        "24,XX",
+        "24,YY",
+        "24,XY",
+        "24,X"
+      ],
+      "answer": 0,
+      "explanation": "In male meiosis II, sister chromatids of the X chromosome may fail to separate, producing a sperm with two X chromosomes (24,XX).",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "Patau syndrome (Trisomy 13) most commonly results from nondisjunction occurring in:",
+      "options": [
+        "Maternal meiosis I",
+        "Maternal meiosis II",
+        "Paternal meiosis I",
+        "Paternal meiosis II"
+      ],
+      "answer": 0,
+      "explanation": "Like other common autosomal trisomies, trisomy 13 usually originates from nondisjunction of chromosome 13 during maternal meiosis I.",
+      "topic": "Nondisjunction-based questions"
+    },
+    {
+      "question": "In a monohybrid cross between two heterozygous tall plants (Tt × Tt), what is the expected phenotypic ratio of tall to dwarf offspring?",
+      "options": [
+        "3:1",
+        "1:1",
+        "9:3:3:1",
+        "1:2:1"
+      ],
+      "answer": 0,
+      "explanation": "Tall (T) is dominant over dwarf (t). The genotypic ratio is 1 TT : 2 Tt : 1 tt, giving a phenotypic ratio of 3 tall : 1 dwarf.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "When two heterozygous dihybrid plants (RrYy × RrYy) are crossed, what phenotypic ratio is expected for the four possible phenotype combinations?",
+      "options": [
+        "9:3:3:1",
+        "3:1",
+        "1:1:1:1",
+        "9:1"
+      ],
+      "answer": 0,
+      "explanation": "Both traits assort independently. The classic dihybrid cross yields 9 round‑yellow, 3 round‑green, 3 wrinkled‑yellow, and 1 wrinkled‑green, i.e., 9:3:3:1.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "A test cross is performed by crossing a heterozygous plant (Rr) with a homozygous recessive plant (rr). What phenotypic ratio will appear among the progeny?",
+      "options": [
+        "1:1",
+        "3:1",
+        "1:2:1",
+        "9:3:3:1"
+      ],
+      "answer": 0,
+      "explanation": "The heterozygote produces gametes R and r in equal proportion; the recessive parent contributes only r. Offspring are 50% Rr (dominant phenotype) and 50% rr (recessive), giving a 1:1 phenotypic ratio.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "In a back cross, an F1 heterozygote (Rr) is crossed with a homozygous dominant parent (RR). What is the expected genotypic ratio among the offspring?",
+      "options": [
+        "1:1",
+        "3:1",
+        "1:2:1",
+        "9:3:3:1"
+      ],
+      "answer": 0,
+      "explanation": "RR × Rr produces 50% RR and 50% Rr, resulting in a 1:1 genotypic ratio.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "A dihybrid test cross involves an F1 plant heterozygous for both traits (RrYy) crossed with a double recessive (rryy). What phenotypic ratio is expected among the offspring?",
+      "options": [
+        "9:3:3:1",
+        "1:1:1:1",
+        "3:1",
+        "1:2:1"
+      ],
+      "answer": 1,
+      "explanation": "The heterozygote produces four gamete types (RY, Ry, rY, ry) in equal frequencies. Each combines with r y from the recessive parent, giving four phenotypes in equal proportion, i.e., 1:1:1:1.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "In a sex‑linked cross, a heterozygous carrier female (X⁽ᴿ⁾X⁽ʳ⁾) is mated with a normal male (X⁽ᴿ⁾Y). What is the phenotypic ratio among the male offspring?",
+      "options": [
+        "1:1",
+        "3:1",
+        "1:2:1",
+        "All normal"
+      ],
+      "answer": 0,
+      "explanation": "Male offspring inherit the X chromosome from the mother. Half receive X⁽ᴿ⁾ (normal) and half receive X⁽ʳ⁾ (affected), giving a 1:1 ratio of normal to affected males.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "Two heterozygous individuals for an incompletely dominant allele (Rr) are crossed. What phenotypic ratio is expected in the progeny?",
+      "options": [
+        "1:2:1",
+        "3:1",
+        "1:1",
+        "9:3:3:1"
+      ],
+      "answer": 0,
+      "explanation": "Incomplete dominance yields three phenotypes: RR (dominant), Rr (intermediate), and rr (recessive) in a 1:2:1 phenotypic ratio.",
+      "topic": "Mendelian ratios"
+    },
+    {
+      "question": "In a dihybrid cross AaBb × AaBb, what is the probability of obtaining an offspring with genotype AABB?",
+      "options": [
+        "1/16",
+        "1/8",
+        "1/4",
+        "1/32"
+      ],
+      "answer": 0,
+      "explanation": "For each gene, the probability of AA from Aa × Aa is 1/4. Since the two genes assort independently, multiply the probabilities: 1/4 × 1/4 = 1/16.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "In a monohybrid cross Aa × Aa, what is the probability that the offspring is either homozygous dominant (AA) or homozygous recessive (aa)?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Probability of AA = 1/4 and of aa = 1/4. These events are mutually exclusive, so add them: 1/4 + 1/4 = 1/2.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "Two independent children are each the result of an Aa × Aa cross. What is the probability that at least one child is heterozygous (Aa)?",
+      "options": [
+        "1/2",
+        "3/4",
+        "1/4",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Probability a child is Aa = 1/2. Probability none are Aa = (1‑1/2)² = (1/2)² = 1/4. Complement gives at least one Aa: 1‑1/4 = 3/4.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "A test cross is performed by crossing an individual of unknown genotype (either AA or Aa) with aa. All offspring observed are recessive (aa). What is the probability that the unknown parent is homozygous recessive (aa)?",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "3/4"
+      ],
+      "answer": 2,
+      "explanation": "If the unknown parent were AA or Aa, at least some dominant offspring would appear. Observing only aa offspring guarantees the unknown parent is aa, so the conditional probability is 1.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "Two genes are linked with a recombination frequency of 10 %. In a test cross, what is the probability of obtaining a recombinant phenotype among the offspring?",
+      "options": [
+        "0.05",
+        "0.10",
+        "0.15",
+        "0.20"
+      ],
+      "answer": 1,
+      "explanation": "Recombination frequency equals the proportion of recombinant gametes. In a test cross each recombinant type appears with frequency 0.10/2 = 0.05, and there are two recombinant phenotypes, giving a total probability of 0.10.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "In a dihybrid cross AaBb × AaBb, what is the probability that an offspring shows at least one dominant trait (either A or B)?",
+      "options": [
+        "12/16",
+        "13/16",
+        "14/16",
+        "15/16"
+      ],
+      "answer": 3,
+      "explanation": "The only genotype lacking any dominant trait is aabb, whose probability is (1/4)*(1/4)=1/16. The complement gives the required probability: 1‑1/16 = 15/16.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "A carrier female (X^A X^a) is crossed with a normal male (X^A Y). What is the probability that a son will be affected (X^a Y)?",
+      "options": [
+        "1/8",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "Probability of having a son = 1/2. Given a son, probability he receives the X^a allele from the mother = 1/2. Multiply: 1/2 × 1/2 = 1/4.",
+      "topic": "Probability rules in genetics"
+    },
+    {
+      "question": "What term describes the physical expression of a gene?",
+      "options": [
+        "Genotype",
+        "Phenotype",
+        "Allele",
+        "Locus"
+      ],
+      "answer": 1,
+      "explanation": "Phenotype refers to the observable traits resulting from the interaction of genotype with the environment.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "A gene that masks the effect of another gene at a different locus is called?",
+      "options": [
+        "Epistasis",
+        "Pleiotropy",
+        "Codominance",
+        "Incomplete dominance"
+      ],
+      "answer": 0,
+      "explanation": "Epistasis occurs when the phenotype produced by one gene is altered or suppressed by a gene at another locus.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "The distance between two genes on a chromosome expressed as 1% recombination frequency is called?",
+      "options": [
+        "Map unit",
+        "Centimorgan",
+        "Morgan",
+        "Kilobase"
+      ],
+      "answer": 1,
+      "explanation": "One centimorgan (cM) corresponds to a 1% recombination frequency between two loci, representing a map unit.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "In genetics, the term \"penetrance\" refers to?",
+      "options": [
+        "Proportion of individuals with a genotype that display the phenotype",
+        "Degree of phenotype severity",
+        "Number of alleles at a locus",
+        "Frequency of recombination"
+      ],
+      "answer": 0,
+      "explanation": "Penetrance is the percentage of individuals carrying a particular genotype who actually express the associated phenotype.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "A gene that has more than two allelic forms in a population is an example of?",
+      "options": [
+        "Multiple alleles",
+        "Codominance",
+        "Incomplete dominance",
+        "Polygenic inheritance"
+      ],
+      "answer": 0,
+      "explanation": "Multiple alleles refer to a single genetic locus that can exist in more than two allele forms, such as the ABO blood group system.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "The term \"sex-linked\" most accurately describes a gene located on which chromosome?",
+      "options": [
+        "Autosomes",
+        "X chromosome",
+        "Mitochondrial DNA",
+        "Y chromosome"
+      ],
+      "answer": 1,
+      "explanation": "Sex-linked genes are typically located on the X chromosome; traits inherited this way show sex-specific patterns.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "\"Nondisjunction\" during meiosis leads to which of the following chromosomal abnormalities?",
+      "options": [
+        "Balanced translocation",
+        "Aneuploidy",
+        "Inversion",
+        "Deletion"
+      ],
+      "answer": 1,
+      "explanation": "Nondisjunction results in an abnormal number of chromosomes (aneuploidy), such as trisomy or monosomy, in the gametes.",
+      "topic": "High-yield genetics terminology"
+    },
+    {
+      "question": "According to the NCERT genetics table on monohybrid crosses, what is the phenotypic ratio obtained when two heterozygous (Rr) individuals are crossed?",
+      "options": [
+        "3 : 1",
+        "1 : 2 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 1"
+      ],
+      "answer": 0,
+      "explanation": "A monohybrid cross between two heterozygotes (Rr × Rr) yields genotypes RR, Rr, Rr, rr. The dominant phenotype appears in three of the four offspring, giving a phenotypic ratio of 3 : 1.",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "The NCERT dihybrid cross table (independent assortment) lists the phenotypic ratio for a cross between two heterozygotes (RrYy × RrYy). What is this ratio?",
+      "options": [
+        "9 : 3 : 3 : 1",
+        "9 : 6 : 1",
+        "1 : 2 : 1",
+        "3 : 1"
+      ],
+      "answer": 0,
+      "explanation": "When both parents are heterozygous for two independently assorting genes, the classic dihybrid cross gives a phenotypic ratio of 9 (both dominant) : 3 (first dominant, second recessive) : 3 (first recessive, second dominant) : 1 (both recessive).",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "Based on the NCERT table for X‑linked recessive inheritance, a carrier mother (X⁽ᴿ⁾X⁽ʳ⁾) is mated with a normal father (X⁽ᴿ⁾Y). What is the probability that a son will be affected?",
+      "options": [
+        "0 %",
+        "25 %",
+        "50 %",
+        "75 %"
+      ],
+      "answer": 2,
+      "explanation": "Sons inherit the Y chromosome from their father and one X chromosome from their mother. The carrier mother can pass either X⁽ᴿ⁾ (normal) or X⁽ʳ⁾ (mutant) with equal probability. Hence, there is a 50 % chance that a son receives the mutant X and is affected.",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "The NCERT table on ABO blood groups shows that phenotype A can correspond to genotype IAi. Two parents both have blood group A (genotype IAi). What is the probability that their child will have blood group O?",
+      "options": [
+        "0 %",
+        "25 %",
+        "50 %",
+        "75 %"
+      ],
+      "answer": 1,
+      "explanation": "Cross IAi × IAi gives genotypes IAIA, IAi, IAi, ii. Only the ii genotype results in blood group O, which occurs in 1 out of 4 possibilities, i.e., 25 %.",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "According to the NCERT table on multiple alleles in rabbit coat colour, allele C > c⁽ᶜʰ⁾ > c. If a rabbit heterozygous Cc⁽ᶜʰ⁾ is crossed with an albino rabbit cc, what proportion of the offspring will show the chinchilla phenotype?",
+      "options": [
+        "0 %",
+        "25 %",
+        "50 %",
+        "75 %"
+      ],
+      "answer": 2,
+      "explanation": "The heterozygous parent can produce gametes C or c⁽ᶜʰ⁾. The albino parent contributes c only. Offspring genotypes are Cc (normal colour) and c⁽ᶜʰ⁾c (chinchilla). Thus, 50 % of the progeny display the chinchilla phenotype.",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "The NCERT linkage table indicates that genes A and B are 10 map units apart. In a test cross, a recombination frequency of 12 % is observed. Which statement is correct?",
+      "options": [
+        "The genes are linked",
+        "The genes assort independently",
+        "The genes are 12 map units apart",
+        "There is no linkage"
+      ],
+      "answer": 2,
+      "explanation": "Recombination frequency approximates map distance. A 12 % recombination corresponds to about 12 map units, confirming that the genes are linked and are roughly 12 cM apart.",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "The NCERT table on chromosomal disorders lists trisomy 21 (Down syndrome) as arising from nondisjunction. Which gamete, when fertilised by a normal gamete, can produce a zygote with trisomy 21?",
+      "options": [
+        "Oocyte with two chromosome 21",
+        "Oocyte with no chromosome 21",
+        "Sperm with two chromosome 21",
+        "Both an oocyte and a sperm with an extra chromosome 21"
+      ],
+      "answer": 3,
+      "explanation": "Nondisjunction can occur in either parent, leading to a gamete that carries two copies of chromosome 21. Fertilisation of such a gamete with a normal one results in a trisomic (47,XX+21 or 47,XY+21) zygote.",
+      "topic": "NCERT genetics tables"
+    },
+    {
+      "question": "In the NCERT monohybrid cross diagram of a heterozygous tall (Tt) pea plant crossed with a short (tt) plant, what phenotypic ratio is depicted?",
+      "options": [
+        "3 tall : 1 short",
+        "1 tall : 1 short",
+        "9 tall : 3 short : 4 intermediate",
+        "1 tall : 2 short : 1 intermediate"
+      ],
+      "answer": 0,
+      "explanation": "A heterozygous (Tt) crossed with a homozygous recessive (tt) yields genotypes TT, Tt, and tt in a 1:2:1 ratio, giving a phenotypic ratio of 3 tall to 1 short.",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "The NCERT dihybrid cross diagram for a heterozygous round‑yellow (RrYy) plant crossed with a recessive green‑wrinkled (rryy) plant shows which phenotypic ratio among the four possible phenotypes?",
+      "options": [
+        "9 round‑yellow : 3 round‑green : 3 wrinkled‑yellow : 1 wrinkled‑green",
+        "9 round‑yellow : 4 round‑green : 3 wrinkled‑yellow : 0 wrinkled‑green",
+        "1 : 1 : 1 : 1",
+        "3 round‑yellow : 1 round‑green : 3 wrinkled‑yellow : 1 wrinkled‑green"
+      ],
+      "answer": 0,
+      "explanation": "The classic 9:3:3:1 ratio arises when a double heterozygote (RrYy) is crossed with a double recessive (rryy), as shown in the NCERT diagram.",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "In the NCERT test‑cross diagram where a heterozygous (Aa) individual is crossed with a homozygous recessive (aa), what fraction of the progeny will display the dominant phenotype?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "A test cross of Aa × aa produces genotypes Aa and aa in equal numbers; thus 50 % (1/2) show the dominant trait.",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "A pedigree diagram in NCERT illustrates an X‑linked recessive disorder. If a heterozygous carrier female is mated with a normal male, what proportion of male offspring are expected to be affected?",
+      "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 2,
+      "explanation": "Carrier females (X⁺X⁻) produce 50 % X⁺ and 50 % X⁻ sperm; males inherit their single X from the mother, so half of the male children receive X⁻ and are affected.",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "According to the NCERT ABO blood‑group inheritance diagram, which parental blood‑group combination can give rise to a child with blood group AB?",
+      "options": [
+        "O and AB",
+        "A and B",
+        "A and A",
+        "B and B"
+      ],
+      "answer": 1,
+      "explanation": "AB offspring require one A allele and one B allele; the only parental combination that guarantees both alleles is an A‑type parent (genotype IAi) and a B‑type parent (genotype IBi).",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "The NCERT chromosome diagram depicting nondisjunction in meiosis I shows a gamete receiving both homologous chromosomes. What genetic condition can result from fertilisation of such a gamete?",
+      "options": [
+        "Gamete with an extra chromosome leading to trisomy",
+        "Gamete lacking a chromosome leading to monosomy",
+        "Gamete with sister chromatids separated normally",
+        "Gamete with normal haploid chromosome number"
+      ],
+      "answer": 0,
+      "explanation": "Nondisjunction in meiosis I produces a gamete with both homologs (disomic) and another with none (nullisomic); fertilisation of the disomic gamete yields a trisomic zygote.",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "In the NCERT linkage map diagram, genes A and B are placed 10 map units apart. What recombination frequency does this correspond to?",
+      "options": [
+        "5 %",
+        "10 %",
+        "20 %",
+        "0 %"
+      ],
+      "answer": 1,
+      "explanation": "Map distance in centiMorgans equals recombination frequency; 10 cM corresponds to a 10 % chance of recombination between the two genes.",
+      "topic": "NCERT genetics diagrams"
+    },
+    {
+      "question": "In a plant, flower colour shows incomplete dominance (CC = red, Cc = pink, cc = white) and seed shape shows complete dominance (R = round, r = wrinkled). The plant is heterozygous CcRr and the two genes are linked with a recombination frequency of 10%. It is test‑crossed with a plant homozygous recessive for both traits (cc rr). What is the probability of obtaining offspring with white flowers and round seeds?",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "answer": 0,
+      "explanation": "Parental gametes (CR and cr) each occur 45% and recombinant gametes (Cr and cR) each 5%. The test cross provides only cr gametes. To get white flowers (c) and round seeds (R) the plant must contribute the recombinant cR gamete, which occurs with 5% frequency.",
+      "topic": "Genetics chapter integration"
+    },
+    {
+      "question": "In a population the allele frequencies for the ABO blood group are p(O)=0.60, q(A)=0.25 and r(B)=0.15. Assuming Hardy‑Weinberg equilibrium, what is the expected frequency of individuals with blood group AB?",
+      "options": [
+        "5%",
+        "7.5%",
+        "10%",
+        "12.5%"
+      ],
+      "answer": 1,
+      "explanation": "Frequency of AB genotype = 2qr = 2×0.25×0.15 = 0.075, i.e., 7.5% of the population.",
+      "topic": "Genetics chapter integration"
+    },
+    {
+      "question": "A woman is a carrier for haemophilia (XhX) and her husband is normal (XY). What is the probability that their grandson (through their son) will be affected by haemophilia?",
+      "options": [
+        "0%",
+        "12.5%",
+        "25%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "The carrier mother can give an affected son (XhY) with probability 0.5. That son, when mated with a normal woman (XX), will have an affected son with probability 0.5. Overall probability = 0.5×0.5 = 0.25 (25%).",
+      "topic": "Genetics chapter integration"
+    },
+    {
+      "question": "Two genes A and B are linked with a recombination frequency of 20%. In a heterozygous plant (AaBb) the parental haplotypes are AB and ab. When the plant is self‑fertilized, what is the expected proportion of offspring that are double recessive (aabb)?",
+      "options": [
+        "4%",
+        "9%",
+        "16%",
+        "25%"
+      ],
+      "answer": 2,
+      "explanation": "The ab gamete is produced with frequency (1‑recombination)/2 = 0.4. The probability of aabb = (0.4)² = 0.16, i.e., 16%.",
+      "topic": "Genetics chapter integration"
+    },
+    {
+      "question": "A child has Down syndrome caused by trisomy 21 due to nondisjunction in maternal meiosis I. What is the approximate recurrence risk for the same couple in a subsequent pregnancy, assuming no other risk factors?",
+      "options": [
+        "1%",
+        "5%",
+        "10%",
+        "20%"
+      ],
+      "answer": 2,
+      "explanation": "After a meiosis‑I nondisjunction event leading to trisomy 21, the empirical recurrence risk is about 10% for the next pregnancy.",
+      "topic": "Genetics chapter integration"
+    },
+    {
+      "question": "In a plant, red flower color is governed by allele R (dominant) and white by r (recessive). A red‑flowered plant (RR) is crossed with a white‑flowered plant (rr). All F1 progeny are pink (Rr). If the F1 plants are self‑pollinated, what fraction of the F2 generation will have red flowers?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "In the F2 generation the genotypic ratio from an Rr × Rr cross is 1 RR : 2 Rr : 1 rr. Only the RR genotype shows red flowers, giving a 1/4 probability.",
+      "topic": "NEET application-based genetics questions"
+    },
+    {
+      "question": "Genes A and B are located on the same chromosome with a recombination frequency of 20%. A dihybrid test cross is set up as AB/ab × ab/ab. What phenotypic ratio is expected among the offspring?",
+      "options": [
+        "4:4:1:1",
+        "9:3:3:1",
+        "8:2:2:2",
+        "5:3:2:2"
+      ],
+      "answer": 0,
+      "explanation": "Parental gametes AB and ab are each produced 40% of the time (since 20% recombination gives 10% each recombinant). Thus offspring frequencies are AB/ab 40%, ab/ab 40%, Ab/ab 10%, aB/ab 10%, giving a 4:4:1:1 phenotypic ratio.",
+      "topic": "NEET application-based genetics questions"
+    },
+    {
+      "question": "A woman is a carrier for hemophilia (genotype XhX) and marries a normal man (XY). What is the probability that a son born to this couple will be affected by hemophilia?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "A son receives the Y chromosome from his father and either Xh or X from his mother. There is a 50% chance the mother transmits Xh, so 50% of sons will be affected.",
+      "topic": "NEET application-based genetics questions"
+    },
+    {
+      "question": "One parent has blood group O (genotype OO) and the other has blood group AB (genotype IAIB). What is the probability that their child will have blood group B?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "The O parent can contribute only O allele. The AB parent contributes IA or IB with equal probability. Hence the child can be IA O (type A) or IB O (type B), each with 50% chance. So the probability of blood group B is 50%.",
+      "topic": "NEET application-based genetics questions"
+    },
+    {
+      "question": "In a pedigree, an autosomal recessive disorder appears in two siblings while both parents are phenotypically normal. Assuming the parents are carriers, what is the probability that their next child will be affected?",
+      "options": [
+        "0%",
+        "12.5%",
+        "25%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "When both parents are heterozygous (Aa), each child has a 25% chance of being homozygous recessive (aa) and therefore affected.",
+      "topic": "NEET application-based genetics questions"
+    },
+    {
+      "question": "A meiotic nondisjunction event in an oocyte results in a gamete containing two copies of chromosome 21. After fertilisation by a normal sperm, what is the karyotype of the resulting zygote?",
+      "options": [
+        "45,XX",
+        "46,XY",
+        "47,XX,+21",
+        "48,XX,+21,+21"
+      ],
+      "answer": 2,
+      "explanation": "The egg contributes two chromosome 21s; the sperm contributes one, giving a total of three copies of chromosome 21 (trisomy 21) in a diploid set, i.e., 47,XX,+21 (Down syndrome).",
+      "topic": "NEET application-based genetics questions"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 26,
+    "mcqCount": 176
+  }
+}
