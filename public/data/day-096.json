@@ -1,0 +1,3283 @@
+{
+  "day": 96,
+  "courseDate": "2026-12-19",
+  "publishAt": "2026-12-19T06:00:00+05:30",
+  "title": "Molecular Basis of Inheritance",
+  "introduction": "This lesson integrates the historic experiments that established DNA as the genetic material and explains the structural features of DNA that underpin its role in inheritance, aligning with NEET‑UG expectations.",
+  "sections": [
+    {
+      "topic": "Molecular basis of inheritance",
+      "heading": "From Experiments to DNA Structure",
+      "content": "The Griffith transformation experiment (1928) demonstrated a \"transforming principle\" when heat‑killed S. pneumoniae type III converted live type II into virulent form. Avery, MacLeod and McCarty (1944) purified DNA from the heat‑killed bacteria and showed that only DNA could effect transformation, confirming DNA as the hereditary material. Hershey‑Chase (1952) used radioactive 32P‑labelled DNA and 35S‑labelled protein in bacteriophage T2; only the labelled DNA entered the host cells, providing definitive proof that DNA carries genetic information. DNA is composed of nucleotides, each containing a pentose deoxyribose, a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) – double‑ring structures – and pyrimidines (thymine, cytosine) – single‑ring structures. Chargaff's rules state that in any DNA sample, %A = %T and %G = %C, reflecting base pairing. Complementary base pairing occurs via hydrogen bonds: A pairs with T (2 H‑bonds) and G pairs with C (3 H‑bonds). The two DNA strands run antiparallel, one 5'→3' and the other 3'←5', allowing base pairing only in opposite orientations. These structural features enable accurate replication and transmission of genetic information.",
+      "keyPoints": [
+        "Griffith experiment identified a \"transforming principle\"",
+        "Avery‑MacLeod‑McCarty proved DNA is the transforming principle",
+        "Hershey‑Chase experiment gave conclusive evidence that DNA is genetic material",
+        "DNA nucleotide = phosphate + deoxyribose + nitrogenous base",
+        "Purines (A,G) are double‑ring; pyrimidines (T,C) are single‑ring",
+        "Chargaff's rules: %A = %T and %G = %C",
+        "A–T pair via 2 H‑bonds; G–C pair via 3 H‑bonds",
+        "DNA strands are antiparallel (5'→3' opposite 3'←5')"
+      ],
+      "neetTips": [
+        "Remember the sequence of experiments (Griffith → Avery → Hershey‑Chase) for quick recall",
+        "Link Chargaff's rules directly to complementary base pairing for diagrammatic questions",
+        "When asked about DNA structure, list components in order: phosphate‑deoxyribose‑base",
+        "Highlight antiparallel orientation when drawing DNA double helix",
+        "Use the number of hydrogen bonds (2 vs 3) to justify stability differences in MCQs"
+      ]
+    },
+    {
+      "topic": "DNA as genetic material",
+      "heading": "DNA as Genetic Material – Evidence and Molecular Features",
+      "content": "The concept that DNA carries genetic information was established through a series of landmark experiments. Griffith (1928) demonstrated transformation in Streptococcus pneumoniae, showing that a \"transforming principle\" from heat‑killed virulent (S) strain could convert non‑virulent (R) strain into a virulent form. Avery, MacLeod and McCarty (1944) purified the transforming principle and identified it as DNA by showing that treatment with DNase abolished transformation, whereas RNase and protease had no effect. Hershey‑Chase (1952) used radioactive labeling of phage T2 DNA (P32) and protein (S35) to prove that only DNA entered bacterial cells during infection, confirming DNA as the genetic material. Structurally, DNA is a polymer of nucleotides, each comprising a deoxyribose sugar, a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that in any DNA sample, %A = %T and %G = %C, reflecting base pairing. Complementary base pairing occurs via hydrogen bonds: A pairs with T (2 H‑bonds) and G pairs with C (3 H‑bonds), ensuring faithful replication. The two DNA strands run antiparallel, with one strand oriented 5'→3' and the other 3'→5', a geometry essential for enzymatic processes such as DNA polymerase activity. Together, these experimental evidences and molecular characteristics establish DNA as the carrier of genetic information.",
+      "keyPoints": [
+        "Griffith's transformation experiment revealed a \"transforming principle\" in bacteria",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle by DNase sensitivity",
+        "Hershey‑Chase demonstrated DNA entry into host cells using radioactive labeling",
+        "DNA nucleotides consist of deoxyribose, phosphate, and a nitrogenous base",
+        "Purines (A,G) and pyrimidines (T,C) follow Chargaff's rule: %A=%T, %G=%C",
+        "Complementary base pairing (A‑T, G‑C) is stabilized by hydrogen bonds",
+        "DNA strands are antiparallel (5'→3' opposite 3'→5')"
+      ],
+      "neetTips": [
+        "Remember the sequence of experiments: Griffith → Avery → Hershey‑Chase for logical progression",
+        "Link Chargaff's rules directly to complementary base pairing for quick recall",
+        "Visualize antiparallel strands when answering replication mechanism questions"
+      ]
+    },
+    {
+      "topic": "Search for genetic material",
+      "heading": "Search for Genetic Material",
+      "content": "The quest began with Griffith's 1928 transformation experiment, showing that a \"transforming principle\" from dead Streptococcus pneumoniae could convert non‑virulent strains into virulent ones. Avery, MacLeod and McCarty (1944) purified DNA from the heat‑stable extract and demonstrated that only DNA could effect transformation, establishing DNA as the genetic material. Hershey‑Chase (1952) used radioactive labeling of phage DNA (P‑32) and protein (S‑35) to show that only DNA entered bacterial cells during infection, confirming DNA’s role in heredity. DNA is a polymer of nucleotides, each comprising a pentose sugar (deoxyribose), a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that %A = %T and %G = %C in any DNA sample, reflecting complementary base pairing: A pairs with T via two hydrogen bonds, G pairs with C via three hydrogen bonds. The two strands run antiparallel (5'→3' opposite 3'←5'), allowing hydrogen bonds to stabilize the double helix while maintaining directionality for replication and transcription.",
+      "keyPoints": [
+        "Griffith experiment demonstrated a \"transforming principle\" in bacteria",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle",
+        "Hershey‑Chase used radioactive labeling to confirm DNA as genetic material",
+        "DNA nucleotide = deoxyribose + phosphate + nitrogenous base",
+        "Purines: adenine, guanine; Pyrimidines: thymine, cytosine",
+        "Chargaff's rules: %A = %T and %G = %C",
+        "A‑T pair via 2 H‑bonds; G‑C pair via 3 H‑bonds",
+        "DNA strands are antiparallel (5'→3' opposite 3'←5')"
+      ],
+      "neetTips": [
+        "Memorize the sequence of experiments (Griffith → Avery → Hershey‑Chase) for quick recall",
+        "Link Chargaff's rules directly to complementary base pairing in answer keys",
+        "Remember hydrogen bond numbers to differentiate A‑T and G‑C stability",
+        "Visualize antiparallel orientation when drawing DNA diagrams"
+      ]
+    },
+    {
+      "topic": "Griffith transformation experiment",
+      "heading": "Griffith’s 1928 Transformation Experiment",
+      "content": "Frederick Griffith worked with two strains of Streptococcus pneumoniae: the virulent smooth (S) strain with a polysaccharide capsule and the avirulent rough (R) strain lacking the capsule. Mice injected with live S cells died, whereas those injected with live R cells survived. When heat‑killed S cells (non‑viable) were mixed with live R cells and injected, the mice died and live S colonies were recovered. Griffith concluded that a \"transforming principle\" from the dead S cells had genetically altered the R cells, conferring virulence. This experiment demonstrated that genetic information could be transferred between bacteria, a concept later confirmed as DNA by Avery‑MacLeod‑McCarty (1944) and Hershey‑Chase (1952). The discovery that DNA is the genetic material led to the elucidation of its nucleotide structure: a deoxyribose sugar, a phosphate group, and one of four nitrogenous bases—purines (adenine, guanine) or pyrimidines (thymine, cytosine). Chargaff’s rules (A≈T, G≈C) and complementary base pairing via hydrogen bonds (A–T two bonds, G–C three bonds) explain the antiparallel double‑helix architecture, where strands run 5'→3' opposite to 3'←5'. Understanding these fundamentals is essential for NEET‑UG questions on molecular genetics and inheritance.",
+      "keyPoints": [
+        "Griffith showed that a \"transforming principle\" from dead S strain could convert R strain into virulent S strain.",
+        "The experiment provided the first evidence of horizontal gene transfer in bacteria.",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle, confirming DNA as genetic material.",
+        "Hershey‑Chase used radioactive labeling to demonstrate DNA, not protein, enters bacterial cells during infection.",
+        "DNA is composed of a deoxyribose sugar, phosphate backbone, and four nitrogenous bases (A, G, T, C).",
+        "Purines (A, G) are double‑ringed; pyrimidines (T, C) are single‑ringed.",
+        "Chargaff’s rules: %A = %T and %G = %C in double‑stranded DNA.",
+        "Complementary base pairing is stabilized by hydrogen bonds (A–T two, G–C three).",
+        "DNA strands are antiparallel: one runs 5'→3', the other 3'←5'."
+      ],
+      "neetTips": [
+        "Remember the sequence: Griffith → Avery → Hershey‑Chase when answering chronology questions.",
+        "Link the concept of transformation to the nature of the transforming principle (DNA) for high‑yield marks.",
+        "Recall Chargaff’s rules and base‑pairing numbers for questions on DNA structure.",
+        "Visualize the antiparallel orientation; many NEET questions test 5'‑3' directionality.",
+        "Use the capsule‑virulence link in Griffith’s experiment as a classic example of phenotype change due to genetic alteration."
+      ]
+    },
+    {
+      "topic": "Transformation principle",
+      "heading": "Transformation Principle and Evidence for DNA as Genetic Material",
+      "content": "The transformation principle was first observed by Griffith (1928) when heat‑killed virulent Streptococcus pneumoniae (type III‑S) converted harmless rough (R) strains into virulent smooth (S) forms, indicating a \"transforming principle\". Avery, MacLeod and McCarty (1944) isolated this principle as DNA by sequentially eliminating proteins, RNA and polysaccharides; only DNA retained transforming activity, establishing DNA as the genetic material. Hershey‑Chase (1952) used radioactive labeling of phage DNA (P32) and protein (S35) to show that only DNA entered bacterial cells during infection, confirming DNA’s role in heredity. DNA is composed of nucleotides, each containing a deoxyribose sugar, a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that %A = %T and %G = %C in double‑stranded DNA, reflecting complementary base pairing: A pairs with T via two hydrogen bonds, G pairs with C via three hydrogen bonds. The two DNA strands run antiparallel (5'→3' opposite to 3'←5'), allowing hydrogen bonding between complementary bases and stabilizing the double helix.",
+      "keyPoints": [
+        "Griffith experiment demonstrated a \"transforming principle\" in pneumococci",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle",
+        "Hershey‑Chase used isotopic labeling to confirm DNA as the genetic material",
+        "DNA nucleotide = deoxyribose + phosphate + nitrogenous base",
+        "Purines: adenine, guanine; Pyrimidines: thymine, cytosine",
+        "Chargaff's rules: %A = %T and %G = %C",
+        "A–T pair via 2 H‑bonds; G–C pair via 3 H‑bonds",
+        "DNA strands are antiparallel (5'‑3' opposite directions)"
+      ],
+      "neetTips": [
+        "Remember the sequence of key experiments: Griffith → Avery → Hershey‑Chase",
+        "Link Chargaff's rules directly to complementary base pairing for quick recall",
+        "Visualize the antiparallel orientation when drawing DNA strands",
+        "Focus on hydrogen bond numbers (2 for A‑T, 3 for G‑C) for deduction questions"
+      ]
+    },
+    {
+      "topic": "Avery MacLeod McCarty experiment",
+      "heading": "Avery‑MacLeod‑McCarty Experiment (1944)",
+      "content": "Griffith (1928) showed that a \"transforming principle\" from heat‑killed virulent Streptococcus pneumoniae could convert non‑virulent strains into virulent ones. Avery, MacLeod and McCarty cultured large quantities of the virulent strain, purified its macromolecules and treated them sequentially with proteases, RNase and DNase. Only the DNase‑treated preparation lost transforming activity, indicating that DNA carried the genetic information. The transformed bacteria expressed the capsular polysaccharide of the virulent type, confirming phenotypic change. This experiment established DNA as the molecule of inheritance, paving the way for the Hershey‑Chase phage work and the elucidation of DNA structure.",
+      "keyPoints": [
+        "Transformation of non‑virulent S. pneumoniae to virulent form demonstrated a heritable change.",
+        "Sequential enzymatic digestion pinpointed DNA as the transforming principle.",
+        "Loss of transformation after DNase treatment proved DNA’s essential role.",
+        "The experiment linked a specific macromolecule to the transmission of genetic traits."
+      ],
+      "neetTips": [
+        "Remember the sequence of enzyme treatments (protease → RNase → DNase) – only DNase abolishes transformation.",
+        "Connect this experiment to Griffith’s earlier work; both address the same \"transforming principle\".",
+        "Focus on the conclusion: DNA, not protein, is the genetic material – a high‑frequency NEET fact.",
+        "Link the result to later Hershey‑Chase experiment for a complete narrative of DNA as genetic material."
+      ]
+    },
+    {
+      "topic": "DNA as transforming principle",
+      "heading": "DNA as Transforming Principle – Experimental Proof and Molecular Basis",
+      "content": "The Griffith experiment (1928) demonstrated a \"transforming principle\" when heat‑killed virulent Streptococcus pneumoniae (type III‑S) converted harmless type II‑R into virulent form, indicating transfer of genetic information. Avery, MacLeod and McCarty (1944) purified macromolecules from the heat‑killed bacteria and showed that only the DNA fraction could effect transformation, establishing DNA as the transforming principle. Hershey‑Chase (1952) used radioactive labeling of phage DNA (P‑32) and protein (S‑35) and showed that only DNA entered the bacterial cell to direct progeny, confirming DNA as the genetic material. Structurally, DNA is a polymer of nucleotides, each comprising a deoxyribose sugar, a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that %A = %T and %G = %C, reflecting complementary base pairing: A pairs with T via two hydrogen bonds, G pairs with C via three hydrogen bonds. The two DNA strands run antiparallel (5'→3' opposite to 3'←5'), allowing complementary bases to align and hydrogen bond, forming the stable double helix essential for accurate replication and transcription.",
+      "keyPoints": [
+        "Griffith experiment revealed a \"transforming principle\" in bacteria",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle",
+        "Hershey‑Chase demonstrated DNA entry into host cells during infection",
+        "DNA nucleotide = deoxyribose + phosphate + nitrogenous base",
+        "Purines: adenine, guanine; Pyrimidines: thymine, cytosine",
+        "Chargaff's rules: %A = %T and %G = %C",
+        "A‑T pair via 2 H‑bonds; G‑C pair via 3 H‑bonds",
+        "DNA strands are antiparallel (5'‑3' opposite direction)"
+      ],
+      "neetTips": [
+        "Remember the sequence: Griffith → Avery → Hershey‑Chase for progressive proof",
+        "Link Chargaff's rules directly to complementary base pairing for quick recall",
+        "Visualize antiparallel orientation when drawing DNA replication diagrams",
+        "Focus on hydrogen bond count (2 vs 3) to eliminate answer options in MCQs"
+      ]
+    },
+    {
+      "topic": "Hershey and Chase experiment",
+      "heading": "Design, Findings and Significance of the Hershey‑Chase Experiment",
+      "content": "In 1952 Hershey and Chase used the T2 bacteriophage that infects Escherichia coli. They labeled phage DNA with radioactive phosphorus‑32 (^32P) because DNA contains phosphate, and labeled phage protein capsids with radioactive sulfur‑35 (^35S) because proteins contain sulfur but DNA does not. After allowing the labeled phages to infect E. coli, they used a blender to separate the protein coats from the bacterial cells and then centrifuged the mixture. Radioactivity in the pellet (bacterial cells) was measured. The ^32P label entered the cells, whereas the ^35S label remained in the supernatant, indicating that only DNA entered the host and directed viral replication. This experiment conclusively demonstrated that DNA is the hereditary material, confirming earlier suggestions from the Griffith, Avery‑MacLeod‑McCarty, and other studies.",
+      "keyPoints": [
+        "^32P labels DNA; ^35S labels protein because of phosphate and sulfur composition respectively",
+        "Blending separates phage coats from infected bacteria without damaging DNA",
+        "Radioactivity in bacterial pellet came only from ^32P, showing DNA entry",
+        "Result proved DNA, not protein, carries genetic information in phage infection"
+      ],
+      "neetTips": [
+        "Remember the labeling agents: ^32P → DNA, ^35S → protein",
+        "Focus on the separation step (blender + centrifugation) as the critical control",
+        "Link the outcome to the broader conclusion that DNA is the genetic material for NEET conceptual questions"
+      ]
+    },
+    {
+      "topic": "Bacteriophage experiment",
+      "heading": "Hershey‑Chase Bacteriophage Experiment and Its Context",
+      "content": "The Hershey‑Chase experiment (1952) used the T2 bacteriophage to differentiate between protein and DNA as the genetic material. Radioactive isotopes ^35S (labeling protein capsid) and ^32P (labeling DNA) were incorporated into separate phage batches. After infection of Escherichia coli, only ^32P entered the bacterial cells, demonstrating that DNA, not protein, carried the genetic information. This experiment built on earlier work: Griffith's transformation (1928) showed a \"transforming principle\" that could convert non‑virulent Streptococcus pneumoniae to virulent form; Avery, MacLeod, and McCarty (1944) identified DNA as that principle by enzymatically destroying proteins, RNA, and DNA in the extract and observing loss of transformation only when DNA was degraded. Together, these studies confirmed DNA as the hereditary molecule.\n\nDNA is a polymer of nucleotides, each comprising a pentose sugar (deoxyribose), a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that in any DNA sample, %A = %T and %G = %C, reflecting base pairing. Complementary base pairing occurs via hydrogen bonds: A pairs with T (2 H‑bonds) and G pairs with C (3 H‑bonds). The two DNA strands run antiparallel (5'→3' opposite 3'←5'), allowing the bases to align in the double helix.\n\nUnderstanding these fundamentals—experimental proof of DNA as genetic material, nucleotide composition, base pairing rules, and strand polarity—is crucial for solving NEET questions on molecular genetics and inheritance.",
+      "keyPoints": [
+        "Hershey‑Chase used ^32P‑DNA and ^35S‑protein to show DNA enters bacterial cells during infection",
+        "Griffith demonstrated a \"transforming principle\"; Avery‑MacLeod‑McCarty identified DNA as that principle",
+        "DNA nucleotides consist of deoxyribose, phosphate, and a nitrogenous base (purine or pyrimidine)",
+        "Chargaff's rules: %A = %T and %G = %C in double‑stranded DNA",
+        "A‑T pair via 2 hydrogen bonds; G‑C pair via 3 hydrogen bonds",
+        "DNA strands are antiparallel (5'→3' opposite 3'←5')"
+      ],
+      "neetTips": [
+        "Remember the isotopes used in Hershey‑Chase: ^32P labels DNA, ^35S labels protein",
+        "Link Griffith → transformation; Avery → DNA identification; Hershey‑Chase → definitive proof",
+        "For base‑pair questions, apply Chargaff's rules and hydrogen‑bond counts",
+        "Antiparallel orientation is essential when drawing replication forks or transcription templates"
+      ]
+    },
+    {
+      "topic": "DNA versus RNA as genetic material",
+      "heading": "DNA vs RNA: Experimental Evidence and Structural Basis",
+      "content": "The Griffith transformation experiment (1928) showed that a \"transforming principle\" from dead S. pneumoniae could convert non‑virulent strains into virulent ones. Avery, MacLeod and McCarty (1944) purified this principle and identified it as DNA, demonstrating that purified DNA alone could effect transformation. Hershey‑Chase (1952) used radioactive labeling of phage DNA (P‑32) and protein (S‑35) to show that only DNA entered bacterial cells and directed progeny formation, confirming DNA as the genetic material. Structurally, DNA consists of nucleotides containing a deoxyribose sugar, a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that %A = %T and %G = %C in double‑stranded DNA, reflecting complementary base pairing: A pairs with T via two hydrogen bonds, G pairs with C via three hydrogen bonds. The two DNA strands run antiparallel (5'→3' opposite 3'←5'), allowing hydrogen bonding between complementary bases and forming the stable double helix. In contrast, RNA contains ribose, uracil instead of thymine, is usually single‑stranded, and functions mainly in transcription and translation, not long‑term information storage.",
+      "keyPoints": [
+        "Griffith experiment demonstrated a \"transforming principle\" capable of genetic change.",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle.",
+        "Hershey‑Chase experiment proved DNA, not protein, enters bacterial cells during infection.",
+        "DNA nucleotides comprise deoxyribose, phosphate, and nitrogenous bases (purines A,G; pyrimidines T,C).",
+        "Chargaff's rules: %A = %T and %G = %C in double‑stranded DNA.",
+        "Complementary base pairing: A–T (2 H‑bonds), G–C (3 H‑bonds).",
+        "Hydrogen bonds stabilize the double helix.",
+        "DNA strands are antiparallel (5'→3' opposite 3'←5').",
+        "RNA differs by ribose sugar, uracil, and single‑strand nature, limiting its role as hereditary material."
+      ],
+      "neetTips": [
+        "Remember the sequence of key experiments: Griffith → Avery → Hershey‑Chase; they collectively establish DNA as genetic material.",
+        "Link Chargaff's rules directly to complementary base pairing when answering matching or diagram questions.",
+        "Highlight the antiparallel orientation when drawing DNA; it explains the directionality of replication and transcription.",
+        "Distinguish DNA vs RNA features (sugar, bases, strandness) for quick elimination in MCQs."
+      ]
+    },
+    {
+      "topic": "RNA as genetic material in some viruses",
+      "heading": "RNA as Genetic Material in Certain Viruses",
+      "content": "RNA viruses possess either single‑stranded (+)ssRNA, (-)ssRNA, or double‑stranded RNA genomes. The RNA itself functions as the template for protein synthesis and, in many cases, also serves directly as the genetic blueprint for progeny virions. Replication occurs via virus‑encoded RNA‑dependent RNA polymerases that synthesize complementary strands without a DNA intermediate. Retroviruses, such as HIV, carry (+)ssRNA that is reverse‑transcribed into DNA, which then integrates into the host genome, but the primary infectious agent remains RNA. The lack of a nuclear envelope in many RNA viruses allows rapid replication, contributing to high mutation rates and antigenic variation, a key factor in vaccine design.",
+      "keyPoints": [
+        "RNA viruses can have (+)ssRNA, (-)ssRNA or dsRNA genomes.",
+        "RNA serves both as mRNA and as the genetic template in these viruses.",
+        "Replication is mediated by virus‑encoded RNA‑dependent RNA polymerase, bypassing DNA.",
+        "Retroviruses reverse‑transcribe RNA into DNA before integration, but the infectious unit is RNA.",
+        "High mutation rates in RNA genomes arise from error‑prone RNA polymerases."
+      ],
+      "neetTips": [
+        "Remember that RNA can act as genetic material in viruses – a classic exception to the DNA‑only rule.",
+        "Link the type of RNA genome (+ or -) to its replication strategy for quick recall.",
+        "Associate retroviral life cycle steps (RNA → DNA → integration) with the Hershey‑Chase experiment contrast.",
+        "High mutation rates in RNA viruses explain rapid emergence of drug‑resistant strains – a high‑yield fact."
+      ]
+    },
+    {
+      "topic": "Chemical structure of DNA",
+      "heading": "Understanding the Chemical Structure of DNA",
+      "content": "The landmark Griffith experiment (1928) demonstrated a \"transforming principle\" in Streptococcus pneumoniae, later identified as DNA by Avery, MacLeod and McCarty (1944) through purification of DNA and loss of transforming ability after DNase treatment. Hershey‑Chase (1952) used radioactive labeling of phage DNA (P32) and protein (S35) to show that only DNA entered bacterial cells to direct progeny, confirming DNA as the genetic material. DNA is a polymer of nucleotides, each comprising a deoxyribose sugar, a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that %A = %T and %G = %C in a given DNA sample, reflecting base pairing. Complementary base pairing occurs via hydrogen bonds: A pairs with T (2 H‑bonds) and G pairs with C (3 H‑bonds). Two antiparallel strands run in opposite 5'→3' directions, allowing the sugar‑phosphate backbone to be continuous while bases face inward, forming the double helix.",
+      "keyPoints": [
+        "Griffith experiment revealed a \"transforming principle\" in bacteria",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle",
+        "Hershey‑Chase used isotopic labeling to prove DNA carries genetic information",
+        "DNA nucleotide = deoxyribose + phosphate + nitrogenous base",
+        "Purines: adenine, guanine; Pyrimidines: thymine, cytosine",
+        "Chargaff's rules: %A = %T and %G = %C",
+        "Complementary base pairing: A‑T (2 H‑bonds), G‑C (3 H‑bonds)",
+        "DNA strands are antiparallel (5'→3' opposite directions)"
+      ],
+      "neetTips": [
+        "Remember the sequence of experiments: Griffith → Avery → Hershey‑Chase to justify DNA as genetic material",
+        "Link Chargaff's rules directly to complementary base pairing for quick recall",
+        "Visualize the 5' and 3' ends to avoid confusion about antiparallel orientation",
+        "Associate purine‑pyrimidine pairing (large‑small) with hydrogen‑bond count"
+      ]
+    },
+    {
+      "topic": "Nucleotide",
+      "heading": "Nucleotide Structure and Its Role in DNA",
+      "content": "A nucleotide consists of a 5‑carbon sugar (deoxyribose in DNA), a phosphate group, and a nitrogenous base. The bases are divided into purines (adenine, guanine) – double‑ring structures – and pyrimidines (thymine, cytosine) – single‑ring structures. In DNA, adenine pairs with thymine (A–T) and guanine pairs with cytosine (G–C) through hydrogen bonds (2 for A–T, 3 for G–C). Chargaff's rules state that %A = %T and %G = %C in any double‑stranded DNA, reflecting complementary base pairing. The two DNA strands run antiparallel (5'→3' opposite to 3'←5'), allowing enzymes to read the template strand correctly. The Griffith transformation experiment (1928) showed a \"transforming principle\" that could convert non‑virulent Streptococcus pneumoniae to virulent form. Avery, MacLeod, and McCarty (1944) identified DNA as the transforming principle by enzymatically destroying proteins, RNA, and DNA respectively and observing loss of transformation only when DNA was degraded. The Hershey‑Chase experiment (1952) used radioactive labeling of phage DNA (P‑32) and protein (S‑35) to demonstrate that only DNA entered bacterial cells during infection, confirming DNA as the genetic material. Together, these experiments established that DNA, composed of nucleotides with specific base‑pairing rules and antiparallel orientation, carries hereditary information.",
+      "keyPoints": [
+        "DNA nucleotides comprise deoxyribose, phosphate, and a nitrogenous base",
+        "Purines (A,G) are double‑ring; pyrimidines (T,C) are single‑ring",
+        "Chargaff's rules: %A = %T and %G = %C in double‑stranded DNA",
+        "A pairs with T (2 H‑bonds); G pairs with C (3 H‑bonds)",
+        "Hydrogen bonds stabilize complementary base pairs",
+        "DNA strands are antiparallel (5'→3' opposite to 3'←5')",
+        "Griffith experiment demonstrated a \"transforming principle\"",
+        "Avery‑MacLeod‑McCarty identified DNA as the transforming principle",
+        "Hershey‑Chase proved DNA, not protein, enters host cells during infection"
+      ],
+      "neetTips": [
+        "Memorize the purine‑pyrimidine pairing and the number of hydrogen bonds for quick elimination in MCQs",
+        "Link Chargaff's rules directly to complementary base pairing to avoid confusion",
+        "Remember the sequence of experiments (Griffith → Avery → Hershey‑Chase) to answer chronology questions",
+        "Visualize antiparallel strands when drawing DNA replication diagrams"
+      ]
+    },
+    {
+      "topic": "Nitrogenous bases",
+      "heading": "Structure, Classification and Role of Nitrogenous Bases in DNA",
+      "content": "DNA is a polymer of nucleotides, each comprising a deoxyribose sugar, a phosphate group and a nitrogenous base. The bases are classified into two groups: purines (adenine, A and guanine, G) – double‑ring structures, and pyrimidines (cytosine, C; thymine, T – in DNA, and uracil, U – in RNA) – single‑ring structures. Chargaff’s rules state that in any DNA molecule the amount of A equals T and the amount of G equals C, reflecting complementary base pairing: A pairs with T via two hydrogen bonds, G pairs with C via three hydrogen bonds. The antiparallel orientation of the two DNA strands (5’→3’ opposite to 3’←5’) allows these hydrogen‑bonded base pairs to form a stable double helix. Historical experiments – Griffith’s transformation, Avery‑MacLeod‑McCarty’s identification of DNA as the transforming principle, and Hershey‑Chase’s radiolabeling of phage DNA – collectively established DNA as the genetic material, underscoring the central importance of its nitrogenous bases.",
+      "keyPoints": [
+        "Purines (A, G) have a double‑ring structure; pyrimidines (C, T, U) have a single‑ring structure",
+        "Chargaff’s rules: %A = %T and %G = %C in double‑stranded DNA",
+        "A‑T pair forms two hydrogen bonds; G‑C pair forms three hydrogen bonds",
+        "DNA strands run antiparallel (5’→3’ opposite 3’←5’) enabling complementary pairing",
+        "Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments proved DNA is the genetic material"
+      ],
+      "neetTips": [
+        "Memorise the purine‑pyrimidine distinction to avoid base‑pairing errors in questions",
+        "Recall Chargaff’s ratios when asked to compare base composition of DNA samples",
+        "Link the number of hydrogen bonds (2 for A‑T, 3 for G‑C) to DNA stability in thermodynamic questions",
+        "Remember the antiparallel orientation when drawing DNA diagrams",
+        "Associate each historic experiment with the specific evidence it provided for DNA as genetic material"
+      ]
+    },
+    {
+      "topic": "Purines",
+      "heading": "Structure and Significance of Purine Bases",
+      "content": "Purines are bicyclic nitrogenous bases composed of a fused pyrimidine and imidazole ring, giving a two‑ring structure. The two purines in DNA are adenine (A) and guanine (G). Both contain nitrogen atoms at positions N1, N3, N7, and N9, which participate in hydrogen bonding and glycosidic linkage to the deoxyribose sugar via the N9 atom. Adenine pairs with thymine through two hydrogen bonds, while guanine pairs with cytosine through three, establishing complementary base pairing. Purines contribute to the overall negative charge of DNA, influence DNA stability, and are essential for the Chargaff’s rule (A≈T, G≈C). Their synthesis occurs via the de‑novo purine pathway, and they can be salvaged from dietary sources. Understanding purine chemistry is crucial for interpreting the Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments that demonstrated DNA’s role as the hereditary material.",
+      "keyPoints": [
+        "Purines are double‑ring (bicyclic) nitrogenous bases: adenine (A) and guanine (G).",
+        "Glycosidic bond forms between N9 of the purine and C1' of deoxyribose.",
+        "A pairs with T (2 H‑bonds); G pairs with C (3 H‑bonds) – basis of complementary base pairing.",
+        "Purine content obeys Chargaff's rule: [A]=[T] and [G]=[C].",
+        "Purine synthesis occurs via de‑novo pathway and salvage pathways."
+      ],
+      "neetTips": [
+        "Memorize the two‑ring structure of purines versus the single‑ring pyrimidines to avoid confusion in diagram‑based questions.",
+        "Link the number of hydrogen bonds (A‑T =2, G‑C =3) to DNA stability; G‑C rich regions melt at higher temperatures.",
+        "Recall that the Avery‑MacLeod‑McCarty experiment identified DNA (containing purines) as the transforming principle."
+      ]
+    },
+    {
+      "topic": "Pyrimidines",
+      "heading": "Structure, Types and Role in Nucleic Acids",
+      "content": "Pyrimidines are single‑ring nitrogenous bases containing a six‑membered ring with nitrogen atoms at positions 1 and 3. The three biologically relevant pyrimidines are cytosine (C), thymine (T) and uracil (U). Cytosine is present in both DNA and RNA, thymine is exclusive to DNA, and uracil replaces thymine in RNA. In DNA, pyrimidines pair with purines via complementary base pairing: C pairs with guanine (G) through three hydrogen bonds, while T pairs with adenine (A) through two hydrogen bonds. Chargaff's rules state that the amount of pyrimidine bases equals the amount of their complementary purines (A≈T and G≈C). The antiparallel orientation of DNA strands positions pyrimidines on one strand opposite purines on the complementary strand, ensuring stable double‑helix formation.",
+      "keyPoints": [
+        "Pyrimidines have a single six‑membered ring with N‑atoms at positions 1 and 3",
+        "Cytosine is common to DNA and RNA; thymine is DNA‑specific; uracil is RNA‑specific",
+        "C pairs with G (3 H‑bonds); T pairs with A (2 H‑bonds) in DNA",
+        "Chargaff's rules: %A = %T and %G = %C reflect pyrimidine‑purine complementarity",
+        "Pyrimidines reside on one strand opposite purines on the antiparallel complementary strand"
+      ],
+      "neetTips": [
+        "Remember the mnemonic \"Cytosine G, Thymine A\" for hydrogen‑bond counts",
+        "Link thymine to DNA only; uracil signals RNA in questions",
+        "Chargaff's rules are a quick check for base‑pair balance in DNA problems"
+      ]
+    },
+    {
+      "topic": "Adenine",
+      "heading": "Structure, Classification and Role of Adenine in DNA",
+      "content": "Adenine (A) is a bicyclic purine base composed of a pyrimidine ring fused to an imidazole ring, containing five nitrogen atoms. It pairs with thymine (T) in DNA through two hydrogen bonds, establishing complementary base pairing and contributing to the stability of the double helix. As a purine, adenine follows Chargaff's rule (A≈T, G≈C), ensuring equal molar amounts of complementary bases. The antiparallel orientation of DNA strands positions adenine on one strand opposite thymine on the complementary strand, facilitating accurate replication. The significance of adenine as a genetic material component was reinforced by the Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments, which collectively identified DNA, and thus its bases including adenine, as the carrier of hereditary information. Adenine also forms part of the nucleotide unit (deoxyadenosine monophosphate, dAMP), linking to the sugar‑phosphate backbone via phosphodiester bonds.",
+      "keyPoints": [
+        "Adenine is a purine base with a double‑ring structure.",
+        "Pairs with thymine via two hydrogen bonds.",
+        "Obeys Chargaff's rule: A≈T in DNA.",
+        "Located on antiparallel DNA strands, enabling complementary pairing.",
+        "Identified as part of genetic material through Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments.",
+        "Forms dAMP, a nucleotide incorporated into the DNA backbone."
+      ],
+      "neetTips": [
+        "Remember the two‑hydrogen‑bond rule for A‑T pairing; G‑C has three.",
+        "Link adenine to purine‑pyrimidine classification when answering base‑pair questions.",
+        "Use Chargaff's ratios to quickly check base composition in problems.",
+        "Recall the sequence of experiments that proved DNA (and its bases) as the genetic material."
+      ]
+    },
+    {
+      "topic": "Guanine",
+      "heading": "Structure, Classification and Role of Guanine in DNA",
+      "content": "Guanine (G) is a purine nitrogenous base with a fused double‑ring structure composed of a pyrimidine ring fused to an imidazole ring (C5H5N5O). As a purine, it pairs specifically with cytosine (C), a pyrimidine, through three hydrogen bonds—two donors and one acceptor—providing greater thermal stability to GC‑rich regions of DNA. The proportion of guanine equals that of cytosine (Chargaff's rule: G≈C) in double‑stranded DNA, contributing to the antiparallel orientation of the strands. Guanine’s ability to form Hoogsteen bonds also underlies certain DNA‑protein interactions and mutagenic processes. Its presence influences the overall melting temperature of DNA and is a key factor in the fidelity of DNA replication and transcription.",
+      "keyPoints": [
+        "Guanine is a purine with a double‑ring structure (C5H5N5O).",
+        "Pairs with cytosine via three hydrogen bonds, enhancing DNA stability.",
+        "G≈C as per Chargaff's rules; essential for antiparallel strand complementarity.",
+        "Three hydrogen bonds raise the melting temperature of GC‑rich regions.",
+        "Involved in Hoogsteen pairing and DNA‑protein interactions."
+      ],
+      "neetTips": [
+        "Remember the three‑bond pairing of G‑C when answering questions on DNA melting temperature.",
+        "Link Chargaff's rule (G≈C) to the equal proportion of purines and pyrimidines in double‑stranded DNA.",
+        "Visualise the double‑ring purine structure to differentiate G from pyrimidine bases (T, C)."
+      ]
+    },
+    {
+      "topic": "Cytosine",
+      "heading": "Structure, Classification, and Role in DNA",
+      "content": "Cytosine (C) is a pyrimidine base containing a single six‑membered ring with two nitrogen atoms at positions 1 and 3 and an exocyclic amine group at C4. Its molecular formula is C4H5N3O. In DNA, cytosine pairs exclusively with guanine (G) through three hydrogen bonds, contributing to the stability of the double helix. Cytosine’s proportion in DNA follows Chargaff’s rule, where %C ≈ %G, reflecting the stoichiometric balance required for complementary base pairing. Being a pyrimidine, cytosine pairs with a purine (guanine), maintaining the uniform width of the DNA helix. The antiparallel orientation of DNA strands places cytosine on one strand opposite guanine on the complementary strand, enabling precise replication and transcription. Mutations such as deamination of cytosine to uracil can lead to point mutations if not repaired, highlighting its biological significance.",
+      "keyPoints": [
+        "Cytosine is a pyrimidine base with a six‑membered ring and an exocyclic amine group.",
+        "Pairs with guanine via three hydrogen bonds, stabilizing the DNA double helix.",
+        "%C ≈ %G in DNA (Chargaff’s rule) due to complementary pairing.",
+        "Cytosine‑guanine pairing maintains uniform helix width because pyrimidine pairs with purine.",
+        "Located on antiparallel strands; C on one strand pairs with G on the opposite strand."
+      ],
+      "neetTips": [
+        "Remember: Cytosine (pyrimidine) ↔ Guanine (purine) = 3 H‑bonds; Adenine ↔ Thymine = 2 H‑bonds.",
+        "Chargaff’s rule can be recalled as A≈T and C≈G; use this to eliminate options in quantitative questions.",
+        "Deamination of cytosine → uracil is a common mutation theme in NEET questions.",
+        "Link cytosine’s pairing to the antiparallel nature of DNA when answering diagram‑based queries."
+      ]
+    },
+    {
+      "topic": "Thymine",
+      "heading": "Thymine – Structure, Properties and Role in DNA",
+      "content": "Thymine (T) is a pyrimidine nucleobase with a single six‑membered ring containing two carbonyl groups at positions 2 and 4 and a methyl group at position 5. Its molecular formula is C5H6N2O2. In DNA, thymine pairs exclusively with adenine through two hydrogen bonds, contributing to the antiparallel double‑helix stability. Chargaff’s rules state that %A = %T, reflecting this 1:1 pairing. Unlike RNA, DNA retains thymine; uracil replaces it in RNA, preventing misincorporation during transcription. Thymine’s methyl group enhances hydrophobic stacking interactions, increasing DNA’s thermal stability. Mutations involving thymine (e.g., deamination to uracil) are a common source of point mutations, underscoring its biological importance. The identification of DNA as the genetic material (Griffith, Avery‑MacLeod‑McCarty, Hershey‑Chase) relied on the recognition that DNA’s nucleotide composition, including thymine, carries hereditary information.",
+      "keyPoints": [
+        "Thymine is a pyrimidine with a methyl group at C‑5.",
+        "Pairs with adenine via two hydrogen bonds, obeying Chargaff’s rule (A=T).",
+        "Absent in RNA; uracil replaces thymine in RNA strands.",
+        "Methyl group enhances base stacking and DNA stability.",
+        "Deamination of thymine to uracil can cause point mutations."
+      ],
+      "neetTips": [
+        "Remember the two‑hydrogen‑bond rule: A–T (2 bonds) vs. G–C (3 bonds).",
+        "Link thymine’s presence to DNA‑specific functions; uracil signals RNA.",
+        "Use Chargaff’s rule to quickly check base‑pair ratios in questions."
+      ]
+    },
+    {
+      "topic": "Uracil",
+      "heading": "Uracil: Structure, Occurrence and Biological Significance",
+      "content": "Uracil (U) is a pyrimidine nucleobase with the formula C4H4N2O2. It differs from thymine by lacking a methyl group at the C5 position. In RNA, uracil pairs with adenine through two hydrogen bonds, contributing to the A‑U base pair. Uracil is not normally present in DNA; its appearance in DNA results from cytosine deamination, creating a U‑G mismatch that is recognized and repaired by uracil‑DNA glycosylase. The exclusive presence of uracil in RNA allows the genome to store genetic information in DNA (with thymine) while using uracil in the transient messenger RNA, facilitating transcription and translation. Understanding uracil’s role clarifies why DNA uses thymine (more stable) and highlights mechanisms of DNA repair that maintain genetic fidelity.",
+      "keyPoints": [
+        "Uracil is a pyrimidine base (C4H4N2O2) lacking the 5‑methyl group of thymine.",
+        "In RNA, uracil forms two hydrogen bonds with adenine (A‑U pair).",
+        "Uracil does not occur in normal DNA; its presence indicates cytosine deamination.",
+        "Uracil‑DNA glycosylase excises uracil from DNA, initiating base‑excision repair.",
+        "The replacement of thymine by uracil in RNA reduces metabolic cost and aids rapid turnover of transcripts."
+      ],
+      "neetTips": [
+        "Remember the structural difference: thymine = uracil + CH3 group – essential for DNA stability.",
+        "Link uracil appearance in DNA to the concept of DNA repair (base‑excision).",
+        "A‑U pairing involves two H‑bonds – useful for comparing with A‑T (also two) and G‑C (three).",
+        "Uracil’s role explains why RNA is single‑stranded and more prone to hydrolysis – a high‑yield fact for NEET."
+      ]
+    },
+    {
+      "topic": "Deoxyribose",
+      "heading": "Structure and Role of Deoxyribose in DNA",
+      "content": "Deoxyribose is a five‑carbon aldose (C5H10O4) lacking an oxygen atom at the 2′ carbon compared with ribose. The absence of the 2′‑OH group reduces susceptibility to alkaline hydrolysis, making DNA more chemically stable than RNA. In DNA, each deoxyribose links to a phosphate group at its 5′ carbon and to a nitrogenous base at its 1′ carbon, forming a phosphodiester bond that creates the antiparallel sugar‑phosphate backbone. The stereochemistry of the deoxyribose ring (β‑D‑deoxyribofuranose) determines the orientation of the attached base, enabling precise complementary base pairing with the opposite strand. This sugar also contributes to the overall helical geometry, allowing major and minor grooves essential for protein‑DNA interactions.",
+      "keyPoints": [
+        "Deoxyribose is a 5‑carbon sugar lacking a 2′‑OH group, distinguishing DNA from RNA.",
+        "The 5′‑phosphate and 3′‑hydroxyl of deoxyribose form phosphodiester linkages, creating the DNA backbone.",
+        "β‑D‑deoxyribofuranose configuration fixes base orientation for Watson‑Crick pairing.",
+        "Absence of 2′‑OH confers chemical stability, protecting genetic material from hydrolysis."
+      ],
+      "neetTips": [
+        "Remember the 2′‑OH difference: RNA = ribose (hydroxyl present), DNA = deoxyribose (hydroxyl absent).",
+        "Link the sugar’s stability to DNA’s role as long‑term genetic storage – a frequent NEET fact.",
+        "Visualize the sugar‑phosphate backbone as a repeating ‘deoxyribose‑phosphate‑deoxyribose’ unit for quick recall."
+      ]
+    },
+    {
+      "topic": "Ribose",
+      "heading": "Structure, Isomerism and Role in Nucleic Acids",
+      "content": "Ribose (C5H10O5) is a aldopentose that exists predominantly in the cyclic furanose form in aqueous solution. In the β‑D‑ribofuranose ring, the C‑1 carbon bears the aldehyde carbonyl that cyclises with the C‑4 hydroxyl, creating a five‑membered ring with four chiral centres (C‑2, C‑3, C‑4, C‑5). The 2′‑hydroxyl group distinguishes ribose from deoxyribose (which lacks the 2′‑OH). In nucleotides, ribose links to a nitrogenous base via a β‑N‑glycosidic bond at C‑1 and to a phosphate group at the 5′‑hydroxyl, forming the phosphodiester backbone of RNA. In DNA, the sugar is 2′‑deoxy‑D‑ribose, providing greater chemical stability. The presence or absence of the 2′‑OH influences hydrogen‑bonding geometry, enzymatic recognition, and susceptibility to hydrolysis, all of which are pivotal in the experiments that identified DNA as the genetic material.",
+      "keyPoints": [
+        "Ribose is a β‑D‑aldopentose that cyclises to a furanose ring.",
+        "Four chiral centres give rise to D‑ and L‑configurations; biological systems use D‑ribose.",
+        "The 2′‑hydroxyl group is present in ribose (RNA) and absent in deoxyribose (DNA).",
+        "Ribose forms β‑N‑glycosidic bonds with nucleobases and phosphodiester bonds at the 5′‑OH.",
+        "The 2′‑OH makes RNA more prone to alkaline hydrolysis and less stable than DNA."
+      ],
+      "neetTips": [
+        "Remember: DNA = deoxy‑ribose (no 2′‑OH); RNA = ribose (2′‑OH). This distinction is a quick way to answer structure‑based questions.",
+        "Link the 2′‑OH to the increased susceptibility of RNA to hydrolysis – a fact often asked in mechanism‑type NEET items.",
+        "When recalling the Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments, note that the identified genetic material (DNA) contains deoxyribose, not ribose; this contrast helps eliminate distractors.",
+        "Use the mnemonic “Ribose = RNA, Deoxy‑ribose = DNA” to avoid confusion in multi‑choice questions."
+      ]
+    },
+    {
+      "topic": "Phosphodiester bond",
+      "heading": "Structure, Formation and Biological Significance of the Phosphodiester Bond",
+      "content": "A phosphodiester bond joins the 3′‑hydroxyl group of one deoxyribose sugar to the 5′‑phosphate group of the next nucleotide, releasing a molecule of water. This condensation reaction creates a repeating sugar‑phosphate‑sugar‑phosphate backbone that is chemically stable yet flexible enough to allow DNA to coil into the double helix. Because each bond is formed in the 5′→3′ direction, the two DNA strands are antiparallel, a prerequisite for complementary base pairing and accurate replication. The covalent phosphodiester linkage protects the genetic information from hydrolysis, enabling DNA to serve as the long‑term hereditary material, a fact established by the Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments. The bond also determines the polarity of nucleic acid synthesis, guiding DNA polymerases to add nucleotides only to the 3′‑OH end. Understanding the phosphodiester bond is essential for grasping DNA nucleotide structure, Chargaff’s rules, hydrogen bonding, and the overall mechanism of inheritance.",
+      "keyPoints": [
+        "Phosphodiester bond links 3′‑OH of one deoxyribose to 5′‑phosphate of the next nucleotide",
+        "Forms the sugar‑phosphate backbone giving DNA its directionality (5′→3′)",
+        "Creates antiparallel strands essential for complementary base pairing",
+        "Provides chemical stability required for DNA to act as genetic material",
+        "Directionality dictates DNA polymerase activity and replication fidelity"
+      ],
+      "neetTips": [
+        "Remember the 5′→3′ orientation when drawing DNA strands; the phosphodiester bond always connects 3′‑OH to 5′‑P",
+        "Link the stability of phosphodiester bonds to why DNA, not protein, is the hereditary material in NEET questions",
+        "Use the bond’s directionality to quickly infer strand polarity in diagram‑based questions"
+      ]
+    },
+    {
+      "topic": "Polynucleotide chain",
+      "heading": "Structure and Significance of the DNA Polynucleotide Chain",
+      "content": "DNA consists of two antiparallel strands forming a double helix. Each strand is a linear polymer of nucleotides linked by phosphodiester bonds between the 3′‑OH of one deoxyribose and the 5′‑phosphate of the next. A nucleotide comprises a deoxyribose sugar, a phosphate group and a nitrogenous base. The bases are of two types: purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff’s rules state that [A]=[T] and [G]=[C] in any DNA sample, reflecting complementary base pairing (A‑T, G‑C) stabilized by hydrogen bonds (2 for A‑T, 3 for G‑C). The antiparallel orientation (5′→3′ on one strand, 3′→5′ on the other) allows each base to pair with its complement on the opposite strand, giving rise to the uniform width of the helix. The polynucleotide chain thus encodes genetic information in the linear sequence of bases, which is faithfully transmitted during replication as demonstrated by the classic experiments: Griffith’s transformation (1928) showed a “transforming principle”; Avery‑MacLeod‑McCarty (1944) identified DNA as that principle; Hershey‑Chase (1952) used radioactive labeling to confirm DNA, not protein, enters the host cell during infection. These experiments collectively established DNA as the hereditary material.",
+      "keyPoints": [
+        "DNA is a double‑stranded antiparallel polynucleotide chain linked by phosphodiester bonds",
+        "Each nucleotide contains a deoxyribose, phosphate and a purine or pyrimidine base",
+        "Chargaff’s rules: [A]=[T] and [G]=[C]",
+        "Complementary base pairing (A‑T, G‑C) is stabilized by hydrogen bonds",
+        "Antiparallel orientation enables uniform helix geometry",
+        "Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments proved DNA is genetic material"
+      ],
+      "neetTips": [
+        "Remember the 5′‑phosphate and 3′‑hydroxyl directionality when drawing DNA strands",
+        "Link Chargaff’s rules directly to complementary base pairing for quick recall",
+        "Associate each classic experiment with the specific evidence it provided (transformation, DNA isolation, radioactive labeling)",
+        "Focus on hydrogen bond numbers (2 for A‑T, 3 for G‑C) to answer stability‑related questions"
+      ]
+    },
+    {
+      "topic": "DNA double helix",
+      "heading": "Structure and Molecular Basis of DNA",
+      "content": "The DNA double helix is a right‑handed antiparallel ladder formed by two polynucleotide strands. Each strand consists of a sugar‑phosphate backbone with deoxyribose sugars linked by phosphodiester bonds. Nitrogenous bases are attached to the 1' carbon of each sugar and are of two types: purines (adenine, guanine) and pyrimidines (thymine, cytosine). Chargaff's rules state that %A = %T and %G = %C, reflecting complementary base pairing: A pairs with T via two hydrogen bonds, G pairs with C via three hydrogen bonds. The strands run in opposite 5'→3' directions, making them antiparallel, which is crucial for replication and transcription. The seminal experiments that identified DNA as the genetic material include Griffith's transformation (1928), Avery‑MacLeod‑McCarty's demonstration of DNA’s role (1944), and Hershey‑Chase’s phage labeling study (1952). These experiments, together with the structural insights from Watson‑Crick, confirm DNA’s central role in inheritance.",
+      "keyPoints": [
+        "DNA is a right‑handed antiparallel double helix",
+        "Purines (A,G) and pyrimidines (T,C) follow Chargaff's rules (%A=%T, %G=%C)",
+        "A–T pair via 2 H‑bonds; G–C pair via 3 H‑bonds",
+        "Strands run 5'→3' opposite to each other",
+        "Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments established DNA as genetic material"
+      ],
+      "neetTips": [
+        "Remember the directionality (5' to 3') when drawing DNA strands",
+        "Link each classic experiment to the conclusion that DNA carries genetic information",
+        "Use Chargaff's ratios to quickly check base composition in questions"
+      ]
+    },
+    {
+      "topic": "Chargaff's rules",
+      "heading": "Quantitative Base Pairing Rules in DNA",
+      "content": "Erwin Chargaff observed that in DNA from any organism the amount of adenine (A) equals thymine (T) and the amount of guanine (G) equals cytosine (C). This gives two empirical relationships: (i) %A = %T and (ii) %G = %C. Consequently, the total purine content (%A+%G) equals the total pyrimidine content (%T+%C). The rule holds for nuclear DNA of eukaryotes and most prokaryotes, reflecting the antiparallel double‑helix with complementary base pairing (A–T via two hydrogen bonds, G–C via three). Exceptions include mitochondrial DNA of many species and some viral genomes where base ratios deviate. Chargaff's findings provided critical support for Watson‑Crick’s model and are used in NEET questions to calculate base composition, infer strand polarity, and identify anomalies in genetic material.",
+      "keyPoints": [
+        "%A equals %T and %G equals %C in nuclear DNA",
+        "Total purine content equals total pyrimidine content",
+        "Base pairing (A‑T, G‑C) explains the quantitative equality",
+        "Exceptions occur in mitochondrial DNA and some viruses",
+        "Chargaff's rules support the antiparallel double‑helix model"
+      ],
+      "neetTips": [
+        "Memorise the two equalities: A=T and G=C; use them to solve percentage problems",
+        "When given %A, quickly find %T and then deduce %G and %C from the remaining percentage",
+        "Remember that deviations hint at mitochondrial or viral DNA – a common NEET trick question",
+        "Link the rule to hydrogen‑bond numbers (A‑T 2, G‑C 3) for reasoning about stability",
+        "Practice converting mole ratios to percentages; NEET often asks for base composition calculations"
+      ]
+    },
+    {
+      "topic": "Base pairing",
+      "heading": "Base Pairing and the Molecular Basis of Inheritance",
+      "content": "The Griffith transformation experiment (1928) demonstrated a \"transforming principle\" that could transfer virulence. Avery, MacLeod and McCarty (1944) identified DNA as the transforming principle by showing that purified DNA, not proteins or RNA, induced transformation. Hershey‑Chase (1952) used radioactive labeling of phage DNA and protein, confirming that only DNA entered bacterial cells to direct progeny, cementing DNA as the genetic material. DNA is a polymer of nucleotides, each comprising a deoxyribose sugar, a phosphate group, and a nitrogenous base. The bases are of two types: purines (adenine, guanine) – double‑ring structures, and pyrimidines (thymine, cytosine) – single‑ring structures. Chargaff's rules state that in any DNA sample, %A = %T and %G = %C, reflecting complementary pairing. Complementary base pairing occurs via hydrogen bonds: A pairs with T through two hydrogen bonds, G pairs with C through three hydrogen bonds, providing stability and specificity. The two DNA strands run antiparallel (5'→3' opposite to 3'←5'), allowing enzymes to read the template strand in a uniform direction during replication and transcription. These concepts collectively explain how genetic information is stored, replicated, and transmitted across generations.",
+      "keyPoints": [
+        "Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments established DNA as the hereditary material",
+        "DNA nucleotides consist of a deoxyribose, phosphate, and a purine or pyrimidine base",
+        "Purines (A, G) are double‑ring; pyrimidines (T, C) are single‑ring",
+        "Chargaff's rules: %A = %T and %G = %C in double‑stranded DNA",
+        "A–T pair via two H‑bonds; G–C pair via three H‑bonds, ensuring complementary base pairing",
+        "DNA strands are antiparallel (5'→3' opposite 3'←5')"
+      ],
+      "neetTips": [
+        "Remember the number of hydrogen bonds (2 for A‑T, 3 for G‑C) to quickly eliminate options in MCQs",
+        "Link the historical experiments to the molecular evidence they provided; this aids recall of why DNA, not protein, is genetic material",
+        "When faced with sequence‑orientation questions, always write strands 5' to 3' and note antiparallel direction"
+      ]
+    },
+    {
+      "topic": "Hydrogen bonds",
+      "heading": "Hydrogen Bonds in DNA – Structure, Function and Experimental Evidence",
+      "content": "Hydrogen bonds are weak, directional interactions between a hydrogen atom covalently attached to an electronegative atom (N or O) and another electronegative atom. In DNA, two hydrogen bonds link adenine (A) to thymine (T) and three link guanine (G) to cytosine (C), providing specificity for complementary base pairing. The antiparallel orientation of the two DNA strands (5'→3' opposite 3'←5') aligns the bases such that each A pairs with T and each G with C, satisfying Chargaff's rules (A≈T, G≈C). The nucleotide unit consists of a deoxyribose sugar, a phosphate group, and a nitrogenous base—purines (A, G) and pyrimidines (C, T). The cumulative effect of millions of hydrogen bonds, together with base stacking interactions, confers the helical stability required for genetic fidelity. Historical experiments—Griffith’s transformation (1928) demonstrated a “transforming principle”; Avery, MacLeod, and McCarty (1944) identified DNA as the active component; Hershey‑Chase (1952) used radioactive labeling to confirm DNA, not protein, entered bacterial cells during infection—collectively established DNA as the genetic material. Understanding hydrogen bonding is essential for interpreting replication, transcription, and mutation mechanisms that are frequently tested in NEET.",
+      "keyPoints": [
+        "Hydrogen bonds: N–H···O or N–H···N interactions that pair A‑T (2 bonds) and G‑C (3 bonds)",
+        "DNA strands are antiparallel (5'→3' opposite 3'←5') enabling complementary base pairing",
+        "Purines (A,G) are double‑ring; pyrimidines (C,T) are single‑ring; pairing follows size compatibility",
+        "Chargaff's rules: %A ≈ %T and %G ≈ %C in any DNA sample",
+        "Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments proved DNA is the genetic material"
+      ],
+      "neetTips": [
+        "Memorize the number of hydrogen bonds for each base pair; it directly impacts melting temperature questions",
+        "Link antiparallel orientation to the directionality of DNA polymerase activity in MCQs",
+        "Recall the sequence of classic experiments to quickly answer history‑of‑DNA questions",
+        "Use Chargaff’s rule to deduce base composition when given partial data",
+        "Visualize hydrogen‑bond geometry to eliminate impossible base‑pairing options"
+      ]
+    },
+    {
+      "topic": "Antiparallel strands",
+      "heading": "Antiparallel Orientation of DNA",
+      "content": "DNA is a double‑helical polymer composed of two polynucleotide chains that run in opposite 5'→3' directions, termed antiparallel. Each strand has a phosphate‑deoxyribose backbone with a free 5'‑phosphate group and a free 3'‑hydroxyl group. The antiparallel arrangement allows complementary bases (A with T, G with C) to align on the inside of the helix, forming hydrogen bonds that stabilize the structure. Because DNA polymerases can add nucleotides only to the 3'‑OH, replication proceeds in a semi‑conservative, bidirectional manner, with a leading strand synthesized continuously and a lagging strand synthesized as Okazaki fragments. The antiparallel nature is also essential for the success of the Hershey‑Chase experiment, where radioactive labeling of DNA (phosphate) versus protein (sulfur) distinguished the genetic material transferred to bacteria.",
+      "keyPoints": [
+        "DNA consists of two strands oriented 5'→3' and 3'→5' (antiparallel).",
+        "Antiparallel orientation enables complementary base pairing via hydrogen bonds.",
+        "DNA polymerase adds nucleotides only to the 3'‑OH, dictating replication direction.",
+        "The antiparallel layout is crucial for semi‑conservative replication and for experiments proving DNA as genetic material."
+      ],
+      "neetTips": [
+        "Remember the 5'‑phosphate and 3'‑hydroxyl ends when drawing DNA strands; opposite arrows indicate antiparallelism.",
+        "Link antiparallel orientation to the mechanism of DNA replication; this often appears in NEET diagram questions.",
+        "In the Hershey‑Chase experiment, the radioactive phosphate labels the DNA strand (5' end), confirming DNA as the genetic material."
+      ]
+    },
+    {
+      "topic": "Major and minor grooves",
+      "heading": "Structure and Significance of DNA Grooves",
+      "content": "The DNA double helix is a right‑handed ladder formed by two antiparallel strands. Base pairs are stacked inside the helix, while the sugar‑phosphate backbones form the outer edges. Because the two strands are not perfectly symmetrical, the backbone traces two unequal paths around each base pair, generating a wider \"major groove\" (~22 Å) and a narrower \"minor groove\" (~12 Å). The major groove exposes the edges of the bases (hydrogen‑bond donors, acceptors, and methyl groups), allowing proteins to read the base‑pair sequence without unwinding DNA. The minor groove presents a more uniform pattern of hydrogen‑bond acceptors and is often targeted by small molecules and certain DNA‑binding proteins. Groove dimensions are constant across B‑form DNA, independent of sequence, and are defined by the helical twist (≈36° per base pair) and rise (≈3.4 Å).",
+      "keyPoints": [
+        "Major groove is wider (~22 Å) and provides distinct hydrogen‑bond donor/acceptor patterns of each base pair",
+        "Minor groove is narrower (~12 Å) and offers a more uniform chemical environment",
+        "Groove dimensions are constant in B‑DNA and arise from the antiparallel backbone geometry",
+        "Proteins recognize specific sequences primarily via contacts in the major groove",
+        "Small molecules and some transcription factors bind preferentially in the minor groove"
+      ],
+      "neetTips": [
+        "Remember the width values – major ≈22 Å, minor ≈12 Å – for quick recall in diagram‑based questions",
+        "Focus on the major groove for sequence‑specific protein binding; minor groove for non‑specific or drug binding",
+        "Link groove recognition to the concept of DNA as genetic material (Griffith, Avery, Hershey‑Chase) when answering integrated questions"
+      ]
+    }
+  ],
+  "learningOutcome": [
+    "Explain how the Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments established DNA as the genetic material",
+    "Describe the structural organization of DNA nucleotides and differentiate purines from pyrimidines",
+    "Apply Chargaff's rules and complementary base pairing to predict DNA strand composition",
+    "Interpret the antiparallel nature of DNA strands and its significance in replication",
+    "Explain how Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments established DNA as the genetic material",
+    "Describe the structure of DNA nucleotides and differentiate purines from pyrimidines",
+    "State Chargaff's rules and relate them to complementary base pairing",
+    "Illustrate the antiparallel orientation of DNA strands and its significance in replication",
+    "Explain how Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments established DNA as the genetic material",
+    "Describe the structural components of a DNA nucleotide and differentiate purines from pyrimidines",
+    "Identify the number of hydrogen bonds in A‑T and G‑C pairs and the antiparallel nature of DNA strands",
+    "Explain the design and outcome of Griffith’s transformation experiment.",
+    "Describe how Griffith’s findings led to the identification of DNA as the genetic material.",
+    "Recall the structural features of DNA, including nucleotide components, Chargaff’s rules, base pairing, hydrogen bonding, and antiparallel strands.",
+    "Explain the transformation principle and cite the three pivotal experiments that proved DNA is the genetic material",
+    "Explain the design and key steps of the Avery‑MacLeod‑McCarty experiment.",
+    "Identify how enzymatic treatments distinguished DNA as the transforming principle.",
+    "Relate the experiment’s conclusion to the broader concept of DNA as the genetic material.",
+    "Describe the structural components of DNA nucleotides and differentiate purines from pyrimidines",
+    "Illustrate the antiparallel nature of DNA strands and the role of hydrogen bonding in helix stability",
+    "Describe the experimental setup of the Hershey‑Chase study",
+    "Interpret the significance of the ^32P and ^35S labeling results",
+    "Explain how the experiment established DNA as the genetic material",
+    "Explain how the Hershey‑Chase bacteriophage experiment proved DNA is the genetic material",
+    "Describe the sequence of experiments (Griffith, Avery‑MacLeod‑McCarty, Hershey‑Chase) leading to this conclusion",
+    "Identify the components of a DNA nucleotide and differentiate purines from pyrimidines",
+    "Apply Chargaff's rules and complementary base pairing to predict base composition",
+    "Interpret the antiparallel nature of DNA strands in molecular processes",
+    "Explain how classical experiments demonstrated DNA as the hereditary material.",
+    "Describe the structural components of DNA and how they enable complementary base pairing.",
+    "Apply Chargaff's rules and antiparallel strand orientation to solve NEET‑style questions.",
+    "Explain why RNA can serve as the genetic material in certain viruses.",
+    "Describe the replication mechanisms of RNA viruses and the role of RNA‑dependent RNA polymerase.",
+    "Differentiate between (+)ssRNA, (-)ssRNA and dsRNA viral genomes and their implications for protein synthesis.",
+    "Explain how classical experiments established DNA as the genetic material",
+    "Describe the composition of a DNA nucleotide and differentiate purines from pyrimidines",
+    "Illustrate the antiparallel arrangement of DNA strands and the role of hydrogen bonds in helix stability",
+    "Describe the structural components of a DNA nucleotide",
+    "Explain the distinction between purines and pyrimidines",
+    "Apply Chargaff's rules and complementary base pairing to predict DNA sequences",
+    "Interpret the significance of the Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase experiments in establishing DNA as genetic material",
+    "Recognize the antiparallel orientation of DNA strands and its relevance to replication and transcription",
+    "Identify and differentiate purine and pyrimidine bases in DNA",
+    "Explain Chargaff’s rules and complementary base pairing with hydrogen bonding",
+    "Describe the antiparallel nature of DNA strands",
+    "Recall key experiments that established DNA as the genetic material",
+    "Identify the chemical structure of purine bases and differentiate them from pyrimidines.",
+    "Explain how purine–pyrimidine pairing underlies complementary base pairing and DNA stability.",
+    "Relate purine composition to Chargaff's rules and key historical experiments establishing DNA as genetic material.",
+    "Identify the structural features that distinguish pyrimidines from purines",
+    "Explain the pairing rules and hydrogen‑bonding patterns of pyrimidine bases in DNA",
+    "Apply Chargaff's rules and antiparallel strand concepts to solve NEET‑style questions",
+    "Describe the chemical structure and classification of adenine.",
+    "Explain adenine’s pairing with thymine and its role in complementary base pairing.",
+    "Apply Chargaff's rules and antiparallel strand concepts to adenine‑containing DNA sequences.",
+    "Identify the chemical structure and classification of guanine as a purine.",
+    "Explain guanine’s complementary base pairing with cytosine and its contribution to DNA stability.",
+    "Apply Chargaff's rules and hydrogen‑bonding concepts involving guanine to NEET‑style questions.",
+    "Identify the chemical structure and classification of cytosine as a pyrimidine base.",
+    "Explain cytosine’s complementary pairing with guanine and its contribution to DNA stability.",
+    "Apply Chargaff’s rules and antiparallel strand concepts to solve NEET‑UG level problems involving DNA composition.",
+    "Identify the chemical structure and classification of thymine.",
+    "Explain thymine’s complementary pairing with adenine and its contribution to DNA stability.",
+    "Relate thymine’s properties to key experiments establishing DNA as genetic material.",
+    "Identify the chemical structure of uracil and distinguish it from thymine.",
+    "Explain why uracil is present in RNA but absent in DNA under normal conditions.",
+    "Describe the base‑pairing properties of uracil with adenine.",
+    "Understand the significance of uracil formation via cytosine deamination and its repair mechanism.",
+    "Identify the structural features of deoxyribose and differentiate it from ribose.",
+    "Explain how deoxyribose contributes to the formation of the phosphodiester backbone in DNA.",
+    "Describe the impact of the missing 2′‑OH group on DNA stability and its biological significance.",
+    "Describe the cyclic structure and stereochemistry of ribose.",
+    "Differentiate ribose from deoxyribose and explain the functional consequences of the 2′‑hydroxyl group.",
+    "Explain how ribose contributes to the formation of nucleic acid backbones and its relevance to experiments that identified DNA as the genetic material.",
+    "Define the phosphodiester bond and describe its chemical formation",
+    "Explain how phosphodiester bonds generate the antiparallel DNA strands and dictate 5′→3′ polarity",
+    "Relate the stability of phosphodiester linkages to DNA’s role as the genetic material",
+    "Describe the composition and polarity of the DNA polynucleotide chain",
+    "Interpret the significance of antiparallel strands in DNA structure",
+    "Recall the key historical experiments that established DNA as the genetic material",
+    "Describe the structural organization of the DNA double helix",
+    "Explain how classic experiments demonstrated DNA as the genetic material",
+    "Apply knowledge of base pairing, hydrogen bonding, and antiparallel orientation to solve NEET‑level problems",
+    "State Chargaff's quantitative rules for DNA base composition",
+    "Explain how the rules arise from complementary base pairing in the double helix",
+    "Apply Chargaff's rules to calculate unknown base percentages in NEET‑style problems",
+    "Identify exceptions to the rules and their biological significance",
+    "Explain how the Griffith, Avery‑MacLeod‑McCarty and Hershey‑Chase experiments demonstrated DNA as the genetic material",
+    "Describe the structure of DNA nucleotides, distinguishing purines from pyrimidines",
+    "State Chargaff's rules and apply them to determine base composition",
+    "Illustrate complementary base pairing and the role of hydrogen bonds",
+    "Interpret the antiparallel orientation of DNA strands in replication and transcription",
+    "Explain the nature and significance of hydrogen bonds in DNA stability",
+    "Describe how hydrogen bonding dictates complementary base pairing and antiparallel strand orientation",
+    "Summarize the key historical experiments that identified DNA as the genetic material",
+    "Interpret Chargaff’s rules and nucleotide structure in the context of DNA function",
+    "Apply knowledge of hydrogen bonds to solve NEET‑style questions on replication, transcription and mutation",
+    "Describe the antiparallel arrangement of DNA strands and its structural significance.",
+    "Explain how antiparallel orientation facilitates complementary base pairing and DNA replication.",
+    "Relate the antiparallel nature of DNA to key experiments that identified DNA as the genetic material.",
+    "Identify the major and minor grooves in the DNA double helix",
+    "Describe the structural basis for the size difference between the grooves",
+    "Explain why the major groove is the primary site for sequence‑specific protein interactions",
+    "Relate groove characteristics to NEET‑style questions on DNA‑protein binding"
+  ],
+  "mcqs": [
+    {
+      "question": "In Griffith's experiment with Streptococcus pneumoniae, which result provided the key evidence for the existence of a \"transforming principle\"?",
+      "options": [
+        "Live smooth colonies killed by heat lost virulence",
+        "Heat‑killed smooth bacteria mixed with live rough bacteria produced live smooth colonies",
+        "Live rough bacteria transformed into heat‑resistant forms",
+        "Heat‑killed rough bacteria killed live smooth bacteria"
+      ],
+      "answer": 1,
+      "explanation": "Griffith observed that when heat‑killed virulent (smooth) bacteria were mixed with live non‑virulent (rough) bacteria, the mixture yielded live smooth colonies, indicating transfer of a transforming factor.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "The Avery‑MacLeod‑McCarty experiment demonstrated that the transforming principle was which of the following macromolecules?",
+      "options": [
+        "DNA",
+        "Protein",
+        "RNA",
+        "Lipid"
+      ],
+      "answer": 0,
+      "explanation": "By systematically degrading proteins, RNA, and DNA, they showed that only removal of DNA abolished transformation, identifying DNA as the genetic material.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "In the Hershey‑Chase bacteriophage experiment, which radioactive label was used to specifically trace the DNA component of the phage?",
+      "options": [
+        "32P",
+        "35S",
+        "14C",
+        "3H"
+      ],
+      "answer": 0,
+      "explanation": "Phosphorus-32 labels the phosphate backbone of DNA, while sulfur-35 labels protein; only 32P entered the bacterial cells, demonstrating DNA as the genetic material.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "According to Chargaff's rules, the ratio of adenine to thymine in double‑stranded DNA is:",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "Variable"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff found that A pairs with T in equal amounts, so the A:T ratio is always approximately 1:1 in double‑stranded DNA.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "In DNA, which pair of nitrogenous bases is held together by two hydrogen bonds?",
+      "options": [
+        "A‑T",
+        "G‑C",
+        "A‑G",
+        "C‑U"
+      ],
+      "answer": 0,
+      "explanation": "Adenine pairs with thymine via two hydrogen bonds; guanine pairs with cytosine via three.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "The two strands of the DNA double helix are described as antiparallel because:",
+      "options": [
+        "They run in opposite 5'→3' directions",
+        "They have opposite charges",
+        "They are composed of different nucleotides",
+        "They are oriented in the same direction"
+      ],
+      "answer": 0,
+      "explanation": "One strand runs 5'→3' while the complementary strand runs 3'←5', giving the antiparallel arrangement.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "A phosphodiester bond in DNA is formed between which two functional groups?",
+      "options": [
+        "3'‑OH of one nucleotide and 5'‑phosphate of the next",
+        "2'‑OH and 5'‑phosphate",
+        "3'‑OH and 3'‑phosphate",
+        "5'‑OH and 5'‑phosphate"
+      ],
+      "answer": 0,
+      "explanation": "The 3'‑hydroxyl group of one deoxyribose attacks the 5'‑phosphate of the next nucleotide, creating a phosphodiester linkage.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "Which of the following viruses uses RNA, rather than DNA, as its genetic material?",
+      "options": [
+        "Influenza virus",
+        "Adenovirus",
+        "Herpes simplex virus",
+        "Smallpox virus"
+      ],
+      "answer": 0,
+      "explanation": "Influenza is an RNA virus (negative‑sense single‑stranded RNA), whereas adenovirus, herpesvirus, and smallpox virus have DNA genomes.",
+      "topic": "Molecular basis of inheritance"
+    },
+    {
+      "question": "Which experiment first identified DNA as the transforming principle responsible for genetic change in bacteria?",
+      "options": [
+        "Griffith's transformation experiment",
+        "Hershey‑Chase bacteriophage experiment",
+        "Avery‑MacLeod‑McCarty experiment",
+        "Watson‑Crick DNA structure study"
+      ],
+      "answer": 2,
+      "explanation": "Avery, MacLeod and McCarty showed that purified DNA from a virulent strain could transform a non‑virulent strain, establishing DNA as the genetic material.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "In the Hershey‑Chase experiment, which radioactive label was used to specifically trace DNA during phage infection of bacteria?",
+      "options": [
+        "(^{32}P) incorporated into DNA",
+        "(^{35}S) incorporated into protein",
+        "(^{14}C) incorporated into both DNA and protein",
+        "(^{3}H) incorporated into RNA"
+      ],
+      "answer": 0,
+      "explanation": "(^{32}P) labels the phosphate backbone of DNA, allowing detection of DNA entry into bacterial cells while (^{35}S) labels protein capsids.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "According to Chargaff's rules, the proportion of adenine (A) to thymine (T) in double‑stranded DNA is:",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 2",
+        "Variable and species‑specific"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff observed that A pairs with T, so their molar amounts are equal in double‑stranded DNA.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "Which statement correctly describes the orientation of the two strands in the DNA double helix?",
+      "options": [
+        "Both strands run 5'→3' in the same direction",
+        "The strands are antiparallel, running 5'→3' opposite to each other",
+        "Each strand contains ribose sugar",
+        "Uracil is present in both strands"
+      ],
+      "answer": 1,
+      "explanation": "DNA strands are antiparallel; one runs 5'→3' while the complementary strand runs 3'←5'.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "In DNA, guanine (G) forms base pairs with which complementary base?",
+      "options": [
+        "Adenine",
+        "Cytosine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer": 1,
+      "explanation": "G pairs with C through three hydrogen bonds, following Watson‑Crick base pairing rules.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "What type of bond primarily holds the two complementary DNA strands together?",
+      "options": [
+        "Phosphodiester bond",
+        "Hydrogen bond",
+        "Peptide bond",
+        "Ionic bond"
+      ],
+      "answer": 1,
+      "explanation": "Hydrogen bonds between complementary bases (A‑T and G‑C) stabilize the double helix.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "Which nucleotide is absent from DNA but present in RNA?",
+      "options": [
+        "Deoxyadenosine monophosphate (dAMP)",
+        "Deoxyguanosine monophosphate (dGMP)",
+        "Deoxythymidine monophosphate (dTMP)",
+        "Deoxyuridine monophosphate (dUMP)"
+      ],
+      "answer": 3,
+      "explanation": "DNA contains thymine, not uracil; uracil is found in RNA as uridine monophosphate.",
+      "topic": "DNA as genetic material"
+    },
+    {
+      "question": "In Griffith's experiment on Streptococcus pneumoniae, which combination of strains demonstrated the phenomenon of transformation?",
+      "options": [
+        "Live smooth (S) strain mixed with heat‑killed rough (R) strain",
+        "Live rough (R) strain mixed with heat‑killed smooth (S) strain",
+        "Live smooth (S) strain mixed with live rough (R) strain",
+        "Heat‑killed smooth (S) strain mixed with heat‑killed rough (R) strain"
+      ],
+      "answer": 1,
+      "explanation": "Only the mixture of live rough (non‑virulent) bacteria with heat‑killed smooth (virulent) bacteria produced virulent colonies, indicating that a \"transforming principle\" from the dead smooth cells converted the rough cells into the smooth phenotype.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "The Avery‑MacLeod‑McCarty experiment identified which macromolecule as the \"transforming principle\" that confers genetic information?",
+      "options": [
+        "Proteins",
+        "Lipids",
+        "DNA",
+        "Polysaccharides"
+      ],
+      "answer": 2,
+      "explanation": "Through systematic enzymatic degradation, only the preparation that retained DNA (while proteins, RNA, and polysaccharides were removed) was able to transform R‑strain pneumococci, establishing DNA as the genetic material.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "In the Hershey‑Chase experiment, which radioactive label was used to specifically trace the fate of DNA during phage infection of bacteria?",
+      "options": [
+        "^35S‑methionine",
+        "^14C‑glucose",
+        "^32P‑phosphate",
+        "^3H‑thymidine"
+      ],
+      "answer": 2,
+      "explanation": "^32P‑phosphate incorporates into the phosphate backbone of DNA but not into proteins, allowing the researchers to follow DNA into the bacterial cell while ^35S‑methionine labeled the protein coat.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "Which of the following viruses uses RNA, rather than DNA, as its genetic material?",
+      "options": [
+        "Adenovirus",
+        "Herpes simplex virus",
+        "Influenza virus",
+        "Poxvirus"
+      ],
+      "answer": 2,
+      "explanation": "Influenza virus belongs to the Orthomyxoviridae family and possesses a segmented single‑stranded RNA genome, unlike the DNA genomes of adenovirus, herpes simplex virus, and poxvirus.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "Treatment of the transforming extract from heat‑killed S‑strain pneumococci with which enzyme abolishes its ability to transform R‑strain cells?",
+      "options": [
+        "RNase A",
+        "Protease K",
+        "DNase I",
+        "Lipase"
+      ],
+      "answer": 2,
+      "explanation": "DNase I degrades DNA; when the extract is treated with DNase, the transforming activity is lost, indicating that DNA is the active transforming component.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "During the Hershey‑Chase experiment, after infection of E. coli with ^35S‑labeled phage, which fraction contained the majority of the radioactive label?",
+      "options": [
+        "The supernatant containing the bacterial cytoplasm",
+        "The pellet containing bacterial cells",
+        "The extracellular medium",
+        "The phage lysate"
+      ],
+      "answer": 1,
+      "explanation": "^35S labels the protein coat of the phage; after infection, the protein remains attached to the outside of the bacterial cell and is recovered in the pellet after centrifugation, whereas the DNA (labeled with ^32P) enters the cell.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "Which observation from the combined historical experiments most directly supports DNA as the hereditary material rather than protein?",
+      "options": [
+        "Proteins are more abundant in the cell than DNA",
+        "DNA can be isolated in pure form",
+        "DNA, but not protein, can be transferred to confer new traits",
+        "RNA is present in some viruses"
+      ],
+      "answer": 2,
+      "explanation": "The key finding across Griffith, Avery‑MacLeod‑McCarty, and Hershey‑Chase is that only DNA, when transferred to a recipient cell, can confer new phenotypic traits, whereas proteins fail to do so, establishing DNA as the genetic material.",
+      "topic": "Search for genetic material"
+    },
+    {
+      "question": "What observation in Griffith's experiment led him to propose the existence of a \"transforming principle\"?",
+      "options": [
+        "Live S strain alone killed mice",
+        "Heat‑killed S strain alone killed mice",
+        "Mixture of heat‑killed S strain and live R strain killed mice",
+        "Live R strain alone killed mice"
+      ],
+      "answer": 2,
+      "explanation": "Only the mixture of heat‑killed virulent (S) bacteria with live non‑virulent (R) bacteria caused fatal pneumonia, indicating that something from the dead S cells transformed the R cells.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "Which description best fits the \"R\" strain of Streptococcus pneumoniae used by Griffith?",
+      "options": [
+        "Capsulated, smooth colonies",
+        "Non‑capsulated, rough colonies",
+        "Antibiotic‑resistant strain",
+        "Gram‑negative bacillus"
+      ],
+      "answer": 1,
+      "explanation": "The R (rough) strain lacks a polysaccharide capsule, forms rough colonies, and is non‑virulent.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "When mice were injected with only the live R strain in Griffith's experiment, the outcome was:",
+      "options": [
+        "No disease developed",
+        "Lethal pneumonia occurred",
+        "Smooth colonies appeared in the blood",
+        "Immediate death due to endotoxin"
+      ],
+      "answer": 0,
+      "explanation": "Live R strain is non‑virulent; mice injected with it remained healthy, showing that R alone cannot cause disease.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "Griffith's findings provided the first evidence that:",
+      "options": [
+        "Genes are proteins",
+        "Bacterial traits can be transferred horizontally",
+        "Only RNA can serve as genetic material",
+        "Viruses mediate bacterial transformation"
+      ],
+      "answer": 1,
+      "explanation": "The experiment demonstrated that a heritable trait (virulence) could move from dead S cells to live R cells, indicating horizontal gene transfer.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "Which control in Griffith's experiment was crucial to ensure that no live S bacteria were present in the mixture?",
+      "options": [
+        "Heat‑killing the S strain before mixing",
+        "Using a different animal model",
+        "Adding antibiotics to the mixture",
+        "Using a different bacterial species"
+      ],
+      "answer": 0,
+      "explanation": "Heat‑killing the S strain destroyed its viability, confirming that any subsequent virulence arose from transformation, not from surviving S cells.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "The transformation observed by Griffith required which combination of bacterial components?",
+      "options": [
+        "Live R cells + heat‑killed S cells",
+        "Live S cells only",
+        "Heat‑killed R cells only",
+        "Presence of DNase in the mixture"
+      ],
+      "answer": 0,
+      "explanation": "Only the combination of live R cells with heat‑killed S cells resulted in transformed, virulent bacteria; the other conditions did not produce disease.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "Which subsequent experiment directly identified DNA as the \"transforming principle\" suggested by Griffith?",
+      "options": [
+        "Hershey‑Chase bacteriophage experiment",
+        "Avery‑MacLeod‑McCarty experiment",
+        "Watson‑Crick model of DNA structure",
+        "Mendel's pea plant crosses"
+      ],
+      "answer": 1,
+      "explanation": "Avery, MacLeod, and McCarty showed that purified DNA from S strain could transform R strain, confirming DNA as the genetic material.",
+      "topic": "Griffith transformation experiment"
+    },
+    {
+      "question": "In Griffith's experiment, which component was identified as the \"transforming principle\" that converted the non‑virulent R strain into the virulent S strain?",
+      "options": [
+        "DNA",
+        "RNA",
+        "Protein",
+        "Lipid"
+      ],
+      "answer": 0,
+      "explanation": "Griffith’s work showed that a substance from heat‑killed S strain could transform R strain; later experiments proved this substance to be DNA.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "Avery, MacLeod and McCarty treated the S‑strain extract with various enzymes. Which treatment abolished the ability to transform R‑strain pneumococci?",
+      "options": [
+        "RNase",
+        "Protease",
+        "DNase",
+        "Lipase"
+      ],
+      "answer": 2,
+      "explanation": "Only DNase destroyed the transforming activity, indicating that DNA was the essential component.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "In the Hershey‑Chase experiment, which labelled component was found inside the infected bacterial cells, confirming DNA as the genetic material?",
+      "options": [
+        "^32P‑labeled DNA entered the bacterial cells",
+        "^35S‑labeled protein entered the bacterial cells",
+        "Both ^32P‑DNA and ^35S‑protein entered equally",
+        "Neither entered the cells"
+      ],
+      "answer": 0,
+      "explanation": "Radioactive phosphorus (^32P) labels DNA; it was detected inside the bacteria, whereas sulfur‑labelled protein (^35S) remained outside.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "The process by which a bacterium takes up naked DNA from its surroundings is called:",
+      "options": [
+        "Transduction",
+        "Conjugation",
+        "Transformation",
+        "Binary fission"
+      ],
+      "answer": 2,
+      "explanation": "Uptake of extracellular DNA by a competent bacterial cell is termed transformation.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "Which statement correctly describes a key finding of the Avery‑MacLeod‑McCarty experiment?",
+      "options": [
+        "The transforming principle was identified as a protein",
+        "The transforming principle was resistant to protease but sensitive to DNase",
+        "The transforming principle required RNA",
+        "The experiment disproved the role of DNA"
+      ],
+      "answer": 1,
+      "explanation": "The extract retained transforming ability after protease treatment but lost it after DNase treatment, implicating DNA as the transforming principle.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "Which structural feature of DNA made it a plausible candidate for the transforming principle?",
+      "options": [
+        "Presence of phosphate backbone",
+        "Ability to form double helix",
+        "Containing uracil",
+        "High protein content"
+      ],
+      "answer": 0,
+      "explanation": "The phosphate backbone gives DNA a stable, water‑soluble polymer suitable for carrying genetic information, supporting its role as the transforming principle.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "Bacterial cells must be in which physiological state to efficiently take up external DNA during transformation?",
+      "options": [
+        "Reproductive phase",
+        "Stationary phase",
+        "Competent state",
+        "Lysogenic phase"
+      ],
+      "answer": 2,
+      "explanation": "Only cells that are physiologically competent can bind and internalize extracellular DNA during transformation.",
+      "topic": "Transformation principle"
+    },
+    {
+      "question": "What observation in the Avery‑MacLeod‑McCarty experiment indicated that DNA was the transforming principle?",
+      "options": [
+        "The transforming activity was destroyed after treatment with DNase",
+        "The transforming activity increased after heating the extract",
+        "The transforming activity was enhanced by RNase treatment",
+        "The transforming activity persisted after protease digestion"
+      ],
+      "answer": 0,
+      "explanation": "Avery et al. showed that the ability of the S‑strain extract to transform the R‑strain was lost when the extract was treated with DNase, indicating that DNA was essential for transformation.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "Which macromolecule was absent from the purified transforming extract used by Avery and colleagues?",
+      "options": [
+        "DNA",
+        "RNA",
+        "Protein",
+        "Lipid"
+      ],
+      "answer": 3,
+      "explanation": "The extract was prepared by removing proteins, RNA and other cellular debris, leaving mainly DNA; lipids were not a component of the purified transforming material.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "In the transformation observed by Avery et al., the rough (R) strain becomes virulent smooth (S) because it acquires:",
+      "options": [
+        "A plasmid encoding a capsule polysaccharide",
+        "Chromosomal DNA encoding the capsule polysaccharide",
+        "A mutation in ribosomal RNA genes",
+        "A loss of peptidoglycan layer"
+      ],
+      "answer": 1,
+      "explanation": "The R strain acquires DNA that carries the genes for the polysaccharide capsule, converting it to the smooth, virulent phenotype.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "Which enzymatic treatment abolished the transforming ability of the S‑strain extract in the Avery experiment?",
+      "options": [
+        "RNase A",
+        "Protease K",
+        "DNase I",
+        "Lipase"
+      ],
+      "answer": 2,
+      "explanation": "Treatment with DNase I degraded the DNA in the extract and eliminated its ability to transform the R strain, confirming DNA as the active principle.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "The Avery‑MacLeod‑McCarty experiment provided direct evidence that:",
+      "options": [
+        "Proteins are the hereditary material",
+        "DNA is the hereditary material",
+        "RNA is the hereditary material",
+        "Lipids are the hereditary material"
+      ],
+      "answer": 1,
+      "explanation": "By demonstrating that only DNA could effect transformation, the experiment established DNA as the carrier of genetic information.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "The genetic material transferred during transformation in the Avery experiment is best described as:",
+      "options": [
+        "Single‑stranded RNA",
+        "Double‑stranded DNA",
+        "Single‑stranded DNA",
+        "Double‑stranded RNA"
+      ],
+      "answer": 1,
+      "explanation": "The transforming factor isolated by Avery et al. was double‑stranded DNA, as shown by its sensitivity to DNase and resistance to RNase and proteases.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "In the context of the central dogma, the significance of the Avery experiment is that it:",
+      "options": [
+        "Demonstrated DNA transcription into RNA",
+        "Showed DNA can serve as a template for protein synthesis",
+        "Provided the first direct proof that DNA carries genetic information",
+        "Proved RNA is the intermediate between DNA and protein"
+      ],
+      "answer": 2,
+      "explanation": "The experiment gave the first unequivocal proof that DNA, not protein or RNA, is the molecule that stores and transmits genetic information.",
+      "topic": "Avery MacLeod McCarty experiment"
+    },
+    {
+      "question": "In the Avery‑MacLeod‑McCarty experiment, which macromolecule isolated from heat‑killed Streptococcus pneumoniae was identified as the transforming principle?",
+      "options": [
+        "DNA",
+        "Protein",
+        "Lipid",
+        "Polysaccharide"
+      ],
+      "answer": 0,
+      "explanation": "The purified fraction that converted the non‑virulent R strain to the virulent S strain was shown to be DNA, establishing DNA as the genetic material.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "Which enzymatic treatment of the S. pneumoniae extract eliminated its ability to transform the R strain in the Avery‑MacLeod‑McCarty experiment?",
+      "options": [
+        "RNase",
+        "Protease",
+        "DNase",
+        "Lipase"
+      ],
+      "answer": 2,
+      "explanation": "DNase specifically degrades DNA; its addition destroyed the transforming activity, confirming DNA as the active component.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "The results of the Avery‑MacLeod‑McCarty experiment provided strong evidence that the genetic material of bacteria is:",
+      "options": [
+        "a protein",
+        "a lipid",
+        "a nucleic acid",
+        "a carbohydrate"
+      ],
+      "answer": 2,
+      "explanation": "Transformation was mediated by a nucleic acid (DNA), demonstrating that DNA, not protein or other macromolecules, carries genetic information.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "Which observation directly supports that DNA, rather than RNA, is the transforming principle in bacteria?",
+      "options": [
+        "RNA extracted from S. pneumoniae could transform the R strain",
+        "DNA extracted from S. pneumoniae could transform the R strain",
+        "Both RNA and DNA could transform the R strain",
+        "Neither RNA nor DNA could transform the R strain"
+      ],
+      "answer": 1,
+      "explanation": "Only the DNA fraction was able to confer the virulent phenotype to the R strain; RNA showed no transforming activity.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "The transforming principle consists of repeating units containing a pentose sugar, a phosphate group, and a nitrogenous base. Which sugar is present in this molecule?",
+      "options": [
+        "Ribose",
+        "Deoxyribose",
+        "Glucose",
+        "Fructose"
+      ],
+      "answer": 1,
+      "explanation": "DNA contains deoxyribose, a five‑carbon sugar lacking an oxygen atom at the 2' position, distinguishing it from RNA's ribose.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "In bacterial transformation, the term “competence” refers to:",
+      "options": [
+        "The ability of a bacteriophage to infect a host",
+        "The ability of a bacterial cell to take up extracellular DNA",
+        "The ability of DNA to replicate autonomously",
+        "The ability of a protein to fold correctly"
+      ],
+      "answer": 1,
+      "explanation": "Competent cells are those that can actively import free DNA from their environment, a prerequisite for transformation.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "Which statement about the Avery‑MacLeod‑McCarty experiment is FALSE?",
+      "options": [
+        "The transforming material was precipitated with ethanol",
+        "Heat‑killed bacteria were used as the source of DNA",
+        "The experiment demonstrated that proteins are the genetic material",
+        "DNase treatment destroyed transforming activity"
+      ],
+      "answer": 2,
+      "explanation": "The experiment actually showed that DNA, not protein, is the genetic material; the statement claiming proteins are the genetic material is incorrect.",
+      "topic": "DNA as transforming principle"
+    },
+    {
+      "question": "In the Hershey‑Chase experiment, why was the DNA of the T2 bacteriophage labeled with radioactive phosphorus (32P)?",
+      "options": [
+        "To trace the entry of DNA into the infected bacterial cells",
+        "To label the protein coat of the phage",
+        "To make the phage visible under a microscope",
+        "To increase the infectivity of the phage"
+      ],
+      "answer": 0,
+      "explanation": "Phosphorus is abundant in the DNA backbone but absent in proteins; labeling DNA with 32P allowed detection of whether DNA entered the bacterial cell after infection.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "Which technique did Hershey and Chase use to separate the phage protein coats from the bacterial cells after infection?",
+      "options": [
+        "Differential centrifugation",
+        "Gel electrophoresis",
+        "Dialysis",
+        "Ultrafiltration"
+      ],
+      "answer": 0,
+      "explanation": "After blending the infected mixture, they centrifuged it at high speed; the heavier bacterial cells formed a pellet while the lighter phage coats remained in the supernatant.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "After the blender treatment and centrifugation, which radioactive component was predominantly found in the bacterial pellet?",
+      "options": [
+        "32P‑labeled DNA",
+        "35S‑labeled protein",
+        "Both 32P and 35S equally",
+        "Neither, the pellet was non‑radioactive"
+      ],
+      "answer": 0,
+      "explanation": "The pellet (bacterial cells) retained the 32P‑labeled DNA, indicating that DNA, not protein, entered the cells during infection.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "What primary conclusion about the genetic material of the T2 bacteriophage was drawn from the Hershey‑Chase experiment?",
+      "options": [
+        "DNA is the genetic material of the phage",
+        "Protein is the genetic material of the phage",
+        "Both DNA and protein are equally genetic",
+        "RNA is the genetic material of the phage"
+      ],
+      "answer": 0,
+      "explanation": "Since only the radioactive DNA entered the bacteria and directed the production of new phages, DNA was identified as the hereditary material.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "Why was a kitchen blender employed in the Hershey‑Chase experimental procedure?",
+      "options": [
+        "To shear off the protein coats of the attached phages",
+        "To lyse the bacterial cells completely",
+        "To mix the radioactive isotopes uniformly",
+        "To separate DNA from RNA"
+      ],
+      "answer": 0,
+      "explanation": "The blender mechanically disrupted the attachment of phage protein coats from the bacterial surface, allowing subsequent separation of coats from cells.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "Which radioactive isotope was used to label the protein coat of the T2 phage in the Hershey‑Chase experiment?",
+      "options": [
+        "35S (sulphur)",
+        "32P (phosphorus)",
+        "14C (carbon)",
+        "3H (tritium)"
+      ],
+      "answer": 0,
+      "explanation": "Sulphur is present in proteins but not in DNA; labeling with 35S allowed tracking of the protein component.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "If the Hershey‑Chase experiment had shown that the majority of radioactivity in the bacterial pellet was from 35S‑labeled protein, what would have been the implication?",
+      "options": [
+        "Protein would be considered the genetic material of the phage",
+        "DNA would still be considered the genetic material",
+        "Both DNA and protein would be ruled out as genetic material",
+        "The experiment would be inconclusive"
+      ],
+      "answer": 0,
+      "explanation": "A predominance of protein radioactivity inside the cells would have suggested that protein, not DNA, entered the host and could be the hereditary material, contradicting the actual findings.",
+      "topic": "Hershey and Chase experiment"
+    },
+    {
+      "question": "In the Hershey‑Chase experiment, why was the DNA of the T2 bacteriophage labeled with radioactive phosphorus (32P)?",
+      "options": [
+        "Because phosphorus is a constituent of the DNA backbone",
+        "Because phosphorus is abundant in proteins",
+        "To increase the infectivity of the phage",
+        "To make the phage visible under a microscope"
+      ],
+      "answer": 0,
+      "explanation": "Phosphorus is present in the phosphate groups of nucleic acids but not in proteins, so 32P specifically labels DNA, allowing its fate to be tracked.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "After allowing the 32P‑labeled T2 phage to infect E. coli and then agitating the mixture in a blender, which component was predominantly found in the supernatant after centrifugation?",
+      "options": [
+        "Phage protein coats (capsids)",
+        "Phage DNA",
+        "Bacterial chromosomal DNA",
+        "Bacterial RNA"
+      ],
+      "answer": 0,
+      "explanation": "The blender shears off the protein coats of the phage, which remain in the supernatant, whereas the DNA enters the bacterial cells and pellets with them.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "Which specific bacteriophage was employed by Hershey and Chase to demonstrate that DNA is the genetic material?",
+      "options": [
+        "T2 phage",
+        "T4 phage",
+        "Lambda phage",
+        "M13 phage"
+      ],
+      "answer": 0,
+      "explanation": "Hershey and Chase used the T2 bacteriophage because it has a simple structure with a protein coat surrounding DNA, making it ideal for labeling experiments.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "The observation that 32P (DNA label) stayed inside the bacterial cells while 35S (protein label) was found in the supernatant led Hershey and Chase to conclude that:",
+      "options": [
+        "DNA is the genetic material",
+        "Proteins are the genetic material",
+        "RNA is the genetic material",
+        "Lipids carry genetic information"
+      ],
+      "answer": 0,
+      "explanation": "Only the DNA entered the bacterial cells and directed the production of new phages, indicating that DNA, not protein, carries genetic information.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "What technique was used to detach the protein coats of the phage from the infected bacterial cells in the Hershey‑Chase experiment?",
+      "options": [
+        "Centrifugation",
+        "Gel electrophoresis",
+        "Blending (mechanical agitation)",
+        "Filtration through a membrane"
+      ],
+      "answer": 2,
+      "explanation": "A high‑speed blender was used to shear off the protein coats without damaging the bacterial cells, after which centrifugation separated the two fractions.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "Why was radioactive sulfur (35S) chosen to label the protein component of the T2 phage?",
+      "options": [
+        "Sulfur is present in amino acids of proteins but absent in DNA",
+        "Sulfur is a component of nucleic acids",
+        "35S emits visible light for microscopy",
+        "Sulfur binds specifically to bacterial cell walls"
+      ],
+      "answer": 0,
+      "explanation": "Sulfur occurs in the amino acids cysteine and methionine, which are present in proteins but not in nucleic acids, allowing selective labeling of phage proteins.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "Which of the following findings would have contradicted Hershey and Chase’s conclusion that DNA is the genetic material?",
+      "options": [
+        "Detection of 32P in the supernatant after infection",
+        "Detection of 35S inside the bacterial pellet",
+        "Both 32P and 35S found equally inside the bacterial cells",
+        "No radioactivity detected in any fraction"
+      ],
+      "answer": 0,
+      "explanation": "If the DNA label (32P) had remained outside the cells, it would suggest that DNA does not enter the host, contradicting the idea that DNA carries genetic information.",
+      "topic": "Bacteriophage experiment"
+    },
+    {
+      "question": "In cellular organisms, the molecule that stores hereditary information is:",
+      "options": [
+        "DNA",
+        "RNA",
+        "Both DNA and RNA equally",
+        "Neither (protein)"
+      ],
+      "answer": 0,
+      "explanation": "DNA is the primary repository of genetic information in all cellular life forms, while RNA mainly functions in transcription and translation.",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "Which of the following viruses has RNA as its genetic material?",
+      "options": [
+        "Adenovirus",
+        "Herpesvirus",
+        "Influenza virus",
+        "Smallpox virus"
+      ],
+      "answer": 2,
+      "explanation": "Influenza virus belongs to the Orthomyxoviridae family and possesses a segmented single‑stranded RNA genome.",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "The presence of which functional group in the ribose sugar makes RNA more susceptible to alkaline hydrolysis compared to DNA?",
+      "options": [
+        "2'-hydroxyl group",
+        "3'-phosphate group",
+        "5'-methyl group",
+        "1'-amine group"
+      ],
+      "answer": 0,
+      "explanation": "RNA contains a 2'-OH on the ribose, which can act as a nucleophile in alkaline conditions, leading to cleavage of the phosphodiester bond; DNA lacks this group.",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "Which statement correctly distinguishes DNA from RNA regarding nitrogenous bases?",
+      "options": [
+        "DNA contains uracil while RNA contains thymine",
+        "DNA contains thymine while RNA contains uracil",
+        "Both contain thymine",
+        "Both contain uracil"
+      ],
+      "answer": 1,
+      "explanation": "DNA uses thymine (T) as one of its four bases, whereas RNA replaces thymine with uracil (U).",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "In the Hershey–Chase experiment, which labeled component demonstrated that DNA is the genetic material?",
+      "options": [
+        "³⁵S‑methionine labeled protein",
+        "³²P‑phosphate labeled DNA",
+        "³⁵S‑phosphate labeled DNA",
+        "³²P‑methionine labeled protein"
+      ],
+      "answer": 1,
+      "explanation": "³²P labels the phosphate backbone of DNA; after infection, the labeled DNA entered bacterial cells, indicating DNA carries genetic information.",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "Which of the following is a key reason why DNA, rather than RNA, is generally used as the long‑term genetic material in cells?",
+      "options": [
+        "DNA can form double helix",
+        "RNA cannot base‑pair",
+        "DNA is more chemically stable due to lack of 2'-OH",
+        "RNA is not synthesized by polymerases"
+      ],
+      "answer": 2,
+      "explanation": "The absence of the 2'-hydroxyl group in deoxyribose makes DNA chemically more stable, allowing it to persist as the cell's hereditary material.",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "Which type of nucleic acid is primarily responsible for transmitting genetic information in retroviruses after integration into the host genome?",
+      "options": [
+        "Single‑stranded RNA",
+        "Double‑stranded DNA",
+        "Double‑stranded RNA",
+        "Single‑stranded DNA"
+      ],
+      "answer": 1,
+      "explanation": "Retroviruses reverse‑transcribe their RNA genome into double‑stranded DNA, which then integrates into the host chromosome and serves as the genetic template.",
+      "topic": "DNA versus RNA as genetic material"
+    },
+    {
+      "question": "Which of the following viruses has a single‑stranded positive‑sense RNA genome that can serve directly as mRNA upon infection?",
+      "options": [
+        "Influenza virus",
+        "Poliovirus",
+        "Rabies virus",
+        "Adenovirus"
+      ],
+      "answer": 1,
+      "explanation": "Poliovirus possesses a (+)ssRNA genome that functions as messenger RNA, allowing immediate translation of viral proteins after entry.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "The enzyme required for replication of RNA genomes in RNA viruses but absent in host cells is:",
+      "options": [
+        "DNA‑dependent DNA polymerase",
+        "RNA‑dependent RNA polymerase",
+        "Reverse transcriptase",
+        "DNA ligase"
+      ],
+      "answer": 1,
+      "explanation": "RNA‑dependent RNA polymerase synthesises complementary RNA strands from an RNA template and is not encoded by host cells.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "Which statement correctly describes retroviruses such as HIV?",
+      "options": [
+        "Their RNA genome is directly translated into viral proteins",
+        "They replicate solely in the cytoplasm using host DNA polymerase",
+        "Their RNA is reverse transcribed into DNA which integrates into the host genome",
+        "They possess a double‑stranded RNA genome"
+      ],
+      "answer": 2,
+      "explanation": "Retroviruses reverse‑transcribe their single‑stranded RNA into double‑stranded DNA, which then integrates into the host chromosome.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "Among the following, which virus has a segmented, negative‑sense RNA genome?",
+      "options": [
+        "Rhinovirus",
+        "Influenza A virus",
+        "Hepatitis C virus",
+        "Poliovirus"
+      ],
+      "answer": 1,
+      "explanation": "Influenza A virus contains eight separate negative‑sense RNA segments, each encoding one or more viral proteins.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "In RNA viruses, the presence of a 5' cap structure on the genomic RNA primarily functions to:",
+      "options": [
+        "Protect RNA from degradation and facilitate ribosome binding",
+        "Serve as origin of replication for RNA polymerase",
+        "Enable integration into host genome",
+        "Provide a primer for reverse transcription"
+      ],
+      "answer": 0,
+      "explanation": "The 5' cap shields the viral RNA from nucleases and is recognized by host ribosomes for efficient translation.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "Which of the following is NOT a characteristic of RNA viruses that use RNA as genetic material?",
+      "options": [
+        "High mutation rates due to lack of proofreading",
+        "Presence of DNA intermediate during replication",
+        "Dependence on host ribosomes for protein synthesis",
+        "Genome can be single‑ or double‑stranded"
+      ],
+      "answer": 1,
+      "explanation": "RNA viruses generally replicate without a DNA intermediate; only retroviruses generate a DNA copy, which is not typical for most RNA viruses.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "The coronavirus family has a large single‑stranded positive‑sense RNA genome (~30 kb). Which feature distinguishes it from most other RNA viruses?",
+      "options": [
+        "It encodes its own RNA‑dependent RNA polymerase",
+        "It possesses a DNA stage in its life cycle",
+        "Its genome is segmented into multiple pieces",
+        "It replicates exclusively in the nucleus"
+      ],
+      "answer": 0,
+      "explanation": "Coronaviruses carry the gene for an RNA‑dependent RNA polymerase within their large (+)ssRNA genome, enabling replication without a segmented genome or nuclear replication.",
+      "topic": "RNA as genetic material in some viruses"
+    },
+    {
+      "question": "Which component of a DNA nucleotide provides the negative charge at physiological pH?",
+      "options": [
+        "Phosphate group",
+        "Deoxyribose sugar",
+        "Adenine base",
+        "Thymine base"
+      ],
+      "answer": 0,
+      "explanation": "The phosphate group is ionized at physiological pH, giving DNA its overall negative charge.",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "In DNA, which pair of bases is linked by three hydrogen bonds?",
+      "options": [
+        "Adenine–Thymine",
+        "Guanine–Cytosine",
+        "Adenine–Guanine",
+        "Cytosine–Uracil"
+      ],
+      "answer": 1,
+      "explanation": "Guanine pairs with Cytosine through three hydrogen bonds, whereas A–T pairs have two.",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "The sugar in DNA is deoxyribose. Which carbon atom lacks a hydroxyl group compared to ribose?",
+      "options": [
+        "C2'",
+        "C3'",
+        "C4'",
+        "C5'"
+      ],
+      "answer": 0,
+      "explanation": "Deoxyribose differs from ribose by the absence of a hydroxyl group at the 2' carbon (C2').",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "Which statement correctly describes the orientation of the two strands in the DNA double helix?",
+      "options": [
+        "Both run 5'→3' in the same direction",
+        "Both run 5'→3' in opposite directions",
+        "One runs 5'→3' and the other 3'→5'",
+        "Both run 3'→5' in opposite directions"
+      ],
+      "answer": 2,
+      "explanation": "The two DNA strands are antiparallel: one strand is oriented 5'→3' while the complementary strand runs 3'→5'.",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "The phosphodiester bond in DNA links which two groups?",
+      "options": [
+        "3' hydroxyl of one nucleotide to the 5' phosphate of the next",
+        "5' hydroxyl of one nucleotide to the 3' phosphate of the next",
+        "Base to sugar within the same nucleotide",
+        "Base to phosphate of the adjacent nucleotide"
+      ],
+      "answer": 0,
+      "explanation": "A phosphodiester bond joins the 3'‑OH of one deoxyribose to the 5'‑phosphate of the next nucleotide, forming the sugar‑phosphate backbone.",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "According to Chargaff's rules, the ratio of adenine to thymine in a double‑stranded DNA molecule is:",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "Variable depending on species"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff's rules state that A pairs with T, so their amounts are equal, giving a 1:1 ratio in double‑stranded DNA.",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "Which structural feature of DNA accounts for the existence of a wider major groove compared to the minor groove?",
+      "options": [
+        "The asymmetrical attachment of the glycosidic bonds to the sugar",
+        "The presence of extra phosphate groups on one side of the helix",
+        "The larger size of purine bases compared to pyrimidine bases",
+        "The three hydrogen bonds between guanine and cytosine"
+      ],
+      "answer": 0,
+      "explanation": "Because the glycosidic bonds attach the bases to the sugars at different angles, the helix creates a wider major groove and a narrower minor groove.",
+      "topic": "Chemical structure of DNA"
+    },
+    {
+      "question": "Which three components constitute a nucleotide?",
+      "options": [
+        "A phosphate group, a pentose sugar, and a nitrogenous base",
+        "A phosphate group, an amino acid, and a nitrogenous base",
+        "A ribose sugar, a fatty acid, and a phosphate group",
+        "A deoxyribose sugar, a lipid, and a nitrogenous base"
+      ],
+      "answer": 0,
+      "explanation": "A nucleotide is composed of a phosphate group attached to the 5' carbon of a pentose sugar (ribose in RNA, deoxyribose in DNA) which is linked to a nitrogenous base.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "What sugar is present in the nucleotides of DNA but not in RNA?",
+      "options": [
+        "Deoxyribose",
+        "Ribose",
+        "Glucose",
+        "Fructose"
+      ],
+      "answer": 0,
+      "explanation": "DNA contains deoxyribose, which lacks an –OH group at the 2' carbon that is present in ribose of RNA nucleotides.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "Which of the following is a purine base?",
+      "options": [
+        "Adenine",
+        "Cytosine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "Purines are double‑ringed nitrogenous bases; adenine and guanine are purines, whereas cytosine, thymine, and uracil are pyrimidines.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "A phosphodiester bond in a nucleic acid is formed between which two groups?",
+      "options": [
+        "The 3'‑hydroxyl of one nucleotide and the 5'‑phosphate of the next",
+        "The 5'‑hydroxyl of one nucleotide and the 3'‑phosphate of the next",
+        "Two adjacent phosphate groups",
+        "The 2'‑hydroxyl of ribose and a phosphate group"
+      ],
+      "answer": 0,
+      "explanation": "Polymerisation joins the 3'‑OH of the sugar of one nucleotide to the 5'‑phosphate of the incoming nucleotide, creating a phosphodiester linkage.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "According to Chargaff's rules, the amount of adenine in DNA is equal to the amount of which base?",
+      "options": [
+        "Thymine",
+        "Guanine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff's rule states that in double‑stranded DNA, %A = %T and %G = %C, reflecting base‑pairing specificity.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "Which statement about nucleotide polymerisation is false?",
+      "options": [
+        "Polymerisation releases a water molecule for each phosphodiester bond formed",
+        "Polymerisation requires ATP as an energy source",
+        "Polymerisation proceeds in the 5'→3' direction",
+        "The phosphodiester bond links the sugar of one nucleotide to the phosphate of the next"
+      ],
+      "answer": 1,
+      "explanation": "Formation of phosphodiester bonds during nucleic acid synthesis does not directly require ATP; the energy is provided by the nucleoside triphosphates themselves.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "Which base pair is stabilised by three hydrogen bonds in DNA?",
+      "options": [
+        "Guanine‑Cytosine",
+        "Adenine‑Thymine",
+        "Adenine‑Uracil",
+        "Cytosine‑Uracil"
+      ],
+      "answer": 0,
+      "explanation": "G‑C base pairs form three hydrogen bonds, whereas A‑T pairs form two; uracil is not present in DNA.",
+      "topic": "Nucleotide"
+    },
+    {
+      "question": "Which of the following is a purine nitrogenous base found in DNA?",
+      "options": [
+        "Adenine",
+        "Cytosine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "Adenine has a fused double‑ring structure characteristic of purines and is present in DNA.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "Which nitrogenous base is a pyrimidine present in RNA but not in DNA?",
+      "options": [
+        "Uracil",
+        "Thymine",
+        "Cytosine",
+        "Guanine"
+      ],
+      "answer": 0,
+      "explanation": "Uracil replaces thymine in RNA and is a single‑ring pyrimidine.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "In DNA, which base pair is stabilized by three hydrogen bonds?",
+      "options": [
+        "Adenine–Thymine",
+        "Guanine–Cytosine",
+        "Adenine–Uracil",
+        "Guanine–Thymine"
+      ],
+      "answer": 1,
+      "explanation": "Guanine pairs with cytosine through three hydrogen bonds, giving greater stability than the two bonds of A‑T.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "Which structural feature distinguishes purine bases from pyrimidine bases?",
+      "options": [
+        "Purines have a single six-membered ring",
+        "Purines have a fused double-ring system",
+        "Pyrimidines have a fused double-ring system",
+        "Purines contain sulfur"
+      ],
+      "answer": 1,
+      "explanation": "Purines (adenine, guanine) consist of a fused six‑membered and five‑membered ring, whereas pyrimidines have a single six‑membered ring.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "Which of the following statements about thymine is correct?",
+      "options": [
+        "It is a pyrimidine found only in RNA",
+        "It contains a methyl group at C5",
+        "It pairs with guanine",
+        "It is a purine"
+      ],
+      "answer": 1,
+      "explanation": "Thymine is a pyrimidine that carries a methyl group at the C5 position, distinguishing it from uracil.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "Which of the following nitrogenous bases is an amino base?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "Adenine possesses an exocyclic –NH₂ group at C6, classifying it as an amino base.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "Which base has a keto group at the C6 position?",
+      "options": [
+        "Adenine",
+        "Cytosine",
+        "Guanine",
+        "Thymine"
+      ],
+      "answer": 2,
+      "explanation": "Guanine contains a carbonyl (keto) group at the C6 position, unlike adenine which has an amino group there.",
+      "topic": "Nitrogenous bases"
+    },
+    {
+      "question": "Which of the following statements correctly describes the structural difference between purine and pyrimidine bases?",
+      "options": [
+        "Purines have a single six-membered ring while pyrimidines have a fused double-ring structure.",
+        "Purines consist of a fused pyrimidine and imidazole ring, whereas pyrimidines have a single six-membered ring.",
+        "Both purines and pyrimidines have a single six-membered ring but differ in nitrogen positions.",
+        "Purines contain three rings while pyrimidines contain two rings."
+      ],
+      "answer": 1,
+      "explanation": "Purines are composed of a fused pyrimidine ring and an imidazole ring (double-ring system), whereas pyrimidines consist of a single six‑membered ring.",
+      "topic": "Purines"
+    },
+    {
+      "question": "In DNA, the glycosidic bond of a purine base is formed between the C1' of deoxyribose and which nitrogen atom of the base?",
+      "options": [
+        "N1",
+        "N3",
+        "N7",
+        "N9"
+      ],
+      "answer": 3,
+      "explanation": "The N9 atom of a purine (adenine or guanine) forms the β‑N‑glycosidic bond with the C1' carbon of deoxyribose.",
+      "topic": "Purines"
+    },
+    {
+      "question": "Which of the following is NOT a purine nucleobase found in DNA?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Cytosine",
+        "None of the above (both A and B are purines)"
+      ],
+      "answer": 2,
+      "explanation": "Cytosine is a pyrimidine; adenine and guanine are the two purine bases present in DNA.",
+      "topic": "Purines"
+    },
+    {
+      "question": "During de novo purine biosynthesis, the first committed step after PRPP formation is the addition of which amino group donor?",
+      "options": [
+        "Glutamine",
+        "Aspartate",
+        "Glycine",
+        "Formate"
+      ],
+      "answer": 0,
+      "explanation": "The first committed reaction is the amination of 5‑phosphoribosyl‑1‑pyrophosphate (PRPP) by glutamine, producing 5‑phosphoribosylamine.",
+      "topic": "Purines"
+    },
+    {
+      "question": "The major end product of purine catabolism in humans is:",
+      "options": [
+        "Uric acid",
+        "Urea",
+        "Creatinine",
+        "Oxalic acid"
+      ],
+      "answer": 0,
+      "explanation": "Purine degradation in humans culminates in the formation of uric acid, which is excreted in urine.",
+      "topic": "Purines"
+    },
+    {
+      "question": "Which of the following correctly pairs a purine base with its complementary base in RNA?",
+      "options": [
+        "Adenine – Uracil",
+        "Guanine – Uracil",
+        "Adenine – Cytosine",
+        "Guanine – Cytosine"
+      ],
+      "answer": 3,
+      "explanation": "In RNA, guanine (a purine) pairs with cytosine (a pyrimidine) through three hydrogen bonds.",
+      "topic": "Purines"
+    },
+    {
+      "question": "Which of the following statements about the hydrogen bonding pattern of guanine in DNA is true?",
+      "options": [
+        "Guanine forms two hydrogen bonds with cytosine.",
+        "Guanine forms three hydrogen bonds with cytosine.",
+        "Guanine forms two hydrogen bonds with adenine.",
+        "Guanine forms three hydrogen bonds with adenine."
+      ],
+      "answer": 1,
+      "explanation": "Guanine pairs with cytosine via three hydrogen bonds, providing greater stability to G‑C rich regions of DNA.",
+      "topic": "Purines"
+    },
+    {
+      "question": "Which of the following is NOT a pyrimidine base found in DNA?",
+      "options": [
+        "Cytosine",
+        "Thymine",
+        "Uracil",
+        "Adenine"
+      ],
+      "answer": 2,
+      "explanation": "Uracil is a pyrimidine present in RNA but absent in DNA, where thymine occupies its place.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "How many nitrogen atoms are present in the pyrimidine ring?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "The pyrimidine ring is a six‑membered aromatic ring containing nitrogen atoms at positions 1 and 3, totaling two nitrogens.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "In DNA, thymine pairs with adenine through how many hydrogen bonds?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Thymine and adenine form two hydrogen bonds, stabilizing the double helix.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "What functional group distinguishes thymine from uracil?",
+      "options": [
+        "Methyl group at C5",
+        "Amino group at C4",
+        "Phosphate group",
+        "Hydroxyl group"
+      ],
+      "answer": 0,
+      "explanation": "Thymine has a methyl group attached to carbon‑5 of the pyrimidine ring, a feature absent in uracil.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "The nucleoside formed when ribose is attached to cytosine is called:",
+      "options": [
+        "Cytidine",
+        "Uridine",
+        "Thymidine",
+        "Deoxycytidine"
+      ],
+      "answer": 0,
+      "explanation": "Cytidine consists of the pyrimidine base cytosine linked to a ribose sugar; deoxycytidine uses deoxyribose.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "Which statement about pyrimidine bases is correct?",
+      "options": [
+        "They are double‑ring structures",
+        "They contain a six‑membered ring with two nitrogens",
+        "They are purines",
+        "They pair with guanine via three hydrogen bonds"
+      ],
+      "answer": 1,
+      "explanation": "Pyrimidines have a single six‑membered ring bearing two nitrogen atoms; purines have a fused double‑ring system.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "According to Chargaff's rules, the proportion of cytosine to guanine in double‑stranded DNA is:",
+      "options": [
+        "Equal",
+        "Cytosine is double that of guanine",
+        "Guanine is double that of cytosine",
+        "Variable depending on species"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff's rule states that in DNA, the amount of cytosine equals the amount of guanine, and adenine equals thymine.",
+      "topic": "Pyrimidines"
+    },
+    {
+      "question": "Adenine belongs to which class of nitrogenous bases found in nucleic acids?",
+      "options": [
+        "Purine",
+        "Pyrimidine",
+        "Amino acid",
+        "Lipid"
+      ],
+      "answer": 0,
+      "explanation": "Adenine is a purine base, characterized by a fused pyrimidine‑imidazole ring system.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "In double‑stranded DNA, adenine pairs with which nucleotide and through how many hydrogen bonds?",
+      "options": [
+        "Thymine, two hydrogen bonds",
+        "Cytosine, three hydrogen bonds",
+        "Guanine, three hydrogen bonds",
+        "Uracil, two hydrogen bonds"
+      ],
+      "answer": 0,
+      "explanation": "Adenine forms complementary base pairs with thymine via two hydrogen bonds, stabilizing the DNA double helix.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "During transcription, adenine in the RNA strand pairs with which base in the template DNA strand?",
+      "options": [
+        "Uracil, two hydrogen bonds",
+        "Thymine, three hydrogen bonds",
+        "Cytosine, two hydrogen bonds",
+        "Guanine, three hydrogen bonds"
+      ],
+      "answer": 0,
+      "explanation": "In RNA, adenine pairs with uracil through two hydrogen bonds, replacing thymine which is absent in RNA.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "Deamination of adenine in DNA produces hypoxanthine. Which base does hypoxanthine preferentially pair with, potentially causing a transition mutation?",
+      "options": [
+        "Cytosine",
+        "Thymine",
+        "Guanine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "Hypoxanthine pairs preferentially with cytosine; this mispairing can convert an A·T pair into a G·C pair after replication, a transition mutation.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "According to Chargaff's rules, the molar ratio of adenine to thymine in native double‑stranded DNA is:",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "Variable"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff's rules state that adenine (A) equals thymine (T) in amount, giving a 1:1 ratio in double‑stranded DNA.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "Which functional group of adenine is most exposed in the major groove of DNA, making it a common site for protein‑DNA interactions?",
+      "options": [
+        "N7 of the purine ring",
+        "O6 carbonyl",
+        "N1 imino group",
+        "C2 amino group"
+      ],
+      "answer": 0,
+      "explanation": "The N7 atom of adenine projects into the major groove, providing a hydrogen‑bond acceptor that many DNA‑binding proteins recognize.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "In de novo purine synthesis, the molecule 5‑phosphoribosyl‑1‑pyrophosphate (PRPP) contributes which component to the newly formed adenine nucleotide?",
+      "options": [
+        "The purine ring",
+        "The ribose sugar",
+        "The phosphate group",
+        "The nitrogenous base"
+      ],
+      "answer": 1,
+      "explanation": "PRPP supplies the ribose‑5‑phosphate backbone onto which the purine ring is assembled; thus it provides the ribose sugar portion of the nucleotide.",
+      "topic": "Adenine"
+    },
+    {
+      "question": "Which of the following statements about guanine is correct?",
+      "options": [
+        "It is a pyrimidine base.",
+        "It forms three hydrogen bonds with cytosine in DNA.",
+        "It pairs with adenine via two hydrogen bonds.",
+        "It is found only in RNA."
+      ],
+      "answer": 1,
+      "explanation": "Guanine is a purine base and pairs with cytosine through three hydrogen bonds in the DNA double helix.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "In the chemical structure of guanine, which functional groups are present?",
+      "options": [
+        "Amino group at C2 and carbonyl at C6",
+        "Keto group at C2 and amino at C6",
+        "Only amino groups",
+        "Only carbonyl groups"
+      ],
+      "answer": 0,
+      "explanation": "Guanine contains an exocyclic amino group attached to carbon 2 and a carbonyl (keto) group at carbon 6.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "Which nucleotide contains guanine as its nitrogenous base?",
+      "options": [
+        "ATP",
+        "GTP",
+        "CTP",
+        "UTP"
+      ],
+      "answer": 1,
+      "explanation": "GTP (guanosine‑5'-triphosphate) incorporates guanine as its base.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "During DNA replication, DNA polymerase incorporates guanine opposite which template base?",
+      "options": [
+        "Adenine",
+        "Thymine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "answer": 2,
+      "explanation": "Guanine pairs with cytosine; therefore polymerase adds guanine opposite a cytosine template.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "The UV absorption maximum (λmax) of guanine is closest to which wavelength?",
+      "options": [
+        "260 nm",
+        "280 nm",
+        "300 nm",
+        "320 nm"
+      ],
+      "answer": 0,
+      "explanation": "Nucleic acid bases, including guanine, absorb strongly near 260 nm, which is used to estimate nucleic acid concentration.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "Which statement about the role of guanine in cellular metabolism is FALSE?",
+      "options": [
+        "Guanine is a component of GTP, which is used in protein synthesis.",
+        "Guanine nucleotides act as secondary messengers in signal transduction.",
+        "Guanine is directly involved in the formation of the peptide bond during translation.",
+        "Guanine can be salvaged via the guanine phosphoribosyltransferase pathway."
+      ],
+      "answer": 2,
+      "explanation": "Peptide bond formation is catalyzed by the ribosome and does not involve guanine directly; guanine participates in GTP, not in the peptide bond.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "According to Chargaff's rules, the proportion of guanine in double‑stranded DNA is equal to the proportion of which base?",
+      "options": [
+        "Adenine",
+        "Thymine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "answer": 2,
+      "explanation": "Chargaff's rules state that %G = %C and %A = %T in double‑stranded DNA; thus guanine equals cytosine.",
+      "topic": "Guanine"
+    },
+    {
+      "question": "Cytosine belongs to which class of nitrogenous bases found in nucleic acids?",
+      "options": [
+        "Purine",
+        "Pyrimidine",
+        "Amino acid",
+        "Lipid"
+      ],
+      "answer": 1,
+      "explanation": "Cytosine is a pyrimidine base, characterized by a single six‑membered ring containing nitrogen atoms.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "In the DNA double helix, cytosine pairs with which complementary base through three hydrogen bonds?",
+      "options": [
+        "Adenine",
+        "Thymine",
+        "Guanine",
+        "Uracil"
+      ],
+      "answer": 2,
+      "explanation": "Cytosine forms three hydrogen bonds with guanine, providing greater stability to the C‑G pair compared to A‑T pairs.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "Spontaneous deamination of cytosine in DNA produces which altered base, leading to a common point mutation?",
+      "options": [
+        "Uracil",
+        "Thymine",
+        "Adenine",
+        "Guanine"
+      ],
+      "answer": 0,
+      "explanation": "Deamination converts cytosine to uracil; if unrepaired, replication pairs uracil with adenine, resulting in a C→T transition mutation.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "5‑Methylcytosine, an epigenetic mark, is most frequently found in which DNA regions?",
+      "options": [
+        "Promoter CpG islands",
+        "Telomeric repeats",
+        "Introns",
+        "Ribosomal RNA genes"
+      ],
+      "answer": 0,
+      "explanation": "Methylation of cytosine occurs mainly at CpG dinucleotides within promoter CpG islands, influencing gene expression.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "According to Chargaff's rules, the proportion of cytosine in double‑stranded DNA is equal to the proportion of which base?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer": 1,
+      "explanation": "Chargaff's rules state that %C = %G and %A = %T in double‑stranded DNA.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "Which statement correctly describes the presence of cytosine in RNA?",
+      "options": [
+        "RNA contains cytosine but not uracil",
+        "RNA contains both cytosine and uracil",
+        "Cytosine is replaced by thymine in RNA",
+        "Cytosine is absent from RNA"
+      ],
+      "answer": 1,
+      "explanation": "RNA retains cytosine as one of its four bases and also contains uracil instead of thymine.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "The contribution of cytosine to the overall stability of the DNA double helix is primarily due to:",
+      "options": [
+        "Formation of three hydrogen bonds with guanine",
+        "Its large purine ring structure",
+        "Extensive methylation throughout the genome",
+        "Inducing a kink in the sugar‑phosphate backbone"
+      ],
+      "answer": 0,
+      "explanation": "C‑G base pairs, stabilized by three hydrogen bonds, increase the thermal stability of the DNA helix compared to A‑T pairs.",
+      "topic": "Cytosine"
+    },
+    {
+      "question": "Thymine belongs to which class of nitrogenous bases?",
+      "options": [
+        "Purine",
+        "Pyrimidine",
+        "Amino acid",
+        "Lipid"
+      ],
+      "answer": 1,
+      "explanation": "Thymine has a single six‑membered ring characteristic of pyrimidines, unlike purines which have fused rings.",
+      "topic": "Thymine"
+    },
+    {
+      "question": "In DNA, thymine forms a complementary base pair with which nucleotide?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "Thymine pairs specifically with adenine through two hydrogen bonds in the DNA double helix.",
+      "topic": "Thymine"
+    },
+    {
+      "question": "The methyl group that distinguishes thymine from uracil is attached to which carbon atom of the pyrimidine ring?",
+      "options": [
+        "C2",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "answer": 2,
+      "explanation": "Thymine is 5‑methyluracil; the methyl substituent is bonded to the carbon at position 5 of the pyrimidine ring.",
+      "topic": "Thymine"
+    },
+    {
+      "question": "How many hydrogen bonds stabilize an A‑T base pair in DNA?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "An adenine–thymine pair is held together by two hydrogen bonds, whereas a G‑C pair has three.",
+      "topic": "Thymine"
+    },
+    {
+      "question": "Which statement about thymine is FALSE?",
+      "options": [
+        "It is a pyrimidine base",
+        "It is found in both DNA and RNA",
+        "It contributes to the width of the major groove",
+        "It is synthesized via the de novo pyrimidine pathway"
+      ],
+      "answer": 1,
+      "explanation": "Thymine is present only in DNA; RNA contains uracil instead of thymine.",
+      "topic": "Thymine"
+    },
+    {
+      "question": "What is the molecular formula of thymine?",
+      "options": [
+        "C5H6N2O2",
+        "C5H6N2O4",
+        "C5H6N2O5",
+        "C5H6N2O3"
+      ],
+      "answer": 0,
+      "explanation": "Thymine (5‑methyluracil) has the formula C5H6N2O2, reflecting the addition of a CH3 group to uracil (C4H4N2O2).",
+      "topic": "Thymine"
+    },
+    {
+      "question": "Which enzyme specifically excises thymine residues from DNA during base‑excision repair?",
+      "options": [
+        "DNA polymerase I",
+        "Uracil‑DNA glycosylase",
+        "Thymine DNA glycosylase",
+        "DNA ligase"
+      ],
+      "answer": 2,
+      "explanation": "Thymine DNA glycosylase (TDG) recognizes and removes inappropriate thymine residues, such as T/G mismatches, initiating base‑excision repair.",
+      "topic": "Thymine"
+    },
+    {
+      "question": "Which statement correctly describes uracil?",
+      "options": [
+        "It is a purine base found in RNA.",
+        "It is a pyrimidine base found in DNA.",
+        "It is a pyrimidine base that replaces thymine in RNA.",
+        "It is the sugar component of nucleotides."
+      ],
+      "answer": 2,
+      "explanation": "Uracil is a pyrimidine nitrogenous base that is present in RNA in place of thymine, which is found in DNA.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "In RNA, uracil pairs with which base through two hydrogen bonds?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Cytosine",
+        "Thymine"
+      ],
+      "answer": 0,
+      "explanation": "Uracil forms two hydrogen bonds with adenine, analogous to the thymine‑adenine pairing in DNA.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "Which enzyme removes uracil that has been mistakenly incorporated into DNA during base‑excision repair?",
+      "options": [
+        "DNA polymerase",
+        "Cytidine deaminase",
+        "Uracil‑DNA glycosylase",
+        "RNA polymerase"
+      ],
+      "answer": 2,
+      "explanation": "Uracil‑DNA glycosylase recognizes and excises uracil residues from DNA, initiating the base‑excision repair pathway.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "The spontaneous conversion of cytosine to uracil in DNA primarily increases susceptibility to which type of damage?",
+      "options": [
+        "Oxidative damage",
+        "Deamination",
+        "UV‑induced pyrimidine dimers",
+        "Alkylation"
+      ],
+      "answer": 1,
+      "explanation": "Deamination of cytosine yields uracil; if unrepaired, this can lead to C→T transition mutations.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "Which statement about uracil is FALSE?",
+      "options": [
+        "It lacks a methyl group at the C5 position compared to thymine.",
+        "It can form wobble base pairs with guanine in tRNA anticodon.",
+        "It is incorporated into DNA during replication.",
+        "It participates in the formation of RNA secondary structures."
+      ],
+      "answer": 2,
+      "explanation": "Uracil is not normally incorporated into DNA during replication; DNA uses thymine instead.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "The codon UAA in messenger RNA encodes which of the following?",
+      "options": [
+        "Methionine",
+        "A stop signal",
+        "Lysine",
+        "Phenylalanine"
+      ],
+      "answer": 1,
+      "explanation": "UAA is one of the three stop codons that signal termination of translation.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "Which technique exploits the difference between uracil and thymine to selectively remove contaminating RNA after PCR?",
+      "options": [
+        "Northern blotting",
+        "RNase H assay",
+        "PCR with dUTP incorporation followed by UNG treatment",
+        "DNA sequencing"
+      ],
+      "answer": 2,
+      "explanation": "In PCR, dUTP can be incorporated into amplicons; subsequent treatment with uracil‑DNA glycosylase (UNG) degrades any uracil‑containing DNA, allowing removal of carry‑over PCR products or RNA‑DNA hybrids.",
+      "topic": "Uracil"
+    },
+    {
+      "question": "What is the molecular formula of deoxyribose?",
+      "options": [
+        "C5H10O4",
+        "C5H10O5",
+        "C5H12O5",
+        "C5H8O4"
+      ],
+      "answer": 0,
+      "explanation": "Deoxyribose is a five‑carbon aldopentose lacking one oxygen atom compared to ribose, giving the formula C5H10O4.",
+      "topic": "Deoxyribose"
+    },
+    {
+      "question": "Which carbon atom in deoxyribose lacks a hydroxyl group compared to ribose?",
+      "options": [
+        "C1'",
+        "C2'",
+        "C3'",
+        "C4'"
+      ],
+      "answer": 1,
+      "explanation": "The distinguishing feature of deoxyribose is the absence of the 2′‑hydroxyl group; therefore C2' is the carbon without an OH.",
+      "topic": "Deoxyribose"
+    },
+    {
+      "question": "The absence of the 2′‑hydroxyl group in deoxyribose contributes primarily to which property of DNA?",
+      "options": [
+        "Higher thermal stability",
+        "Greater flexibility",
+        "Increased solubility",
+        "Faster replication"
+      ],
+      "answer": 0,
+      "explanation": "Without the 2′‑OH, DNA is less prone to hydrolytic cleavage and can adopt tighter base stacking, resulting in a higher melting temperature (greater thermal stability).",
+      "topic": "Deoxyribose"
+    },
+    {
+      "question": "In the biosynthesis of deoxyribonucleotides, the enzyme ribonucleotide reductase converts which ribonucleoside diphosphate to its deoxy form?",
+      "options": [
+        "ADP to dADP",
+        "GDP to dGDP",
+        "CDP to dCDP",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Ribonucleotide reductase reduces the 2′‑hydroxyl of all four ribonucleoside diphosphates (ADP, GDP, CDP, UDP) to produce the corresponding deoxy‑DPs.",
+      "topic": "Deoxyribose"
+    },
+    {
+      "question": "Which analytical technique can directly differentiate deoxyribose from ribose in a nucleic acid sample?",
+      "options": [
+        "UV absorbance at 260 nm",
+        "Mass spectrometry of nucleosides",
+        "Gel electrophoresis",
+        "Northern blotting"
+      ],
+      "answer": 1,
+      "explanation": "Mass spectrometry can resolve the 16 Da mass difference between deoxyribose‑containing deoxynucleosides and ribose‑containing ribonucleosides, allowing direct discrimination.",
+      "topic": "Deoxyribose"
+    },
+    {
+      "question": "In the DNA backbone, the phosphodiester bond links which atoms of adjacent deoxyribose sugars?",
+      "options": [
+        "3′‑OH of one sugar to 5′‑phosphate of the next",
+        "2′‑OH to 5′‑phosphate",
+        "3′‑OH to 2′‑phosphate",
+        "5′‑OH to 3′‑phosphate"
+      ],
+      "answer": 0,
+      "explanation": "DNA polymerization forms a phosphodiester linkage between the 3′‑hydroxyl group of the preceding deoxyribose and the 5′‑phosphate group of the incoming nucleotide.",
+      "topic": "Deoxyribose"
+    },
+    {
+      "question": "What is the molecular formula of ribose?",
+      "options": [
+        "C5H10O5",
+        "C5H10O4",
+        "C5H12O5",
+        "C5H8O5"
+      ],
+      "answer": 0,
+      "explanation": "Ribose is a pentose sugar containing five carbon atoms, ten hydrogen atoms and five oxygen atoms, giving the formula C5H10O5.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "Which functional group distinguishes ribose from deoxyribose in nucleic acids?",
+      "options": [
+        "A hydroxyl group at the 2' carbon",
+        "Absence of a hydroxyl group at the 3' carbon",
+        "A carbonyl group at C1",
+        "A phosphate group attached to the sugar"
+      ],
+      "answer": 0,
+      "explanation": "Ribose has a 2'-OH group, whereas deoxyribose lacks this hydroxyl, having only a hydrogen at the 2' position.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "The cyclic form of ribose present in RNA is a five‑membered ring called:",
+      "options": [
+        "Furanose",
+        "Pyranose",
+        "Cyclohexane",
+        "Tetrahydrofuran"
+      ],
+      "answer": 0,
+      "explanation": "When ribose cyclises, it forms a five‑membered furanose ring (ribofuranose) that is incorporated into RNA nucleotides.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "D‑Ribose is the naturally occurring enantiomer in nucleic acids. In its Fischer projection, the chiral carbon farthest from the carbonyl group has the –OH group on which side?",
+      "options": [
+        "Right side",
+        "Left side",
+        "It is a meso compound",
+        "It is achiral"
+      ],
+      "answer": 0,
+      "explanation": "In D‑ribose, the terminal chiral carbon (C4) has the hydroxyl group on the right side of the Fischer projection, defining the D‑configuration.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "In the α‑anomer of D‑ribofuranose, the hydroxyl group on the anomeric carbon (C1) is oriented:",
+      "options": [
+        "Down relative to the plane of the ring",
+        "Up relative to the plane of the ring",
+        "Trans to the CH2OH group",
+        "Cis to the CH2OH group"
+      ],
+      "answer": 0,
+      "explanation": "For α‑D‑ribofuranose, the C1‑OH is on the opposite side (down) of the ring compared to the CH2OH group at C4, which points up.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "Ribose‑5‑phosphate is an intermediate of which metabolic pathway?",
+      "options": [
+        "Pentose phosphate pathway",
+        "Glycolysis",
+        "Citric acid cycle",
+        "Urea cycle"
+      ],
+      "answer": 0,
+      "explanation": "The oxidative branch of the pentose phosphate pathway generates ribose‑5‑phosphate for nucleotide biosynthesis.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "Which statement about ribose in RNA is FALSE?",
+      "options": [
+        "Ribose provides a 2'‑hydroxyl group that makes RNA more prone to hydrolysis",
+        "Ribose lacks a 2'‑hydroxyl group",
+        "Ribose forms phosphodiester bonds via its 3' hydroxyl",
+        "The presence of ribose allows RNA to adopt an A‑form helix"
+      ],
+      "answer": 1,
+      "explanation": "Ribose *does* contain a 2'‑hydroxyl group; the statement that it lacks this group is incorrect.",
+      "topic": "Ribose"
+    },
+    {
+      "question": "What type of covalent bond links the 3' carbon of one nucleotide to the 5' carbon of the next nucleotide in DNA?",
+      "options": [
+        "Phosphodiester bond",
+        "Hydrogen bond",
+        "Glycosidic bond",
+        "Peptide bond"
+      ],
+      "answer": 0,
+      "explanation": "The 3' hydroxyl group of one deoxyribose attacks the α‑phosphate of the next nucleotide, forming a phosphodiester linkage that constitutes the DNA backbone.",
+      "topic": "Phosphodiester bond"
+    },
+    {
+      "question": "Which enzyme primarily catalyzes the formation of phosphodiester bonds during DNA chain elongation in replication?",
+      "options": [
+        "DNA ligase",
+        "DNA polymerase",
+        "RNA polymerase",
+        "Helicase"
+      ],
+      "answer": 1,
+      "explanation": "DNA polymerase adds nucleotides to the 3' end of the growing strand, creating a phosphodiester bond between the 3'‑OH of the primer and the incoming dNTP.",
+      "topic": "Phosphodiester bond"
+    },
+    {
+      "question": "The phosphodiester backbone of DNA is more stable than that of RNA because DNA lacks which functional group?",
+      "options": [
+        "A phosphate group",
+        "A 5' carbon",
+        "A 2' hydroxyl group",
+        "A nitrogenous base"
+      ],
+      "answer": 2,
+      "explanation": "RNA contains a 2'‑OH on ribose, which can act as a nucleophile in intramolecular cleavage, making RNA phosphodiester bonds less stable than DNA, which lacks this group.",
+      "topic": "Phosphodiester bond"
+    },
+    {
+      "question": "In double‑stranded DNA, the orientation of phosphodiester bonds in the two strands is:",
+      "options": [
+        "Both strands run 5'→3' in the same direction",
+        "One strand runs 5'→3' while the complementary strand runs 3'→5'",
+        "Both strands run 3'→5' in the same direction",
+        "Both strands run 3'→5' in opposite directions"
+      ],
+      "answer": 1,
+      "explanation": "DNA strands are antiparallel; the phosphodiester bonds run 5'→3' on one strand and 3'→5' on the opposite strand.",
+      "topic": "Phosphodiester bond"
+    },
+    {
+      "question": "During RNA synthesis, the phosphodiester bond formed differs from that in DNA because:",
+      "options": [
+        "It incorporates ribose, which possesses a 2' hydroxyl group",
+        "It links the 2' carbon directly to the phosphate",
+        "It is a hydrogen bond rather than a covalent bond",
+        "It is catalyzed by DNA ligase"
+      ],
+      "answer": 0,
+      "explanation": "RNA uses ribose with a 2'‑OH; the phosphodiester bond is otherwise identical, but the presence of the 2'‑OH makes RNA more prone to hydrolysis.",
+      "topic": "Phosphodiester bond"
+    },
+    {
+      "question": "Which enzyme specifically hydrolyzes phosphodiester bonds in double‑stranded DNA?",
+      "options": [
+        "RNase A",
+        "DNase I",
+        "Protease K",
+        "Lipase"
+      ],
+      "answer": 1,
+      "explanation": "DNase I cleaves the phosphodiester linkages in DNA, generating nucleotides or oligonucleotides, whereas RNase A acts on RNA.",
+      "topic": "Phosphodiester bond"
+    },
+    {
+      "question": "Which type of bond links successive nucleotides in a DNA polynucleotide chain?",
+      "options": [
+        "Hydrogen bond between complementary bases",
+        "Phosphodiester bond between the 3' carbon of one sugar and the 5' phosphate of the next",
+        "Peptide bond between amino acids",
+        "Glycosidic bond between the base and its sugar"
+      ],
+      "answer": 1,
+      "explanation": "The backbone of DNA is formed by phosphodiester bonds that join the 3' hydroxyl group of one deoxyribose to the 5' phosphate of the next nucleotide.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "In a DNA polynucleotide chain, the carbon atom of the deoxyribose that attaches to the phosphate group of the following nucleotide is:",
+      "options": [
+        "C2'",
+        "C3'",
+        "C5'",
+        "C1'"
+      ],
+      "answer": 1,
+      "explanation": "The 3' carbon of the deoxyribose carries a hydroxyl group that forms the phosphodiester linkage with the phosphate attached to the 5' carbon of the next sugar.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "The \"5' end\" of a DNA strand refers to:",
+      "options": [
+        "The terminus bearing a free phosphate group on the 5' carbon of the terminal sugar",
+        "The terminus bearing a free hydroxyl group on the 3' carbon",
+        "The end where bases are unpaired",
+        "The end that contains a methyl group"
+      ],
+      "answer": 0,
+      "explanation": "The 5' end is defined by the presence of a phosphate group attached to the 5' carbon of the terminal deoxyribose; the opposite end is the 3' hydroxyl.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "Which statement about the antiparallel orientation of the two DNA strands is correct?",
+      "options": [
+        "Both strands run 5'→3' in the same direction",
+        "One strand runs 5'→3' while the complementary strand runs 3'→5'",
+        "Both strands run 3'→5' in the same direction",
+        "The orientation of the strands is random"
+      ],
+      "answer": 1,
+      "explanation": "DNA strands are antiparallel: the 5'→3' direction of one strand aligns opposite to the 3'→5' direction of its complement.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "During DNA replication, DNA polymerase can add new nucleotides only to which end of the growing strand?",
+      "options": [
+        "5' hydroxyl end",
+        "3' hydroxyl end",
+        "Phosphate end",
+        "Either end, depending on the enzyme"
+      ],
+      "answer": 1,
+      "explanation": "DNA polymerases catalyze the formation of phosphodiester bonds at the 3' hydroxyl group, extending the chain in the 5'→3' direction.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "The repeating unit of a DNA polynucleotide chain consists of:",
+      "options": [
+        "A nitrogenous base, a ribose, and a phosphate group",
+        "A nitrogenous base, a deoxyribose, and a phosphate group",
+        "Two nitrogenous bases and a phosphate group",
+        "A nitrogenous base and a phosphate group only"
+      ],
+      "answer": 1,
+      "explanation": "Each nucleotide in DNA contains a deoxyribose sugar, one of the four bases, and a phosphate group; these units repeat to form the polynucleotide chain.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "Why is the phosphodiester bond in DNA relatively stable under physiological conditions?",
+      "options": [
+        "It is a covalent bond with a high activation energy for hydrolysis",
+        "It is a hydrogen bond that readily reforms",
+        "It is an ionic bond that is shielded by water",
+        "It is a disulfide bond that requires reducing agents to break"
+      ],
+      "answer": 0,
+      "explanation": "Phosphodiester bonds are strong covalent linkages; their hydrolysis requires enzymes (nucleases) or harsh conditions, making DNA stable in cells.",
+      "topic": "Polynucleotide chain"
+    },
+    {
+      "question": "Which statement correctly describes the orientation of the two strands in the DNA double helix?",
+      "options": [
+        "Both strands run in the same 5'→3' direction",
+        "One strand runs 5'→3' and the opposite strand runs 3'→5' (antiparallel)",
+        "Both strands run 3'→5' in the same direction",
+        "One strand runs 5'→3' while the other also runs 5'→3' on the opposite side"
+      ],
+      "answer": 1,
+      "explanation": "DNA strands are antiparallel; the 5' end of one strand aligns with the 3' end of the complementary strand, allowing complementary base pairing.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "In the B‑form DNA double helix, approximately how many base pairs constitute one complete helical turn?",
+      "options": [
+        "8",
+        "10.5",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "The canonical B‑DNA helix has about 10.5 base pairs per turn, giving a pitch of ~3.4 nm per turn.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "Which hydrogen‑bonding pattern stabilizes the DNA double helix?",
+      "options": [
+        "Two H‑bonds between A–T and three between G–C",
+        "Three H‑bonds between A–T and two between G–C",
+        "Only van der Waals interactions between bases",
+        "Ionic bonds between phosphate groups"
+      ],
+      "answer": 0,
+      "explanation": "Adenine pairs with thymine via two hydrogen bonds, while guanine pairs with cytosine via three hydrogen bonds, providing specificity and stability.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "Why is the major groove of DNA more important for protein‑DNA interactions?",
+      "options": [
+        "It exposes more hydrogen‑bond donors and acceptors, facilitating protein binding",
+        "It is too narrow for proteins to enter, preventing binding",
+        "It contains only the phosphate backbone, offering no base information",
+        "It is formed solely by the sugar‑phosphate backbone, lacking base edges"
+      ],
+      "answer": 0,
+      "explanation": "The major groove presents a wider surface with distinct patterns of hydrogen‑bond donors, acceptors, and hydrophobic groups, allowing proteins to read base sequences without unwinding DNA.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "Which statement correctly describes the helical handedness of DNA under physiological conditions?",
+      "options": [
+        "Left‑handed Z‑DNA is the predominant form in cells",
+        "Right‑handed B‑DNA is the predominant physiological form",
+        "DNA can exist only in a left‑handed conformation",
+        "Handedness of DNA has no biological relevance"
+      ],
+      "answer": 1,
+      "explanation": "In living cells, DNA most commonly adopts the right‑handed B‑form helix; left‑handed Z‑DNA occurs only under specific sequences and conditions.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "What is the approximate distance (rise) between two successive base pairs along the DNA helix axis?",
+      "options": [
+        "0.34 nm",
+        "0.5 nm",
+        "0.2 nm",
+        "1.0 nm"
+      ],
+      "answer": 0,
+      "explanation": "Each base pair adds about 0.34 nm to the length of the DNA helix, giving the characteristic 3.4 nm per 10 bp turn.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "How does the antiparallel arrangement of DNA strands relate to phosphodiester bond formation?",
+      "options": [
+        "Both strands have 5'‑to‑5' phosphodiester bonds",
+        "One strand is synthesized 5'→3' while the complementary strand runs 3'←5'",
+        "Phosphodiester bonds are formed only in the 5'→3' direction on both strands",
+        "The antiparallel nature is due to random orientation of bonds"
+      ],
+      "answer": 1,
+      "explanation": "DNA polymerases add nucleotides only in the 5'→3' direction; thus, the two strands are synthesized in opposite directions, resulting in antiparallel orientation.",
+      "topic": "DNA double helix"
+    },
+    {
+      "question": "Which statement best describes Chargaff's rules for DNA base composition?",
+      "options": [
+        "In any DNA, %A = %T and %G = %C",
+        "In any DNA, %A = %G and %T = %C",
+        "In any DNA, %A + %T = %G + %C",
+        "In any DNA, %A = %C and %G = %T"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff's first parity rule states that the amount of adenine equals thymine and the amount of guanine equals cytosine in a double‑stranded DNA molecule.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "Which observation reflects Chargaff's second parity rule?",
+      "options": [
+        "Human DNA has equal A and T content but different G and C content",
+        "Bacterial DNA has the same %A as %T but %G differs from %C",
+        "Different species have different overall A+T percentages",
+        "All species have identical base composition"
+      ],
+      "answer": 2,
+      "explanation": "The second rule notes that while A≈T and G≈C hold within a species, the overall A+T (or G+C) proportion varies among different species.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "Chargaff's rules provided key evidence for which structural feature of DNA?",
+      "options": [
+        "DNA is single‑stranded",
+        "DNA strands are antiparallel",
+        "Base pairing is complementary (A with T, G with C)",
+        "DNA contains ribose sugar"
+      ],
+      "answer": 2,
+      "explanation": "The equality of A with T and G with C suggested that A pairs with T and G pairs with C, supporting the complementary base‑pairing model of the double helix.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "If a DNA sample contains 30% adenine, what is the percentage of guanine in the same sample?",
+      "options": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ],
+      "answer": 0,
+      "explanation": "A = T = 30%; thus A+T = 60%, leaving 40% for G+C. Since G = C, each is 20%.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "Which statement about mitochondrial DNA and Chargaff's rules is correct?",
+      "options": [
+        "Mitochondrial DNA always follows A=T and G=C",
+        "Mitochondrial DNA often shows A≈G and T≈C",
+        "Mitochondrial DNA can have unequal A and T percentages",
+        "Mitochondrial DNA lacks guanine entirely"
+      ],
+      "answer": 2,
+      "explanation": "Mitochondrial genomes sometimes deviate from the strict A=T and G=C equality observed in nuclear DNA, showing unequal A and T content.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "Who formulated the empirical rules relating base composition in DNA?",
+      "options": [
+        "Watson and Crick",
+        "Erwin Chargaff",
+        "Rosalind Franklin",
+        "James Watson"
+      ],
+      "answer": 1,
+      "explanation": "Erwin Chargaff, based on extensive compositional analysis of DNA from many organisms, established the rules that A≈T and G≈C.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "In a DNA fragment the ratio of (A+T) to (G+C) is 1.5. What is the percentage of adenine in this fragment?",
+      "options": [
+        "30%",
+        "37.5%",
+        "40%",
+        "45%"
+      ],
+      "answer": 0,
+      "explanation": "Let A=T=x and G=C=y. Then (2x)/(2y)=1.5 → x/y=1.5. With 2x+2y=100, solving gives y=20% and x=30%; thus adenine is 30%.",
+      "topic": "Chargaff's rules"
+    },
+    {
+      "question": "Which base pair in DNA is stabilized by exactly two hydrogen bonds?",
+      "options": [
+        "Adenine‑Thymine",
+        "Guanine‑Cytosine",
+        "Adenine‑Uracil",
+        "Cytosine‑Uracil"
+      ],
+      "answer": 0,
+      "explanation": "In DNA, adenine pairs with thymine through two hydrogen bonds, whereas guanine‑cytosine pairs have three.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "According to Chargaff's rules, the proportion of adenine to thymine in a double‑stranded DNA molecule is:",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "Variable depending on species"
+      ],
+      "answer": 0,
+      "explanation": "Chargaff's rule states that the amount of adenine equals thymine (A=T) and guanine equals cytosine (G=C) in double‑stranded DNA.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "The two strands of the DNA double helix run in opposite directions. This arrangement is termed:",
+      "options": [
+        "Parallel",
+        "Antiparallel",
+        "Co‑linear",
+        "Supercoiled"
+      ],
+      "answer": 1,
+      "explanation": "DNA strands are antiparallel, meaning one runs 5'→3' while the complementary strand runs 3'←5'.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "Which statement about the major groove of DNA is correct?",
+      "options": [
+        "It is narrower than the minor groove",
+        "It provides better access for DNA‑binding proteins to read base pairs",
+        "It contains only the phosphate backbone",
+        "It is formed by hydrogen bonds between bases"
+      ],
+      "answer": 1,
+      "explanation": "The major groove is wider and exposes more of the base‑pair edges, allowing proteins to recognize specific sequences more easily.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "In RNA, uracil replaces which DNA base, and how many hydrogen bonds does the resulting base pair form?",
+      "options": [
+        "Thymine, two",
+        "Thymine, three",
+        "Cytosine, two",
+        "Adenine, two"
+      ],
+      "answer": 0,
+      "explanation": "Uracil pairs with adenine in RNA, analogous to thymine in DNA, and the A‑U pair is stabilized by two hydrogen bonds.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "The stability of a DNA duplex increases with a higher proportion of G‑C base pairs because:",
+      "options": [
+        "G‑C pairs have three hydrogen bonds",
+        "G‑C pairs have larger aromatic rings",
+        "G‑C pairs are more flexible",
+        "G‑C pairs have fewer steric clashes"
+      ],
+      "answer": 0,
+      "explanation": "G‑C base pairs form three hydrogen bonds, providing greater thermal stability compared with A‑T pairs, which have two.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "At a given base pair, how are the 5'‑phosphate and 3'‑hydroxyl ends of the two DNA strands oriented?",
+      "options": [
+        "Both strands run 5'→3' in the same direction",
+        "The 5' end of one strand aligns with the 3' end of the complementary strand",
+        "Both strands run 3'←5' in the same direction",
+        "Phosphate groups are on opposite sides of the helix"
+      ],
+      "answer": 1,
+      "explanation": "Because DNA strands are antiparallel, the 5' end of one strand aligns opposite the 3' end of its complementary strand.",
+      "topic": "Base pairing"
+    },
+    {
+      "question": "In the DNA double helix, how many hydrogen bonds are formed between adenine and thymine, and between guanine and cytosine, respectively?",
+      "options": [
+        "2 and 2",
+        "2 and 3",
+        "3 and 2",
+        "3 and 3"
+      ],
+      "answer": 1,
+      "explanation": "A‑T base pairs are stabilized by two hydrogen bonds, whereas G‑C base pairs have three hydrogen bonds, giving greater stability to GC-rich regions.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "Which of the following statements best explains why GC‑rich regions of DNA have higher thermal stability than AT‑rich regions?",
+      "options": [
+        "GC pairs have three hydrogen bonds",
+        "GC pairs have larger van der Waals radii",
+        "AT pairs have more hydrophobic interactions",
+        "GC pairs are located only in the major groove"
+      ],
+      "answer": 0,
+      "explanation": "The additional hydrogen bond in G‑C pairs (three vs. two in A‑T) requires more energy to break, raising the melting temperature of GC‑rich DNA.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "If thymine in DNA is replaced by uracil, how does the hydrogen‑bonding pattern with adenine change?",
+      "options": [
+        "Number of H‑bonds increases to three",
+        "Number of H‑bonds remains two",
+        "No hydrogen bonds can form",
+        "Adenine forms a single hydrogen bond"
+      ],
+      "answer": 1,
+      "explanation": "Uracil, like thymine, forms two hydrogen bonds with adenine; the replacement does not alter the bonding pattern.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "Hydrogen bonds in DNA are formed between which types of atoms?",
+      "options": [
+        "Carbon‑carbon",
+        "Phosphate‑sugar",
+        "Nitrogen‑oxygen",
+        "Sulfur‑phosphorus"
+      ],
+      "answer": 2,
+      "explanation": "The hydrogen bonds that hold complementary bases together involve nitrogen and oxygen atoms bearing partial positive and negative charges.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "Which of the following conditions would most directly disrupt the hydrogen bonds that hold the two DNA strands together?",
+      "options": [
+        "High concentration of Mg2+",
+        "Low pH (acidic)",
+        "High salt concentration",
+        "Presence of a DNA polymerase"
+      ],
+      "answer": 1,
+      "explanation": "Acidic pH protonates the nitrogen atoms of the bases, preventing them from acting as hydrogen‑bond donors or acceptors, thereby breaking base‑pair hydrogen bonds.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "In the major groove of DNA, which of the following atoms acts as a hydrogen‑bond donor for the G‑C base pair?",
+      "options": [
+        "N7 of guanine",
+        "O6 of guanine",
+        "N2 of guanine",
+        "N3 of cytosine"
+      ],
+      "answer": 2,
+      "explanation": "The exocyclic amino group at N2 of guanine projects into the major groove and can donate a hydrogen bond to acceptors on a protein or another base.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "A DNA fragment with the sequence 5'-CGGATC-3' is compared with a fragment 5'-ATATAT-3'. Which fragment will have the higher melting temperature (Tm) and why?",
+      "options": [
+        "CGGATC because it contains more GC base pairs",
+        "ATATAT because it is AT‑rich",
+        "Both have same Tm because length is same",
+        "CGGATC because it has more hydrogen bond donors in the minor groove"
+      ],
+      "answer": 0,
+      "explanation": "The CGGATC fragment has three G‑C pairs (three hydrogen bonds each) versus only A‑T pairs in the other fragment, giving it a higher Tm due to stronger overall hydrogen‑bonding.",
+      "topic": "Hydrogen bonds"
+    },
+    {
+      "question": "What does the term \"antiparallel\" describe about the two strands of a DNA molecule?",
+      "options": [
+        "Both strands run in the same 5'→3' direction",
+        "One strand runs 5'→3' while the other runs 3'→5'",
+        "Both strands run 3'→5' in the same direction",
+        "The strands are oriented randomly with respect to each other"
+      ],
+      "answer": 1,
+      "explanation": "Antiparallel means that the two complementary DNA strands have opposite orientations: one strand is oriented 5'→3' and the opposite strand is oriented 3'→5'.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "Which DNA‑synthesizing enzyme can add nucleotides only to the 3'‑hydroxyl end of a growing strand, making use of the antiparallel template?",
+      "options": [
+        "DNA ligase",
+        "DNA polymerase I",
+        "DNA polymerase III",
+        "RNA polymerase"
+      ],
+      "answer": 2,
+      "explanation": "DNA polymerase III, the main replicative polymerase in prokaryotes, adds nucleotides exclusively to the 3'‑OH of the nascent strand, requiring a template strand that runs in the opposite (3'→5') direction.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "During replication, the leading strand is synthesized continuously because its template strand is oriented in which direction?",
+      "options": [
+        "3'→5'",
+        "5'→3'",
+        "Both strands have the same orientation",
+        "Orientation does not affect synthesis"
+      ],
+      "answer": 0,
+      "explanation": "The leading strand uses a template that runs 3'→5', allowing DNA polymerase to synthesize the new strand continuously in the 5'→3' direction.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "The antiparallel arrangement of DNA strands is essential for which base‑pairing rule to be satisfied?",
+      "options": [
+        "A pairs only with G, C pairs only with T",
+        "A pairs only with C, G pairs only with T",
+        "Both A‑T and G‑C pairs can form only when strands are antiparallel",
+        "Base pairing occurs independently of strand orientation"
+      ],
+      "answer": 2,
+      "explanation": "Complementary base pairing (A‑T and G‑C) relies on the opposite polarity of the strands; the antiparallel orientation aligns the bases so that hydrogen bonds can form correctly.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "Why do DNA molecules exhibit distinct major and minor grooves?",
+      "options": [
+        "Grooves are created solely by base stacking",
+        "Grooves are symmetrical on both sides of the helix",
+        "Grooves arise because the two strands run in opposite directions",
+        "Groove formation is independent of strand orientation"
+      ],
+      "answer": 2,
+      "explanation": "The antiparallel orientation causes the sugar‑phosphate backbones to be offset, producing unequal spacing that appears as major and minor grooves on the helix surface.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "If a single‑stranded DNA fragment is labeled at its 5' end, after it anneals to its complementary strand, the label will be found at which end of the complementary strand?",
+      "options": [
+        "5' end",
+        "3' end",
+        "Both ends",
+        "Neither end"
+      ],
+      "answer": 1,
+      "explanation": "Because the strands are antiparallel, the 5' end of one strand aligns opposite the 3' end of its complement, so the label appears at the 3' end of the paired strand.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "How does the antiparallel nature of DNA strands facilitate the action of DNA helicase during unwinding?",
+      "options": [
+        "Helicase binds only to 5' ends of DNA",
+        "Helicase can separate strands regardless of orientation",
+        "Helicase moves directionally along one strand while the opposite strand runs opposite, allowing coordinated unwinding",
+        "Helicase synthesizes new DNA strands"
+      ],
+      "answer": 2,
+      "explanation": "Helicase translocates along one strand in a specific direction; the opposite strand runs antiparallel, so the enzyme can separate the two strands efficiently as it moves.",
+      "topic": "Antiparallel strands"
+    },
+    {
+      "question": "Which statement correctly describes the major groove of B‑DNA?",
+      "options": [
+        "It is wider and exposes more functional groups of the base pairs.",
+        "It is narrower and less accessible to proteins.",
+        "It runs parallel to the sugar‑phosphate backbone.",
+        "It contains only phosphate groups."
+      ],
+      "answer": 0,
+      "explanation": "The major groove is the wider of the two grooves and presents the edges of the base pairs, allowing proteins to read the pattern of hydrogen‑bond donors, acceptors and methyl groups.",
+      "topic": "Major and minor grooves"
+    },
+    {
+      "question": "In the minor groove of DNA, which of the following is true regarding hydrogen‑bond donor/acceptor pattern?",
+      "options": [
+        "The pattern is identical for all four base‑pair types.",
+        "The pattern varies, allowing sequence‑specific recognition.",
+        "The pattern is less distinct, making it less useful for protein recognition.",
+        "The pattern is absent because no base atoms are exposed."
+      ],
+      "answer": 2,
+      "explanation": "The minor groove shows a less distinct and more degenerate pattern of hydrogen‑bond donors and acceptors, so it provides limited sequence‑specific information compared with the major groove.",
+      "topic": "Major and minor grooves"
+    },
+    {
+      "question": "Which of the following drugs preferentially binds in the minor groove of DNA?",
+      "options": [
+        "Doxorubicin",
+        "Netropsin",
+        "Cisplatin",
+        "Rifampicin"
+      ],
+      "answer": 1,
+      "explanation": "Netropsin is a classic minor‑groove binding agent; it fits into the narrow minor groove and forms hydrogen bonds with the DNA edges.",
+      "topic": "Major and minor grooves"
+    },
+    {
+      "question": "The width of the major groove in B‑DNA is approximately:",
+      "options": [
+        "12 Å",
+        "8 Å",
+        "15 Å",
+        "5 Å"
+      ],
+      "answer": 0,
+      "explanation": "In B‑form DNA the major groove is about 12 Å wide, whereas the minor groove is about 8 Å.",
+      "topic": "Major and minor grooves"
+    },
+    {
+      "question": "Which statement explains why transcription factors often read DNA sequences via the major groove?",
+      "options": [
+        "The major groove is deeper, protecting bases from solvent.",
+        "The major groove presents distinct patterns of hydrogen‑bond donors, acceptors, and methyl groups for each base pair.",
+        "The major groove contains the phosphate backbone which interacts with proteins.",
+        "The major groove is less flexible than the minor groove."
+      ],
+      "answer": 1,
+      "explanation": "The major groove exposes a unique set of functional groups for each base pair, allowing proteins to recognize specific sequences without unwinding the helix.",
+      "topic": "Major and minor grooves"
+    },
+    {
+      "question": "Methylation of cytosine at the 5‑position occurs in the major groove. This modification primarily affects:",
+      "options": [
+        "The stability of the double helix",
+        "The ability of proteins to recognize DNA sequences",
+        "The rate of DNA replication",
+        "The formation of the minor groove"
+      ],
+      "answer": 1,
+      "explanation": "5‑methylcytosine adds a methyl group that projects into the major groove, altering the pattern of hydrogen‑bond donors/acceptors and influencing protein‑DNA interactions, especially in gene regulation.",
+      "topic": "Major and minor grooves"
+    }
+  ],
+  "generation": {
+    "model": "openai/gpt-oss-120b",
+    "strategy": "One validated lesson section per exact syllabus topic with resumable topic checkpoints and 5-10 MCQs per topic",
+    "topicCount": 31,
+    "mcqCount": 215
+  }
+}
